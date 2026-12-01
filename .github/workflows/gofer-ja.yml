@@ -46,9 +46,44 @@ jobs:
           done
           [[ "$allowed" == true ]] || { echo "::error::Commit is outside the allowed source branches"; exit 1; }
 
-          # Require the release on the source's first-parent history.
-          nearest=$(git describe --first-parent --tags --match 'v[0-9]*.[0-9]*.[0-9]*' --exclude '*-*' --exclude '*+*' --abbrev=0 "$commit")
-          [[ "$nearest" == "$BASE_VERSION" ]] || { echo "::error::Base does not match the source release"; exit 1; }
+          # Keep upstream release refs separate from tags checked out from the fork.
+          upstream_refs=refs/gofer-upstream/tags
+          if ! git fetch --no-tags https://github.com/cristianadrielbraun/gofer.git "+refs/tags/v*:$upstream_refs/v*"; then
+            echo "::error::Could not fetch release tags from the Gofer upstream repository"
+            exit 1
+          fi
+          if ! base=$(git rev-parse --verify "$upstream_refs/$BASE_VERSION^{commit}" 2>/dev/null); then
+            echo "::error::Upstream release tag $BASE_VERSION is missing or does not point to a commit"
+            exit 1
+          fi
+
+          declare -A releases=()
+          refs=$(git for-each-ref --format='%(refname)' "$upstream_refs")
+          while IFS= read -r ref; do
+            tag="${ref##*/}"
+            [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || continue
+            if tagged_commit=$(git rev-parse --verify "$ref^{commit}" 2>/dev/null); then
+              releases["$tagged_commit"]="${releases[$tagged_commit]:-} $tag"
+            fi
+          done <<< "$refs"
+
+          # Only the first stable release on the first-parent history is a valid base.
+          history=$(git rev-list --first-parent "$commit")
+          nearest=
+          while IFS= read -r ancestor; do
+            if [[ -n "${releases[$ancestor]:-}" ]]; then
+              nearest=$ancestor
+              break
+            fi
+          done <<< "$history"
+          if [[ -z "$nearest" ]]; then
+            echo "::error::No upstream stable release tag appears in the first-parent history of $commit"
+            exit 1
+          fi
+          if [[ "$nearest" != "$base" ]]; then
+            echo "::error::Requested base $BASE_VERSION does not match the nearest upstream release tag(s):${releases[$nearest]}"
+            exit 1
+          fi
           printf 'commit=%s\nbase=%s\nversion=%s-ja.%s\n' "$commit" "$BASE_VERSION" "$BASE_VERSION" "${commit:0:12}" >> "$GITHUB_OUTPUT"
 
   go-tests:
