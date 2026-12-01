@@ -198,23 +198,23 @@ func TestLanguagePickedBeforeSignInIsSavedOnce(t *testing.T) {
 
 func TestJapaneseLanguagePickedBeforeSignInIsSavedOnce(t *testing.T) {
 	h := localeTestHandler(t)
-	if err := h.db.MergeUISettings(context.Background(), "locale-ja-user", map[string]string{i18n.SettingKey: "en"}); err != nil {
+	if err := h.db.MergeUISettings(context.Background(), "locale-user", map[string]string{i18n.SettingKey: "en"}); err != nil {
 		t.Fatal(err)
 	}
-	forgetSavedRegional("locale-ja-user")
+	forgetSavedRegional("locale-user")
 
 	var got i18n.Locale
 	next := http.HandlerFunc(func(_ http.ResponseWriter, r *http.Request) { got = i18n.FromContext(r.Context()) })
 	r := httptest.NewRequest(http.MethodGet, "/", nil)
 	r.AddCookie(&http.Cookie{Name: i18n.CookieName, Value: "ja"})
 	r.AddCookie(&http.Cookie{Name: i18n.PickCookieName, Value: "1"})
-	r = r.WithContext(auth.ContextWithUser(r.Context(), &auth.User{ID: "locale-ja-user"}))
+	r = r.WithContext(auth.ContextWithUser(r.Context(), &auth.User{ID: "locale-user"}))
 	w := httptest.NewRecorder()
 	h.LocaleMiddleware(next).ServeHTTP(w, r)
 	if got != "ja" {
 		t.Fatalf("after signing in with a Japanese pick: %q", got)
 	}
-	if saved := h.db.GetUISettings(context.Background(), "locale-ja-user")[i18n.SettingKey]; saved != "ja" {
+	if saved := h.db.GetUISettings(context.Background(), "locale-user")[i18n.SettingKey]; saved != "ja" {
 		t.Fatalf("saved language = %q, want ja", saved)
 	}
 	if setCookie := w.Header().Get("Set-Cookie"); !strings.Contains(setCookie, i18n.PickCookieName+"=") || !strings.Contains(setCookie, "Max-Age=0") {
