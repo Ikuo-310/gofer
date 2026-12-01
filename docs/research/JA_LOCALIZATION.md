@@ -325,8 +325,33 @@ Windowsで `node scripts/translation-progress.cjs validate` を実行し、7,660
 - 現行の進捗管理ツールは基準タグの英語辞書との完全一致を要求する。将来、日本語対応に必要な新規キーを全言語辞書へ追加する場合は、承認済み追加キーを記録・検証できるように検査契約を拡張する必要がある。現段階では検査を緩和しない。
 - `admin.age.future` の「未来」は、管理画面の実際の表示文脈を後続工程で確認する。
 
-### P5-Cへの引き継ぎ
+### P5-C CI検証結果
 
-- `go test ./internal/i18n ./internal/views ./internal/handler` をGitHub Actionsで実行し、今回追加・更新したGoテストを検証する。Nodeの日時と進捗管理テストもActions上で実行し、必要に応じて既存テスト全体をLinuxで確認する。
-- QNAP Portainerの検証環境で日本語表示を確認する。日付・時間軸、12／24時間制、メール一覧の相対日時、同期・リマインダー・カレンダー購読の表示をライト／ダーク、各テーマ、スマートフォン幅で確認する。
-- 不自然さ・レイアウト問題が見つかった場合は、状態を `context_needed` にし、用語集・訳文・ハッシュを明示的に更新する。P6では機能領域単位の翻訳へ進む。
+- 基準版はv0.26.0。翻訳対象コミットは `42e3197a23802ef41465f03286d1ff59fdf6a099`。
+- [GitHub Actions実行](https://github.com/Ikuo-310/gofer/actions/runs/46620096412)は全ジョブ成功。全体13分55秒、resolve 11秒、Goテスト11分15秒、JavaScriptテスト14秒、publish 2分31秒。Dockerビルド実時間は1分54秒。
+- GoテストとJavaScriptテストは成功し、GHCRへの公開と `ja-dev` タグの更新も成功した。P5-B時点でWindowsの改行差により失敗していたNodeテストを含め、Linux CIでは全テストが成功した。
+
+### CI失敗と修正
+
+- 初回Goテストでは `TestJapaneseLanguagePickedBeforeSignInIsSavedOnce` がfixtureに登録されていない `locale-ja-user` を使用し、SQLiteの外部キー制約違反となった。
+- コミット `42e3197a23802ef41465f03286d1ff59fdf6a099` で、`MergeUISettings`、`forgetSavedRegional`、`auth.User`、`GetUISettings` のユーザーIDをfixture既存の `locale-user` に統一して解消した。
+- 失敗したRunを旧コミットで再実行した際にも同じエラーが発生した。修正後は新しいsource commitを指定した新規「Run workflow」を実行し、resolveジョブで対象コミットを確認する。
+
+### Portainer実機検証
+
+ユーザーがQNAP TS-664上のPortainerで以下を確認した。
+
+- イメージ更新後の正常起動、既存アカウントと設定の保持
+- 日本語ロケールの選択と、Automaticによる日本語の自動選択
+- 日付・曜日・時刻の日本語表示（例：`2026年12月1日（火）18:25`）と地域設定の反映
+- 言語設定の永続化と英語への切り戻し
+- 基本的なメール送受信
+
+### P5工程判定
+
+- P5-A：PASS
+- P5-B：PASS
+- P5-C：PASS
+- P5全体：PASS
+
+翻訳進捗は7,660キー中、未翻訳7,536、翻訳済み122、レビュー済み2。P6では機能領域単位の翻訳実装へ移行する。
