@@ -1,0 +1,182 @@
+name: Gofer Japanese development image
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_commit:
+        description: Source commit SHA (7–40 hexadecimal digits)
+        required: true
+        type: string
+      base_version:
+        description: Stable upstream release tag (for example v0.26.0)
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  resolve:
+    if: github.repository == 'Ikuo-310/gofer' && github.ref == 'refs/heads/ci/ja-build'
+    runs-on: ubuntu-latest
+    outputs:
+      commit: ${{ steps.source.outputs.commit }}
+      base: ${{ steps.source.outputs.base }}
+      version: ${{ steps.source.outputs.version }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - id: source
+        shell: bash
+        env:
+          SOURCE_COMMIT: ${{ inputs.source_commit }}
+          BASE_VERSION: ${{ inputs.base_version }}
+        run: |
+          [[ "$SOURCE_COMMIT" =~ ^[0-9a-fA-F]{7,40}$ ]] || { echo "::error::Enter a hexadecimal commit SHA"; exit 1; }
+          [[ "$BASE_VERSION" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ && "${#BASE_VERSION}" -le 100 ]] || { echo "::error::Enter a stable release tag"; exit 1; }
+          commit=$(git rev-parse --verify "${SOURCE_COMMIT,,}^{commit}")
+          allowed=false
+          for branch in research/ja-localization i18n/japanese; do
+            if git merge-base --is-ancestor "$commit" "refs/remotes/origin/$branch" 2>/dev/null; then
+              allowed=true
+              break
+            fi
+          done
+          [[ "$allowed" == true ]] || { echo "::error::Commit is outside the allowed source branches"; exit 1; }
+
+          # Require the release on the source's first-parent history.
+          nearest=$(git describe --first-parent --tags --match 'v[0-9]*.[0-9]*.[0-9]*' --exclude '*-*' --exclude '*+*' --abbrev=0 "$commit")
+          [[ "$nearest" == "$BASE_VERSION" ]] || { echo "::error::Base does not match the source release"; exit 1; }
+          printf 'commit=%s\nbase=%s\nversion=%s-ja.%s\n' "$commit" "$BASE_VERSION" "$BASE_VERSION" "${commit:0:12}" >> "$GITHUB_OUTPUT"
+
+  go-tests:
+    needs: resolve
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.resolve.outputs.commit }}
+          persist-credentials: false
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+      - run: go test ./...
+
+  javascript-tests:
+    needs: resolve
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.resolve.outputs.commit }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24.19.0'
+      - shell: bash
+        run: |
+          for test in scripts/test-*.cjs; do
+            node "$test"
+          done
+
+  publish:
+    needs: [resolve, go-tests, javascript-tests]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    concurrency:
+      group: gofer-ja-ghcr
+      queue: max
+    env:
+      IMAGE: ghcr.io/ikuo-310/gofer-ja
+      SOURCE_COMMIT: ${{ needs.resolve.outputs.commit }}
+      BASE_VERSION: ${{ needs.resolve.outputs.base }}
+      VERSION: ${{ needs.resolve.outputs.version }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.resolve.outputs.commit }}
+          persist-credentials: false
+      - uses: docker/setup-buildx-action@v4
+      - uses: docker/login-action@v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - id: tags
+        name: Inspect published tags
+        shell: bash
+        run: |
+          inspect_tag() {
+            local config
+            local ref=$1
+            shift
+            if config=$(docker buildx imagetools inspect "$ref" "$@" 2>&1); then
+              jq -ce 'objects | select(length > 0)' <<< "$config"
+            elif [[ "$config" == *"$ref: not found"* || "$config" == *"manifest unknown"* ]]; then
+              echo '{}'
+            else
+              printf '%s\n' "$config" >&2
+              return 1
+            fi
+          }
+
+          fixed=$(inspect_tag "$IMAGE:$VERSION" --format '{{json .Image}}')
+          if [[ "$fixed" != '{}' ]]; then
+            jq -e --arg commit "$SOURCE_COMMIT" --arg version "$VERSION" \
+              '.config.Labels | ."org.opencontainers.image.revision" == $commit and ."org.opencontainers.image.version" == $version' <<< "$fixed" >/dev/null
+            digest=$(docker buildx imagetools inspect "$IMAGE:$VERSION" --format '{{.Manifest.Digest}}')
+            [[ "$digest" =~ ^sha256:[0-9a-f]{64}$ ]]
+            echo "existing_digest=$digest" >> "$GITHUB_OUTPUT"
+          fi
+
+          # Serialized publication alone does not preserve dispatch order.
+          current=$(inspect_tag "$IMAGE:ja-dev" --raw)
+          current_run=$(jq -er 'if . == {} then "0" else .annotations."io.gofer.ja.run-number" | strings end' <<< "$current")
+          [[ "$current_run" =~ ^(0|[1-9][0-9]{0,14})$ && "$GITHUB_RUN_NUMBER" =~ ^[1-9][0-9]{0,14}$ ]]
+          if (( GITHUB_RUN_NUMBER > current_run )); then
+            echo 'promote=true' >> "$GITHUB_OUTPUT"
+          fi
+      - id: build
+        if: steps.tags.outputs.existing_digest == ''
+        uses: docker/build-push-action@v7
+        with:
+          context: .
+          platforms: linux/amd64
+          push: true
+          provenance: false
+          sbom: false
+          tags: ${{ env.IMAGE }}:${{ env.VERSION }}
+          build-args: |
+            VERSION=${{ env.VERSION }}
+            COMMIT=${{ env.SOURCE_COMMIT }}
+          labels: |
+            org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}
+            org.opencontainers.image.version=${{ env.VERSION }}
+            org.opencontainers.image.revision=${{ env.SOURCE_COMMIT }}
+          cache-from: type=gha,scope=gofer-ja
+          cache-to: type=gha,scope=gofer-ja,mode=max
+      - name: Record image and update ja-dev
+        shell: bash
+        env:
+          DIGEST: ${{ steps.build.outputs.digest || steps.tags.outputs.existing_digest }}
+          PROMOTE: ${{ steps.tags.outputs.promote }}
+        run: |
+          [[ "$DIGEST" =~ ^sha256:[0-9a-f]{64}$ ]]
+          {
+            printf '### Gofer Japanese development image\n\n'
+            printf -- '- Base: %s\n- Commit: %s\n- Image: %s:%s\n- Digest reference: %s@%s\n' \
+              "$BASE_VERSION" "$SOURCE_COMMIT" "$IMAGE" "$VERSION" "$IMAGE" "$DIGEST"
+            printf -- '- Run: %s/%s/actions/runs/%s\n' "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID"
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [[ "$PROMOTE" == true ]]; then
+            docker buildx imagetools create \
+              --annotation "index:io.gofer.ja.run-number=$GITHUB_RUN_NUMBER" \
+              --tag "$IMAGE:ja-dev" "$IMAGE@$DIGEST"
+            echo '- ja-dev: updated' >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo '- ja-dev: kept current image' >> "$GITHUB_STEP_SUMMARY"
+          fi
