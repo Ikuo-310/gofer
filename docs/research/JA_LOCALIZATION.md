@@ -29,7 +29,7 @@
 - `task generate` は templ、Tailwind の `assets/css/output.css`、esbuild の `assets/min/js/` を生成。`task build` は通常ビルド、`task release` は `embedded_assets` 付き。生成 CSS／min JS は Git 管理外で、`assets/embed.go` の埋め込みには生成物が必要。`scripts/release-build.sh` に Windows amd64 のビルド対象がある。
 - Windows の PowerShell では `Taskfile.yml` の `$(ls … | grep …)`、`2>/dev/null`、`mkdir -p`、リリース用 Bash スクリプトをそのまま貼り付けて実行できない。Task 経由で動くかは導入後に確認する。CRLF が既存 Node テストに影響する実例は §6。カレンダーの IANA タイムゾーンも実環境で確認する。Docker ランタイムには `tzdata` が入る。
 
-### 提案する Windows ネイティブ手順
+### 旧案としての Windows ネイティブ手順（参考情報）
 
 リポジトリルートで、必要なツールを用意した後の手順。コミット済みの `*_templ.go` を使う辞書変更のみなら最初の生成コマンドは省略できる。
 
@@ -158,13 +158,13 @@ docker buildx build --platform linux/amd64 --load --build-arg VERSION=v0.26.0 --
 3. 手動では隔離したデータで、初期セットアップ・ログイン、メール一覧／作成／返信／検索／ルール、連絡先、カレンダー、設定、管理、エラー、通知を辿る。初期表示と htmx／JS 更新後を比較し、英語残留、キー名、未展開の `{placeholder}`、助数詞、折り返し、読み上げ、入力確定を確認する。全3スタイル、ライト／ダーク、スマートフォン幅を確認し、プロバイダー固有の設定は IMAP/SMTP、Gmail、Outlook、JMAP、CalDAV/CardDAV、ローカルフォルダーの表示差を確認する。ブラウザーによる動的確認は指示を受けて実施する。
 4. QNAP では検証用コンテナで初期化、ヘルスチェック、言語切替と再起動後の保存、タイムゾーン、日本語フォントの表示、永続化を確認する。既存運用に切り替える前に本番データのバックアップを確認する。
 
-## 7. 次期正式リリースへの追随と推奨工程
+## 7. v0.26.0からの翻訳開始と正式版追随工程
 
 1. **基準を確定する。** 翻訳開始基準はv0.26.0とし、新しい正式版の公開後はそのタグのコミットを記録し、`git diff v0.26.0 <次期タグ> -- internal/i18n assets/js internal/views internal/handler components scripts` で対象を確認する。`en.json` をパースして追加・削除・値変更・引数変更を抽出し、接頭辞集計と重複確認をやり直す。名前変更は参照先の差分から判断する。基準時点で5辞書だが、次期タグの辞書一覧を確定してから作業する。
 2. **辞書外の差分を確定する。** `i18n.go`、`dates.go`、`script.go`、`user.go`、`locale.go`、`server_text.go`、`assets/js/i18n.js`、`public-language.js`、`settings-page.js`、`app.js`、`sw.js`、地域設定・カレンダー・管理のテンプレート、共有コンポーネント、件名処理と関連テストを確認する。キーの原文が同じでも使用箇所の追加、引数の意味の変更、単位や書式の共用を確認する。
 3. **開発・運用手順を更新する。** `AGENTS.md`、`CONTRIBUTING.md`、`go.mod`、`Taskfile.yml`、`Dockerfile`、`compose.yaml`、`.env.example`、`assets/embed.go`、`.github/workflows/docker.yml`、`scripts/release-build.sh`、設定ガイドをタグ間で比較する。Windowsネイティブビルドは参考情報のみとし、GitHub ActionsとPortainerを実開発・検証環境とする。新正式版ではCIビルドも確認する。
 4. **訳語を定め、機能単位で実装する。** 用語集と日付・数値・文体の例を最初に作り、セットアップ／サインインと主要メール操作を先に通す。設定・カレンダー・連絡先、管理・認証・障害文言の順に広げ、最終的には全キーを揃える。同じ英語でも画面上の操作・状態・期間で意味が変わるものは呼び出し元を確認する。辞書だけで表せない組み立ては必要な箇所を小さく変更し、他言語の既存表示をテストする。
-5. **個人運用で品質を確認する。** 自動検証と手動確認の結果を記録し、実運用で見つかった語句・レイアウト・通知の問題を用語集と翻訳へ反映する。本家への提案は、訳語が安定した時点で Issue を起点に行う。今回の調査は v0.26.0 に固定しているため、次期正式リリースの差分確認を実装開始条件とする。
+5. **個人運用で品質を確認する。** v0.26.0を基準に翻訳を開始する。自動検証と手動確認の結果を記録し、実運用で見つかった語句・レイアウト・通知の問題を用語集と翻訳へ反映する。新しい正式版の公開後は差分調査を行い、既存翻訳を維持して追随する。本家への提案は、訳語が安定した時点で Issue を起点に行う。
 
 ## 8. 確定した開発・ビルド方針（P1-B）
 
@@ -198,34 +198,36 @@ Windows はソース編集と静的検証に使う。Go／JavaScript テスト�
 
 ### P2 初回 CI と Portainer 検証
 
-Actions 実行 [46571126714](https://github.com/Ikuo-310/gofer/actions/runs/46571126714) で全4ジョブが成功した。全体の実行時間は12分11秒、Docker ビルドは2分46秒だった。GHCR パッケージを Public に設定できること、バージョン固定タグと `ja-dev` タグが生成されることを確認した。QNAP TS-664 上の Portainer でイメージをデプロイし、コンテナの起動に成功した。既存設定が引き継がれることはユーザーが確認した。
+Actions 実行 [46571126714](https://github.com/Ikuo-310/gofer/actions/runs/46571126714) で全4ジョブが成功した。全体の実行時間は12分11秒、Docker ビルドは2分46秒だった。GHCRパッケージがPublicであること、バージョン固定タグと `ja-dev` タグが生成されることを確認した。QNAP TS-664 上の Portainer でイメージをデプロイし、コンテナの起動に成功した。既存設定が引き継がれることはユーザーが確認した。
 
 個別のメール送受信を含む各機能の動作確認は未実施。Windows ネイティブビルド環境は不要と確定し、編集・静的確認には Windows、テストとビルドには GitHub Actions、実行・画面検証には Portainer を使う。
 
 
 ## 10. 翻訳開始基準の変更（P3）
 
-次期正式リリースを待たず、v0.26.0を日本語翻訳の開始基準とする。翻訳実装に先立つ表記規則と用語集は [日本語翻訳ガイドライン](JA_TRANSLATION_GUIDELINES.md) と [日本語用語集](GLOSSARY-ja.md) に記載する。
+次期正式リリースを待たず、v0.26.0を日本語翻訳の開始基準とし、翻訳用ブランチ `i18n/japanese` は同タグから作成済み。翻訳実装に先立つ表記規則と用語集は [日本語翻訳ガイドライン](JA_TRANSLATION_GUIDELINES.md) と [日本語用語集](GLOSSARY-ja.md) に記載する。
 
-新しい正式版が公開された場合は、その英語辞書、キーの使用箇所、i18n処理の差分を確認する。既存の日本語翻訳資産は維持し、キー追加・削除・意味変更を分類して追随する。翻訳用ブランチは正式版を基準に作成する。
+新しい正式版が公開された場合は、その英語辞書、キーの使用箇所、i18n処理の差分を確認する。既存の日本語翻訳資産は維持し、キー追加・削除・意味変更を分類して追随する。新しい正式版が公開された場合は差分調査を行い、既存翻訳資産を維持して追随する。
 
-## 11. 翻訳開発環境と文書参照（P4）
+## 11. 実際のworktree構成と文書参照（P4）
 
 標準のローカル配置は次のとおり。`master` は本家追随専用とする。
 
 | パス | ブランチ | 役割 |
 | --- | --- | --- |
-| `I:\code\Gofer` | `i18n/japanese` | 本家 v0.26.0 から作成する翻訳開発用worktree |
+| `I:\code\Gofer` | `i18n/japanese` | 本家 v0.26.0（e7c193c3）から作成済みの翻訳開発worktree |
 | `I:\code\Gofer-research` | `research/ja-localization` | 調査・開発文書の正本 |
 | `I:\code\Gofer-ci` | `ci/ja-build` | Fork専用CI Workflow。ForkのGitHub既定ブランチとして設定済み |
 
 翻訳ブランチで日本語用語集の正本は `internal/i18n/GLOSSARY-ja.md`。調査用 `docs/research/GLOSSARY-ja.md` は策定当時の履歴資料とし、翻訳開始後の変更は正本に反映する。研究文書は翻訳ブランチに複製しない。
 
-翻訳実装時に参照する必読資料は次のとおり。
+翻訳実装の各作業で必読資料を必ず参照する。
 
-- 本家チェックアウトの `AGENTS.md` と `CONTRIBUTING.md`
-- 翻訳ブランチの `internal/i18n/GLOSSARY-ja.md`
-- 調査worktreeの `docs/research/JA_LOCALIZATION.md` と `docs/research/JA_TRANSLATION_GUIDELINES.md`
+- `I:\code\Gofer\AGENTS.md` と `I:\code\Gofer\CONTRIBUTING.md`
+- 用語集正本 `I:\code\Gofer\internal\i18n\GLOSSARY-ja.md`
+- 調査文書正本 `I:\code\Gofer-research\docs\research\JA_LOCALIZATION.md` と `I:\code\Gofer-research\docs\research\JA_TRANSLATION_GUIDELINES.md`
+
+`AGENTS.md` と `CONTRIBUTING.md` は本家チェックアウトで参照し、用語集は翻訳ブランチの正本、研究文書は調査worktreeの絶対パスから参照する。研究文書は翻訳ブランチに複製しない。通常は機能単位で実装・検証・Commit／Pushを同じ工程で完了し、その後ChatGPTによるGitHub上のレビューを受ける。指摘があれば修正と検証を行い再度Commit／Pushする。
 
 本家向けPRは本家の適切なベースから分岐し、翻訳に必要な変更だけを選ぶ。`.github/workflows/` の独自Workflow、`docs/research/` の調査文書、ローカル固有設定をPR差分に含めず、`git diff --name-status <本家ベース>...HEAD` で確認する。
 
