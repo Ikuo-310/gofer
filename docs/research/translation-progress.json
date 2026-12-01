@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "source": {
+    "tag": "v0.26.0",
+    "commit": "e7c193c3a5cb9b0c00a00d638c3e520c235a4491"
+  },
+  "default_status": "untranslated",
+  "entries": {
+    "language.native_name": {
+      "status": "translated"
+    },
+    "language.name.ja": {
+      "status": "translated"
+    }
+  }
+}

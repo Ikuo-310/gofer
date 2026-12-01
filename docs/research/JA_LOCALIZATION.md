@@ -160,7 +160,7 @@ docker buildx build --platform linux/amd64 --load --build-arg VERSION=v0.26.0 --
 
 ## 7. v0.26.0からの翻訳開始と正式版追随工程
 
-1. **基準を確定する。** 翻訳開始基準はv0.26.0とし、新しい正式版の公開後はそのタグのコミットを記録し、`git diff v0.26.0 <次期タグ> -- internal/i18n assets/js internal/views internal/handler components scripts` で対象を確認する。`en.json` をパースして追加・削除・値変更・引数変更を抽出し、接頭辞集計と重複確認をやり直す。名前変更は参照先の差分から判断する。基準時点で5辞書だが、次期タグの辞書一覧を確定してから作業する。
+1. **基準を確定する。** 翻訳開始基準はv0.26.0とし、新しい正式版の公開後はそのタグのコミットを記録し、`git diff v0.26.0 <次期タグ> -- internal/i18n assets/js internal/views internal/handler components scripts` で対象を確認する。`en.json` をパースして追加・削除・値変更・引数変更を抽出し、接頭辞集計と重複確認をやり直す。名前変更は参照先の差分から判断する。P5-A開始前のv0.26.0には5言語辞書が含まれていた。次期タグでは辞書一覧と有効キー集合を再確定する。
 2. **辞書外の差分を確定する。** `i18n.go`、`dates.go`、`script.go`、`user.go`、`locale.go`、`server_text.go`、`assets/js/i18n.js`、`public-language.js`、`settings-page.js`、`app.js`、`sw.js`、地域設定・カレンダー・管理のテンプレート、共有コンポーネント、件名処理と関連テストを確認する。キーの原文が同じでも使用箇所の追加、引数の意味の変更、単位や書式の共用を確認する。
 3. **開発・運用手順を更新する。** `AGENTS.md`、`CONTRIBUTING.md`、`go.mod`、`Taskfile.yml`、`Dockerfile`、`compose.yaml`、`.env.example`、`assets/embed.go`、`.github/workflows/docker.yml`、`scripts/release-build.sh`、設定ガイドをタグ間で比較する。Windowsネイティブビルドは参考情報のみとし、GitHub ActionsとPortainerを実開発・検証環境とする。新正式版ではCIビルドも確認する。
 4. **訳語を定め、機能単位で実装する。** 用語集と日付・数値・文体の例を最初に作り、セットアップ／サインインと主要メール操作を先に通す。設定・カレンダー・連絡先、管理・認証・障害文言の順に広げ、最終的には全キーを揃える。同じ英語でも画面上の操作・状態・期間で意味が変わるものは呼び出し元を確認する。辞書だけで表せない組み立ては必要な箇所を小さく変更し、他言語の既存表示をテストする。
@@ -207,7 +207,7 @@ Actions 実行 [46571126714](https://github.com/Ikuo-310/gofer/actions/runs/4657
 
 次期正式リリースを待たず、v0.26.0を日本語翻訳の開始基準とし、翻訳用ブランチ `i18n/japanese` は同タグから作成済み。翻訳実装に先立つ表記規則と用語集は [日本語翻訳ガイドライン](JA_TRANSLATION_GUIDELINES.md) と [日本語用語集](GLOSSARY-ja.md) に記載する。
 
-新しい正式版が公開された場合は、その英語辞書、キーの使用箇所、i18n処理の差分を確認する。既存の日本語翻訳資産は維持し、キー追加・削除・意味変更を分類して追随する。新しい正式版が公開された場合は差分調査を行い、既存翻訳資産を維持して追随する。
+新しい正式版が公開された場合は、その英語辞書、キーの使用箇所、i18n処理の差分を確認する。既存の日本語翻訳資産は維持し、キー追加・削除・意味変更を分類して追随する。
 
 ## 11. 実際のworktree構成と文書参照（P4）
 
@@ -232,3 +232,48 @@ Actions 実行 [46571126714](https://github.com/Ikuo-310/gofer/actions/runs/4657
 本家向けPRは本家の適切なベースから分岐し、翻訳に必要な変更だけを選ぶ。`.github/workflows/` の独自Workflow、`docs/research/` の調査文書、ローカル固有設定をPR差分に含めず、`git diff --name-status <本家ベース>...HEAD` で確認する。
 
 過去の「次期正式リリースから翻訳を始める」「Windowsネイティブビルドを実行する」「Fork側に本家タグを用意する」「GHCRをPublicにする予定」という記述は旧方針・未確認時点の記録であり、現行方針は本文書のP3・P4とP2実績を適用する。
+
+## 12. P5-A 日本語ロケールと翻訳進捗管理
+
+### 実装内容とロケール登録
+
+翻訳開始基準はv0.26.0、英語辞書の基準コミットは `e7c193c3a5cb9b0c00a00d638c3e520c235a4491`。翻訳worktreeの `internal/i18n/locales/ja.json` を英語辞書から初期化し、`language.native_name` と `language.name.ja` のみを「日本語」にした。その他は初期状態を明確にするため英語原文のままであり、翻訳済み・意図的な英語維持とは扱わない。英語辞書の実効キー数は7,660。重複する `contacts.avatar.title` は英語辞書内で同じ有効値「Profile picture」であることを確認し、日本語辞書では1件にした。`.one`／`.other` のキーはそのまま保持した。
+
+`internal/i18n/i18n.go` の `//go:embed locales/*.json` と `init()` が各JSONを自動登録し、ファイル名から `ja` ロケールを得る。したがって製品ロジックの変更は不要。`Locales()` による言語選択肢、`Parse()`、`language.NewMatcher` を用いる `Match()`、Cookieを先に見る `FromRequest()`、ユーザー保存値を扱う `FromSetting()`／`ForUser()`、`Lang()` のHTML `lang` 値、`Script()` のブラウザー辞書配信が同じカタログ登録を使う。Goの `T`／`N` とJavaScriptの `goferT` は翻訳値を各実行環境で参照する。欠落キーは英語辞書へフォールバックする。`ja-JP` を含むAccept-Languageは `ja` カタログに照合される。
+
+ロケールテストでは `internal/i18n/i18n_test.go` の一覧・Parse・Match・Cookie・保存設定・言語名を拡張した。`internal/handler/locale_test.go` では、サインイン前に選んだ `ja` がサインイン後にユーザー設定へ保存され、選択Cookieが消去される契約を追加検証する。既存5言語のテスト期待値は維持し、言語数の下限のみ6へ更新した。
+
+### 翻訳進捗データとコマンド
+
+進捗管理の正本は調査worktree内の `docs/research/translation-progress.json`、集計・検証ツールは `scripts/translation-progress.cjs`。状態は `untranslated`（未翻訳）、`translated`（翻訳済み）、`reviewed`（レビュー済み）、`intentional_english`（意図的に英語維持）、`context_needed`（文脈確認待ち）。全キーの初期状態を `default_status` として一度だけ指定し、例外だけ `entries` に記録するためキーごとの冗長な記載がない。`intentional_english` には `reason` を必須とする。英語と日本語の値の一致から状態を推定しない。
+
+スクリプトは既定で兄弟worktree `I:\code\Gofer` の英語・日本語辞書を読み込む。別配置では `--repo <Goferのworktree>` を指定する。
+
+```powershell
+node scripts/translation-progress.cjs validate
+node scripts/translation-progress.cjs report
+node scripts/translation-progress.cjs list --status untranslated
+node scripts/translation-progress.cjs list --status context_needed
+node scripts/translation-progress.cjs set <key> translated
+node scripts/translation-progress.cjs set <key> intentional_english "理由"
+```
+
+`validate` はJSON構文、日本語辞書の重複キー、辞書間のキー集合、空値、プレースホルダー、言語名、進捗エントリーの余剰・状態値、意図的英語維持の理由を検証する。英語辞書には同じ値を持つ既存の `contacts.avatar.title` 重複があるため、この既知の重複に限り許容し、異なる値の重複はエラーにする。領域別集計はキーの最初のドット区切り（例 `settings`, `calendar`, `js`）でまとめる。新しい正式版では `source.tag`／`source.commit` を更新し、英語・日本語辞書との差分を検証する。削除キーの状態記録は取り除き、追加キーは既定の未翻訳に入る。原文変更キーは意味と使用箇所を再確認した上で状態を更新する。
+
+### 初期集計・検証結果
+
+初期状態は7,660キー中、未翻訳7,658、翻訳済み2、レビュー済み0、意図的に英語維持0、文脈確認待ち0。例外の2件は日本語ロケールの自称名と日本語名。全体の翻訳完了率はこの状態では約0.03%であり、英語コピーを翻訳済みとは数えていない。
+
+Windowsで `node scripts/translation-progress.cjs validate` を実行し、7,660キー、重複なし（日本語辞書）、空値なし、キー集合一致、プレースホルダー不整合なし、進捗エントリー不整合なしを確認した。`report` は未翻訳7,658、翻訳済み2、レビュー済み0、意図的に英語維持0、文脈確認待ち0を出力した。`node --check scripts/translation-progress.cjs` とja.jsonのJSON構文確認も成功した。
+
+既存Nodeテスト70件を実行し、62件成功、8件失敗した。失敗したのは `test-calendar-description.cjs`、`test-calendar-zoom-slider.cjs`、`test-compose-quote-language.cjs`、`test-folder-visibility.cjs`、`test-mail-operation-actions.cjs`、`test-mail-operation-details.cjs`、`test-mail-operations-attention.cjs`、`test-mail-operations-live.cjs`。いずれも現行の `assets/js/app.js` から関数やコード区間を抽出する検査が失敗した。`git ls-files --eol assets/js/app.js` はインデックスがLF、作業ツリーがCRLFを示し、P0で記録したWindows改行差の問題と整合する。製品JSは変更していない。
+
+`go test ./internal/i18n ./internal/handler` はWindowsの既定Go module cache（`C:\Users\iku19\go`）作成がアクセス拒否となり、テスト開始前に停止した。Go環境の構築・依存導入は行わず、Goの実行テストはP5-CのGitHub Actionsへ引き継ぐ。これらのGoテスト自体は日本語の登録、検出、設定保存、辞書配信、全カタログ契約を検証するよう追加・拡張した。ブラウザー画面での実動作は未確認。
+
+### 未確認事項とP5-Bへの引き継ぎ
+
+- 日本語文面の画面内表示、折返し、テーマ・ダークモード・スマートフォン幅での実見は未確認。実装・検証はP1で定めたGitHub ActionsとQNAP Portainer環境を使い、ブラウザーで実際に確認する。
+- ja.jsonの英語値は翻訳保留の初期値。機能領域ごとに文脈を調べて翻訳し、その都度進捗状態と用語集を更新する。
+- `i18n/japanese` の `internal/i18n/GLOSSARY-ja.md` が用語集の正本。翻訳時に同文書と本家 `AGENTS.md`／`CONTRIBUTING.md`、本調査文書、`JA_TRANSLATION_GUIDELINES.md` を参照する。
+- 本格的な画面翻訳、日付・時刻・数値の日本語書式、辞書外ハードコード文言、メール件名・スレッド処理はP5-Aの対象外。実際の画面と利用箇所を確認して後続作業に分ける。
+- 新しい正式版への追随では、英語キー追加・削除・原文変更、翻訳呼出元、ロケール登録・マッチング、日付処理、クライアント辞書配信、テストの差分を確認する。
