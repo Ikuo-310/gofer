@@ -1,0 +1,167 @@
+# Gofer 日本語ローカライズ事前調査
+
+対象は v0.26.0、コミット `e7c193c3a5cb9b0c00a00d638c3e520c235a4491`、ブランチ `research/ja-localization`。2026年12月1日にローカルの HEAD とタグが一致し、着手時の作業ツリーがクリーンであることを確認した。開発は Windows 11、運用は QNAP NAS 上の Linux Docker を想定する。以下ではソースと実行結果を確認済みの事実として記載し、将来の変更や確認項目は「提案」と明示する。コードパスはリポジトリルート基準。
+
+## 1. 開発規約
+
+- [AGENTS.md](../../AGENTS.md) は作業前に [CONTRIBUTING.md](../../CONTRIBUTING.md) を読むよう求める。同文書の「Text and translations」では、利用者向けエラーやアクセシビリティ文言を含め、Go／templ は `i18n.T`、JS は `goferT` を経由し、追加キーを全辞書に入れる。列挙は4言語だが、このタグにはドイツ語を含む5辞書がある。テストも実際に読み込んだ全辞書を比較する。
+- 用語は `internal/i18n/GLOSSARY-*.md` に従い、平易な表現を使う。設定説明はアカウント種別をまたいで正確にする。UI を変更する場合は既存の templUI コンポーネントを使用し、Classic／Minimal／Express、ライト／ダーク、スマートフォン幅を対象とする。
+- `.templ` を変更したら `go.mod` と同じ templ で `*_templ.go` を生成し、LF で一緒に提出する。Windows では `git config core.autocrlf input` が規約上の事前設定。既に CRLF になったファイルは設定だけでは直らないため、生成差分と `git ls-files --eol` を確認する。今回の設定変更は行っていない。
+- JS の挙動変更には `scripts/test-*.cjs`、不具合修正には修正前に失敗するテストを用いる。テストデータは架空のものとし、実メールサーバーへの接続や実送信はしない。本家への還元時は、バグ修正を超える変更を先に Issue で相談し、1 PR 1変更、英語で説明し、テスト結果と UI 変更時の前後画像（Express とスマートフォンを含む）を添える。
+
+## 2. 開発・ビルド環境
+
+### 確認済み
+
+| 用途 | 基準リポジトリの指定 |
+| --- | --- |
+| Go | `go.mod` は 1.27.1。Docker ビルダーは `golang:1.27.1-alpine3.24` |
+| templ | `go.mod` と `Dockerfile` は v0.3.1001 |
+| Tailwind CSS CLI | v4 系。Docker は standalone v4.2.4 を固定しチェックサムを検証 |
+| esbuild | v0.28.2。生成タスクと Docker で `go run` から使用 |
+| Task | `Taskfile.yml` はスキーマ v3。実行ファイルのパッチ版指定なし |
+| Node.js | JS テスト用。版の指定なし |
+| Docker | BuildKit を使う Dockerfile。CI の対象は `linux/amd64,linux/arm64` |
+
+この Windows 環境では Go 1.27.2 (windows/amd64)、Node v24.19.0、Docker CLI 29.8.2 を確認した。Task、templ、tailwindcss は PATH 上で検出されなかった。Docker デーモンの稼働は未確認。
+
+- `task dev` は Tailwind と templ を並列監視する。アプリは 8090、templ のプロキシは `http://localhost:9090`。templ は `--open-browser=false`。辞書は Go バイナリに埋め込まれるため、変更後は Go プロセスの再ビルド・再起動を確認する。
+- `task generate` は templ、Tailwind の `assets/css/output.css`、esbuild の `assets/min/js/` を生成。`task build` は通常ビルド、`task release` は `embedded_assets` 付き。生成 CSS／min JS は Git 管理外で、`assets/embed.go` の埋め込みには生成物が必要。`scripts/release-build.sh` に Windows amd64 のビルド対象がある。
+- Windows の PowerShell では `Taskfile.yml` の `$(ls … | grep …)`、`2>/dev/null`、`mkdir -p`、リリース用 Bash スクリプトをそのまま貼り付けて実行できない。Task 経由で動くかは導入後に確認する。CRLF が既存 Node テストに影響する実例は §6。カレンダーの IANA タイムゾーンも実環境で確認する。Docker ランタイムには `tzdata` が入る。
+
+### 提案する Windows ネイティブ手順
+
+リポジトリルートで、必要なツールを用意した後の手順。コミット済みの `*_templ.go` を使う辞書変更のみなら最初の生成コマンドは省略できる。
+
+```powershell
+go run github.com/a-h/templ/cmd/templ@v0.3.1001 generate --ignore-pattern '(^|/)dist(/|$)'
+tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css --minify
+New-Item -ItemType Directory -Force ./dist | Out-Null
+go build -o ./dist/gofer.exe .
+$env:GOFER_ADDR = '127.0.0.1:8090'
+$env:GOFER_BASE_URL = 'http://local.localhost:8090'
+$env:GOFER_AUTH_MODE = 'personal'
+$env:GOFER_DB_PATH = './dist/gofer-ja-test.db'
+./dist/gofer.exe
+```
+
+初回は端末に出るセットアップトークンを使用する（[設定ガイド](../setup.md)、`.env.example`、`main.go`）。直接起動の閲覧先は `GOFER_BASE_URL`。監視を手動で分ける場合は別端末で Tailwind の `--watch` を動かし、上記の templ コマンドを `generate --watch --ignore-pattern '(^|/)dist(/|$)|(^|/).*_templ\.go$' --proxy=http://localhost:8090 -proxyport 9090 --cmd='go run .' --open-browser=false` に置き換える。設定保存・リダイレクトもプロキシ経由で試す場合は、閲覧するオリジンに `GOFER_BASE_URL` を合わせて動作を確認する。
+
+PowerShell で埋め込み版を作る場合は上記の CSS 生成に続けて、`$jsFiles = @(Get-ChildItem assets/js -File -Filter '*.js' | Where-Object { $_.Name -notlike '*.min.js' -and $_.Name -ne 'sw.js' } | ForEach-Object { $_.FullName })` で対象を列挙し、`go run github.com/evanw/esbuild/cmd/esbuild@v0.28.2 @jsFiles --minify --outdir=assets/min/js --log-level=warning`、`go build -tags embedded_assets -trimpath -o ./dist/gofer.exe .` を実行する。
+
+### 提案する QNAP 向けビルド手順
+
+NAS の実機アーキテクチャを確認し、次の `linux/amd64` を必要に応じて `linux/arm64` に差し替える。タグは調査時点の例。
+
+```powershell
+$goferCommit = (git rev-parse HEAD).Trim()
+docker buildx build --platform linux/amd64 --load --build-arg VERSION=v0.26.0 --build-arg "COMMIT=$goferCommit" -t gofer:ja-v0.26.0 .
+```
+
+`Dockerfile` はビルド機側でアセットを生成し、`CGO_ENABLED=0`、`GOOS=$TARGETOS`、`GOARCH=$TARGETARCH` でクロスコンパイルする。イメージは UID/GID 1000、データは `/data`、ポートは 8090。NAS 側の Compose では作成したイメージを指定し、既存の本番ボリュームと別の検証ボリュームを使う。実際の HTTPS アクセス先を `GOFER_BASE_URL` に設定し、リバースプロキシ経由のポート公開と信頼 CIDR、バインドマウント時の書き込み権限を確認する。Windows ビルド・起動、Docker ビルド、NAS 実機運用は今回実施していない。
+
+## 3. i18n アーキテクチャ
+
+### 辞書とキー数
+
+`internal/i18n/locales/{en,de,es,pt-br,zh-cn}.json` は平坦な JSON の文字列マップ。Node で各辞書をパースし、キー集合、空白のみの値、プレースホルダー、ソース上の定義行数を照合した。**有効なユニークキーは各辞書 7,660 件**。英語との過不足、空値、英語にない名前付き引数は全辞書で 0 件。英語・スペイン語・ブラジルポルトガル語・簡体字中国語は各 7,661 定義行で、`contacts.avatar.title` が重複し後勝ち。pt-br の先の値は `Foto do perfil`、有効値は `Foto de perfil`。ドイツ語は 7,660 定義行。日本語用の作業一覧には JSON パース後の有効キーを使う。
+
+英語の最初のドットより前を機能分類として集計した。複数形の各形式も1キーとして計上する。
+
+| 接頭辞 | 件数 | 接頭辞 | 件数 | 接頭辞 | 件数 |
+| --- | ---: | --- | ---: | --- | ---: |
+| about | 35 | account | 1 | account_proxy | 20 |
+| admin | 1,142 | app | 2 | appearance | 42 |
+| auth | 183 | calendar | 339 | common | 18 |
+| components | 8 | compose | 94 | contacts | 349 |
+| date | 57 | dav | 36 | discovery | 13 |
+| folder | 8 | folders | 3 | httpguard | 2 |
+| identities | 54 | jobs | 12 | js | 1,599 |
+| language | 16 | mail | 382 | nav | 1 |
+| number | 3 | own_proxies | 4 | page | 1 |
+| push | 3 | rules | 271 | security | 206 |
+| server | 1,333 | settings | 958 | setup | 121 |
+| shortcuts | 20 | signin | 134 | sync | 22 |
+| transfer | 168 | **合計** | **7,660** | | |
+
+`js.` の内訳は accounts 31、admin 64、app 11、appearance 11、calendar 259、common 14、compose 152、contacts 268、conversation_regroup 7、folders 42、labels 18、mail 343、mobile 3、notify 35、operations 18、outgoing 24、page 2、request_blocked 1、selectbox 2、settings 191、signin 7、sync 96。配信対象は `js.`、`date.`、`number.`、`language.name.` の計 **1,674件**。接頭辞は配信・整理単位で、`js.compose.retry_in.*` のように Go でも使うキーがある。
+
+### 登録・選択と実行時の流れ
+
+- `internal/i18n/i18n.go` の `init` が `//go:embed locales/*.json` から辞書を登録し、英語を先頭、残りをコード順に並べて `golang.org/x/text/language` の matcher を構成する。`Parse` は空白除去・小文字化後の完全一致。`Match` はブラウザーの優先リストを解釈し、地域付き辞書または基底言語に対応させ、英語を既定とする。
+- `internal/handler/locale.go` の `LocaleMiddleware` はログイン済みの明示設定 `language`、有効な `gofer_lang` cookie、`Accept-Language` の順で選択する。設定が空・`auto`・未定義なら cookie／ブラウザー側に委ねる。ログイン前の明示選択は `assets/js/public-language.js` の cookie と `savePickedLanguage` の処理でログイン後に保存する。`public_corners.templ` と `settings.templ` は `i18n.Locales()` と `NativeName` から選択肢を作る。HTML の言語属性は `internal/views/i18n.go` の `pageLang`。
+- Go／templ はリクエストコンテキストから `T`／`N`、明示ロケールの処理から `Translate`／`TranslateCount`。バックグラウンド通知等は `internal/i18n/user.go` の `RememberUser`／`ForUser` で直近表示時の設定や保存設定を参照する。既知のサーバー由来の英語は `internal/handler/server_text.go` の `serverText` が完全一致、正規表現、接頭辞、認証文言の順に変換し、対応表にない文言は原文のまま返す。`internal/i18n/stored.go` の `Stored` も既知の保存済み文言を表示時に変換する。
+- `internal/i18n/script.go` の `Script` は英語に非空の対象訳を重ね、`window.GOFER_I18N` を出力する。`ScriptURL` は内容ハッシュを含む。ハンドラ `serveLocaleScript` が `/assets/i18n/<locale>.js` を配信し、`internal/views/i18n.templ` が `assets/js/i18n.js` より先にロードする。JS は `goferT`／`goferTn`、`goferDates`、`goferNumber` を利用する。
+- Go はロケール側に値がないか空なら同じキーの英語、英語にもなければキー名を表示。JS の英語補完は配信時で、実行側は値がなければキー名を使う。翻訳漏れは英語に隠れる場合も、画面にキー名として露出する場合もある。
+- 名前付き引数は `{count}` や `{account}`。Go の `format` は名前・値の対を `fmt.Sprint` で文字列化して置換する。JS の `fill` は `[a-zA-Z_]+` の名前をオブジェクトから `String` で補う。未指定の引数は残り、訳文側で引数の順序を変えられる。フォーマッタは HTML エスケープ担当ではないため、表示側の既存エスケープ経路も維持する。
+- Go／JS とも現在の複数形選択はロケール非依存の `count == 1` → `.one`、それ以外 → `.other`。英語辞書では接尾辞の件数が `.one` 310、`.other` 315。その差の5件は `admin.avatars.metric.other`、`contacts.label.other`、`contacts.setup.choose_primary.other`、`js.mail.missing_folder.other`、`settings.operations.type.other` で、接尾辞だけでは呼び出し方式を判定できない。Go の `N` は既定では素の整数、明示した `count` が優先。JS の `goferTn` は `Intl.NumberFormat` を試み、指定した `params.count` が優先。
+
+### 日本語追加の提案
+
+まず `internal/i18n/locales/ja.json` と `internal/i18n/GLOSSARY-ja.md` を用意する。`language.native_name` と既存キー `language.name.ja` を日本語に揃え、`ja`・`ja-JP` のブラウザー検出、保存値 `ja`、言語ピッカー、HTML の `lang`、辞書 URL をテストする。登録表追加や DB マイグレーションは現行の自動登録・文字列設定の経路からは不要と見込む。`.one` と `.other` は共に維持し、日本語の同一表現を基本とする。日付と文脈差の実装は次節に従い、キーを追加する場合は基準リリースの全辞書に反映する。
+
+## 4. 文脈に依存する訳文と書式
+
+### 確認済みの呼び出しと訳し分けの提案
+
+| 文脈 | キーと呼び出し箇所 | 日本語案・確認事項 |
+| --- | --- | --- |
+| 壁時計・時刻軸 | `date.pattern.time_12h`、`date.pattern.hour_12h`、`date.am/pm`。Go の `DateFormatter` と JS の `clockTime`／`hourLabel` | 「午後3:04」「午後3時」。24時間制はコードが `HH:mm`／`HH:00` を生成する |
+| リマインダーの時間量 | `internal/views/calendar_create.go` の `CalendarReminderSpan` が `calendar.duration.{days,hours,minutes}.{one,other}` を選択。`CalendarReminderLabel` が `calendar.reminder.before` の `{span}` に挿入 | 「2時間前」「5分前」。同じ span は `internal/handler/calendar_reminders.go` の `push.reminder.in` でも使われるため、通知では「5分後」と組み立てられる形にする。単独の期間を表示する別用途があれば「5分間」と分ける。0 は `calendar.reminder.at_start`、60・1440 は時間・日に換算 |
+| メールの同期間隔 | `internal/views/settings.templ` の `settings.sync.minutes.*`／`minutes_short`／`polling`。動的見出しは `assets/js/settings-page.js` の `syncPollingIntervalDisplay` と `js.settings.sync.polling_title` | 選択値は「5分」、見出しは「ポーリング（5分ごと）」など。初期描画と変更後を揃える。保存値 `sync_interval_minutes` は分単位の整数 |
+| カレンダー購読 | `internal/views/calendar.go` の `calendarSubscriptionRefreshLabel` と `calendar.subscription.every_minutes.*`、`every_hours.*`、`every_day`。件数を `i18n.Number` で渡す | 「1時間ごと」「毎日」。英語の `every_hours.one` に `{count}` はないため固定の「1」を使える |
+| 経過時間・相対日時 | `internal/handler/handler.go` の `formatSyncTime` と `sync.time.just_now`、`minutes_ago.*`、`hours_ago.*`、24時間以上で `ShortDate`。管理側 `adminMailPendingAge` と `admin.age.{minutes,hours,days}` は日数や未来も扱う | 「たった今」「5分前」「2時間前」。メール日付用の `DateFormatter.Relative`／`goferDates.relative` は暦日で当日＝時刻、昨日＝`date.yesterday`、同年＝年なし、それ以前等＝年あり |
+| 有効期間と絶対期限 | `admin.invite.note` は招待の24時間、`admin.invite.expires` は `admin_users.templ`、`admin_administrators.templ`、`admin_user_page.templ` が日付を渡す。認証解除の10分は `admin.verify.description` 等 | 「有効期間は24時間」と「有効期限：11月2日 15:04」を区別 |
+| 遅延・再試行・タイムアウト | `autosaveDebounceLabel`／`autoMarkReadLabel`（`settings_labels.go`）、`settings.compose.autosave.seconds.*`／`settings.list.mark_read.after.*`。再試行は `js.compose.retry_in.*` を Go／JS で共用。CardDAV は `js.settings.address_book.timeout` と `server.pattern.carddav_discover_timeout` | 「5秒後」「5分後に再試行」「検索がタイムアウトしました」。有効期限切れと通信待ちを区別 |
+| 認証アプリの周期 | `setup.templ` の `setup.mfa.parameters`、`password_security.templ` の `security.totp.parameters` が `{algorithm}`、`{digits}`、`{period}` を渡す | 「6桁、30秒ごと」。更新周期と時刻を区別し技術情報を保つ |
+
+### 日付・曜日・数値と組み立て
+
+- `internal/i18n/dates.go` の `NewDateFormatter`／`Dates` と `assets/js/i18n.js` が対応する。自動順序と時制は `date.default_order`／`date.default_clock`。月と曜日は `date.month.*`、`date.month_short.*`、`date.weekday.*`、`date.weekday_short.*`。年月日、曜日付き、期間、12時間制の位置は `date.pattern.*`。週の開始は別設定 `week_start`、既定は月曜。固定の日付形式・12h/24h は自動設定より優先する。JS は IANA ゾーン指定時に `Intl.DateTimeFormat` で時刻の構成要素を得る。Go のフォーマッタは渡された `time.Time` のタイムゾーンに従うため、呼び出し側も追う。
+- 提案する初期値は `ymd`、`24h`。全月・略月、曜日・略曜日、年あり／なし、午前・午後、日付と時刻の接続を訳す。固定の `d-mmm-yyyy`／`mmm-d-yyyy` の語順、12時間制の `{time}` に渡るコロン付き完成文字列はコードで組み立てる。日付形式の選択値を尊重し、例えば「午後3時04分」が必要になれば時・分を別の引数として渡す変更を Go／JS 両方で検討する。
+- **文脈をまたぐキー**。`date.pattern.day_range` は Go の `DateRange` と JS の `dateRange` で日範囲、JS の `hourRange` では時刻軸の範囲を作る。「日」をここに足すと時刻軸にも出る。`date.pattern.hour_12h` も単一の時間ラベルと同一午前・午後内の時間範囲で共用される。日本語は共通の中立的な区切りを第一候補とし、単位の位置を変える必要があれば用途別のキーを追加する。
+- **連結と固定書式**。`adminSMTPProfileDuration`（`admin_diagnostics_operations.templ`）は数値に `" ms"`／`" s"` を連結する。小数点は `number.decimal`、整数は `i18n.Number`。技術画面で SI 単位を保つのは妥当だが、空白・単位位置を変えるなら全体を書式キーにする。`serverTextPatterns` のインポート件数付きパスはパス＋括弧＋訳文の順で固定。再試行通知も `settings.templ`、`settings-page.js`、`app.js` で状態文と再試行文を半角空白で連結する。全体の語順や句読点が必要なら状態文・値をプレースホルダーとして渡す。既存の `settings.list_comma`／`settings.list_and` と JS の `js.common.list_comma` は「A、B」の組み立てに流用できる。
+- **辞書外の利用者向け文言**。`assets/js/sw.js` の push にペイロードの本文がない場合の `New notification` は直接記述。`components/breadcrumb/breadcrumb.templ` の `Breadcrumb`、`components/carousel/carousel.templ` の前後スライド、`components/slider/slider.templ` の `Minimum`／`Maximum` も固定の ARIA 文言。共有コンポーネントは現行画面からの到達性を確認して修正対象を決める。 `assets/js/app.js` の `date.toLocaleString()` はブラウザー標準ロケールに依存するフォールバックで、アプリの選択ロケールと異なる可能性がある。これらは静的に確認した例で、残存英語の全件数は未確定。ログ、利用者の入力、メール本文、プロバイダー原文、プロトコル名は出所を確認して扱う。
+
+## 5. 簡体字中国語からの流用
+
+- ローカル履歴で `d750fb92`（Add Simplified Chinese #95）を確認した。辞書と用語集、`README.zh-CN.md`、`docs/setup.zh-CN.md` に加え、Go／JS の年先頭の日付と日付範囲、午前・午後の前置き、読点によるリスト連結、件名処理、テストを追加した。`aaa0adbf` でショートカット用語を後から調整しており、実際の UI に合わせる反復の先例になる。`427a0b34`（ドイツ語追加）は辞書・用語集・テストの3ファイルで登録の自動化も裏付ける。
+- 中国語の `ymd`、年・月・日のパターン、`settingsJoinComma`／`settingsJoinAnd`、返信引用の `js.compose.quote.wrote_on`／`wrote`、定番フォルダー表示の `internal/i18n/folders.go` は日本語でも使える。中国語の単複同文も参考になる。語彙は中国語を転用せず、メールは「受信トレイ」「送信済み」「下書き」、認証は「パスキー」「認証アプリ」などの候補を用語集に記録し、同じ機能の見出し・操作・通知で揃える。半角空白、読点、曜日略記、技術略語、助数詞は日本語用に決める。
+- `internal/mail/message/threading.go` の `BaseSubject`／`IsReplyOrForwardSubject` は `cutChineseSubjectPrefix` で中国語の「回复」「答复」「转发」と半角・全角コロンを認識する。日本語 UI 追加だけで件名規則を変える必要はない。実メールで具体例を得た場合、相互運用と誤スレッド化を別途評価する。`Re:`／`Fwd:`、任意のフォルダー名や件名、認証用の識別子は UI 訳文と区別する。
+- `internal/views/helpers.go`、`internal/handler/translation.go`、`assets/js/app.js` のメール本文翻訳用言語一覧は UI の対応ロケールとは別経路。既存 `language.name.ja` があっても日本語版の登録済みを意味しない。
+
+## 6. テスト・検証
+
+### 既存テストの対象
+
+| 場所 | 確認する仕様 |
+| --- | --- |
+| `internal/i18n/i18n_test.go` | `TestCatalogsMatchEnglish` は過不足・空値・英語にない引数・`.one` に対応する `.other` を検証。英語の引数を訳文で省くことは許容。 `TestNativeNamesNameTheirOwnLanguage` は自称、`TestUsedKeysExist` は文字列リテラルの参照と JS 配信範囲を検証 |
+| 同上 | `TestMatchPicksTheBestCatalog`、`TestFromRequestPrefersTheCookie`、`TestTranslateFallsBackAndFillsPlaceholders`、`TestScriptHasOnlyBrowserMessagesWithEnglishFilledIn`、`TestForUserPrefersTheLastPageThenTheSavedChoice` |
+| `internal/i18n/dates_test.go`、`folders_test.go`、`stored_test.go` | Go の日付書式、簡体字中国語、週開始、桁区切り、定番フォルダー、保存済み文言 |
+| `internal/handler/locale_test.go`、`internal/views/i18n_test.go` | 保存言語の優先、キャッシュ更新、ログイン前選択の引き継ぎ、辞書ルート、地域設定とページ言語、リスト表記 |
+| `scripts/test-i18n-dates.cjs`、`test-compose-quote-language.cjs`、`test-reconnect-note-language.cjs` | JS の日付書式、返信・転送引用、再接続通知のリスト |
+
+`TestUsedKeysExist` は動的キー、一般のハードコード文言、引数実値や意味上必須な引数の脱落を検出しない。Go の通常の JSON デコードと辞書比較では重複定義も検出しない。
+
+### 今回の実行結果
+
+- Node で全5辞書の有効キー集合・空値・英語にない引数を照合した結果は §3 のとおり。定義行照合で4辞書に同一キーの重複を確認した。
+- `node scripts/test-i18n-dates.cjs` と `node scripts/test-reconnect-note-language.cjs` は成功。
+- `node scripts/test-compose-quote-language.cjs` は Windows 作業ツリーで `ReferenceError: composeRecipientAddress is not defined`。テストは抽出境界に LF の `\n}\n` を要求し、`assets/js/app.js` はインデックスが LF、作業ツリーが CRLF。読み込む JS の改行だけをメモリ上で正規化して再実行すると成功した。ファイルの改行は変更していない。
+- `go test ./internal/i18n ./internal/views ./internal/handler -run …` は既定モジュールキャッシュを作成する権限がなく開始できなかった。一時ディレクトリにキャッシュを移して再試行したが、`proxy.golang.org` を名前解決できず依存取得で停止した。Go のアサーションは未実行。ブラウザー操作、Windows アプリ起動、Docker ビルド、QNAP 実機確認は未実施。
+
+### 日本語追加時の検証提案
+
+1. 全辞書の過不足、重複、空値、未知の引数を機械検査する。英語の引数を省いた場合は差分一覧をレビューし、期限・値・対象・失敗理由など必須値を代表ケースで検証する。動的キーは候補列挙と描画テストで補う。
+2. Go と JS の両方に `ja` の期待値を追加する。年／月またぎ、同月範囲、曜日と週開始、12h／24h、正午・深夜、JST の日付境界、明示日付形式、数値と0・1・2の件数を検証する。言語検出・保存、未ログインからの引き継ぎ、辞書配信、通知のバックグラウンド言語もテストする。
+3. 手動では隔離したデータで、初期セットアップ・ログイン、メール一覧／作成／返信／検索／ルール、連絡先、カレンダー、設定、管理、エラー、通知を辿る。初期表示と htmx／JS 更新後を比較し、英語残留、キー名、未展開の `{placeholder}`、助数詞、折り返し、読み上げ、入力確定を確認する。全3スタイル、ライト／ダーク、スマートフォン幅を確認し、プロバイダー固有の設定は IMAP/SMTP、Gmail、Outlook、JMAP、CalDAV/CardDAV、ローカルフォルダーの表示差を確認する。ブラウザーによる動的確認は指示を受けて実施する。
+4. QNAP では検証用コンテナで初期化、ヘルスチェック、言語切替と再起動後の保存、タイムゾーン、日本語フォントの表示、永続化を確認する。既存運用に切り替える前に本番データのバックアップを確認する。
+
+## 7. 次期正式リリースへの追随と推奨工程
+
+1. **基準を確定する。** 次期正式タグのコミットを記録し、`git diff v0.26.0 <次期タグ> -- internal/i18n assets/js internal/views internal/handler components scripts` で対象を確認する。`en.json` をパースして追加・削除・値変更・引数変更を抽出し、接頭辞集計と重複確認をやり直す。名前変更は参照先の差分から判断する。基準時点で5辞書だが、次期タグの辞書一覧を確定してから作業する。
+2. **辞書外の差分を確定する。** `i18n.go`、`dates.go`、`script.go`、`user.go`、`locale.go`、`server_text.go`、`assets/js/i18n.js`、`public-language.js`、`settings-page.js`、`app.js`、`sw.js`、地域設定・カレンダー・管理のテンプレート、共有コンポーネント、件名処理と関連テストを確認する。キーの原文が同じでも使用箇所の追加、引数の意味の変更、単位や書式の共用を確認する。
+3. **開発・運用手順を更新する。** `AGENTS.md`、`CONTRIBUTING.md`、`go.mod`、`Taskfile.yml`、`Dockerfile`、`compose.yaml`、`.env.example`、`assets/embed.go`、`.github/workflows/docker.yml`、`scripts/release-build.sh`、設定ガイドをタグ間で比較する。Windows の生成・起動と NAS 向けビルドを新しい版で検証する。
+4. **訳語を定め、機能単位で実装する。** 用語集と日付・数値・文体の例を最初に作り、セットアップ／サインインと主要メール操作を先に通す。設定・カレンダー・連絡先、管理・認証・障害文言の順に広げ、最終的には全キーを揃える。同じ英語でも画面上の操作・状態・期間で意味が変わるものは呼び出し元を確認する。辞書だけで表せない組み立ては必要な箇所を小さく変更し、他言語の既存表示をテストする。
+5. **個人運用で品質を確認する。** 自動検証と手動確認の結果を記録し、実運用で見つかった語句・レイアウト・通知の問題を用語集と翻訳へ反映する。本家への提案は、訳語が安定した時点で Issue を起点に行う。今回の調査は v0.26.0 に固定しているため、次期正式リリースの差分確認を実装開始条件とする。
