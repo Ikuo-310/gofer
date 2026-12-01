@@ -5557,7 +5557,7 @@
   "server.msg.reply_verification_waiting_to_retry": "Reply verification waiting to retry",
   "server.msg.responding_requires_calendar_write_access_for_this": "Responding requires Calendar write access for this account.",
   "server.msg.search_failed": "search failed",
-  "server.msg.security_verification_complete_sensitive_actions_are_available": "本人確認が完了しました。重要な操作は10分間実行できます。",
+  "server.msg.security_verification_complete_sensitive_actions_are_available": "本人確認が完了しました。確認後10分間は追加認証なしで重要な操作を行えます。",
   "server.msg.sender_verification_is_temporarily_unavailable_the_guest": "Sender verification is temporarily unavailable. The guest’s RSVP is unchanged.",
   "server.msg.session_signed_out": "Session signed out.",
   "server.msg.that_account_is_no_longer_here_choose": "That account is no longer here. Choose another.",
