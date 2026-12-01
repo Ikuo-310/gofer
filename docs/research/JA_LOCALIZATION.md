@@ -165,3 +165,24 @@ docker buildx build --platform linux/amd64 --load --build-arg VERSION=v0.26.0 --
 3. **開発・運用手順を更新する。** `AGENTS.md`、`CONTRIBUTING.md`、`go.mod`、`Taskfile.yml`、`Dockerfile`、`compose.yaml`、`.env.example`、`assets/embed.go`、`.github/workflows/docker.yml`、`scripts/release-build.sh`、設定ガイドをタグ間で比較する。Windows の生成・起動と NAS 向けビルドを新しい版で検証する。
 4. **訳語を定め、機能単位で実装する。** 用語集と日付・数値・文体の例を最初に作り、セットアップ／サインインと主要メール操作を先に通す。設定・カレンダー・連絡先、管理・認証・障害文言の順に広げ、最終的には全キーを揃える。同じ英語でも画面上の操作・状態・期間で意味が変わるものは呼び出し元を確認する。辞書だけで表せない組み立ては必要な箇所を小さく変更し、他言語の既存表示をテストする。
 5. **個人運用で品質を確認する。** 自動検証と手動確認の結果を記録し、実運用で見つかった語句・レイアウト・通知の問題を用語集と翻訳へ反映する。本家への提案は、訳語が安定した時点で Issue を起点に行う。今回の調査は v0.26.0 に固定しているため、次期正式リリースの差分確認を実装開始条件とする。
+
+## 8. 確定した開発・ビルド方針（P1-B）
+
+Windows はソース編集と静的検証に使う。Go／JavaScript テストと Docker ビルドは GitHub Actions、実行とブラウザ確認は QNAP TS-664 上の Portainer で行う。§2 の Windows ネイティブ手順は参考情報として保持する。
+
+| ブランチ | 用途 |
+| --- | --- |
+| `master` | 本家追随専用 |
+| `ci/ja-build` | Fork 独自のビルド Workflow。GitHub 上で既定ブランチに設定する予定 |
+| `research/ja-localization` | 調査・開発資料。初回ビルド検証にも使用可能 |
+| `i18n/japanese` | 次期正式リリースの本家タグから新規作成する翻訳ブランチ |
+
+本家向け PR は本家の指定ベースから分岐し、翻訳用コミットを取り込む。`ci/ja-build` をマージすると Workflow が混入するため、提出前に `git diff --name-status <本家ベース>...HEAD` で変更範囲を確認する。
+
+### GitHub Actions・GHCR・Portainer の運用
+
+1. 実行を承認した段階で `ci/ja-build` を Fork に公開し、GitHub 上で同ブランチを既定にする。Actions を有効にし、Workflow が使用するアクションの利用を許可する。`Gofer Japanese development image` は `ci/ja-build` 上の手動実行専用。既存のリリース Workflow は従来のトリガーを保持する。
+2. 初回は `source_commit=7b6c361a60f5f02c5992ebed4ba7aead0ddfab49` と `base_version=v0.26.0` を指定できる。将来は `i18n/japanese` のコミットとその基準タグを指定する。基準タグは Fork に必要で、ソースの第1親をたどった最も近い正式タグと一致させる。テストとビルドは解決済みの完全 SHA を共有する。
+3. Go・JS テスト成功後、既存 Dockerfile で `linux/amd64` をビルドし、`GITHUB_TOKEN` で `ghcr.io/ikuo-310/gofer-ja` に公開する。実行サマリーで基準版、完全 SHA、固定タグ、digest、実行 URL を確認する。固定タグは `<基準バージョン>-ja.<SHA先頭12桁>`。同じ固定タグは対応する完全 SHA と版を確認して再利用する。`ja-dev` の昇格は公開を直列化し、現在の OCI イメージインデックスに記録された Workflow 実行番号より今回の番号が大きい場合に行う。固定タグを再利用する場合も同じ昇格条件を適用する。
+4. 初回公開後、GHCR の Package settings で対象パッケージを Public にする予定。既存パッケージへの公開が権限エラーになる場合は、パッケージの Manage Actions access で Fork の書き込み権限を確認する。公開後の Portainer は匿名取得を使える。Private の間に取得する場合は、パッケージを読めるユーザーの classic PAT（`read:packages`）を Portainer のレジストリに登録する。
+5. Portainer では検証用スタックの `image:` にサマリーの digest 付き参照を指定する。実際の HTTPS URL を `GOFER_BASE_URL` に設定し、専用ボリュームを `/data` に割り当ててデプロイする。次版への更新は digest を変更して再デプロイする。`ja-dev` で追随するときはイメージの再取得を有効にする。起動後はヘルスチェック、About の版とコミット、言語選択と設定の保持をブラウザで確認する。
