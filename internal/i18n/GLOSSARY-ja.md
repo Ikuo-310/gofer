@@ -65,7 +65,7 @@ These are the standard Japanese terms for Gofer's interface. Keep new messages c
 | Theme / style | テーマ / スタイル | Theme colors versus Classic/Minimal/Express style selector. |
 | Sync / synchronization | 同期 / 同期処理 | Action or process. |
 | Sync interval | 同期間隔 | Repeat interval, e.g.「5分ごと」. |
-| Polling | ポーリング | Established technical term in diagnostics; for general users prefer explanation such as「定期的な確認」. |
+| Polling | ポーリング / 定期確認 | Use「ポーリング」in technical diagnostics; use「定期確認」for a user-facing interval label. |
 | Sign in / sign out | サインイン / サインアウト | Application authentication. For mail provider flows, use「ログイン」if the actual provider screen says so. |
 | Password / app password | パスワード / アプリ用パスワード | Keep provider-specific names verbatim if they differ. |
 | Passkey | パスキー | Standard term. |

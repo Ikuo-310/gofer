@@ -2,6 +2,7 @@ package i18n
 
 import (
 	"context"
+	"encoding/json"
 	"net/http/httptest"
 	"os"
 	"path/filepath"
@@ -271,7 +272,11 @@ func TestJapaneseScriptIsServedWithJapaneseLocale(t *testing.T) {
 	scripts.Delete(Locale("ja"))
 	body, _ := Script("ja")
 	got := string(body)
-	if !strings.Contains(got, `"locale":"ja"`) || !strings.Contains(got, `"language.name.ja":"日本語"`) || !strings.Contains(got, `"js.common.cancel":"Cancel"`) {
+	cancel, err := json.Marshal(catalogs["ja"]["js.common.cancel"])
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !strings.Contains(got, `"locale":"ja"`) || !strings.Contains(got, `"language.name.ja":"日本語"`) || !strings.Contains(got, `"js.common.cancel":`+string(cancel)) {
 		t.Fatalf("Japanese browser catalog is missing locale, language name, or browser messages: %s", got[:min(len(got), 500)])
 	}
 }
@@ -297,6 +302,27 @@ func TestLanguageNames(t *testing.T) {
 	}
 	if got := Lang(ja); got != "ja" {
 		t.Errorf("Lang(ja) = %q", got)
+	}
+}
+
+func TestJapaneseTimeRelatedTranslations(t *testing.T) {
+	ctx := WithLocale(context.Background(), "ja")
+	for _, c := range []struct{ got, want string }{
+		{N(ctx, "sync.time.minutes_ago", 2), "2分前"},
+		{N(ctx, "sync.time.hours_ago", 2), "2時間前"},
+		{N(ctx, "settings.compose.autosave.seconds", 5), "5秒"},
+		{N(ctx, "settings.list.mark_read.after", 5), "5秒後"},
+		{T(ctx, "sync.time.just_now"), "たった今"},
+		{T(ctx, "admin.invite.expires", "date", "12月2日 15:30"), "有効期限：12月2日 15:30"},
+		{T(ctx, "admin.invite.expired_at", "date", "12月2日"), "期限切れ：12月2日"},
+		{T(ctx, "auth.session_expired"), "セッションの有効期限が切れました。もう一度サインインしてください。"},
+		{T(ctx, "js.compose.retry_in", "count", 5), "Goferは5分後に再試行します。"},
+		{T(ctx, "js.settings.sync.polling_title", "minutes", 5), "定期確認（5分ごと）"},
+		{T(ctx, "server.pattern.carddav_discover_timeout", "tried", "DNS lookup"), "CardDAVの検出がタイムアウトしました。試行内容：DNS lookup。プロバイダーが指定する正確なCardDAVベースURLを入力して、もう一度お試しください。"},
+	} {
+		if c.got != c.want {
+			t.Errorf("got %q, want %q", c.got, c.want)
+		}
 	}
 }
 

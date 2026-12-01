@@ -55,6 +55,7 @@ func TestListsUseTheLanguagesComma(t *testing.T) {
 		{i18n.English, "Inbox, Sent and Trash"},
 		{"es", "Inbox, Sent y Trash"},
 		{"zh-cn", "Inbox、Sent 和 Trash"},
+		{"ja", "Inbox、Sent、Trash"},
 	}
 	for _, c := range cases {
 		ctx := i18n.WithLocale(context.Background(), c.locale)
@@ -68,5 +69,47 @@ func TestListsUseTheLanguagesComma(t *testing.T) {
 	}
 	if got := mailToAccountSources(zh, []string{"a", "b", "c", "d"}); got != "a、b、c 和 d" {
 		t.Errorf("mailToAccountSources = %q", got)
+	}
+}
+
+func TestJapaneseTimeAndListLabels(t *testing.T) {
+	ctx := i18n.WithLocale(context.Background(), "ja")
+	if got := settingsJoinAnd(ctx, []string{"a", "b"}); got != "a、b" {
+		t.Errorf("two-item list = %q, want a、b", got)
+	}
+	if got := mailToAccountSources(ctx, []string{"a", "b", "c"}); got != "a、b、c" {
+		t.Errorf("mail source list = %q, want a、b、c", got)
+	}
+	for _, c := range []struct {
+		minutes int
+		want    string
+	}{
+		{5, "5分ごと"}, {60, "1時間ごと"}, {360, "6時間ごと"}, {1440, "1日1回"},
+	} {
+		if got := calendarSubscriptionRefreshLabel(ctx, c.minutes); got != c.want {
+			t.Errorf("subscription interval %d = %q, want %q", c.minutes, got, c.want)
+		}
+	}
+	for _, c := range []struct {
+		minutes int
+		want    string
+	}{
+		{5, "5分"}, {60, "1時間"}, {1440, "1日"},
+	} {
+		if got := CalendarReminderSpan(ctx, c.minutes); got != c.want {
+			t.Errorf("reminder span %d = %q, want %q", c.minutes, got, c.want)
+		}
+	}
+	if got := CalendarReminderLabel(ctx, 5); got != "5分前" {
+		t.Errorf("reminder label = %q, want 5分前", got)
+	}
+	if got := i18n.T(ctx, "push.reminder.in", "span", CalendarReminderSpan(ctx, 5)); got != "5分後" {
+		t.Errorf("push reminder = %q, want 5分後", got)
+	}
+	if got := i18n.T(ctx, "js.settings.sync.polling_title", "minutes", 5); got != "定期確認（5分ごと）" {
+		t.Errorf("polling title = %q", got)
+	}
+	if got := i18n.T(ctx, "security.totp.parameters", "algorithm", "SHA1", "digits", 6, "period", 30); got != "SHA1、6桁、30秒ごと" {
+		t.Errorf("TOTP parameters = %q", got)
 	}
 }
