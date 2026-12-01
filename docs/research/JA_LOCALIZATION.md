@@ -186,3 +186,18 @@ Windows はソース編集と静的検証に使う。Go／JavaScript テスト�
 3. Go・JS テスト成功後、既存 Dockerfile で `linux/amd64` をビルドし、`GITHUB_TOKEN` で `ghcr.io/ikuo-310/gofer-ja` に公開する。実行サマリーで基準版、完全 SHA、固定タグ、digest、実行 URL を確認する。固定タグは `<基準バージョン>-ja.<SHA先頭12桁>`。同じ固定タグは対応する完全 SHA と版を確認して再利用する。`ja-dev` の昇格は公開を直列化し、現在の OCI イメージインデックスに記録された Workflow 実行番号より今回の番号が大きい場合に行う。固定タグを再利用する場合も同じ昇格条件を適用する。
 4. 初回公開後、GHCR の Package settings で対象パッケージを Public にする予定。既存パッケージへの公開が権限エラーになる場合は、パッケージの Manage Actions access で Fork の書き込み権限を確認する。公開後の Portainer は匿名取得を使える。Private の間に取得する場合は、パッケージを読めるユーザーの classic PAT（`read:packages`）を Portainer のレジストリに登録する。
 5. Portainer では検証用スタックの `image:` にサマリーの digest 付き参照を指定する。実際の HTTPS URL を `GOFER_BASE_URL` に設定し、専用ボリュームを `/data` に割り当ててデプロイする。次版への更新は digest を変更して再デプロイする。`ja-dev` で追随するときはイメージの再取得を有効にする。起動後はヘルスチェック、About の版とコミット、言語選択と設定の保持をブラウザで確認する。
+
+
+## 9. P1-C 修正と P2 初回デプロイの実績
+
+### P1-C 本家リリースタグ検証の修正
+
+初回の GitHub Actions 実行では resolve ジョブが `git describe --first-parent --tags` で正式版を探し、`fatal: No names found, cannot describe anything.` により Exit code 128 で失敗した。Fork の checkout に本家リリースタグがない場合が原因で、ローカルに upstream タグが取得済みでも Actions の実行環境には引き継がれなかった。
+
+修正コミットは `507a2cfb9803930a807a9d7be7de60fc5a41fbf6`。resolve ジョブから Gofer 本家の Git リポジトリを直接 fetch し、`refs/gofer-upstream/tags` という独立した名前空間に `v*` タグを取得する。Fork 側タグを正式版と誤認せず、ビルド対象の第1親履歴上で最も近い本家の安定版タグと入力された基準バージョンを照合する。タグ取得失敗、指定タグ欠落、履歴内に本家タグがない場合、基準版不一致は個別のエラーを出す。
+
+### P2 初回 CI と Portainer 検証
+
+Actions 実行 [46571126714](https://github.com/Ikuo-310/gofer/actions/runs/46571126714) で全4ジョブが成功した。全体の実行時間は12分11秒、Docker ビルドは2分46秒だった。GHCR パッケージを Public に設定できること、バージョン固定タグと `ja-dev` タグが生成されることを確認した。QNAP TS-664 上の Portainer でイメージをデプロイし、コンテナの起動に成功した。既存設定が引き継がれることはユーザーが確認した。
+
+個別のメール送受信を含む各機能の動作確認は未実施。Windows ネイティブビルド環境は不要と確定し、編集・静的確認には Windows、テストとビルドには GitHub Actions、実行・画面検証には Portainer を使う。
