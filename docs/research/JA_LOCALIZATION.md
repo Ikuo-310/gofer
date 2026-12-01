@@ -320,6 +320,11 @@ Windowsで `node scripts/translation-progress.cjs validate` を実行し、7,660
 
 翻訳ブランチでは `internal/i18n/locales/ja.json` と日時・数値・ロケール配信・リスト連結テストのみを変更し、製品ロジック、`dates.go`、`assets/js/i18n.js` は変更していない。P5-Aで既知のWindows CRLF依存Nodeテスト8件は今回再実行していない。ブラウザーによる画面確認、CI、Docker、Portainerは未実施。
 
+### 残存課題
+
+- 現行の進捗管理ツールは基準タグの英語辞書との完全一致を要求する。将来、日本語対応に必要な新規キーを全言語辞書へ追加する場合は、承認済み追加キーを記録・検証できるように検査契約を拡張する必要がある。現段階では検査を緩和しない。
+- `admin.age.future` の「未来」は、管理画面の実際の表示文脈を後続工程で確認する。
+
 ### P5-Cへの引き継ぎ
 
 - `go test ./internal/i18n ./internal/views ./internal/handler` をGitHub Actionsで実行し、今回追加・更新したGoテストを検証する。Nodeの日時と進捗管理テストもActions上で実行し、必要に応じて既存テスト全体をLinuxで確認する。
