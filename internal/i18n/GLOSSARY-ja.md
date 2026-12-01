@@ -78,6 +78,9 @@ These are the standard Japanese terms for Gofer's interface. Keep new messages c
 | Credential | 認証情報 | Username/password, token or key as applicable. |
 | Administrator / admin panel | 管理者 / 管理画面 | Person/role and UI. |
 | User | ユーザー | Gofer application account holder. |
+| Owner (initial setup role) | 所有者 | The Gofer user that owns existing or newly initialized data during initial setup. Keep distinct from「管理者」, which is an administrative role. |
+| Setup token | セットアップトークン | Private token used to open initial setup. Keep distinct from invitation and password-reset tokens. |
+| Username | ユーザー名 | Identifier used to sign in to a Gofer account. |
 | Allowlist | 許可リスト | Host/network policy. |
 | Exception | 例外 | Explicitly approved security exception. |
 | Plaintext | 平文 | Unencrypted network traffic. |
