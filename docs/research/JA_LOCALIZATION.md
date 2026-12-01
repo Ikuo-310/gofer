@@ -252,13 +252,16 @@ Actions 実行 [46571126714](https://github.com/Ikuo-310/gofer/actions/runs/4657
 ```powershell
 node scripts/translation-progress.cjs validate
 node scripts/translation-progress.cjs report
-node scripts/translation-progress.cjs list --status untranslated
-node scripts/translation-progress.cjs list --status context_needed
+node scripts/translation-progress.cjs list untranslated
+node scripts/translation-progress.cjs list context_needed
+node scripts/translation-progress.cjs migrate
+node scripts/translation-progress.cjs set-source v0.26.0 e7c193c3a5cb9b0c00a00d638c3e520c235a4491
 node scripts/translation-progress.cjs set <key> translated
-node scripts/translation-progress.cjs set <key> intentional_english "理由"
+node scripts/translation-progress.cjs set <key> intentional_english --reason "理由"
+node scripts/translation-progress.cjs set-many translated --keys-file <1行1キーのファイル>
 ```
 
-`validate` はJSON構文、日本語辞書の重複キー、辞書間のキー集合、空値、プレースホルダー、言語名、進捗エントリーの余剰・状態値、意図的英語維持の理由を検証する。英語辞書には同じ値を持つ既存の `contacts.avatar.title` 重複があるため、この既知の重複に限り許容し、異なる値の重複はエラーにする。領域別集計はキーの最初のドット区切り（例 `settings`, `calendar`, `js`）でまとめる。新しい正式版では `source.tag`／`source.commit` を更新し、英語・日本語辞書との差分を検証する。削除キーの状態記録は取り除き、追加キーは既定の未翻訳に入る。原文変更キーは意味と使用箇所を再確認した上で状態を更新する。
+P5-Aの `schema_version: 1` は `migrate` を明示実行してv2へ移行する。`validate` はJSON構文、日本語辞書の重複キー、辞書間のキー集合、空値、プレースホルダー、言語名、進捗エントリーの余剰・状態値、意図的英語維持の理由を検証する。英語辞書の重複は `contacts.avatar.title` の同一値重複が2回ある場合だけ許容し、その他は値が同じでもエラーにする。領域別集計はキーの最初のドット区切り（例 `settings`, `calendar`, `js`）でまとめる。正式版を追随するときは `set-source <tag> <full-commit>` を実行し、タグの指すコミットとその英語辞書が現在の英語辞書に一致することを検証する。削除キーの状態記録は取り除き、追加キーは既定の未翻訳に入る。
 
 ### 初期集計・検証結果
 
@@ -270,10 +273,55 @@ Windowsで `node scripts/translation-progress.cjs validate` を実行し、7,660
 
 `go test ./internal/i18n ./internal/handler` はWindowsの既定Go module cache（`C:\Users\iku19\go`）作成がアクセス拒否となり、テスト開始前に停止した。Go環境の構築・依存導入は行わず、Goの実行テストはP5-CのGitHub Actionsへ引き継ぐ。これらのGoテスト自体は日本語の登録、検出、設定保存、辞書配信、全カタログ契約を検証するよう追加・拡張した。ブラウザー画面での実動作は未確認。
 
-### 未確認事項とP5-Bへの引き継ぎ
+### P5-A時点の未確認事項（P5-Bで更新）
 
 - 日本語文面の画面内表示、折返し、テーマ・ダークモード・スマートフォン幅での実見は未確認。実装・検証はP1で定めたGitHub ActionsとQNAP Portainer環境を使い、ブラウザーで実際に確認する。
 - ja.jsonの英語値は翻訳保留の初期値。機能領域ごとに文脈を調べて翻訳し、その都度進捗状態と用語集を更新する。
 - `i18n/japanese` の `internal/i18n/GLOSSARY-ja.md` が用語集の正本。翻訳時に同文書と本家 `AGENTS.md`／`CONTRIBUTING.md`、本調査文書、`JA_TRANSLATION_GUIDELINES.md` を参照する。
-- 本格的な画面翻訳、日付・時刻・数値の日本語書式、辞書外ハードコード文言、メール件名・スレッド処理はP5-Aの対象外。実際の画面と利用箇所を確認して後続作業に分ける。
+- 本格的な画面翻訳、日付・時刻・数値の日本語書式、辞書外ハードコード文言、メール件名・スレッド処理はP5-Aの対象外だった。日付・時刻・数値の日本語書式はP5-Bで実装し、残る画面翻訳と辞書外ハードコード文言、メール件名・スレッド処理は後続作業で扱う。
 - 新しい正式版への追随では、英語キー追加・削除・原文変更、翻訳呼出元、ロケール登録・マッチング、日付処理、クライアント辞書配信、テストの差分を確認する。
+
+## 13. P5-B 日本語書式と進捗レビュー指摘の対応
+
+この節はP5-A記録に対する後続の実装・検証結果であり、同節と記載が異なる場合は本節を現行状態として扱う。
+
+### P5-Aレビュー指摘
+
+- 進捗データの `schema_version` を1から2へ移行した。`migrate` は旧データと辞書・基準コミットの整合性を先に検査し、成功時だけv2データを書き込む。完了状態 `translated`／`reviewed`／`intentional_english` は、確定時点の英語原文と日本語訳文をデコード後のUTF-8文字列としてSHA-256に記録する。JSONの順序、空白、改行はハッシュに含めない。
+- `validate` と `report` は読み取り専用。原文変更は文脈再確認、訳文変更は訳文状態の再確定を求める不整合として報告し、特に `reviewed` の訳文が変わればレビュー状態は有効と判定しない。状態更新は明示的な `set`／`set-many` が担当し、完了状態に更新した時点の両ハッシュを記録する。意図的な英語維持は理由必須、英語と日本語が同じ値でも状態から完了を推定しない。
+- `set-many` はキー一覧を全件検証してから同じディレクトリ内の一時ファイルを原子的に置換する。未知キー、重複キー、理由不足等で失敗した場合は進捗ファイルを更新しない。`set-source <tag> <full-commit>` は正式タグの解決先と、そのコミットから取得した英語辞書が現在の `en.json` と一致することを確かめて基準情報を更新する。既存キーの個別スナップショットは維持し、原文変更を検出する。
+- 重複キー検出はJSON文字列・オブジェクト・配列を走査するため行配置や改行に依存しない。英語辞書で許すのは `contacts.avatar.title` の同一値による既知の2重定義のみ。日本語辞書・進捗JSONは重複を許さない。他の英語重複も同一値を含めエラーにする。プレースホルダーは既存Go／JSと同じ `{[a-zA-Z_]+}` を複数回の出現数も含めて照合する。
+- 進捗テストは `scripts/test-translation-progress.cjs`。一時Gitリポジトリと一時データを用い、v1移行、タグとコミットの照合、原文・訳文の変更、レビュー状態の陳腐化、キー追加・削除、重複・空値・非文字列・プレースホルダー、英語維持の理由、原子的な一括更新、整形・改行・キー順序だけの変更を検証する。実データを書き換えず再実行できる。
+
+### 日本語書式の仕様と文脈確認
+
+`ja.json` の `date.default_order=ymd`、`date.default_clock=24h` を設定し、月・短縮月を `1月`〜`12月`、曜日を `月曜日`〜`日曜日`、短縮曜日を `月`〜`日` とした。`number.group` はカンマ、`number.decimal` はピリオド、`number.min_grouping_digits` は英語辞書と同じ1。ユーザーが明示した日付形式、12／24時間制、タイムゾーン、週の開始曜日は既存処理に委ね、地域設定の保存値やロジックは変更していない。
+
+| 表示 | 日本語例 | 対応 |
+| --- | --- | --- |
+| 年月日／年月日なし | `2026年11月2日`／`11月2日` | `date.pattern.year_month_day`／`month_day` |
+| 曜日付き | `2026年11月2日（月）`／`2026年11月2日（月曜日）` | `weekday_date` は短縮曜日、長い日付は全曜日名 |
+| 24時間制／12時間制 | `15:04`／`午後3:04` | 自動は24時間制、利用者設定の12時間制は午前・午後を時刻の前に置く |
+| 同月の日付範囲 | `2026年11月2〜9日` | 年と月を共有し、日単位を範囲全体の末尾に置く |
+| 月・年をまたぐ日付範囲 | `2026年11月30日〜12月6日`／`2026年12月31日〜2027年1月2日` | 既存の省略条件と年境界を維持 |
+| 時刻範囲／時刻軸 | `15:04〜16:30`／`03〜07` | 日付と共用する区切りに単位を入れない |
+| 12時間制の時間軸 | `午前3〜7時`／`午前11時〜午後1時` | 同じ午前／午後内は末尾に「時」、またぐ場合は各時刻に午前・午後 |
+| 数値 | `1,234`／`1,234.56` | Goの整数桁区切りとJS `Intl.NumberFormat` の表示 |
+
+`date.pattern.day_range` は `internal/i18n/dates.go` の `DateFormatter.DateRange` と `assets/js/i18n.js` の `dateRange` で日付の日範囲、JSの `hourRange` で時刻軸を作る共用キー。ここに「日」を付けると時刻軸へ混入するため「{start}〜{end}」だけにした。日付側は `date.pattern.year_month_day` が範囲末尾に「日」を足す。`date.pattern.hour_12h` は単一時刻と同一午前・午後の時間帯範囲で共有されるため「{marker}{hour}時」とし、12時間の時刻ラベルと時間帯範囲の両方で自然な位置になることを確認した。専用キーやGo／JSロジック変更は不要だった。
+
+時間量は単独値を `5分`／`2時間`／`1日` とし、文脈のラベルで意味を組み立てる。`calendar.reminder.before` が「{span}前」、`push.reminder.in` が「{span}後」。同期周期は「5分ごと」「1時間ごと」「1日1回」、経過時間は「5分前」「2時間前」、再試行は「5分後に再試行」。有効期間（招待の24時間）と有効期限の時点表示、期限切れ、タイムアウトを分けた。Go／JSの文言を連結する変更はなく、名前付きプレースホルダーは維持した。設定内のリスト連結は「A、B、C」とし、プロトコル値や機械処理文字列には適用していない。用語集正本にもポーリングのユーザー向け表現「定期確認」を追記した。
+
+### 翻訳進捗と検証結果
+
+全7,660キーのうち、未翻訳7,536、翻訳済み122、レビュー済み2、意図的に英語維持0、文脈確認待ち0。レビュー済み2キーはP5-Aで翻訳したロケール名であり、本P5-Bの日本語文面はレビュー前の翻訳済み状態。英語と同一値の数値書式キー3件も、記号・閾値として意図的に選定して翻訳済みに記録した。
+
+`node scripts/test-translation-progress.cjs` と `node scripts/translation-progress.cjs validate` は成功。辞書の有効キー7,660、重複（既知の英語重複を除く）・欠落・余剰・空値・非文字列・プレースホルダー不整合・進捗ハッシュ不整合はなし。`node scripts/test-i18n-dates.cjs` は成功し、英語・スペイン語・ドイツ語・ブラジルポルトガル語・簡体字中国語への回帰と日本語の日付、時刻、範囲、明示設定、JST境界、数値表示を確認した。Goテスト用の実行環境は構築せず、追加したGoテストはP5-Cで実行する。
+
+翻訳ブランチでは `internal/i18n/locales/ja.json` と日時・数値・ロケール配信・リスト連結テストのみを変更し、製品ロジック、`dates.go`、`assets/js/i18n.js` は変更していない。P5-Aで既知のWindows CRLF依存Nodeテスト8件は今回再実行していない。ブラウザーによる画面確認、CI、Docker、Portainerは未実施。
+
+### P5-Cへの引き継ぎ
+
+- `go test ./internal/i18n ./internal/views ./internal/handler` をGitHub Actionsで実行し、今回追加・更新したGoテストを検証する。Nodeの日時と進捗管理テストもActions上で実行し、必要に応じて既存テスト全体をLinuxで確認する。
+- QNAP Portainerの検証環境で日本語表示を確認する。日付・時間軸、12／24時間制、メール一覧の相対日時、同期・リマインダー・カレンダー購読の表示をライト／ダーク、各テーマ、スマートフォン幅で確認する。
+- 不自然さ・レイアウト問題が見つかった場合は、状態を `context_needed` にし、用語集・訳文・ハッシュを明示的に更新する。P6では機能領域単位の翻訳へ進む。
