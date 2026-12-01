@@ -26,7 +26,7 @@ These are the standard Japanese terms for Gofer's interface. Keep new messages c
 | Reply / Reply all | 返信 / 全員に返信 | Message actions. |
 | Forward | 転送 | Message action. |
 | Attachment | 添付ファイル | User-facing file. |
-| Mark as read / unread | 既読にする / 未読にする | Short action. In explanatory copy use「既読としてマーク」only if UI context requires. |
+| Mark as read / unread | 既読にする / 未読にする | Use「既読にする」for the action label. |
 | Move to | 移動 | Dialog/action. Name the destination in context. |
 | Schedule send | 送信予約 | Delay delivery until selected time. |
 | From / To / Cc / Bcc | 差出人 / 宛先 / CC / BCC | UI headers. Preserve actual RFC header names and address values. |
@@ -108,3 +108,23 @@ These are the standard Japanese terms for Gofer's interface. Keep new messages c
 ## Keep in English
 
 Product, protocol, and standard names: Gofer, Gmail, Outlook, iCloud, IMAP, SMTP, JMAP, CalDAV, CardDAV, OAuth, Web Push, Passkey when used as a branded feature name, Classic, Minimal, Express. Do not translate code, URLs, host names, protocol identifiers, account/provider names, or external setting labels when exact matching is needed.
+
+## Service setup and network
+
+| English | 日本語 | Usage |
+|---|---|---|
+| Client ID | クライアントID | OAuth or external service setup field. |
+| Client Secret | クライアントシークレット | OAuth client credential. |
+| Redirect URI | リダイレクトURI | Exact callback value configured at the external provider. Preserve the URI itself. |
+| Access Token | アクセストークン | Credential granting access to an API. |
+| Refresh Token | リフレッシュトークン | Credential used to renew an access token. |
+| SMTP Host | SMTPホスト | Outgoing mail server host field. |
+| STARTTLS | STARTTLS | Protocol command/mode. Preserve capitalization. |
+| Reverse Proxy | リバースプロキシ | Proxy in front of Gofer. |
+| Rate Limit | レート制限 | Limit on request frequency. |
+| Endpoint | エンドポイント | Specific protocol/service address. Preserve URI or host value. |
+| Log Level | ログレベル | Logging verbosity setting. |
+| Local sign-in | ローカルサインイン | Authentication to a Gofer account with its local identifier and credentials. Source keys `security.local.title`, `security.local.identifier`, `security.local.description`. |
+| Application sign-in | 外部サービスでのサインイン | Source `security.apps.title` and related `security.apps.*` keys describe external federated identities used to sign in to Gofer. Candidate wording pending review against the full screen context. |
+
+“Local sign-in” and “Application sign-in” name different authentication paths. The former uses Gofer's local account identifier and password/passkey. The latter uses an external identity provider. Keep the distinction explicit in headings and descriptions.

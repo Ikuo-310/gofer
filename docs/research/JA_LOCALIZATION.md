@@ -160,9 +160,9 @@ docker buildx build --platform linux/amd64 --load --build-arg VERSION=v0.26.0 --
 
 ## 7. 次期正式リリースへの追随と推奨工程
 
-1. **基準を確定する。** 次期正式タグのコミットを記録し、`git diff v0.26.0 <次期タグ> -- internal/i18n assets/js internal/views internal/handler components scripts` で対象を確認する。`en.json` をパースして追加・削除・値変更・引数変更を抽出し、接頭辞集計と重複確認をやり直す。名前変更は参照先の差分から判断する。基準時点で5辞書だが、次期タグの辞書一覧を確定してから作業する。
+1. **基準を確定する。** 翻訳開始基準はv0.26.0とし、新しい正式版の公開後はそのタグのコミットを記録し、`git diff v0.26.0 <次期タグ> -- internal/i18n assets/js internal/views internal/handler components scripts` で対象を確認する。`en.json` をパースして追加・削除・値変更・引数変更を抽出し、接頭辞集計と重複確認をやり直す。名前変更は参照先の差分から判断する。基準時点で5辞書だが、次期タグの辞書一覧を確定してから作業する。
 2. **辞書外の差分を確定する。** `i18n.go`、`dates.go`、`script.go`、`user.go`、`locale.go`、`server_text.go`、`assets/js/i18n.js`、`public-language.js`、`settings-page.js`、`app.js`、`sw.js`、地域設定・カレンダー・管理のテンプレート、共有コンポーネント、件名処理と関連テストを確認する。キーの原文が同じでも使用箇所の追加、引数の意味の変更、単位や書式の共用を確認する。
-3. **開発・運用手順を更新する。** `AGENTS.md`、`CONTRIBUTING.md`、`go.mod`、`Taskfile.yml`、`Dockerfile`、`compose.yaml`、`.env.example`、`assets/embed.go`、`.github/workflows/docker.yml`、`scripts/release-build.sh`、設定ガイドをタグ間で比較する。Windows の生成・起動と NAS 向けビルドを新しい版で検証する。
+3. **開発・運用手順を更新する。** `AGENTS.md`、`CONTRIBUTING.md`、`go.mod`、`Taskfile.yml`、`Dockerfile`、`compose.yaml`、`.env.example`、`assets/embed.go`、`.github/workflows/docker.yml`、`scripts/release-build.sh`、設定ガイドをタグ間で比較する。Windowsネイティブビルドは参考情報のみとし、GitHub ActionsとPortainerを実開発・検証環境とする。新正式版ではCIビルドも確認する。
 4. **訳語を定め、機能単位で実装する。** 用語集と日付・数値・文体の例を最初に作り、セットアップ／サインインと主要メール操作を先に通す。設定・カレンダー・連絡先、管理・認証・障害文言の順に広げ、最終的には全キーを揃える。同じ英語でも画面上の操作・状態・期間で意味が変わるものは呼び出し元を確認する。辞書だけで表せない組み立ては必要な箇所を小さく変更し、他言語の既存表示をテストする。
 5. **個人運用で品質を確認する。** 自動検証と手動確認の結果を記録し、実運用で見つかった語句・レイアウト・通知の問題を用語集と翻訳へ反映する。本家への提案は、訳語が安定した時点で Issue を起点に行う。今回の調査は v0.26.0 に固定しているため、次期正式リリースの差分確認を実装開始条件とする。
 
@@ -173,18 +173,18 @@ Windows はソース編集と静的検証に使う。Go／JavaScript テスト�
 | ブランチ | 用途 |
 | --- | --- |
 | `master` | 本家追随専用 |
-| `ci/ja-build` | Fork 独自のビルド Workflow。GitHub 上で既定ブランチに設定する予定 |
+| `ci/ja-build` | Fork 独自のビルド Workflow。Forkの既定ブランチとして設定済み |
 | `research/ja-localization` | 調査・開発資料。初回ビルド検証にも使用可能 |
-| `i18n/japanese` | 次期正式リリースの本家タグから新規作成する翻訳ブランチ |
+| `i18n/japanese` | v0.26.0（`e7c193c3`）から作成する翻訳ブランチ |
 
 本家向け PR は本家の指定ベースから分岐し、翻訳用コミットを取り込む。`ci/ja-build` をマージすると Workflow が混入するため、提出前に `git diff --name-status <本家ベース>...HEAD` で変更範囲を確認する。
 
 ### GitHub Actions・GHCR・Portainer の運用
 
-1. 実行を承認した段階で `ci/ja-build` を Fork に公開し、GitHub 上で同ブランチを既定にする。Actions を有効にし、Workflow が使用するアクションの利用を許可する。`Gofer Japanese development image` は `ci/ja-build` 上の手動実行専用。既存のリリース Workflow は従来のトリガーを保持する。
-2. 初回は `source_commit=7b6c361a60f5f02c5992ebed4ba7aead0ddfab49` と `base_version=v0.26.0` を指定できる。将来は `i18n/japanese` のコミットとその基準タグを指定する。基準タグは Fork に必要で、ソースの第1親をたどった最も近い正式タグと一致させる。テストとビルドは解決済みの完全 SHA を共有する。
+1. `ci/ja-build` はForkの既定ブランチとして設定済み。Actions を有効にし、Workflow が使用するアクションの利用を許可する。`Gofer Japanese development image` は `ci/ja-build` 上の手動実行専用。既存のリリース Workflow は従来のトリガーを保持する。
+2. 初回は `source_commit=7b6c361a60f5f02c5992ebed4ba7aead0ddfab49` と `base_version=v0.26.0` を指定できる。将来は `i18n/japanese` のコミットとその基準タグを指定する。resolve ジョブがGofer本家から正式タグを直接取得し、ソースの第1親にある最も近い本家タグと一致するか検証する。Fork側へのタグPushは不要。テストとビルドは解決済みの完全 SHA を共有する。
 3. Go・JS テスト成功後、既存 Dockerfile で `linux/amd64` をビルドし、`GITHUB_TOKEN` で `ghcr.io/ikuo-310/gofer-ja` に公開する。実行サマリーで基準版、完全 SHA、固定タグ、digest、実行 URL を確認する。固定タグは `<基準バージョン>-ja.<SHA先頭12桁>`。同じ固定タグは対応する完全 SHA と版を確認して再利用する。`ja-dev` の昇格は公開を直列化し、現在の OCI イメージインデックスに記録された Workflow 実行番号より今回の番号が大きい場合に行う。固定タグを再利用する場合も同じ昇格条件を適用する。
-4. 初回公開後、GHCR の Package settings で対象パッケージを Public にする予定。既存パッケージへの公開が権限エラーになる場合は、パッケージの Manage Actions access で Fork の書き込み権限を確認する。公開後の Portainer は匿名取得を使える。Private の間に取得する場合は、パッケージを読めるユーザーの classic PAT（`read:packages`）を Portainer のレジストリに登録する。
+4. GHCRパッケージがPublicであることを確認済み。既存パッケージへの公開が権限エラーになる場合は、パッケージの Manage Actions access で Fork の書き込み権限を確認する。公開後の Portainer は匿名取得を使える。Private の間に取得する場合は、パッケージを読めるユーザーの classic PAT（`read:packages`）を Portainer のレジストリに登録する。
 5. Portainer では検証用スタックの `image:` にサマリーの digest 付き参照を指定する。実際の HTTPS URL を `GOFER_BASE_URL` に設定し、専用ボリュームを `/data` に割り当ててデプロイする。次版への更新は digest を変更して再デプロイする。`ja-dev` で追随するときはイメージの再取得を有効にする。起動後はヘルスチェック、About の版とコミット、言語選択と設定の保持をブラウザで確認する。
 
 
@@ -208,3 +208,25 @@ Actions 実行 [46571126714](https://github.com/Ikuo-310/gofer/actions/runs/4657
 次期正式リリースを待たず、v0.26.0を日本語翻訳の開始基準とする。翻訳実装に先立つ表記規則と用語集は [日本語翻訳ガイドライン](JA_TRANSLATION_GUIDELINES.md) と [日本語用語集](GLOSSARY-ja.md) に記載する。
 
 新しい正式版が公開された場合は、その英語辞書、キーの使用箇所、i18n処理の差分を確認する。既存の日本語翻訳資産は維持し、キー追加・削除・意味変更を分類して追随する。翻訳用ブランチは正式版を基準に作成する。
+
+## 11. 翻訳開発環境と文書参照（P4）
+
+標準のローカル配置は次のとおり。`master` は本家追随専用とする。
+
+| パス | ブランチ | 役割 |
+| --- | --- | --- |
+| `I:\code\Gofer` | `i18n/japanese` | 本家 v0.26.0 から作成する翻訳開発用worktree |
+| `I:\code\Gofer-research` | `research/ja-localization` | 調査・開発文書の正本 |
+| `I:\code\Gofer-ci` | `ci/ja-build` | Fork専用CI Workflow。ForkのGitHub既定ブランチとして設定済み |
+
+翻訳ブランチで日本語用語集の正本は `internal/i18n/GLOSSARY-ja.md`。調査用 `docs/research/GLOSSARY-ja.md` は策定当時の履歴資料とし、翻訳開始後の変更は正本に反映する。研究文書は翻訳ブランチに複製しない。
+
+翻訳実装時に参照する必読資料は次のとおり。
+
+- 本家チェックアウトの `AGENTS.md` と `CONTRIBUTING.md`
+- 翻訳ブランチの `internal/i18n/GLOSSARY-ja.md`
+- 調査worktreeの `docs/research/JA_LOCALIZATION.md` と `docs/research/JA_TRANSLATION_GUIDELINES.md`
+
+本家向けPRは本家の適切なベースから分岐し、翻訳に必要な変更だけを選ぶ。`.github/workflows/` の独自Workflow、`docs/research/` の調査文書、ローカル固有設定をPR差分に含めず、`git diff --name-status <本家ベース>...HEAD` で確認する。
+
+過去の「次期正式リリースから翻訳を始める」「Windowsネイティブビルドを実行する」「Fork側に本家タグを用意する」「GHCRをPublicにする予定」という記述は旧方針・未確認時点の記録であり、現行方針は本文書のP3・P4とP2実績を適用する。
