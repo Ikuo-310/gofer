@@ -1,0 +1,5479 @@
+{
+  "version": 1,
+  "translation_head": "e7725b3d58ce7e90858a1f8ffc3b7c7644a0ee6f",
+  "research_head": "37f1261bb081f14e5fdffd2992946804292e1996",
+  "status": "provisional_for_independent_review",
+  "counts": {
+    "initial": 316,
+    "A": 203,
+    "B": 83,
+    "C": 25,
+    "D": 5,
+    "groups": 193,
+    "unique_english_A": 188,
+    "exact_repeated_groups": 10,
+    "reviewed_reference_keys": 30,
+    "reviewed_reference_groups": 29
+  },
+  "entries": [
+    {
+      "key": "calendar.actions",
+      "source": "Calendar actions",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G170"
+    },
+    {
+      "key": "calendar.agenda.all_events",
+      "source": "All events",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G097",
+      "context_note": "日付未選択時の予定一覧見出し。JS側と同じ用途。"
+    },
+    {
+      "key": "calendar.agenda.all_hidden",
+      "source": "All calendars are hidden",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.agenda.title",
+      "source": "Agenda",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G098"
+    },
+    {
+      "key": "calendar.agenda.toggle",
+      "source": "Expand or collapse the agenda",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G099"
+    },
+    {
+      "key": "calendar.all_day",
+      "source": "All day",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G001"
+    },
+    {
+      "key": "calendar.calendar",
+      "source": "Calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "app.calendar",
+          "translation": "カレンダー"
+        },
+        {
+          "key": "js.app.calendar",
+          "translation": "カレンダー"
+        }
+      ],
+      "group_id": "P7A2-G171"
+    },
+    {
+      "key": "calendar.choose_calendar",
+      "source": "Choose a calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G172"
+    },
+    {
+      "key": "calendar.color.allow_access",
+      "source": "Allow full calendar access",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "D",
+      "defer_reason": "カレンダーの完全アクセス権を付与する認可操作。権限範囲を確認する。"
+    },
+    {
+      "key": "calendar.color.menu",
+      "source": "Color…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G126"
+    },
+    {
+      "key": "calendar.color.reset",
+      "source": "Use the calendar's own color",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G127"
+    },
+    {
+      "key": "calendar.color.title",
+      "source": "Calendar color",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G128"
+    },
+    {
+      "key": "calendar.connected_account",
+      "source": "Connected account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G173"
+    },
+    {
+      "key": "calendar.connected_accounts",
+      "source": "Connected accounts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G174"
+    },
+    {
+      "key": "calendar.context.delete_series",
+      "source": "Delete series…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G056"
+    },
+    {
+      "key": "calendar.context.edit",
+      "source": "Edit…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.action.edit_menu",
+          "translation": "編集…"
+        }
+      ],
+      "group_id": "P7A2-G175"
+    },
+    {
+      "key": "calendar.context.edit_series",
+      "source": "Edit series…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G057"
+    },
+    {
+      "key": "calendar.context.entire_series",
+      "source": "Entire series…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G058",
+      "context_note": "編集と削除の双方のサブメニューで用いるシリーズ全体の範囲。省略記号を保持する。"
+    },
+    {
+      "key": "calendar.context.forward",
+      "source": "Forward…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G074"
+    },
+    {
+      "key": "calendar.context.label",
+      "source": "Event actions",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G176"
+    },
+    {
+      "key": "calendar.context.open",
+      "source": "Open",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.compose.link.open",
+          "translation": "開く"
+        }
+      ],
+      "group_id": "P7A2-G177"
+    },
+    {
+      "key": "calendar.create.add_location",
+      "source": "Add location",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G002"
+    },
+    {
+      "key": "calendar.create.add_title",
+      "source": "Add title",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G003"
+    },
+    {
+      "key": "calendar.create.choose_time_zone",
+      "source": "Choose a time zone",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G004"
+    },
+    {
+      "key": "calendar.create.close_edit",
+      "source": "Close edit event",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G005"
+    },
+    {
+      "key": "calendar.create.close_new",
+      "source": "Close new event",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G006"
+    },
+    {
+      "key": "calendar.create.close_series",
+      "source": "Close edit series",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G059"
+    },
+    {
+      "key": "calendar.create.date_time",
+      "source": "Date and time",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G007"
+    },
+    {
+      "key": "calendar.create.default_visibility",
+      "source": "Default visibility",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G100",
+      "context_note": "予定の公開範囲について既定値を選ぶ。"
+    },
+    {
+      "key": "calendar.create.ends",
+      "source": "Ends",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G008"
+    },
+    {
+      "key": "calendar.create.guests",
+      "source": "Guests",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G075"
+    },
+    {
+      "key": "calendar.create.matching_contacts",
+      "source": "Matching contacts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G009"
+    },
+    {
+      "key": "calendar.create.no_calendars",
+      "source": "No configured calendars",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.create.reminder",
+      "source": "Reminder",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G010",
+      "context_note": "予定の事前リマインダー。一般の通知設定とは区別する。"
+    },
+    {
+      "key": "calendar.create.search_time_zones",
+      "source": "Search time zones…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G011"
+    },
+    {
+      "key": "calendar.create.show_as",
+      "source": "Show as",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G012",
+      "context_note": "予定の空き時間状態の選択。カレンダー表示／非表示とは別。"
+    },
+    {
+      "key": "calendar.create.starts",
+      "source": "Starts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G013"
+    },
+    {
+      "key": "calendar.create.submit_edit",
+      "source": "Save changes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.edit.save",
+          "translation": "変更を保存"
+        }
+      ],
+      "group_id": "P7A2-G014"
+    },
+    {
+      "key": "calendar.create.submit_new",
+      "source": "Create event",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G015"
+    },
+    {
+      "key": "calendar.create.submit_series",
+      "source": "Save series",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G060"
+    },
+    {
+      "key": "calendar.create.time_zone",
+      "source": "Time zone",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G016",
+      "context_note": "予定の時刻に適用するタイムゾーン。"
+    },
+    {
+      "key": "calendar.create.title_edit",
+      "source": "Edit event",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G017"
+    },
+    {
+      "key": "calendar.create.title_label",
+      "source": "Title",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.field.title",
+          "translation": "役職"
+        }
+      ],
+      "group_id": "P7A2-G018"
+    },
+    {
+      "key": "calendar.create.visibility",
+      "source": "Visibility",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G101",
+      "context_note": "予定の公開範囲。カレンダー表示／非表示とは別。"
+    },
+    {
+      "key": "calendar.delete",
+      "source": "Delete",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.delete",
+          "translation": "削除"
+        },
+        {
+          "key": "js.mail.card_field.deleteAction",
+          "translation": "削除"
+        },
+        {
+          "key": "js.mail.action.delete",
+          "translation": "削除"
+        },
+        {
+          "key": "mail.card_action.delete",
+          "translation": "削除"
+        }
+      ],
+      "group_id": "P7A2-G178"
+    },
+    {
+      "key": "calendar.delete.checking",
+      "source": "Checking the selection…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.delete.scope",
+      "source": "Delete scope",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G179",
+      "context_note": "個別予定とシリーズ全体の削除範囲。"
+    },
+    {
+      "key": "calendar.delete_event",
+      "source": "Delete event",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G019"
+    },
+    {
+      "key": "calendar.delete_series",
+      "source": "Delete series",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G061"
+    },
+    {
+      "key": "calendar.delivery.label",
+      "source": "Invitation delivery and incoming replies",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G180",
+      "context_note": "招待送信と受信した出欠回答の領域のアクセシビリティラベル。"
+    },
+    {
+      "key": "calendar.description",
+      "source": "Description",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G020"
+    },
+    {
+      "key": "calendar.description.add",
+      "source": "Add description",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G021"
+    },
+    {
+      "key": "calendar.description.expand",
+      "source": "Expand description",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G022"
+    },
+    {
+      "key": "calendar.description.formatting",
+      "source": "Description formatting",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G023"
+    },
+    {
+      "key": "calendar.edit",
+      "source": "Edit",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.compose.link.edit",
+          "translation": "編集"
+        },
+        {
+          "key": "contacts.action.edit",
+          "translation": "編集"
+        }
+      ],
+      "group_id": "P7A2-G181"
+    },
+    {
+      "key": "calendar.edit_series",
+      "source": "Edit series",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G062"
+    },
+    {
+      "key": "calendar.entire_series",
+      "source": "Entire series",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G063",
+      "context_note": "回答画面のシリーズ全体の範囲。単発予定の選択肢と区別する。"
+    },
+    {
+      "key": "calendar.event.close",
+      "source": "Close event details",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G024"
+    },
+    {
+      "key": "calendar.event.date_unavailable",
+      "source": "Date unavailable",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.event.information",
+      "source": "Event information",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G025"
+    },
+    {
+      "key": "calendar.event.title",
+      "source": "Event",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G026"
+    },
+    {
+      "key": "calendar.export.menu",
+      "source": "Export calendar…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G129"
+    },
+    {
+      "key": "calendar.export.submit",
+      "source": "Export",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G130"
+    },
+    {
+      "key": "calendar.export.title",
+      "source": "Export calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G131"
+    },
+    {
+      "key": "calendar.format.bold",
+      "source": "Bold",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.bold",
+          "translation": "太字"
+        }
+      ],
+      "group_id": "P7A2-G027"
+    },
+    {
+      "key": "calendar.format.bulleted_list",
+      "source": "Bulleted list",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G028"
+    },
+    {
+      "key": "calendar.format.clear",
+      "source": "Clear formatting",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.clear",
+          "translation": "書式をクリア"
+        }
+      ],
+      "group_id": "P7A2-G029"
+    },
+    {
+      "key": "calendar.format.code",
+      "source": "Code",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G030"
+    },
+    {
+      "key": "calendar.format.heading",
+      "source": "Heading",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.size.heading",
+          "translation": "見出し"
+        }
+      ],
+      "group_id": "P7A2-G031"
+    },
+    {
+      "key": "calendar.format.insert_link",
+      "source": "Insert link",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.link",
+          "translation": "リンクを挿入"
+        },
+        {
+          "key": "js.compose.link.insert",
+          "translation": "リンクを挿入"
+        }
+      ],
+      "group_id": "P7A2-G032"
+    },
+    {
+      "key": "calendar.format.italic",
+      "source": "Italic",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.italic",
+          "translation": "斜体"
+        }
+      ],
+      "group_id": "P7A2-G033"
+    },
+    {
+      "key": "calendar.format.more",
+      "source": "More formatting",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G034"
+    },
+    {
+      "key": "calendar.format.numbered_list",
+      "source": "Numbered list",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.numbers",
+          "translation": "番号付きリスト"
+        }
+      ],
+      "group_id": "P7A2-G035"
+    },
+    {
+      "key": "calendar.format.paragraph",
+      "source": "Paragraph",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G036"
+    },
+    {
+      "key": "calendar.format.quote",
+      "source": "Quote",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.quote",
+          "translation": "引用"
+        }
+      ],
+      "group_id": "P7A2-G037"
+    },
+    {
+      "key": "calendar.format.strikethrough",
+      "source": "Strikethrough",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.strike",
+          "translation": "取り消し線"
+        }
+      ],
+      "group_id": "P7A2-G038"
+    },
+    {
+      "key": "calendar.format.underline",
+      "source": "Underline",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.underline",
+          "translation": "下線"
+        }
+      ],
+      "group_id": "P7A2-G039"
+    },
+    {
+      "key": "calendar.forward.message",
+      "source": "Message",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G076"
+    },
+    {
+      "key": "calendar.forward.optional",
+      "source": "(optional)",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G077"
+    },
+    {
+      "key": "calendar.forward.recipients",
+      "source": "Email addresses",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G078"
+    },
+    {
+      "key": "calendar.forward.submit",
+      "source": "Forward",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.forward",
+          "translation": "転送"
+        },
+        {
+          "key": "js.mail.action.forward",
+          "translation": "転送"
+        }
+      ],
+      "group_id": "P7A2-G079",
+      "context_note": "招待の転送操作。メール本文の作成・送信状態とは区別する。"
+    },
+    {
+      "key": "calendar.forward.title",
+      "source": "Forward invitation",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G080"
+    },
+    {
+      "key": "calendar.guest.optional",
+      "source": "Optional",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.contact_sync.optional",
+          "translation": "任意"
+        }
+      ],
+      "group_id": "P7A2-G081"
+    },
+    {
+      "key": "calendar.import.file",
+      "source": "iCalendar file",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G132"
+    },
+    {
+      "key": "calendar.import.into",
+      "source": "Import into",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "取り込み先選択と組み合わせる文断片。"
+    },
+    {
+      "key": "calendar.import.menu",
+      "source": "Import events…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G133"
+    },
+    {
+      "key": "calendar.import.name_placeholder",
+      "source": "Calendar name",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.calendar_name",
+          "translation": "カレンダーの名前"
+        }
+      ],
+      "group_id": "P7A2-G134"
+    },
+    {
+      "key": "calendar.import.new_name",
+      "source": "New calendar name",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G135"
+    },
+    {
+      "key": "calendar.import.preparing",
+      "source": "Preparing…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.import.progress",
+      "source": "Import progress",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.import.progress",
+          "translation": "インポートの進行状況"
+        }
+      ],
+      "group_id": "P7A2-G136"
+    },
+    {
+      "key": "calendar.import.title",
+      "source": "Import events",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G137",
+      "context_note": "予定インポート画面の見出しとボタン。"
+    },
+    {
+      "key": "calendar.join_meeting",
+      "source": "Join meeting",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G040"
+    },
+    {
+      "key": "calendar.legend",
+      "source": "Calendar legend",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G182"
+    },
+    {
+      "key": "calendar.location",
+      "source": "Location",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G041"
+    },
+    {
+      "key": "calendar.mail.edit_response",
+      "source": "Edit response",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G082"
+    },
+    {
+      "key": "calendar.mail.open_event",
+      "source": "Open event",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G042"
+    },
+    {
+      "key": "calendar.mail.refresh",
+      "source": "Refresh",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G183",
+      "context_note": "招待メール内の予定情報を再取得する。購読カレンダーの更新とは別。"
+    },
+    {
+      "key": "calendar.mail.refresh_label",
+      "source": "Refresh event information",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G184"
+    },
+    {
+      "key": "calendar.mail_sidebar.hide",
+      "source": "Hide calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G102",
+      "context_note": "メール画面のカレンダーパネルを隠す操作。カレンダー自体の表示設定とは別。"
+    },
+    {
+      "key": "calendar.mail_sidebar.label",
+      "source": "Calendar and agenda",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G103"
+    },
+    {
+      "key": "calendar.mail_sidebar.resize",
+      "source": "Resize calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G104"
+    },
+    {
+      "key": "calendar.mail_sidebar.show",
+      "source": "Show calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G105"
+    },
+    {
+      "key": "calendar.mail_sidebar.toggle",
+      "source": "Show or hide calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G106"
+    },
+    {
+      "key": "calendar.meet.copy_link",
+      "source": "Copy link",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G043"
+    },
+    {
+      "key": "calendar.meet.retry",
+      "source": "Retry Google Meet availability check",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "会議リンク取得と可用性確認の意味を確認する。"
+    },
+    {
+      "key": "calendar.meet.title",
+      "source": "Google Meet meeting",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G044"
+    },
+    {
+      "key": "calendar.nav.next_3days",
+      "source": "Next 3 days",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G107"
+    },
+    {
+      "key": "calendar.nav.next_day",
+      "source": "Next day",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G108"
+    },
+    {
+      "key": "calendar.nav.next_month",
+      "source": "Next month",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G109"
+    },
+    {
+      "key": "calendar.nav.next_week",
+      "source": "Next week",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G110"
+    },
+    {
+      "key": "calendar.nav.previous_3days",
+      "source": "Previous 3 days",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G111"
+    },
+    {
+      "key": "calendar.nav.previous_day",
+      "source": "Previous day",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G112"
+    },
+    {
+      "key": "calendar.nav.previous_month",
+      "source": "Previous month",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G113"
+    },
+    {
+      "key": "calendar.nav.previous_week",
+      "source": "Previous week",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G114"
+    },
+    {
+      "key": "calendar.new_event",
+      "source": "New event",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G045"
+    },
+    {
+      "key": "calendar.open_account_setup",
+      "source": "Open account setup",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G185"
+    },
+    {
+      "key": "calendar.other_calendars",
+      "source": "Other calendars",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G186"
+    },
+    {
+      "key": "calendar.participant.accepted",
+      "source": "Accepted",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.participant.declined",
+      "source": "Declined",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.participant.delegated",
+      "source": "Delegated",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.participant.none",
+      "source": "No response",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.participant.organizer",
+      "source": "Organizer",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G083"
+    },
+    {
+      "key": "calendar.participant.tentative",
+      "source": "Tentative",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.private",
+      "source": "Private",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G187",
+      "context_note": "予定の公開範囲の選択肢と表示。"
+    },
+    {
+      "key": "calendar.repeat.daily",
+      "source": "Daily",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G064"
+    },
+    {
+      "key": "calendar.repeat.end.count",
+      "source": "Ends after",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "回数入力と組み合わさる終了条件で語順の確認が必要。"
+    },
+    {
+      "key": "calendar.repeat.end.never",
+      "source": "Never ends",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G065"
+    },
+    {
+      "key": "calendar.repeat.end.until",
+      "source": "Ends on a date",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G066",
+      "context_note": "繰り返し終了条件の選択肢。日付入力と対応する。"
+    },
+    {
+      "key": "calendar.repeat.every",
+      "source": "Every",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "周期の数値・単位と組み立てる文断片。"
+    },
+    {
+      "key": "calendar.repeat.label",
+      "source": "Repeat",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G067"
+    },
+    {
+      "key": "calendar.repeat.last_start",
+      "source": "Last start date",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "繰り返し終了日入力の意味と日付境界を確認する。"
+    },
+    {
+      "key": "calendar.repeat.monthly",
+      "source": "Monthly",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G068"
+    },
+    {
+      "key": "calendar.repeat.none",
+      "source": "Does not repeat",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G069"
+    },
+    {
+      "key": "calendar.repeat.occurrences",
+      "source": "Occurrences",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G070",
+      "context_note": "繰り返し回数入力欄のアクセシビリティラベル。"
+    },
+    {
+      "key": "calendar.repeat.series_ends",
+      "source": "Series ends",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G071"
+    },
+    {
+      "key": "calendar.repeat.times",
+      "source": "times",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "回数入力の直後に表示する単位。"
+    },
+    {
+      "key": "calendar.repeat.unit.days",
+      "source": "days",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "周期の数値直後に表示しJS複数形と連動する単位。"
+    },
+    {
+      "key": "calendar.repeat.weekly",
+      "source": "Weekly",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G072"
+    },
+    {
+      "key": "calendar.repeat.yearly",
+      "source": "Yearly",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G073"
+    },
+    {
+      "key": "calendar.reply.cancel",
+      "source": "Cancel reply",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G084"
+    },
+    {
+      "key": "calendar.reply.confirm_sent",
+      "source": "I confirmed it was sent",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "送信済みをユーザーが確認する特殊な復旧操作。状態と確認対象を要検討。"
+    },
+    {
+      "key": "calendar.reply.dismiss",
+      "source": "Dismiss notice",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G085"
+    },
+    {
+      "key": "calendar.reply.resend",
+      "source": "Resend (may send twice)",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "D",
+      "defer_reason": "再送により回答が二重送信される可能性を明示する重要文言。"
+    },
+    {
+      "key": "calendar.reply.retry",
+      "source": "Retry sending",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G086"
+    },
+    {
+      "key": "calendar.reply.title",
+      "source": "Reply by email",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G087"
+    },
+    {
+      "key": "calendar.response.accept",
+      "source": "Accept",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G088"
+    },
+    {
+      "key": "calendar.response.accepted",
+      "source": "Accepted",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.response.awaiting",
+      "source": "Awaiting response",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.response.check",
+      "source": "Check response",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G089"
+    },
+    {
+      "key": "calendar.response.check_invitation",
+      "source": "Check invitation",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G090"
+    },
+    {
+      "key": "calendar.response.checking",
+      "source": "Checking invitation…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.response.decline",
+      "source": "Decline",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G091"
+    },
+    {
+      "key": "calendar.response.declined",
+      "source": "Declined",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.response.maybe",
+      "source": "Maybe",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G092"
+    },
+    {
+      "key": "calendar.response.not_answered",
+      "source": "Not answered",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.response.reject",
+      "source": "Reject",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G093"
+    },
+    {
+      "key": "calendar.response.reply",
+      "source": "Reply",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.reply",
+          "translation": "返信"
+        },
+        {
+          "key": "js.mail.action.reply",
+          "translation": "返信"
+        }
+      ],
+      "group_id": "P7A2-G094"
+    },
+    {
+      "key": "calendar.response.respond",
+      "source": "Respond to invitation",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G095"
+    },
+    {
+      "key": "calendar.response.scope",
+      "source": "Response scope",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G096",
+      "context_note": "個別予定とシリーズ全体の出欠回答範囲。"
+    },
+    {
+      "key": "calendar.retry",
+      "source": "Retry",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.outgoing.retry",
+          "translation": "再試行"
+        }
+      ],
+      "group_id": "P7A2-G188"
+    },
+    {
+      "key": "calendar.retrying",
+      "source": "Retrying…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.show_as.busy",
+      "source": "Busy",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G046"
+    },
+    {
+      "key": "calendar.show_as.free",
+      "source": "Free",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G047"
+    },
+    {
+      "key": "calendar.show_as.oof",
+      "source": "Away",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G048",
+      "context_note": "予定の空き時間状態の選択肢。"
+    },
+    {
+      "key": "calendar.show_as.tentative",
+      "source": "Tentative",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G049",
+      "context_note": "予定の空き時間状態。参加者の出欠回答のTentativeと区別する。"
+    },
+    {
+      "key": "calendar.show_as.working_elsewhere",
+      "source": "Working elsewhere",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G050",
+      "context_note": "予定の空き時間状態の選択肢。"
+    },
+    {
+      "key": "calendar.source.delete",
+      "source": "Delete…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "カレンダーと予定の異なるコンテキストメニューで共用される削除文言。対象ごとの整合確認が必要。"
+    },
+    {
+      "key": "calendar.source.export_ics",
+      "source": "Export as .ics",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G138"
+    },
+    {
+      "key": "calendar.source.rename",
+      "source": "Rename…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G139"
+    },
+    {
+      "key": "calendar.source.rename_or_delete",
+      "source": "Rename or delete…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G140"
+    },
+    {
+      "key": "calendar.status.refreshing_all",
+      "source": "Refreshing calendars…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.status.refreshing_one",
+      "source": "Refreshing calendar…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.status.waiting_first",
+      "source": "Waiting for first refresh",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.subscription.add",
+      "source": "Add subscription",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G141"
+    },
+    {
+      "key": "calendar.subscription.add_title",
+      "source": "Subscribe to a calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G142"
+    },
+    {
+      "key": "calendar.subscription.color",
+      "source": "Color",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G143"
+    },
+    {
+      "key": "calendar.subscription.edit",
+      "source": "Edit subscription…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G144"
+    },
+    {
+      "key": "calendar.subscription.edit_title",
+      "source": "Edit subscription",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G145"
+    },
+    {
+      "key": "calendar.subscription.menu",
+      "source": "Subscribe to a calendar…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G146"
+    },
+    {
+      "key": "calendar.subscription.name",
+      "source": "Name",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "setup.personal.name",
+          "translation": "名前"
+        },
+        {
+          "key": "contacts.column.name",
+          "translation": "名前"
+        },
+        {
+          "key": "contacts.field.name",
+          "translation": "名前"
+        },
+        {
+          "key": "contacts.sort.name",
+          "translation": "名前"
+        },
+        {
+          "key": "js.contacts.card_field.name",
+          "translation": "名前"
+        },
+        {
+          "key": "js.contacts.column.name",
+          "translation": "名前"
+        },
+        {
+          "key": "js.contacts.sort.name",
+          "translation": "名前"
+        }
+      ],
+      "group_id": "P7A2-G147"
+    },
+    {
+      "key": "calendar.subscription.refresh",
+      "source": "Refresh",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G148",
+      "context_note": "購読カレンダーを更新する操作。招待メールの更新とは別。"
+    },
+    {
+      "key": "calendar.subscription.remove",
+      "source": "Remove subscription",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G149"
+    },
+    {
+      "key": "calendar.subscription.subscribe",
+      "source": "Subscribe",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G150"
+    },
+    {
+      "key": "calendar.subscription.title",
+      "source": "Subscriptions",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G151"
+    },
+    {
+      "key": "calendar.subscription.url",
+      "source": "Calendar address",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G152"
+    },
+    {
+      "key": "calendar.sync.by_account",
+      "source": "Refresh calendars by account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G189"
+    },
+    {
+      "key": "calendar.sync.none_selected",
+      "source": "No calendars selected",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "calendar.sync.refresh_all",
+      "source": "Refresh calendars",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G190"
+    },
+    {
+      "key": "calendar.teams.retry",
+      "source": "Retry Teams availability check",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "会議リンク取得と可用性確認の意味を確認する。"
+    },
+    {
+      "key": "calendar.teams.title",
+      "source": "Teams meeting",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G051"
+    },
+    {
+      "key": "calendar.today",
+      "source": "Today",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G115"
+    },
+    {
+      "key": "calendar.untitled_calendar",
+      "source": "Untitled calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G191"
+    },
+    {
+      "key": "calendar.untitled_event",
+      "source": "Untitled event",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G052"
+    },
+    {
+      "key": "calendar.view.3day",
+      "source": "3 days",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G116"
+    },
+    {
+      "key": "calendar.view.day",
+      "source": "Day",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G117"
+    },
+    {
+      "key": "calendar.view.label",
+      "source": "Calendar view",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G118"
+    },
+    {
+      "key": "calendar.view.month",
+      "source": "Month",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G119"
+    },
+    {
+      "key": "calendar.view.week",
+      "source": "Week",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G120"
+    },
+    {
+      "key": "calendar.view.workweek",
+      "source": "Work week",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G121"
+    },
+    {
+      "key": "calendar.week.fit",
+      "source": "Fit",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "週表示の高さと空き時間圧縮に関わる略語。表示・選択状態を確認する。"
+    },
+    {
+      "key": "calendar.week.scale_fit_condensed",
+      "source": "Fit · Empty hours condensed",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "週表示の倍率と空き時間圧縮を組み合わせた状態説明。"
+    },
+    {
+      "key": "calendar.week.zoom",
+      "source": "Week timeline zoom",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G122"
+    },
+    {
+      "key": "calendar.week.zoom_in",
+      "source": "Zoom in week timeline",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G123"
+    },
+    {
+      "key": "calendar.week.zoom_out",
+      "source": "Zoom out week timeline",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G124"
+    },
+    {
+      "key": "js.calendar.access.allow",
+      "source": "Allow full calendar access",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "D",
+      "defer_reason": "カレンダーの完全アクセス権を付与する認可操作。権限範囲を確認する。"
+    },
+    {
+      "key": "js.calendar.agenda.all",
+      "source": "All events",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G097",
+      "context_note": "日付未選択時の予定一覧見出し。サーバー描画と同じ用途。"
+    },
+    {
+      "key": "js.calendar.agenda.all_hidden",
+      "source": "All calendars are hidden",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.color.failed",
+      "source": "Could not change the color",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.create.create",
+      "source": "Create event",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G015"
+    },
+    {
+      "key": "js.calendar.create.creating",
+      "source": "Creating…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.create.open_failed",
+      "source": "Could not open New event",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.create.replace_meeting",
+      "source": "Replace meeting",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "会議リンクの置換処理と既存の会議への影響を確認する。"
+    },
+    {
+      "key": "js.calendar.create.retry_safely",
+      "source": "Retry safely",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "D",
+      "defer_reason": "作成結果不明時の安全な再試行と重複防止の条件を確認する。"
+    },
+    {
+      "key": "js.calendar.create.save_changes",
+      "source": "Save changes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.edit.save",
+          "translation": "変更を保存"
+        }
+      ],
+      "group_id": "P7A2-G014"
+    },
+    {
+      "key": "js.calendar.create.save_series",
+      "source": "Save series",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G060"
+    },
+    {
+      "key": "js.calendar.delete.deleting",
+      "source": "Deleting…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.delete.done",
+      "source": "Event deleted",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.delete.event",
+      "source": "Delete event",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G019"
+    },
+    {
+      "key": "js.calendar.delete.failed_title",
+      "source": "Couldn't delete the event",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.delete.not_confirmed",
+      "source": "Deletion not confirmed",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.delete.series",
+      "source": "Delete series",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G061"
+    },
+    {
+      "key": "js.calendar.delete.series_done",
+      "source": "Series deleted",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.description.collapse",
+      "source": "Collapse description",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G053"
+    },
+    {
+      "key": "js.calendar.description.expand",
+      "source": "Expand description",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G022"
+    },
+    {
+      "key": "js.calendar.edit.open_failed",
+      "source": "Could not open Edit event",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.event.fallback",
+      "source": "Event",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G054"
+    },
+    {
+      "key": "js.calendar.event.open_failed",
+      "source": "Could not open event",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.export.failed",
+      "source": "Could not export the calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.forward.done",
+      "source": "Invitation forwarded",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.import.adding",
+      "source": "Adding events to the calendar…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.import.creating",
+      "source": "Creating the calendar…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.import.failed",
+      "source": "Could not import the events",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.import.importing",
+      "source": "Importing…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.import.signing_in",
+      "source": "Signing in to the calendar…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.import.submit",
+      "source": "Import events",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G153",
+      "context_note": "予定インポートボタンのJS更新用。画面見出しと別グループ。"
+    },
+    {
+      "key": "js.calendar.load_failed",
+      "source": "Could not load calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.app.load_failed.calendar",
+          "translation": "カレンダーを読み込めませんでした"
+        }
+      ]
+    },
+    {
+      "key": "js.calendar.meet.generating",
+      "source": "Generating Google Meet link…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.meeting.copied",
+      "source": "Copied",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.meeting.copy_link",
+      "source": "Copy link",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G043"
+    },
+    {
+      "key": "js.calendar.move.action",
+      "source": "Move",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.move.confirm",
+          "translation": "移動"
+        },
+        {
+          "key": "mail.move.confirm",
+          "translation": "移動"
+        }
+      ],
+      "group_id": "P7A2-G192"
+    },
+    {
+      "key": "js.calendar.move.back_action",
+      "source": "Move back and notify guests",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "移動の取り消しと参加者通知の条件を確認する。"
+    },
+    {
+      "key": "js.calendar.move.moved",
+      "source": "Event moved",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.move.not_moved",
+      "source": "Event not moved",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.move.not_undone",
+      "source": "Move not undone",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.move.notify_action",
+      "source": "Move and notify guests",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "予定の移動と参加者通知の組み合わせを確認する。"
+    },
+    {
+      "key": "js.calendar.move.undone",
+      "source": "Move undone",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.repeat.unit.day.one",
+      "source": "day",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "数値入力の直後に表示する周期単位。単数形・複数形と初期表示を合わせて確認する。"
+    },
+    {
+      "key": "js.calendar.repeat.unit.day.other",
+      "source": "days",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "数値入力の直後に表示する周期単位。単数形・複数形と初期表示を合わせて確認する。"
+    },
+    {
+      "key": "js.calendar.repeat.unit.month.one",
+      "source": "month",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "数値入力の直後に表示する周期単位。単数形・複数形と初期表示を合わせて確認する。"
+    },
+    {
+      "key": "js.calendar.repeat.unit.month.other",
+      "source": "months",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "数値入力の直後に表示する周期単位。単数形・複数形と初期表示を合わせて確認する。"
+    },
+    {
+      "key": "js.calendar.repeat.unit.week.one",
+      "source": "week",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "数値入力の直後に表示する周期単位。単数形・複数形と初期表示を合わせて確認する。"
+    },
+    {
+      "key": "js.calendar.repeat.unit.week.other",
+      "source": "weeks",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "数値入力の直後に表示する周期単位。単数形・複数形と初期表示を合わせて確認する。"
+    },
+    {
+      "key": "js.calendar.repeat.unit.year.one",
+      "source": "year",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "数値入力の直後に表示する周期単位。単数形・複数形と初期表示を合わせて確認する。"
+    },
+    {
+      "key": "js.calendar.repeat.unit.year.other",
+      "source": "years",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "数値入力の直後に表示する周期単位。単数形・複数形と初期表示を合わせて確認する。"
+    },
+    {
+      "key": "js.calendar.response.checking",
+      "source": "Checking invitation…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.response.not_confirmed",
+      "source": "Response not confirmed",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.response.queued",
+      "source": "Reply queued",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.response.saved",
+      "source": "Response saved",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.response.submitted",
+      "source": "Response submitted",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.saved.event_created",
+      "source": "Event created",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.saved.event_updated",
+      "source": "Event updated",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.saved.recurring_created",
+      "source": "Recurring event created",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.saved.series_updated",
+      "source": "Series updated",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.source.delete",
+      "source": "Delete calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G154",
+      "context_note": "カレンダー削除の確認操作。予定削除とは別。"
+    },
+    {
+      "key": "js.calendar.source.delete_failed",
+      "source": "Could not delete the calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.source.deleted",
+      "source": "Calendar deleted",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.source.name",
+      "source": "Calendar name",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.calendar_name",
+          "translation": "カレンダーの名前"
+        }
+      ],
+      "group_id": "P7A2-G155"
+    },
+    {
+      "key": "js.calendar.source.remove_failed",
+      "source": "Could not remove the calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.source.rename",
+      "source": "Rename calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G156"
+    },
+    {
+      "key": "js.calendar.source.rename_failed",
+      "source": "Could not rename the calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.source.renamed",
+      "source": "Calendar renamed",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.subscription.add_failed",
+      "source": "Couldn't subscribe to the calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.subscription.checking",
+      "source": "Reading the calendar…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.subscription.remove_failed",
+      "source": "Couldn't remove the subscription",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.subscription.removed",
+      "source": "Subscription removed",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.subscription.save_failed",
+      "source": "Couldn't save the subscription",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.subscription.saved",
+      "source": "Subscription saved",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.sync.label.busy",
+      "source": "Refreshing calendars",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.sync.label.failed",
+      "source": "Calendar sync needs attention",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.sync.label.pending",
+      "source": "Calendar sync pending",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.sync.label.synced",
+      "source": "Calendar synchronized",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.sync.refreshing",
+      "source": "Refreshing calendars…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.sync.refreshing_one",
+      "source": "Refreshing calendar…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.sync.waiting",
+      "source": "Waiting for first refresh",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.teams.generating",
+      "source": "Generating Teams link…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.teams_replace.done",
+      "source": "Meeting replaced",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.undo",
+      "source": "Undo",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.undo",
+          "translation": "元に戻す"
+        },
+        {
+          "key": "js.contacts.undo",
+          "translation": "元に戻す"
+        }
+      ],
+      "group_id": "P7A2-G193"
+    },
+    {
+      "key": "js.calendar.visibility.save_failed",
+      "source": "Could not save calendar visibility",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.calendar.visibility.show_all",
+      "source": "Show all calendars",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G125",
+      "context_note": "各カレンダーの表示状態をすべて表示にする操作。"
+    },
+    {
+      "key": "js.calendar.week.zoom_fit",
+      "source": "Fit · Empty hours condensed",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "週表示の倍率と空き時間圧縮を組み合わせた状態説明。"
+    },
+    {
+      "key": "js.settings.calendar.create",
+      "source": "Create",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.move.create",
+          "translation": "作成"
+        },
+        {
+          "key": "dav.create",
+          "translation": "作成"
+        },
+        {
+          "key": "settings.contact_sync.create",
+          "translation": "作成"
+        }
+      ],
+      "group_id": "P7A2-G055"
+    },
+    {
+      "key": "js.settings.calendar.creating",
+      "source": "Creating…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.settings.calendar.discovering",
+      "source": "Discovering…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.settings.calendar.refreshing",
+      "source": "Refreshing…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "js.settings.calendar.searching",
+      "source": "Searching…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "settings.calendar_sync.access.owner",
+      "source": "Owner",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G157"
+    },
+    {
+      "key": "settings.calendar_sync.access.writer",
+      "source": "Can edit",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G158"
+    },
+    {
+      "key": "settings.calendar_sync.allow_full",
+      "source": "Allow full calendar access",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "D",
+      "defer_reason": "カレンダーの完全アクセス権を付与する認可操作。権限範囲を確認する。"
+    },
+    {
+      "key": "settings.calendar_sync.available",
+      "source": "Available",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "settings.calendar_sync.discover",
+      "source": "Discover calendars",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G159"
+    },
+    {
+      "key": "settings.calendar_sync.google_access",
+      "source": "Google Calendar access",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G160"
+    },
+    {
+      "key": "settings.calendar_sync.google_account",
+      "source": "Google account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G161"
+    },
+    {
+      "key": "settings.calendar_sync.icloud_access",
+      "source": "iCloud Calendar access",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G162"
+    },
+    {
+      "key": "settings.calendar_sync.microsoft_access",
+      "source": "Microsoft Calendar access",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G163"
+    },
+    {
+      "key": "settings.calendar_sync.name_placeholder",
+      "source": "Calendar name",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.calendar_name",
+          "translation": "カレンダーの名前"
+        }
+      ],
+      "group_id": "P7A2-G164"
+    },
+    {
+      "key": "settings.calendar_sync.new",
+      "source": "New calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.new_calendar",
+          "translation": "新しいカレンダー"
+        }
+      ],
+      "group_id": "P7A2-G165"
+    },
+    {
+      "key": "settings.calendar_sync.none_found",
+      "source": "No calendars discovered yet",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "settings.calendar_sync.not_selected",
+      "source": "Not selected",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "settings.calendar_sync.over",
+      "source": "Sync calendars over",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "接続方式と組み合わせる文断片。"
+    },
+    {
+      "key": "settings.calendar_sync.primary",
+      "source": "Primary",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G166",
+      "context_note": "既定のカレンダーを示す設定上のラベル。"
+    },
+    {
+      "key": "settings.calendar_sync.primary_calendar",
+      "source": "Primary calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G167"
+    },
+    {
+      "key": "settings.calendar_sync.refresh",
+      "source": "Refresh calendars",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G190"
+    },
+    {
+      "key": "settings.calendar_sync.selected",
+      "source": "Selected calendars",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G168"
+    },
+    {
+      "key": "settings.calendar_sync.title",
+      "source": "Calendar sync",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G169"
+    },
+    {
+      "key": "settings.calendar_sync.unavailable_title",
+      "source": "Calendar discovery is not available",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "処理中・結果・状態またはエラーの短文"
+    },
+    {
+      "key": "settings.calendar_sync.untitled_calendar",
+      "source": "Untitled calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A2-G191"
+    }
+  ],
+  "groups": [
+    {
+      "id": "P7A2-G001",
+      "sources": [
+        "All day"
+      ],
+      "keys": [
+        "calendar.all_day"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G002",
+      "sources": [
+        "Add location"
+      ],
+      "keys": [
+        "calendar.create.add_location"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G003",
+      "sources": [
+        "Add title"
+      ],
+      "keys": [
+        "calendar.create.add_title"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G004",
+      "sources": [
+        "Choose a time zone"
+      ],
+      "keys": [
+        "calendar.create.choose_time_zone"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G005",
+      "sources": [
+        "Close edit event"
+      ],
+      "keys": [
+        "calendar.create.close_edit"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G006",
+      "sources": [
+        "Close new event"
+      ],
+      "keys": [
+        "calendar.create.close_new"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G007",
+      "sources": [
+        "Date and time"
+      ],
+      "keys": [
+        "calendar.create.date_time"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G008",
+      "sources": [
+        "Ends"
+      ],
+      "keys": [
+        "calendar.create.ends"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G009",
+      "sources": [
+        "Matching contacts"
+      ],
+      "keys": [
+        "calendar.create.matching_contacts"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G010",
+      "sources": [
+        "Reminder"
+      ],
+      "keys": [
+        "calendar.create.reminder"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G011",
+      "sources": [
+        "Search time zones…"
+      ],
+      "keys": [
+        "calendar.create.search_time_zones"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G012",
+      "sources": [
+        "Show as"
+      ],
+      "keys": [
+        "calendar.create.show_as"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G013",
+      "sources": [
+        "Starts"
+      ],
+      "keys": [
+        "calendar.create.starts"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G014",
+      "sources": [
+        "Save changes"
+      ],
+      "keys": [
+        "calendar.create.submit_edit",
+        "js.calendar.create.save_changes"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.edit.save",
+          "translation": "変更を保存"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G015",
+      "sources": [
+        "Create event"
+      ],
+      "keys": [
+        "calendar.create.submit_new",
+        "js.calendar.create.create"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G016",
+      "sources": [
+        "Time zone"
+      ],
+      "keys": [
+        "calendar.create.time_zone"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G017",
+      "sources": [
+        "Edit event"
+      ],
+      "keys": [
+        "calendar.create.title_edit"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G018",
+      "sources": [
+        "Title"
+      ],
+      "keys": [
+        "calendar.create.title_label"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.field.title",
+          "translation": "役職"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G019",
+      "sources": [
+        "Delete event"
+      ],
+      "keys": [
+        "calendar.delete_event",
+        "js.calendar.delete.event"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G020",
+      "sources": [
+        "Description"
+      ],
+      "keys": [
+        "calendar.description"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G021",
+      "sources": [
+        "Add description"
+      ],
+      "keys": [
+        "calendar.description.add"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G022",
+      "sources": [
+        "Expand description"
+      ],
+      "keys": [
+        "calendar.description.expand",
+        "js.calendar.description.expand"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G023",
+      "sources": [
+        "Description formatting"
+      ],
+      "keys": [
+        "calendar.description.formatting"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G024",
+      "sources": [
+        "Close event details"
+      ],
+      "keys": [
+        "calendar.event.close"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G025",
+      "sources": [
+        "Event information"
+      ],
+      "keys": [
+        "calendar.event.information"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G026",
+      "sources": [
+        "Event"
+      ],
+      "keys": [
+        "calendar.event.title"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G027",
+      "sources": [
+        "Bold"
+      ],
+      "keys": [
+        "calendar.format.bold"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.bold",
+          "translation": "太字"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G028",
+      "sources": [
+        "Bulleted list"
+      ],
+      "keys": [
+        "calendar.format.bulleted_list"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G029",
+      "sources": [
+        "Clear formatting"
+      ],
+      "keys": [
+        "calendar.format.clear"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.clear",
+          "translation": "書式をクリア"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G030",
+      "sources": [
+        "Code"
+      ],
+      "keys": [
+        "calendar.format.code"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G031",
+      "sources": [
+        "Heading"
+      ],
+      "keys": [
+        "calendar.format.heading"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.size.heading",
+          "translation": "見出し"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G032",
+      "sources": [
+        "Insert link"
+      ],
+      "keys": [
+        "calendar.format.insert_link"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.link",
+          "translation": "リンクを挿入"
+        },
+        {
+          "key": "js.compose.link.insert",
+          "translation": "リンクを挿入"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G033",
+      "sources": [
+        "Italic"
+      ],
+      "keys": [
+        "calendar.format.italic"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.italic",
+          "translation": "斜体"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G034",
+      "sources": [
+        "More formatting"
+      ],
+      "keys": [
+        "calendar.format.more"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G035",
+      "sources": [
+        "Numbered list"
+      ],
+      "keys": [
+        "calendar.format.numbered_list"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.numbers",
+          "translation": "番号付きリスト"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G036",
+      "sources": [
+        "Paragraph"
+      ],
+      "keys": [
+        "calendar.format.paragraph"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G037",
+      "sources": [
+        "Quote"
+      ],
+      "keys": [
+        "calendar.format.quote"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.quote",
+          "translation": "引用"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G038",
+      "sources": [
+        "Strikethrough"
+      ],
+      "keys": [
+        "calendar.format.strikethrough"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.strike",
+          "translation": "取り消し線"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G039",
+      "sources": [
+        "Underline"
+      ],
+      "keys": [
+        "calendar.format.underline"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.underline",
+          "translation": "下線"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G040",
+      "sources": [
+        "Join meeting"
+      ],
+      "keys": [
+        "calendar.join_meeting"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G041",
+      "sources": [
+        "Location"
+      ],
+      "keys": [
+        "calendar.location"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G042",
+      "sources": [
+        "Open event"
+      ],
+      "keys": [
+        "calendar.mail.open_event"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G043",
+      "sources": [
+        "Copy link"
+      ],
+      "keys": [
+        "calendar.meet.copy_link",
+        "js.calendar.meeting.copy_link"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G044",
+      "sources": [
+        "Google Meet meeting"
+      ],
+      "keys": [
+        "calendar.meet.title"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G045",
+      "sources": [
+        "New event"
+      ],
+      "keys": [
+        "calendar.new_event"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G046",
+      "sources": [
+        "Busy"
+      ],
+      "keys": [
+        "calendar.show_as.busy"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G047",
+      "sources": [
+        "Free"
+      ],
+      "keys": [
+        "calendar.show_as.free"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G048",
+      "sources": [
+        "Away"
+      ],
+      "keys": [
+        "calendar.show_as.oof"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G049",
+      "sources": [
+        "Tentative"
+      ],
+      "keys": [
+        "calendar.show_as.tentative"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G050",
+      "sources": [
+        "Working elsewhere"
+      ],
+      "keys": [
+        "calendar.show_as.working_elsewhere"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G051",
+      "sources": [
+        "Teams meeting"
+      ],
+      "keys": [
+        "calendar.teams.title"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G052",
+      "sources": [
+        "Untitled event"
+      ],
+      "keys": [
+        "calendar.untitled_event"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G053",
+      "sources": [
+        "Collapse description"
+      ],
+      "keys": [
+        "js.calendar.description.collapse"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G054",
+      "sources": [
+        "Event"
+      ],
+      "keys": [
+        "js.calendar.event.fallback"
+      ],
+      "category": "予定作成・編集",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G055",
+      "sources": [
+        "Create"
+      ],
+      "keys": [
+        "js.settings.calendar.create"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.move.create",
+          "translation": "作成"
+        },
+        {
+          "key": "dav.create",
+          "translation": "作成"
+        },
+        {
+          "key": "settings.contact_sync.create",
+          "translation": "作成"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G056",
+      "sources": [
+        "Delete series…"
+      ],
+      "keys": [
+        "calendar.context.delete_series"
+      ],
+      "category": "繰り返し・シリーズ",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G057",
+      "sources": [
+        "Edit series…"
+      ],
+      "keys": [
+        "calendar.context.edit_series"
+      ],
+      "category": "繰り返し・シリーズ",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G058",
+      "sources": [
+        "Entire series…"
+      ],
+      "keys": [
+        "calendar.context.entire_series"
+      ],
+      "category": "繰り返し・シリーズ",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G059",
+      "sources": [
+        "Close edit series"
+      ],
+      "keys": [
+        "calendar.create.close_series"
+      ],
+      "category": "繰り返し・シリーズ",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G060",
+      "sources": [
+        "Save series"
+      ],
+      "keys": [
+        "calendar.create.submit_series",
+        "js.calendar.create.save_series"
+      ],
+      "category": "繰り返し・シリーズ",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G061",
+      "sources": [
+        "Delete series"
+      ],
+      "keys": [
+        "calendar.delete_series",
+        "js.calendar.delete.series"
+      ],
+      "category": "繰り返し・シリーズ",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G062",
+      "sources": [
+        "Edit series"
+      ],
+      "keys": [
+        "calendar.edit_series"
+      ],
+      "category": "繰り返し・シリーズ",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G063",
+      "sources": [
+        "Entire series"
+      ],
+      "keys": [
+        "calendar.entire_series"
+      ],
+      "category": "繰り返し・シリーズ",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G064",
+      "sources": [
+        "Daily"
+      ],
+      "keys": [
+        "calendar.repeat.daily"
+      ],
+      "category": "繰り返し・シリーズ",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G065",
+      "sources": [
+        "Never ends"
+      ],
+      "keys": [
+        "calendar.repeat.end.never"
+      ],
+      "category": "繰り返し・シリーズ",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G066",
+      "sources": [
+        "Ends on a date"
+      ],
+      "keys": [
+        "calendar.repeat.end.until"
+      ],
+      "category": "繰り返し・シリーズ",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G067",
+      "sources": [
+        "Repeat"
+      ],
+      "keys": [
+        "calendar.repeat.label"
+      ],
+      "category": "繰り返し・シリーズ",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G068",
+      "sources": [
+        "Monthly"
+      ],
+      "keys": [
+        "calendar.repeat.monthly"
+      ],
+      "category": "繰り返し・シリーズ",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G069",
+      "sources": [
+        "Does not repeat"
+      ],
+      "keys": [
+        "calendar.repeat.none"
+      ],
+      "category": "繰り返し・シリーズ",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G070",
+      "sources": [
+        "Occurrences"
+      ],
+      "keys": [
+        "calendar.repeat.occurrences"
+      ],
+      "category": "繰り返し・シリーズ",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G071",
+      "sources": [
+        "Series ends"
+      ],
+      "keys": [
+        "calendar.repeat.series_ends"
+      ],
+      "category": "繰り返し・シリーズ",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G072",
+      "sources": [
+        "Weekly"
+      ],
+      "keys": [
+        "calendar.repeat.weekly"
+      ],
+      "category": "繰り返し・シリーズ",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G073",
+      "sources": [
+        "Yearly"
+      ],
+      "keys": [
+        "calendar.repeat.yearly"
+      ],
+      "category": "繰り返し・シリーズ",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G074",
+      "sources": [
+        "Forward…"
+      ],
+      "keys": [
+        "calendar.context.forward"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G075",
+      "sources": [
+        "Guests"
+      ],
+      "keys": [
+        "calendar.create.guests"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G076",
+      "sources": [
+        "Message"
+      ],
+      "keys": [
+        "calendar.forward.message"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G077",
+      "sources": [
+        "(optional)"
+      ],
+      "keys": [
+        "calendar.forward.optional"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G078",
+      "sources": [
+        "Email addresses"
+      ],
+      "keys": [
+        "calendar.forward.recipients"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G079",
+      "sources": [
+        "Forward"
+      ],
+      "keys": [
+        "calendar.forward.submit"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.forward",
+          "translation": "転送"
+        },
+        {
+          "key": "js.mail.action.forward",
+          "translation": "転送"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G080",
+      "sources": [
+        "Forward invitation"
+      ],
+      "keys": [
+        "calendar.forward.title"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G081",
+      "sources": [
+        "Optional"
+      ],
+      "keys": [
+        "calendar.guest.optional"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.contact_sync.optional",
+          "translation": "任意"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G082",
+      "sources": [
+        "Edit response"
+      ],
+      "keys": [
+        "calendar.mail.edit_response"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G083",
+      "sources": [
+        "Organizer"
+      ],
+      "keys": [
+        "calendar.participant.organizer"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G084",
+      "sources": [
+        "Cancel reply"
+      ],
+      "keys": [
+        "calendar.reply.cancel"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G085",
+      "sources": [
+        "Dismiss notice"
+      ],
+      "keys": [
+        "calendar.reply.dismiss"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G086",
+      "sources": [
+        "Retry sending"
+      ],
+      "keys": [
+        "calendar.reply.retry"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G087",
+      "sources": [
+        "Reply by email"
+      ],
+      "keys": [
+        "calendar.reply.title"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G088",
+      "sources": [
+        "Accept"
+      ],
+      "keys": [
+        "calendar.response.accept"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G089",
+      "sources": [
+        "Check response"
+      ],
+      "keys": [
+        "calendar.response.check"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G090",
+      "sources": [
+        "Check invitation"
+      ],
+      "keys": [
+        "calendar.response.check_invitation"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G091",
+      "sources": [
+        "Decline"
+      ],
+      "keys": [
+        "calendar.response.decline"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G092",
+      "sources": [
+        "Maybe"
+      ],
+      "keys": [
+        "calendar.response.maybe"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G093",
+      "sources": [
+        "Reject"
+      ],
+      "keys": [
+        "calendar.response.reject"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G094",
+      "sources": [
+        "Reply"
+      ],
+      "keys": [
+        "calendar.response.reply"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.reply",
+          "translation": "返信"
+        },
+        {
+          "key": "js.mail.action.reply",
+          "translation": "返信"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G095",
+      "sources": [
+        "Respond to invitation"
+      ],
+      "keys": [
+        "calendar.response.respond"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G096",
+      "sources": [
+        "Response scope"
+      ],
+      "keys": [
+        "calendar.response.scope"
+      ],
+      "category": "招待・出欠",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G097",
+      "sources": [
+        "All events"
+      ],
+      "keys": [
+        "calendar.agenda.all_events",
+        "js.calendar.agenda.all"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G098",
+      "sources": [
+        "Agenda"
+      ],
+      "keys": [
+        "calendar.agenda.title"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G099",
+      "sources": [
+        "Expand or collapse the agenda"
+      ],
+      "keys": [
+        "calendar.agenda.toggle"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G100",
+      "sources": [
+        "Default visibility"
+      ],
+      "keys": [
+        "calendar.create.default_visibility"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G101",
+      "sources": [
+        "Visibility"
+      ],
+      "keys": [
+        "calendar.create.visibility"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G102",
+      "sources": [
+        "Hide calendar"
+      ],
+      "keys": [
+        "calendar.mail_sidebar.hide"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G103",
+      "sources": [
+        "Calendar and agenda"
+      ],
+      "keys": [
+        "calendar.mail_sidebar.label"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G104",
+      "sources": [
+        "Resize calendar"
+      ],
+      "keys": [
+        "calendar.mail_sidebar.resize"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G105",
+      "sources": [
+        "Show calendar"
+      ],
+      "keys": [
+        "calendar.mail_sidebar.show"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G106",
+      "sources": [
+        "Show or hide calendar"
+      ],
+      "keys": [
+        "calendar.mail_sidebar.toggle"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G107",
+      "sources": [
+        "Next 3 days"
+      ],
+      "keys": [
+        "calendar.nav.next_3days"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G108",
+      "sources": [
+        "Next day"
+      ],
+      "keys": [
+        "calendar.nav.next_day"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G109",
+      "sources": [
+        "Next month"
+      ],
+      "keys": [
+        "calendar.nav.next_month"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G110",
+      "sources": [
+        "Next week"
+      ],
+      "keys": [
+        "calendar.nav.next_week"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G111",
+      "sources": [
+        "Previous 3 days"
+      ],
+      "keys": [
+        "calendar.nav.previous_3days"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G112",
+      "sources": [
+        "Previous day"
+      ],
+      "keys": [
+        "calendar.nav.previous_day"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G113",
+      "sources": [
+        "Previous month"
+      ],
+      "keys": [
+        "calendar.nav.previous_month"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G114",
+      "sources": [
+        "Previous week"
+      ],
+      "keys": [
+        "calendar.nav.previous_week"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G115",
+      "sources": [
+        "Today"
+      ],
+      "keys": [
+        "calendar.today"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G116",
+      "sources": [
+        "3 days"
+      ],
+      "keys": [
+        "calendar.view.3day"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G117",
+      "sources": [
+        "Day"
+      ],
+      "keys": [
+        "calendar.view.day"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G118",
+      "sources": [
+        "Calendar view"
+      ],
+      "keys": [
+        "calendar.view.label"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G119",
+      "sources": [
+        "Month"
+      ],
+      "keys": [
+        "calendar.view.month"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G120",
+      "sources": [
+        "Week"
+      ],
+      "keys": [
+        "calendar.view.week"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G121",
+      "sources": [
+        "Work week"
+      ],
+      "keys": [
+        "calendar.view.workweek"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G122",
+      "sources": [
+        "Week timeline zoom"
+      ],
+      "keys": [
+        "calendar.week.zoom"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G123",
+      "sources": [
+        "Zoom in week timeline"
+      ],
+      "keys": [
+        "calendar.week.zoom_in"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G124",
+      "sources": [
+        "Zoom out week timeline"
+      ],
+      "keys": [
+        "calendar.week.zoom_out"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G125",
+      "sources": [
+        "Show all calendars"
+      ],
+      "keys": [
+        "js.calendar.visibility.show_all"
+      ],
+      "category": "表示・ナビゲーション",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G126",
+      "sources": [
+        "Color…"
+      ],
+      "keys": [
+        "calendar.color.menu"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G127",
+      "sources": [
+        "Use the calendar's own color"
+      ],
+      "keys": [
+        "calendar.color.reset"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G128",
+      "sources": [
+        "Calendar color"
+      ],
+      "keys": [
+        "calendar.color.title"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G129",
+      "sources": [
+        "Export calendar…"
+      ],
+      "keys": [
+        "calendar.export.menu"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G130",
+      "sources": [
+        "Export"
+      ],
+      "keys": [
+        "calendar.export.submit"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G131",
+      "sources": [
+        "Export calendar"
+      ],
+      "keys": [
+        "calendar.export.title"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G132",
+      "sources": [
+        "iCalendar file"
+      ],
+      "keys": [
+        "calendar.import.file"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G133",
+      "sources": [
+        "Import events…"
+      ],
+      "keys": [
+        "calendar.import.menu"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G134",
+      "sources": [
+        "Calendar name"
+      ],
+      "keys": [
+        "calendar.import.name_placeholder"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.calendar_name",
+          "translation": "カレンダーの名前"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G135",
+      "sources": [
+        "New calendar name"
+      ],
+      "keys": [
+        "calendar.import.new_name"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G136",
+      "sources": [
+        "Import progress"
+      ],
+      "keys": [
+        "calendar.import.progress"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.import.progress",
+          "translation": "インポートの進行状況"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G137",
+      "sources": [
+        "Import events"
+      ],
+      "keys": [
+        "calendar.import.title"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G138",
+      "sources": [
+        "Export as .ics"
+      ],
+      "keys": [
+        "calendar.source.export_ics"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G139",
+      "sources": [
+        "Rename…"
+      ],
+      "keys": [
+        "calendar.source.rename"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G140",
+      "sources": [
+        "Rename or delete…"
+      ],
+      "keys": [
+        "calendar.source.rename_or_delete"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G141",
+      "sources": [
+        "Add subscription"
+      ],
+      "keys": [
+        "calendar.subscription.add"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G142",
+      "sources": [
+        "Subscribe to a calendar"
+      ],
+      "keys": [
+        "calendar.subscription.add_title"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G143",
+      "sources": [
+        "Color"
+      ],
+      "keys": [
+        "calendar.subscription.color"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G144",
+      "sources": [
+        "Edit subscription…"
+      ],
+      "keys": [
+        "calendar.subscription.edit"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G145",
+      "sources": [
+        "Edit subscription"
+      ],
+      "keys": [
+        "calendar.subscription.edit_title"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G146",
+      "sources": [
+        "Subscribe to a calendar…"
+      ],
+      "keys": [
+        "calendar.subscription.menu"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G147",
+      "sources": [
+        "Name"
+      ],
+      "keys": [
+        "calendar.subscription.name"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": [
+        {
+          "key": "setup.personal.name",
+          "translation": "名前"
+        },
+        {
+          "key": "contacts.column.name",
+          "translation": "名前"
+        },
+        {
+          "key": "contacts.field.name",
+          "translation": "名前"
+        },
+        {
+          "key": "contacts.sort.name",
+          "translation": "名前"
+        },
+        {
+          "key": "js.contacts.card_field.name",
+          "translation": "名前"
+        },
+        {
+          "key": "js.contacts.column.name",
+          "translation": "名前"
+        },
+        {
+          "key": "js.contacts.sort.name",
+          "translation": "名前"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G148",
+      "sources": [
+        "Refresh"
+      ],
+      "keys": [
+        "calendar.subscription.refresh"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G149",
+      "sources": [
+        "Remove subscription"
+      ],
+      "keys": [
+        "calendar.subscription.remove"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G150",
+      "sources": [
+        "Subscribe"
+      ],
+      "keys": [
+        "calendar.subscription.subscribe"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G151",
+      "sources": [
+        "Subscriptions"
+      ],
+      "keys": [
+        "calendar.subscription.title"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G152",
+      "sources": [
+        "Calendar address"
+      ],
+      "keys": [
+        "calendar.subscription.url"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G153",
+      "sources": [
+        "Import events"
+      ],
+      "keys": [
+        "js.calendar.import.submit"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G154",
+      "sources": [
+        "Delete calendar"
+      ],
+      "keys": [
+        "js.calendar.source.delete"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G155",
+      "sources": [
+        "Calendar name"
+      ],
+      "keys": [
+        "js.calendar.source.name"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.calendar_name",
+          "translation": "カレンダーの名前"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G156",
+      "sources": [
+        "Rename calendar"
+      ],
+      "keys": [
+        "js.calendar.source.rename"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G157",
+      "sources": [
+        "Owner"
+      ],
+      "keys": [
+        "settings.calendar_sync.access.owner"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G158",
+      "sources": [
+        "Can edit"
+      ],
+      "keys": [
+        "settings.calendar_sync.access.writer"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G159",
+      "sources": [
+        "Discover calendars"
+      ],
+      "keys": [
+        "settings.calendar_sync.discover"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G160",
+      "sources": [
+        "Google Calendar access"
+      ],
+      "keys": [
+        "settings.calendar_sync.google_access"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G161",
+      "sources": [
+        "Google account"
+      ],
+      "keys": [
+        "settings.calendar_sync.google_account"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G162",
+      "sources": [
+        "iCloud Calendar access"
+      ],
+      "keys": [
+        "settings.calendar_sync.icloud_access"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G163",
+      "sources": [
+        "Microsoft Calendar access"
+      ],
+      "keys": [
+        "settings.calendar_sync.microsoft_access"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G164",
+      "sources": [
+        "Calendar name"
+      ],
+      "keys": [
+        "settings.calendar_sync.name_placeholder"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.calendar_name",
+          "translation": "カレンダーの名前"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G165",
+      "sources": [
+        "New calendar"
+      ],
+      "keys": [
+        "settings.calendar_sync.new"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.new_calendar",
+          "translation": "新しいカレンダー"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G166",
+      "sources": [
+        "Primary"
+      ],
+      "keys": [
+        "settings.calendar_sync.primary"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G167",
+      "sources": [
+        "Primary calendar"
+      ],
+      "keys": [
+        "settings.calendar_sync.primary_calendar"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G168",
+      "sources": [
+        "Selected calendars"
+      ],
+      "keys": [
+        "settings.calendar_sync.selected"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G169",
+      "sources": [
+        "Calendar sync"
+      ],
+      "keys": [
+        "settings.calendar_sync.title"
+      ],
+      "category": "カレンダー管理・接続",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G170",
+      "sources": [
+        "Calendar actions"
+      ],
+      "keys": [
+        "calendar.actions"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G171",
+      "sources": [
+        "Calendar"
+      ],
+      "keys": [
+        "calendar.calendar"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": [
+        {
+          "key": "app.calendar",
+          "translation": "カレンダー"
+        },
+        {
+          "key": "js.app.calendar",
+          "translation": "カレンダー"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G172",
+      "sources": [
+        "Choose a calendar"
+      ],
+      "keys": [
+        "calendar.choose_calendar"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G173",
+      "sources": [
+        "Connected account"
+      ],
+      "keys": [
+        "calendar.connected_account"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G174",
+      "sources": [
+        "Connected accounts"
+      ],
+      "keys": [
+        "calendar.connected_accounts"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G175",
+      "sources": [
+        "Edit…"
+      ],
+      "keys": [
+        "calendar.context.edit"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.action.edit_menu",
+          "translation": "編集…"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G176",
+      "sources": [
+        "Event actions"
+      ],
+      "keys": [
+        "calendar.context.label"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G177",
+      "sources": [
+        "Open"
+      ],
+      "keys": [
+        "calendar.context.open"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.compose.link.open",
+          "translation": "開く"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G178",
+      "sources": [
+        "Delete"
+      ],
+      "keys": [
+        "calendar.delete"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.delete",
+          "translation": "削除"
+        },
+        {
+          "key": "js.mail.card_field.deleteAction",
+          "translation": "削除"
+        },
+        {
+          "key": "js.mail.action.delete",
+          "translation": "削除"
+        },
+        {
+          "key": "mail.card_action.delete",
+          "translation": "削除"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G179",
+      "sources": [
+        "Delete scope"
+      ],
+      "keys": [
+        "calendar.delete.scope"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G180",
+      "sources": [
+        "Invitation delivery and incoming replies"
+      ],
+      "keys": [
+        "calendar.delivery.label"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G181",
+      "sources": [
+        "Edit"
+      ],
+      "keys": [
+        "calendar.edit"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.compose.link.edit",
+          "translation": "編集"
+        },
+        {
+          "key": "contacts.action.edit",
+          "translation": "編集"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G182",
+      "sources": [
+        "Calendar legend"
+      ],
+      "keys": [
+        "calendar.legend"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G183",
+      "sources": [
+        "Refresh"
+      ],
+      "keys": [
+        "calendar.mail.refresh"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G184",
+      "sources": [
+        "Refresh event information"
+      ],
+      "keys": [
+        "calendar.mail.refresh_label"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G185",
+      "sources": [
+        "Open account setup"
+      ],
+      "keys": [
+        "calendar.open_account_setup"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G186",
+      "sources": [
+        "Other calendars"
+      ],
+      "keys": [
+        "calendar.other_calendars"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G187",
+      "sources": [
+        "Private"
+      ],
+      "keys": [
+        "calendar.private"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G188",
+      "sources": [
+        "Retry"
+      ],
+      "keys": [
+        "calendar.retry"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.outgoing.retry",
+          "translation": "再試行"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G189",
+      "sources": [
+        "Refresh calendars by account"
+      ],
+      "keys": [
+        "calendar.sync.by_account"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G190",
+      "sources": [
+        "Refresh calendars"
+      ],
+      "keys": [
+        "calendar.sync.refresh_all",
+        "settings.calendar_sync.refresh"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G191",
+      "sources": [
+        "Untitled calendar"
+      ],
+      "keys": [
+        "calendar.untitled_calendar",
+        "settings.calendar_sync.untitled_calendar"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A2-G192",
+      "sources": [
+        "Move"
+      ],
+      "keys": [
+        "js.calendar.move.action"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.move.confirm",
+          "translation": "移動"
+        },
+        {
+          "key": "mail.move.confirm",
+          "translation": "移動"
+        }
+      ]
+    },
+    {
+      "id": "P7A2-G193",
+      "sources": [
+        "Undo"
+      ],
+      "keys": [
+        "js.calendar.undo"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.undo",
+          "translation": "元に戻す"
+        },
+        {
+          "key": "js.contacts.undo",
+          "translation": "元に戻す"
+        }
+      ]
+    }
+  ],
+  "related_keys": [
+    {
+      "kind": "plural_pair",
+      "keys": [
+        "js.calendar.repeat.unit.day.one",
+        "js.calendar.repeat.unit.day.other"
+      ],
+      "note": "両方を同じ工程で扱い、数値・単位の組み立てを確認する。"
+    },
+    {
+      "kind": "plural_pair",
+      "keys": [
+        "js.calendar.repeat.unit.month.one",
+        "js.calendar.repeat.unit.month.other"
+      ],
+      "note": "両方を同じ工程で扱い、数値・単位の組み立てを確認する。"
+    },
+    {
+      "kind": "plural_pair",
+      "keys": [
+        "js.calendar.repeat.unit.week.one",
+        "js.calendar.repeat.unit.week.other"
+      ],
+      "note": "両方を同じ工程で扱い、数値・単位の組み立てを確認する。"
+    },
+    {
+      "kind": "plural_pair",
+      "keys": [
+        "js.calendar.repeat.unit.year.one",
+        "js.calendar.repeat.unit.year.other"
+      ],
+      "note": "両方を同じ工程で扱い、数値・単位の組み立てを確認する。"
+    },
+    {
+      "kind": "recurrence_composition",
+      "keys": [
+        "calendar.repeat.every",
+        "calendar.repeat.unit.days",
+        "calendar.repeat.times",
+        "js.calendar.repeat.unit.day.one",
+        "js.calendar.repeat.unit.day.other",
+        "js.calendar.repeat.unit.month.one",
+        "js.calendar.repeat.unit.month.other",
+        "js.calendar.repeat.unit.week.one",
+        "js.calendar.repeat.unit.week.other",
+        "js.calendar.repeat.unit.year.one",
+        "js.calendar.repeat.unit.year.other"
+      ],
+      "related_outside_scope": [
+        "js.calendar.repeat.every.day.one",
+        "js.calendar.repeat.every.day.other",
+        "js.calendar.repeat.end_count.one",
+        "js.calendar.repeat.end_count.other"
+      ],
+      "note": "テンプレートで数値と前後の文言を別要素に表示し、JSが周期単位を複数形選択で差し替える。要約文も別キー。"
+    },
+    {
+      "kind": "series_scope",
+      "keys": [
+        "calendar.context.entire_series",
+        "calendar.entire_series",
+        "calendar.context.edit_series",
+        "calendar.context.delete_series",
+        "calendar.edit_series",
+        "calendar.delete_series",
+        "calendar.response.scope",
+        "calendar.delete.scope"
+      ],
+      "related_outside_scope": [
+        "calendar.context.this_event",
+        "calendar.this_event"
+      ],
+      "note": "単発・シリーズ全体の操作範囲を区別する。編集と削除で同じ文言を使う箇所がある。"
+    }
+  ],
+  "proposed_batches": [
+    {
+      "id": "P7-A2-1",
+      "categories": [
+        "予定作成・編集",
+        "繰り返し・シリーズ",
+        "招待・出欠"
+      ],
+      "group_count": 95,
+      "key_count": 102,
+      "groups": [
+        "P7A2-G001",
+        "P7A2-G002",
+        "P7A2-G003",
+        "P7A2-G004",
+        "P7A2-G005",
+        "P7A2-G006",
+        "P7A2-G007",
+        "P7A2-G008",
+        "P7A2-G009",
+        "P7A2-G010",
+        "P7A2-G011",
+        "P7A2-G012",
+        "P7A2-G013",
+        "P7A2-G014",
+        "P7A2-G015",
+        "P7A2-G016",
+        "P7A2-G017",
+        "P7A2-G018",
+        "P7A2-G019",
+        "P7A2-G020",
+        "P7A2-G021",
+        "P7A2-G022",
+        "P7A2-G023",
+        "P7A2-G024",
+        "P7A2-G025",
+        "P7A2-G026",
+        "P7A2-G027",
+        "P7A2-G028",
+        "P7A2-G029",
+        "P7A2-G030",
+        "P7A2-G031",
+        "P7A2-G032",
+        "P7A2-G033",
+        "P7A2-G034",
+        "P7A2-G035",
+        "P7A2-G036",
+        "P7A2-G037",
+        "P7A2-G038",
+        "P7A2-G039",
+        "P7A2-G040",
+        "P7A2-G041",
+        "P7A2-G042",
+        "P7A2-G043",
+        "P7A2-G044",
+        "P7A2-G045",
+        "P7A2-G046",
+        "P7A2-G047",
+        "P7A2-G048",
+        "P7A2-G049",
+        "P7A2-G050",
+        "P7A2-G051",
+        "P7A2-G052",
+        "P7A2-G053",
+        "P7A2-G054",
+        "P7A2-G056",
+        "P7A2-G057",
+        "P7A2-G058",
+        "P7A2-G059",
+        "P7A2-G060",
+        "P7A2-G061",
+        "P7A2-G062",
+        "P7A2-G063",
+        "P7A2-G064",
+        "P7A2-G065",
+        "P7A2-G066",
+        "P7A2-G067",
+        "P7A2-G068",
+        "P7A2-G069",
+        "P7A2-G070",
+        "P7A2-G071",
+        "P7A2-G072",
+        "P7A2-G073",
+        "P7A2-G074",
+        "P7A2-G075",
+        "P7A2-G076",
+        "P7A2-G077",
+        "P7A2-G078",
+        "P7A2-G079",
+        "P7A2-G080",
+        "P7A2-G081",
+        "P7A2-G082",
+        "P7A2-G083",
+        "P7A2-G084",
+        "P7A2-G085",
+        "P7A2-G086",
+        "P7A2-G087",
+        "P7A2-G088",
+        "P7A2-G089",
+        "P7A2-G090",
+        "P7A2-G091",
+        "P7A2-G092",
+        "P7A2-G093",
+        "P7A2-G094",
+        "P7A2-G095",
+        "P7A2-G096"
+      ]
+    },
+    {
+      "id": "P7-A2-2",
+      "categories": [
+        "表示・ナビゲーション",
+        "カレンダー管理・接続",
+        "共通・同期"
+      ],
+      "group_count": 98,
+      "key_count": 101,
+      "groups": [
+        "P7A2-G097",
+        "P7A2-G098",
+        "P7A2-G099",
+        "P7A2-G100",
+        "P7A2-G101",
+        "P7A2-G102",
+        "P7A2-G103",
+        "P7A2-G104",
+        "P7A2-G105",
+        "P7A2-G106",
+        "P7A2-G107",
+        "P7A2-G108",
+        "P7A2-G109",
+        "P7A2-G110",
+        "P7A2-G111",
+        "P7A2-G112",
+        "P7A2-G113",
+        "P7A2-G114",
+        "P7A2-G115",
+        "P7A2-G116",
+        "P7A2-G117",
+        "P7A2-G118",
+        "P7A2-G119",
+        "P7A2-G120",
+        "P7A2-G121",
+        "P7A2-G122",
+        "P7A2-G123",
+        "P7A2-G124",
+        "P7A2-G125",
+        "P7A2-G126",
+        "P7A2-G127",
+        "P7A2-G128",
+        "P7A2-G129",
+        "P7A2-G130",
+        "P7A2-G131",
+        "P7A2-G132",
+        "P7A2-G133",
+        "P7A2-G134",
+        "P7A2-G135",
+        "P7A2-G136",
+        "P7A2-G137",
+        "P7A2-G138",
+        "P7A2-G139",
+        "P7A2-G140",
+        "P7A2-G141",
+        "P7A2-G142",
+        "P7A2-G143",
+        "P7A2-G144",
+        "P7A2-G145",
+        "P7A2-G146",
+        "P7A2-G147",
+        "P7A2-G148",
+        "P7A2-G149",
+        "P7A2-G150",
+        "P7A2-G151",
+        "P7A2-G152",
+        "P7A2-G153",
+        "P7A2-G154",
+        "P7A2-G155",
+        "P7A2-G156",
+        "P7A2-G157",
+        "P7A2-G158",
+        "P7A2-G159",
+        "P7A2-G160",
+        "P7A2-G161",
+        "P7A2-G162",
+        "P7A2-G163",
+        "P7A2-G164",
+        "P7A2-G165",
+        "P7A2-G166",
+        "P7A2-G167",
+        "P7A2-G168",
+        "P7A2-G169",
+        "P7A2-G170",
+        "P7A2-G171",
+        "P7A2-G172",
+        "P7A2-G173",
+        "P7A2-G174",
+        "P7A2-G175",
+        "P7A2-G176",
+        "P7A2-G177",
+        "P7A2-G178",
+        "P7A2-G179",
+        "P7A2-G180",
+        "P7A2-G181",
+        "P7A2-G182",
+        "P7A2-G183",
+        "P7A2-G184",
+        "P7A2-G185",
+        "P7A2-G186",
+        "P7A2-G187",
+        "P7A2-G188",
+        "P7A2-G189",
+        "P7A2-G190",
+        "P7A2-G191",
+        "P7A2-G192",
+        "P7A2-G193",
+        "P7A2-G055"
+      ]
+    }
+  ]
+}
