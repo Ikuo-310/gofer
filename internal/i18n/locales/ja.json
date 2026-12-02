@@ -3456,7 +3456,7 @@
   "js.mail.labels.move_new_many": "Gmailではフォルダーの代わりにラベルを使います。新しいラベルは選択したメールに付けられ、メールは元の場所に残ります。ラベルは「タグ」に表示されます。他のラベルの中に作るには、仕事/プロジェクトのような名前を付けます。",
   "js.mail.labels.move_new_one": "Gmailではフォルダーの代わりにラベルを使います。新しいラベルはメールに付けられ、メールは元の場所に残ります。ラベルは「タグ」に表示されます。他のラベルの中に作るには、仕事/プロジェクトのような名前を付けます。",
   "js.mail.labels.open_failed": "ラベル一覧を表示できませんでした",
-  "js.mail.labels.some_failed": "一部のラベルを付け外しできませんでした",
+  "js.mail.labels.some_failed": "一部のラベルを変更できませんでした",
   "js.mail.list.load_failed": "メールを読み込めませんでした。もう一度スクロールすると再試行します。",
   "js.mail.list.loading": "メールを読み込み中…",
   "js.mail.list.new_emails.one": "新着メール{count}通",
