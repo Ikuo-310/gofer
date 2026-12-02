@@ -50,12 +50,24 @@ These are the standard Japanese terms for Gofer's interface. Keep new messages c
 | Profile (export/import file) | プロファイル | Candidate「設定ファイル」may be clearer; verify exact format and UI. |
 | Contacts | 連絡先 | People/contact records and navigation section. |
 | Address book | アドレス帳 | Source/provider or a named address book. Keep distinct from a person record. |
+| Main location (contacts) | 保存先 | The contact's primary location. Keep distinct from sync targets. |
+| Interaction (contacts) | 最新アクティビティ | The last time the contact was seen in mail, or the time it was moved to Trash while there. |
+| Local card (contacts) | ローカルカード | Contact data stored by Gofer. |
+| Provider card (contacts) | プロバイダーのカード | Contact data in an external account. |
+| Sync target (contacts) | 同期先 | A location where changes to the contact are written. |
+| Origin (contacts) | 取得元 | How the contact was created, detected, imported, or synced; distinct from its storage location. |
+| Alternate (contact field label) | 予備 | Label for an additional email address or phone number. |
+| Google Contacts | Google コンタクト | Japanese name of the external service. |
+| Gofer Sync | Gofer Sync | Gofer's contact synchronization feature; retain the English name. |
+| Gofer Local | Gofer Local | Gofer's local storage location for contacts; retain the English name and capitalization. |
 | Calendar | カレンダー | Calendar container. |
 | Event | 予定 | Calendar item. Prefer「イベント」only in protocol/API or provider terminology. |
 | Series / occurrence | 予定シリーズ / 個々の予定 | Recurring series versus one instance. |
 | Guest / organizer | 参加者 / 主催者 | Calendar event roles. |
 | Reminder | リマインダー | Calendar alert before an event. |
 | Subscription | 購読 | Read-only calendar feed subscription. Distinguish from user account subscription. |
+
+In the contacts activity filter, use「メール履歴」for Activity,「すべて」for the unfiltered state, and「メール履歴あり／メール履歴なし」for contacts with or without related messages. These meanings do not apply automatically to other features.
 
 ## Settings, security, administration
 
