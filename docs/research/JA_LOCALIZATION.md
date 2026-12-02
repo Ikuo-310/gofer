@@ -639,3 +639,15 @@ P6-Bの辞書翻訳工程は完了したが、製品全体の実機検証およ�
 - Goテスト、CI、Dockerビルド、Portainer実機検証、ブラウザ確認。これらはP6-C完了後の統合検証に引き継ぐ。
 
 P6-B全体の完了にあたり、`translation-progress.cjs validate`、`report`、`test-translation-progress.cjs`、P6-B固定813キーの重複・欠落、全件の状態と辞書ハッシュ、intentional_english 4キー、対象外エントリーとメタデータの不変、`git diff --check` を確認した。Goテスト、CI、Dockerビルド、Portainer実機検証、ブラウザ確認は未実施である。
+
+### P6-C1：作成画面・宛先・差出人・下書きの翻訳完了
+
+固定対象は `P6C_SCOPE.json` のP6-C1全104キー。初回翻訳、ユーザー対訳確認、日本語品質の独立監査、ChatGPTによる最終独立レビューを完了し、最終レビューはPASS。進捗状態は全104キーがreviewed、文脈確認待ちは0キー。初回翻訳コミットは `00949dab916c043eb59d7a7a7b1fa7148790136c`、最終確定コミットは `feb2028c0d80cc95336d5bae0f454c4610204bea`。
+
+初回翻訳からの変更は6キーで、すべてユーザー確定修正。独立監査による追加修正は0キー。初回翻訳を維持したのは98キーで、維持率は98 / 104 = **94.23%**。この値は変更履歴を示すものであり、翻訳の絶対的な正答率ではない。新規i18n実装課題は見つかっていない。
+
+主な確定修正は、Gmail側の「名前」設定であることとGmailによる差出人変更の明示、メール作成画面の「最大化」「元のサイズに戻す」、Queueの直訳「待ち行列」を避けた下書き同期・削除処理の登録失敗である。
+
+翻訳・監査時に辞書のJSON構文、英日キー集合、重複・空値、プレースホルダー、複数形、組み立て表示、対象外不変を確認した。`test-i18n-dates.cjs`、`test-client-navigation.cjs`、`test-compose-one-time-from.cjs`、`test-compose-menus.cjs`、`git diff --check` は成功。ビルド、CI、実機・ブラウザ検証は未実施であり、P6-C完了後の統合検証に引き継ぐ。
+
+P6-C1登録後の全体7,660キーはuntranslated 6,225、translated 118、reviewed 1,313、intentional_english 4、context_needed 0。翻訳完了1,435キー（18.73%）、レビュー完了1,317キー（17.19%）。進捗・文書のChatGPT最終レビューがPASSするまでP6-C2初回翻訳は開始しない。
