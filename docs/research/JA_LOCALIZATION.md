@@ -665,3 +665,15 @@ P6-C1登録後の全体7,660キーはuntranslated 6,225、translated 118、revie
 翻訳・監査時の `test-i18n-dates.cjs`、`test-client-navigation.cjs`、`test-compose-menus.cjs`、`git diff --check` はPASS。`test-compose-quote-language.cjs` は通常実行ではCRLF依存の関数抽出エラーとなり、読み込み時にLF正規化した環境ではPASS。この問題は未解消でありP6-C完了後の統合検証に引き継ぐ。ビルド、ブラウザー、実機検証は未実施。
 
 P6-C2登録後の全体7,660キーはuntranslated 6,135、translated 118、reviewed 1,395、intentional_english 12、context_needed 0。翻訳完了1,525キー（19.91%）、レビュー完了1,407キー（18.37%）。進捗・文書のChatGPT最終レビューがPASSするまでP6-C3初回翻訳は開始しない。
+
+### P6-C3：送信添付・アップロードの翻訳完了
+
+固定対象は `P6C_SCOPE.json` のP6-C3全58キー。初回翻訳、ユーザー対訳確認、日本語品質の独立監査、ChatGPTによる最終独立レビューを完了し、最終レビューはPASS。進捗状態は全58キーがreviewed、文脈確認待ちは0キー。初回翻訳コミットは `28a6e7c289d14d5cfff3a47a58cda768cc95f01f`、最終確定コミットは `5d00ffa705b0ed3dbaf3f5feb858680e378b6c1f30fa5c7`。
+
+初回翻訳からの変更は5キーで、すべてユーザー確定修正。独立監査による追加修正は0キー。初回翻訳を維持したのは53キーで、維持率は53 / 58 = **91.38%**。この値は変更履歴を示すもので、翻訳の絶対的な正答率ではない。新規i18n実装課題は見つかっていない。
+
+添付ファイル数は「{count}件の添付ファイル」、アップロード中件数は「{count}件アップロード中」とし、それぞれ単数形・複数形を同じ日本語表現にした。サイズ超過理由はエラー通知へ組み込まれるため、重複する主語を省いて「1ファイルあたりの上限{limit}を超えています。」とした。P6-C1の `js.compose.message_too_large` と `server.pattern.send_too_large` の確定訳は完全一致している。
+
+翻訳・監査時の `test-i18n-dates.cjs`、`test-client-navigation.cjs`、`test-compose-menus.cjs`、`git diff --check` はPASS。ビルド、ブラウザー、実機検証は未実施。既知の `composeUploadErrorMessage()` における英語正規表現依存は未解消であり、翻訳済みサーバー理由が英語判定に一致しない場合の処理分岐・通知表示への影響をP6-C完了後の統合検証へ引き継ぐ。固定キー集合および翻訳ガイドラインは変更していない。
+
+P6-C3登録後の全体7,660キーはuntranslated 6,077、translated 118、reviewed 1,453、intentional_english 12、context_needed 0。翻訳完了1,583キー（20.67%）、レビュー完了1,465キー（19.13%）。進捗・文書のChatGPT最終レビューがPASSするまでP6-C4初回翻訳は開始しない。
