@@ -541,3 +541,28 @@ P6-B3の固定対象133キーを初回翻訳し、独立監査とChatGPTによ�
 翻訳・監査時に辞書構文、キー集合、重複・空値、プレースホルダー、複数形、組み立て表示、対象外の不変、`test-i18n-dates.cjs`、`test-client-navigation.cjs`、`git diff --check` を確認した。Goテスト、CI、Dockerビルド、Portainer実機検証、ブラウザ確認は未実施であり、P6-C完了後の統合検証へ引き継ぐ。
 
 進捗登録はP6-B1a 96キー（reviewed 95、intentional_english 1）、P6-B1b 135、P6-B1c 39、P6-B2a 111、P6-B2b 76、P6-B3 133で、P6-B全813キー中590キー（reviewed 589、intentional_english 1）が完了した。全体進捗はuntranslated 6,552、translated 118、reviewed 986、intentional_english 4、context_needed 0の合計7,660キー。
+
+
+### P6-B4a フォルダー・ラベル管理の翻訳完了
+
+P6-B4aの固定対象139キーを初回翻訳し、独立監査とChatGPTによる最終独立レビューを完了した。ユーザー指定7キー、Codex独立監査による追加8キーを修正し、ChatGPT最終レビューによる追加修正は0キー。重複を除いた修正総数は15キー、初回翻訳から変更不要は124キー、意図的な英語維持と文脈確認待ちは各0キーである。初回翻訳コミットは `71e70e1306b059c663a9a45f9595de1297af01e4`、独立監査コミットは `906f114759d16ee2e88f6968635887100dd8709d`。ChatGPTによる最終独立レビューはPASS。
+
+- フォルダーの削除では、ユーザー指定により `js.folders.delete_in_trash`、`js.folders.delete_no_trash`、`js.folders.delete_refused` に「完全に削除」を明示した。独立監査では `js.folders.deleted_in_trash` と `server.text.couldnt_delete_the_folders_in_trash` も完全削除の表現に統一し、P6-B1bの削除関連の確定訳と整合させた。ChatGPTも `assets/js/app.js` と `internal/handler/folder_manage.go` を直接確認した。
+- `js.folders.delete_to_trash` はユーザー指定により「復元が可能です。」とした。実際の処理はアカウントの最上位へ移動し、元の階層への復元は保証しないため、関連する操作名・完了通知・エラー通知は「ゴミ箱から取り出す」を維持した。ChatGPTも `internal/handler/folder_manage.go` の `handleRestoreFolder()` を直接確認した。
+- 数量表現は「{count}個のフォルダー」「{count}個のサブフォルダー」「{count}個のラベル」に確定し、単数・複数形のキー構造を維持してP6-B2bの表現と整合させた。組み立て例は「仕事」を3通と2個のサブフォルダーとともにゴミ箱に移動します。復元が可能です。／ラベル「仕事」を、配下の2個のラベルとともにGmailから削除します。メールはラベルが外された状態でGmailに残ります。／「仕事」を作成。
+- Gmailラベルの削除ではメール自体は削除されず、階層ラベルの削除・名前変更では配下のラベルも対象となり得ることを維持した。Gmailラベル、IMAPフォルダー、Gofer上のタグを区別した。
+- サイドバーでの非表示と削除を区別し、非表示後の同期・検索・ルール・ラベル付与状態をそれぞれ原文と実装に従った。独立監査で `mail.folder_menu.hide_from_sidebar` は「サイドバーに表示しない」、`settings.folders.hidden` は「サイドバーに表示していません」とした。
+- `settings.account.folder_roles` はIMAPアカウントの実フォルダーを送信済み、下書き、ゴミ箱などの役割に割り当てる機能で、メールの振り分けルールとは異なる。ChatGPTも `internal/views/folder_roles.templ` を直接確認し、ユーザー判断で「フォルダーの割り当て」に確定した。
+
+#### 後続工程への引き継ぎ
+
+- 確定済みの誘導文 `js.folders.hidden_unified_tag_where` にある「同期と統合フォルダー・タグ」「統合フォルダー」「統合タグ」は、未翻訳の `settings.section.sync.title`、`settings.sidebar.sync`、`settings.sync.tabs_label`、`settings.unified.title`、`settings.unified.tags_title` の翻訳時に実際の設定画面名と整合させる。
+- `settings.account.folder_roles` の確定訳「フォルダーの割り当て」と、未翻訳の `settings.folder_roles.*` のダイアログ説明、状態・エラー通知、誘導文を整合させる。特に `settings.folder_roles.missing_one` と `settings.folder_roles.missing_many` の設定項目名を確認する。ChatGPTの最終レビューでも、関連する設定キーは未翻訳のまま変更されていないことを確認済み。
+
+#### WindowsのCRLF依存テスト問題
+
+`test-folder-visibility.cjs` は初回翻訳前後のCRLF形式スナップショットで同じ関数抽出失敗が発生し、独立監査後もCRLF環境で失敗を再現した。LF形式の一時スナップショットではPASSしたが、CRLF環境での実行は失敗でありPASSとは扱わない。今回の辞書変更による回帰ではなく、テストコード、製品コード、検証条件は変更していない。ChatGPTもテストのソースコードを直接確認し、LFを前提とした関数抽出処理の存在を確認した。既存のCRLF依存問題と同様に、将来のテスト環境整備や上流への報告に備える。
+
+翻訳・監査では辞書のJSON構文、英日キー集合、重複・欠落・空値、プレースホルダー、複数形、組み立て表示、対象外不変、`test-i18n-dates.cjs`、`test-client-navigation.cjs`、`test-folder-picker.cjs`、`git diff --check` を確認した。`test-folder-visibility.cjs` は上記のとおりCRLF環境で失敗、LFスナップショットでPASS。Goテスト、CI、Dockerビルド、Portainer実機検証、ブラウザ確認は未実施で、P6-C完了後の統合検証へ引き継ぐ。
+
+P6-BはP6-B1a 96キー（reviewed 95、intentional_english 1）、P6-B1b 135、P6-B1c 39、P6-B2a 111、P6-B2b 76、P6-B3 133、P6-B4a 139の合計729キー（reviewed 728、intentional_english 1）が完了した。P6-B固定対象813キー中、残るP6-B4bは84キー。全体進捗はuntranslated 6,413、translated 118、reviewed 1,125、intentional_english 4、context_needed 0の合計7,660キー。
