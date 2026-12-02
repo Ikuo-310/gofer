@@ -4,15 +4,15 @@
 
 基準は v0.26.0（`e7c193c3a5cb9b0c00a00d638c3e520c235a4491`）。調査時の翻訳 worktree は `i18n/japanese` HEAD `9e341c8af6f6bff1b8517166d621fff8c6ad2ce1`、調査 worktree は `research/ja-localization` HEAD `99afbf66e27df5386f268832c9162c279e736f9b`。固定キー集合と作業単位の正本は `P6C_SCOPE.json` の `work_units.*.keys` とする。P6-Bと同様、作業単位間の重複を許さない。初回翻訳はこの対象範囲に対するChatGPTの独立レビューがPASSするまで開始しない。
 
-新規作成・下書き、返信・全員に返信・転送の編集部分、差出人・宛先、本文と書式、送信添付、送信・予約・送信状況・再試行およびそれらの通知・確認を対象とする。`compose.*` 94、`js.compose.*` 152、`js.outgoing.*` 24に、P6-Bから引き継いだ17キーと、実装の応答・状態から確認した共有サーバー文言60キーを加えた。計347キー。サーバー文言は他機能にも使われ得るため、翻訳時に共有先の意味を損なわないよう確認する。
+新規作成・下書き、返信・全員に返信・転送の編集部分、差出人・宛先、本文と書式、送信添付、送信・予約・送信状況・再試行およびそれらの通知・確認を対象とする。`compose.*` 94、`js.compose.*` 152、`js.outgoing.*` 24に、P6-Bから引き継いだ17キーと、実装の応答・状態から確認した共有サーバー文言63キーを加えた。計350キー。サーバー文言は他機能にも使われ得るため、翻訳時に共有先の意味を損なわないよう確認する。
 
 | 作業単位 | 機能 | キー数 | untranslated | translated | reviewed | intentional_english | context_needed |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | P6-C1 | 作成画面、宛先・差出人、下書き | 104 | 104 | 0 | 0 | 0 | 0 |
 | P6-C2 | 本文、書式、返信・転送の引用 | 90 | 90 | 0 | 0 | 0 | 0 |
 | P6-C3 | 送信添付、アップロード | 58 | 58 | 0 | 0 | 0 | 0 |
-| P6-C4 | 送信、送信予約、状態・再試行 | 95 | 93 | 2 | 0 | 0 | 0 |
-| **合計** | | **347** | **345** | **2** | **0** | **0** | **0** |
+| P6-C4 | 送信、送信予約、状態・再試行 | 98 | 96 | 2 | 0 | 0 | 0 |
+| **合計** | | **350** | **348** | **2** | **0** | **0** | **0** |
 
 translatedの2キーは `js.compose.retry_in.one`／`other`。既訳を無条件に上書きせず、送信状態文・設定画面側との整合性を確認する。`server.error.attachment_not_found`／`attachment_not_available` はP6-Bで保留されていたが、`collectComposeAttachments` から下書き保存・送信へ返る経路があるためP6-C3に入れる。
 
@@ -40,6 +40,12 @@ P6-C1から始め、共通の宛先・差出人・下書きの用語を固める
 ### 送信状態API
 
 `outgoingSendSummaryResponseFrom` は保存された `LastError` と `SentCopyLastError` を `serverText` に通さず返し、`assets/js/app.js` はその値を状態のtitleや送信通知に使う。これらの経路では対応する辞書キーだけを翻訳しても英語残留は解消しない。固定集合に含めた関連サーバーキーは `serverText` を通る他の応答との整合性を目的とし、当該状態APIの修正済みを意味しない。外部プロバイダー由来の自由文の翻訳可能性や実際の表示は未確認。
+
+## 独立レビュー指摘への対応
+
+調査HEAD `654c6e344b7f8366acd063da32e9f0c6a5c9e213` の固定347キーについて、指定された共有サーバー文言8キーの使用経路を追加確認した。JMAPの送信権限不足（`server.error.the_jmap_server_doesnt_let_this_login_send`）、SMTP平文接続でのOAuth禁止（`server.text.smtp_oauth_authentication_is_not_allowed_over_a`）、プロバイダーのSend As拒否（`server.text.the_provider_doesn_t_let_this_account_send`）は実送信失敗に関連するためP6-C4に追加し、350キーとした。3キーともuntranslated。前述の状態APIや送信結果イベントではエラーが未翻訳のまま渡される経路があるため、追加のみで英語残留が解消するわけではない。
+
+残る5キーは対象外とする。`server.text.could_not_discard_the_draft_cleanup_will_retry` はTeams予定の下書き破棄、`server.error.this_identity_cant_send_through_its_own_server` と `server.pattern.send_as_denied` は差出人情報の設定・保存、`server.prefix.decrypt_smtp_password` はアカウント接続テストでの復号失敗、`server.text.sending_wont_work_the_jmap_server_doesnt_let` はJMAP接続テストの警告に属する。
 
 ## 検証と引き継ぎ
 

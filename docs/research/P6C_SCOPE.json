@@ -6,9 +6,9 @@
   },
   "inspected_translation_commit": "9e341c8af6f6bff1b8517166d621fff8c6ad2ce1",
   "inspected_progress_commit": "99afbf66e27df5386f268832c9162c279e736f9b",
-  "translation_key_count": 347,
+  "translation_key_count": 350,
   "status_counts": {
-    "untranslated": 345,
+    "untranslated": 348,
     "translated": 2,
     "reviewed": 0,
     "intentional_english": 0,
@@ -388,6 +388,7 @@
         "server.error.outgoing_send_id_is_required",
         "server.error.scheduled_draft_has_no_valid_recipients",
         "server.error.scheduled_draft_no_longer_exists",
+        "server.error.the_jmap_server_doesnt_let_this_login_send",
         "server.error.this_outgoing_send_cannot_be_canceled_in_its",
         "server.error.this_outgoing_send_cannot_be_retried_in_its",
         "server.error.this_outgoing_send_cannot_be_retried_now",
@@ -400,19 +401,21 @@
         "server.text.gofer_stopped_while_copying_this_message_to_sent",
         "server.text.gofer_stopped_while_this_message_was_being_sent",
         "server.text.please_enter_at_least_one_recipient",
+        "server.text.smtp_oauth_authentication_is_not_allowed_over_a",
         "server.text.temporary_send_failure",
+        "server.text.the_provider_doesn_t_let_this_account_send",
         "server.text.use_a_valid_schedule_date",
         "server.text.use_a_valid_schedule_time",
         "server.text.use_a_valid_timezone"
       ],
       "status_counts": {
-        "untranslated": 93,
+        "untranslated": 96,
         "translated": 2,
         "reviewed": 0,
         "intentional_english": 0,
         "context_needed": 0
       },
-      "count": 95
+      "count": 98
     }
   },
   "reference_only": [
@@ -462,5 +465,20 @@
       "P6C1の下書き・差出人",
       "P6C3のアップロード完了待ち"
     ]
+  },
+  "scope_review": {
+    "inspected_progress_commit": "654c6e344b7f8366acd063da32e9f0c6a5c9e213",
+    "added_to_P6C4": [
+      "server.error.the_jmap_server_doesnt_let_this_login_send",
+      "server.text.smtp_oauth_authentication_is_not_allowed_over_a",
+      "server.text.the_provider_doesn_t_let_this_account_send"
+    ],
+    "excluded": {
+      "server.text.could_not_discard_the_draft_cleanup_will_retry": "Teams予定の下書き破棄",
+      "server.error.this_identity_cant_send_through_its_own_server": "差出人情報の設定・保存時の制約",
+      "server.pattern.send_as_denied": "差出人情報の設定保存時のエラー",
+      "server.prefix.decrypt_smtp_password": "アカウント接続テスト時の復号エラー",
+      "server.text.sending_wont_work_the_jmap_server_doesnt_let": "JMAP接続テストの警告"
+    }
   }
 }
