@@ -1,0 +1,4728 @@
+{
+  "version": 1,
+  "translation_head": "9bb5b747c207311709c6a5020af1d92780c1cf7e",
+  "research_head": "5af2783ed39570ebdf05adb606bd0bd52b02e5f7",
+  "status": "provisional_for_independent_review",
+  "counts": {
+    "initial": 366,
+    "A": 231,
+    "B": 78,
+    "C": 54,
+    "D": 3,
+    "unique_english_A": 174,
+    "exact_repeated_groups": 29,
+    "synonym_candidates": 3,
+    "reviewed_reuse_candidate_keys": 24,
+    "reviewed_reuse_candidate_groups": 17,
+    "estimated_review_rows": 180,
+    "variant_counts": {
+      "単数・複数": 3,
+      "大文字・小文字": 3,
+      "省略記号": 2,
+      "同義候補": 3
+    }
+  },
+  "entries": [
+    {
+      "key": "contacts.action.copy_email",
+      "source": "Copy email address",
+      "stage": "A",
+      "group_id": "P7A1-G001"
+    },
+    {
+      "key": "contacts.action.delete_forever",
+      "source": "Delete forever",
+      "stage": "A",
+      "group_id": "P7A1-G002"
+    },
+    {
+      "key": "contacts.action.delete_forever_menu",
+      "source": "Delete forever…",
+      "stage": "A",
+      "group_id": "P7A1-G003"
+    },
+    {
+      "key": "contacts.action.duplicate",
+      "source": "Duplicate to…",
+      "stage": "A",
+      "group_id": "P7A1-G004"
+    },
+    {
+      "key": "contacts.action.edit",
+      "source": "Edit",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.compose.link.edit",
+          "translation": "編集"
+        }
+      ],
+      "group_id": "P7A1-G005"
+    },
+    {
+      "key": "contacts.action.edit_label",
+      "source": "Edit contact",
+      "stage": "A",
+      "group_id": "P7A1-G006"
+    },
+    {
+      "key": "contacts.action.edit_menu",
+      "source": "Edit…",
+      "stage": "A",
+      "group_id": "P7A1-G007"
+    },
+    {
+      "key": "contacts.action.email",
+      "source": "Email contact",
+      "stage": "A",
+      "group_id": "P7A1-G008"
+    },
+    {
+      "key": "contacts.action.export",
+      "source": "Export vCard",
+      "stage": "A",
+      "group_id": "P7A1-G009"
+    },
+    {
+      "key": "contacts.action.export_many",
+      "source": "Export vCards",
+      "stage": "A",
+      "group_id": "P7A1-G010"
+    },
+    {
+      "key": "contacts.action.messages",
+      "source": "Show messages",
+      "stage": "A",
+      "group_id": "P7A1-G011"
+    },
+    {
+      "key": "contacts.action.move",
+      "source": "Move to…",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.actions.move",
+          "translation": "移動…"
+        }
+      ],
+      "group_id": "P7A1-G012"
+    },
+    {
+      "key": "contacts.action.restore",
+      "source": "Restore",
+      "stage": "A",
+      "group_id": "P7A1-G013"
+    },
+    {
+      "key": "contacts.action.restore_to",
+      "source": "Restore to…",
+      "stage": "A",
+      "group_id": "P7A1-G014"
+    },
+    {
+      "key": "contacts.action.trash",
+      "source": "Move to Trash",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.delete_all.spam.confirm",
+          "translation": "ゴミ箱に移動"
+        }
+      ],
+      "group_id": "P7A1-G015"
+    },
+    {
+      "key": "contacts.actions",
+      "source": "Contact actions",
+      "stage": "A",
+      "group_id": "P7A1-G016"
+    },
+    {
+      "key": "contacts.activity.added",
+      "source": "Added to Gofer",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.activity.last_seen",
+      "source": "Last seen",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.activity.messages",
+      "source": "Messages",
+      "stage": "A",
+      "group_id": "P7A1-G017"
+    },
+    {
+      "key": "contacts.activity.no_subject",
+      "source": "(No subject)",
+      "stage": "A",
+      "group_id": "P7A1-G018"
+    },
+    {
+      "key": "contacts.activity.recent",
+      "source": "Recent activity",
+      "stage": "A",
+      "group_id": "P7A1-G019"
+    },
+    {
+      "key": "contacts.activity.see_all",
+      "source": "See all",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.activity.top",
+      "source": "Top 10",
+      "stage": "A",
+      "group_id": "P7A1-G020"
+    },
+    {
+      "key": "contacts.activity.updated",
+      "source": "Contact updated",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.address_book",
+      "source": "Address book",
+      "stage": "A",
+      "group_id": "P7A1-G021"
+    },
+    {
+      "key": "contacts.all",
+      "source": "All contacts",
+      "stage": "A",
+      "group_id": "P7A1-G022"
+    },
+    {
+      "key": "contacts.avatar.change_tip",
+      "source": "Click to change profile picture",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.avatar.choose",
+      "source": "Choose contact profile picture",
+      "stage": "A",
+      "group_id": "P7A1-G023"
+    },
+    {
+      "key": "contacts.avatar.close",
+      "source": "Close profile picture preview",
+      "stage": "A",
+      "group_id": "P7A1-G024"
+    },
+    {
+      "key": "contacts.avatar.contact_alt",
+      "source": "Contact profile picture",
+      "stage": "A",
+      "group_id": "P7A1-G025"
+    },
+    {
+      "key": "contacts.avatar.ready",
+      "source": "New picture ready",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.avatar.remove",
+      "source": "Remove picture",
+      "stage": "A",
+      "group_id": "P7A1-G026"
+    },
+    {
+      "key": "contacts.avatar.title",
+      "source": "Profile picture",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.avatar.alt",
+          "translation": "プロフィール画像"
+        }
+      ],
+      "group_id": "P7A1-G027"
+    },
+    {
+      "key": "contacts.book_sort.places",
+      "source": "New main location",
+      "stage": "A",
+      "group_id": "P7A1-G028"
+    },
+    {
+      "key": "contacts.book_sort.search",
+      "source": "Search contacts",
+      "stage": "A",
+      "group_id": "P7A1-G029"
+    },
+    {
+      "key": "contacts.book_sort.select_all",
+      "source": "Select all",
+      "stage": "A",
+      "group_id": "P7A1-G030"
+    },
+    {
+      "key": "contacts.book_sort.show",
+      "source": "Show",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.compose.attachments.show",
+          "translation": "表示"
+        }
+      ]
+    },
+    {
+      "key": "contacts.book_sort.title",
+      "source": "Choose new main locations",
+      "stage": "A",
+      "group_id": "P7A1-G031"
+    },
+    {
+      "key": "contacts.book_stop.choose",
+      "source": "Choose…",
+      "stage": "A",
+      "group_id": "P7A1-G032"
+    },
+    {
+      "key": "contacts.book_stop.keep",
+      "source": "Copy them to Gofer Local",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.book_stop.remove",
+      "source": "Remove them from Gofer",
+      "stage": "D",
+      "defer_reason": "複数箇所の削除またはデータ移動の影響を確認する必要がある"
+    },
+    {
+      "key": "contacts.card_kind.card",
+      "source": "Card",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.card_layout.card",
+          "translation": "カード"
+        }
+      ],
+      "group_id": "P7A1-G033"
+    },
+    {
+      "key": "contacts.card_kind.local",
+      "source": "Local card",
+      "stage": "A",
+      "group_id": "P7A1-G034"
+    },
+    {
+      "key": "contacts.card_kind.observed",
+      "source": "Observed from mail",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.card_kind.provider",
+      "source": "Provider card",
+      "stage": "A",
+      "group_id": "P7A1-G035"
+    },
+    {
+      "key": "contacts.card_kind.target",
+      "source": "Sync target",
+      "stage": "A",
+      "group_id": "P7A1-G036"
+    },
+    {
+      "key": "contacts.card_layout.sample_notes",
+      "source": "Met at the spring fair",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.card_layout.sample_organization",
+      "source": "Northwind Studio",
+      "stage": "A",
+      "group_id": "P7A1-G037"
+    },
+    {
+      "key": "contacts.card_layout.sample_title",
+      "source": "Product designer",
+      "stage": "A",
+      "group_id": "P7A1-G038"
+    },
+    {
+      "key": "contacts.column.created",
+      "source": "Created",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.column.date",
+      "source": "Interaction",
+      "stage": "A",
+      "group_id": "P7A1-G039"
+    },
+    {
+      "key": "contacts.column.edited",
+      "source": "Edited",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.column.email",
+      "source": "Email",
+      "stage": "A",
+      "group_id": "P7A1-G040"
+    },
+    {
+      "key": "contacts.column.home",
+      "source": "Main location",
+      "stage": "A",
+      "group_id": "P7A1-G041"
+    },
+    {
+      "key": "contacts.column.messages",
+      "source": "Messages",
+      "stage": "A",
+      "group_id": "P7A1-G017"
+    },
+    {
+      "key": "contacts.column.name",
+      "source": "Name",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "setup.personal.name",
+          "translation": "名前"
+        }
+      ],
+      "group_id": "P7A1-G042"
+    },
+    {
+      "key": "contacts.column.notes",
+      "source": "Notes",
+      "stage": "A",
+      "group_id": "P7A1-G043"
+    },
+    {
+      "key": "contacts.column.organization",
+      "source": "Organization",
+      "stage": "A",
+      "group_id": "P7A1-G044"
+    },
+    {
+      "key": "contacts.column.phone",
+      "source": "Phone",
+      "stage": "A",
+      "group_id": "P7A1-G045"
+    },
+    {
+      "key": "contacts.column.sync",
+      "source": "Gofer Sync",
+      "stage": "A",
+      "group_id": "P7A1-G046"
+    },
+    {
+      "key": "contacts.column.title",
+      "source": "Job title",
+      "stage": "A",
+      "group_id": "P7A1-G047"
+    },
+    {
+      "key": "contacts.edit.add",
+      "source": "Add",
+      "stage": "A",
+      "group_id": "P7A1-G048"
+    },
+    {
+      "key": "contacts.edit.add_email",
+      "source": "Add another email",
+      "stage": "A",
+      "group_id": "P7A1-G049"
+    },
+    {
+      "key": "contacts.edit.add_phone",
+      "source": "Add another phone",
+      "stage": "A",
+      "group_id": "P7A1-G050"
+    },
+    {
+      "key": "contacts.edit.close",
+      "source": "Close contact editor",
+      "stage": "A",
+      "group_id": "P7A1-G051"
+    },
+    {
+      "key": "contacts.edit.email_label",
+      "source": "Email label",
+      "stage": "A",
+      "group_id": "P7A1-G052"
+    },
+    {
+      "key": "contacts.edit.phone_label",
+      "source": "Phone label",
+      "stage": "A",
+      "group_id": "P7A1-G053"
+    },
+    {
+      "key": "contacts.edit.remove_email",
+      "source": "Remove email",
+      "stage": "A",
+      "group_id": "P7A1-G054"
+    },
+    {
+      "key": "contacts.edit.remove_phone",
+      "source": "Remove phone",
+      "stage": "A",
+      "group_id": "P7A1-G055"
+    },
+    {
+      "key": "contacts.edit.save",
+      "source": "Save changes",
+      "stage": "A",
+      "group_id": "P7A1-G056"
+    },
+    {
+      "key": "contacts.edit.save_contact",
+      "source": "Save contact",
+      "stage": "A",
+      "group_id": "P7A1-G057"
+    },
+    {
+      "key": "contacts.edit.setup_sync",
+      "source": "Set up Gofer Sync",
+      "stage": "A",
+      "group_id": "P7A1-G058"
+    },
+    {
+      "key": "contacts.export_all",
+      "source": "Export all",
+      "stage": "A",
+      "group_id": "P7A1-G059"
+    },
+    {
+      "key": "contacts.field.additional_emails",
+      "source": "Additional emails",
+      "stage": "A",
+      "group_id": "P7A1-G060"
+    },
+    {
+      "key": "contacts.field.additional_phones",
+      "source": "Additional phones",
+      "stage": "A",
+      "group_id": "P7A1-G061"
+    },
+    {
+      "key": "contacts.field.email",
+      "source": "Email",
+      "stage": "A",
+      "group_id": "P7A1-G040"
+    },
+    {
+      "key": "contacts.field.empty",
+      "source": "Empty",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.size.empty",
+          "translation": "空"
+        }
+      ],
+      "group_id": "P7A1-G062"
+    },
+    {
+      "key": "contacts.field.field",
+      "source": "Field",
+      "stage": "A",
+      "group_id": "P7A1-G063"
+    },
+    {
+      "key": "contacts.field.name",
+      "source": "Name",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "setup.personal.name",
+          "translation": "名前"
+        }
+      ],
+      "group_id": "P7A1-G042"
+    },
+    {
+      "key": "contacts.field.notes",
+      "source": "Notes",
+      "stage": "A",
+      "group_id": "P7A1-G043"
+    },
+    {
+      "key": "contacts.field.organization",
+      "source": "Organization",
+      "stage": "A",
+      "group_id": "P7A1-G044"
+    },
+    {
+      "key": "contacts.field.phone",
+      "source": "Phone",
+      "stage": "A",
+      "group_id": "P7A1-G045"
+    },
+    {
+      "key": "contacts.field.title",
+      "source": "Title",
+      "stage": "A",
+      "group_id": "P7A1-G064"
+    },
+    {
+      "key": "contacts.filters.activity",
+      "source": "Activity",
+      "stage": "A",
+      "group_id": "P7A1-G065"
+    },
+    {
+      "key": "contacts.filters.any_activity",
+      "source": "Any activity",
+      "stage": "A",
+      "group_id": "P7A1-G066"
+    },
+    {
+      "key": "contacts.filters.any_location",
+      "source": "Any sync location",
+      "stage": "A",
+      "group_id": "P7A1-G067"
+    },
+    {
+      "key": "contacts.filters.any_origin",
+      "source": "Any origin",
+      "stage": "A",
+      "group_id": "P7A1-G068"
+    },
+    {
+      "key": "contacts.filters.anywhere",
+      "source": "Anywhere",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.filters.label",
+      "source": "Filter contacts",
+      "stage": "A",
+      "group_id": "P7A1-G069"
+    },
+    {
+      "key": "contacts.filters.no_messages",
+      "source": "No messages",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.pagination.none",
+          "translation": "メールはありません"
+        },
+        {
+          "key": "mail.pagination.none",
+          "translation": "メールはありません"
+        }
+      ],
+      "group_id": "P7A1-G070"
+    },
+    {
+      "key": "contacts.filters.origin",
+      "source": "Origin",
+      "stage": "A",
+      "group_id": "P7A1-G071"
+    },
+    {
+      "key": "contacts.filters.seen",
+      "source": "Seen in mail",
+      "stage": "A",
+      "group_id": "P7A1-G072"
+    },
+    {
+      "key": "contacts.google_contacts",
+      "source": "Google Contacts",
+      "stage": "A",
+      "group_id": "P7A1-G073"
+    },
+    {
+      "key": "contacts.import.checking",
+      "source": "Checking the file…",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.import.existing_label",
+      "source": "Contacts already in Gofer",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.import.existing_skip",
+      "source": "Leave them as they are",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.import.existing_update",
+      "source": "Update them from the file",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.import.file",
+      "source": "vCard file",
+      "stage": "A",
+      "group_id": "P7A1-G074"
+    },
+    {
+      "key": "contacts.import.gofer_local",
+      "source": "Gofer local",
+      "stage": "A",
+      "group_id": "P7A1-G075"
+    },
+    {
+      "key": "contacts.import.gofer_sync",
+      "source": "Gofer Sync",
+      "stage": "A",
+      "group_id": "P7A1-G076"
+    },
+    {
+      "key": "contacts.import.progress",
+      "source": "Import progress",
+      "stage": "A",
+      "group_id": "P7A1-G077"
+    },
+    {
+      "key": "contacts.import.store_in",
+      "source": "Main location",
+      "stage": "A",
+      "group_id": "P7A1-G041"
+    },
+    {
+      "key": "contacts.import.submit",
+      "source": "Import contacts",
+      "stage": "A",
+      "group_id": "P7A1-G078"
+    },
+    {
+      "key": "contacts.import.sync_with",
+      "source": "Also sync with",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.import_vcard",
+      "source": "Import vCard",
+      "stage": "A",
+      "group_id": "P7A1-G079"
+    },
+    {
+      "key": "contacts.insight.conflict",
+      "source": "Multiple values found",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.insight.multi_source",
+      "source": "Exists in multiple address books",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.insight.provider_only",
+      "source": "Remote data is being shown",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.insight.title",
+      "source": "Suggestions",
+      "stage": "A",
+      "group_id": "P7A1-G080"
+    },
+    {
+      "key": "contacts.label.alternate",
+      "source": "Alternate",
+      "stage": "A",
+      "group_id": "P7A1-G081"
+    },
+    {
+      "key": "contacts.label.assistant",
+      "source": "Assistant",
+      "stage": "A",
+      "group_id": "P7A1-G082"
+    },
+    {
+      "key": "contacts.label.fax",
+      "source": "Fax",
+      "stage": "A",
+      "group_id": "P7A1-G083"
+    },
+    {
+      "key": "contacts.label.home",
+      "source": "Home",
+      "stage": "A",
+      "group_id": "P7A1-G084"
+    },
+    {
+      "key": "contacts.label.mobile",
+      "source": "Mobile",
+      "stage": "A",
+      "group_id": "P7A1-G085"
+    },
+    {
+      "key": "contacts.label.observed",
+      "source": "Observed",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.label.other",
+      "source": "Other",
+      "stage": "A",
+      "group_id": "P7A1-G086"
+    },
+    {
+      "key": "contacts.label.primary",
+      "source": "Primary",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.label.work",
+      "source": "Work",
+      "stage": "A",
+      "group_id": "P7A1-G087"
+    },
+    {
+      "key": "contacts.new",
+      "source": "New contact",
+      "stage": "A",
+      "group_id": "P7A1-G088"
+    },
+    {
+      "key": "contacts.new_save",
+      "source": "Create contact",
+      "stage": "A",
+      "group_id": "P7A1-G089"
+    },
+    {
+      "key": "contacts.origin.account",
+      "source": "account",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.origin.imported_account",
+      "source": "Imported from account",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.origin.imported_any",
+      "source": "Imported from any account",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.origin.imported_book",
+      "source": "Imported from address book",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.origin.imported_file",
+      "source": "Imported from a file",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.origin.manual",
+      "source": "Manual",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.origin.observed",
+      "source": "Observed",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.origin.synced",
+      "source": "Synced",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.origin.unavailable_account",
+      "source": "Unavailable account",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.origin.unknown_account",
+      "source": "Unknown account",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.origin.unknown_book",
+      "source": "Unknown address book",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.other_books.discover",
+      "source": "Look for address books",
+      "stage": "A",
+      "group_id": "P7A1-G090"
+    },
+    {
+      "key": "contacts.other_books.title",
+      "source": "Other address books",
+      "stage": "A",
+      "group_id": "P7A1-G091"
+    },
+    {
+      "key": "contacts.outlook_contacts",
+      "source": "Outlook Contacts",
+      "stage": "A",
+      "group_id": "P7A1-G092"
+    },
+    {
+      "key": "contacts.place.choose",
+      "source": "Choose a place",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.placeholder.name",
+      "source": "Jane Doe",
+      "stage": "A",
+      "group_id": "P7A1-G093"
+    },
+    {
+      "key": "contacts.placeholder.notes",
+      "source": "Context, preferences, relationship notes",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.placeholder.title",
+      "source": "Product lead",
+      "stage": "A",
+      "group_id": "P7A1-G094"
+    },
+    {
+      "key": "contacts.search",
+      "source": "Search contacts",
+      "stage": "A",
+      "group_id": "P7A1-G029"
+    },
+    {
+      "key": "contacts.select.all",
+      "source": "Select all contacts",
+      "stage": "A",
+      "group_id": "P7A1-G095"
+    },
+    {
+      "key": "contacts.select.contact",
+      "source": "Select contact",
+      "stage": "A",
+      "group_id": "P7A1-G096"
+    },
+    {
+      "key": "contacts.select.label",
+      "source": "Select contacts",
+      "stage": "A",
+      "group_id": "P7A1-G097"
+    },
+    {
+      "key": "contacts.selection.compose",
+      "source": "Write to the selected contacts",
+      "stage": "A",
+      "group_id": "P7A1-G098"
+    },
+    {
+      "key": "contacts.selection.delete_forever",
+      "source": "Delete the selected contacts forever",
+      "stage": "A",
+      "group_id": "P7A1-G099"
+    },
+    {
+      "key": "contacts.selection.export",
+      "source": "Export the selected contacts",
+      "stage": "A",
+      "group_id": "P7A1-G100"
+    },
+    {
+      "key": "contacts.selection.restore",
+      "source": "Restore the selected contacts",
+      "stage": "A",
+      "group_id": "P7A1-G101"
+    },
+    {
+      "key": "contacts.setup.cancel",
+      "source": "Cancel sync setup",
+      "stage": "A",
+      "group_id": "P7A1-G102"
+    },
+    {
+      "key": "contacts.setup.choose_primary.email",
+      "source": "Choose the primary email",
+      "stage": "A",
+      "group_id": "P7A1-G103"
+    },
+    {
+      "key": "contacts.setup.choose_primary.name",
+      "source": "Choose the primary name",
+      "stage": "A",
+      "group_id": "P7A1-G104"
+    },
+    {
+      "key": "contacts.setup.choose_primary.notes",
+      "source": "Choose the primary notes",
+      "stage": "A",
+      "group_id": "P7A1-G105"
+    },
+    {
+      "key": "contacts.setup.choose_primary.organization",
+      "source": "Choose the primary organization",
+      "stage": "A",
+      "group_id": "P7A1-G106"
+    },
+    {
+      "key": "contacts.setup.choose_primary.phone",
+      "source": "Choose the primary phone",
+      "stage": "A",
+      "group_id": "P7A1-G107"
+    },
+    {
+      "key": "contacts.setup.choose_primary.title",
+      "source": "Choose the primary title",
+      "stage": "A",
+      "group_id": "P7A1-G108"
+    },
+    {
+      "key": "contacts.setup.confirm",
+      "source": "Use selected values and sync",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.setup.current_primary",
+      "source": "Current primary",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.setup.keep_disabled",
+      "source": "Back to edit",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.setup.match_email",
+      "source": "Email",
+      "stage": "A",
+      "group_id": "P7A1-G109"
+    },
+    {
+      "key": "contacts.setup.match_name",
+      "source": "name",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.setup.match_phone",
+      "source": "phone",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.setup.no_conflicts",
+      "source": "No conflicting values found",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.setup.no_match",
+      "source": "No match found",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.setup.recommended",
+      "source": "Recommended",
+      "stage": "A",
+      "group_id": "P7A1-G110"
+    },
+    {
+      "key": "contacts.setup.related",
+      "source": "Related result",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.setup.review",
+      "source": "Review values",
+      "stage": "A",
+      "group_id": "P7A1-G111"
+    },
+    {
+      "key": "contacts.setup.search_manually",
+      "source": "Search manually",
+      "stage": "A",
+      "group_id": "P7A1-G112"
+    },
+    {
+      "key": "contacts.setup.search_placeholder",
+      "source": "Name, email, or phone number",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.setup.searching",
+      "source": "Searching sync locations",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.setup.title",
+      "source": "Set up Gofer Sync",
+      "stage": "A",
+      "group_id": "P7A1-G058"
+    },
+    {
+      "key": "contacts.sidebar_menu.account_settings",
+      "source": "Account settings",
+      "stage": "A",
+      "group_id": "P7A1-G113"
+    },
+    {
+      "key": "contacts.sidebar_menu.export_here",
+      "source": "Export these contacts",
+      "stage": "A",
+      "group_id": "P7A1-G114"
+    },
+    {
+      "key": "contacts.sidebar_menu.find_books",
+      "source": "Look for address books",
+      "stage": "A",
+      "group_id": "P7A1-G090"
+    },
+    {
+      "key": "contacts.sidebar_menu.import_here",
+      "source": "Import vCard here",
+      "stage": "A",
+      "group_id": "P7A1-G115"
+    },
+    {
+      "key": "contacts.sidebar_menu.label",
+      "source": "Contacts place menu",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.sidebar_menu.new_here",
+      "source": "New contact here",
+      "stage": "A",
+      "group_id": "P7A1-G116"
+    },
+    {
+      "key": "contacts.sidebar_menu.sync_now",
+      "source": "Sync contacts now",
+      "stage": "A",
+      "group_id": "P7A1-G117"
+    },
+    {
+      "key": "contacts.sort.created",
+      "source": "Created",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.sort.label",
+      "source": "Sort contacts",
+      "stage": "A",
+      "group_id": "P7A1-G118"
+    },
+    {
+      "key": "contacts.sort.last_interaction",
+      "source": "Interaction",
+      "stage": "A",
+      "group_id": "P7A1-G039"
+    },
+    {
+      "key": "contacts.sort.name",
+      "source": "Name",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "setup.personal.name",
+          "translation": "名前"
+        }
+      ],
+      "group_id": "P7A1-G042"
+    },
+    {
+      "key": "contacts.sort.updated",
+      "source": "Updated",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.source.found_in_mail",
+      "source": "Found in mail",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.stored_in",
+      "source": "Main location",
+      "stage": "A",
+      "group_id": "P7A1-G041"
+    },
+    {
+      "key": "contacts.sync.all",
+      "source": "Sync all contacts",
+      "stage": "A",
+      "group_id": "P7A1-G119"
+    },
+    {
+      "key": "contacts.sync.by_account",
+      "source": "Sync individual contact account",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.sync.enable",
+      "source": "Enable Gofer Sync",
+      "stage": "A",
+      "group_id": "P7A1-G120"
+    },
+    {
+      "key": "contacts.sync.enabled_paused",
+      "source": "Enabled · Paused",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.sync.error",
+      "source": "Sync error",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.sync.idle",
+      "source": "Idle",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.sync.local_editable",
+      "source": "Local editable contact",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.sync.locations",
+      "source": "Sync locations",
+      "stage": "A",
+      "group_id": "P7A1-G121"
+    },
+    {
+      "key": "contacts.sync.no_locations",
+      "source": "No targets selected",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.sync.now",
+      "source": "Sync now",
+      "stage": "A",
+      "group_id": "P7A1-G122"
+    },
+    {
+      "key": "contacts.sync.queued",
+      "source": "Sync queued",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.sync.source",
+      "source": "Source",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.source.source",
+          "translation": "ソース"
+        }
+      ]
+    },
+    {
+      "key": "contacts.sync.status.done",
+      "source": "Synced",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.sync.status.pending",
+      "source": "Sync pending",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.sync.status_label",
+      "source": "Sync status",
+      "stage": "A",
+      "group_id": "P7A1-G123"
+    },
+    {
+      "key": "contacts.sync.title",
+      "source": "Gofer Sync",
+      "stage": "A",
+      "group_id": "P7A1-G124"
+    },
+    {
+      "key": "contacts.sync.updated",
+      "source": "Sync updated",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.trash.empty",
+      "source": "Empty Trash",
+      "stage": "A",
+      "group_id": "P7A1-G125"
+    },
+    {
+      "key": "contacts.unresolved.delete_everywhere",
+      "source": "Delete everywhere",
+      "stage": "D",
+      "defer_reason": "複数箇所の削除またはデータ移動の影響を確認する必要がある"
+    },
+    {
+      "key": "contacts.unresolved.empty_title",
+      "source": "Nothing to resolve",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "contacts.unresolved.keep_short",
+      "source": "Keep",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.unresolved.later",
+      "source": "Decide later",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.unresolved.new_home",
+      "source": "New main location",
+      "stage": "A",
+      "group_id": "P7A1-G028"
+    },
+    {
+      "key": "contacts.unresolved.open",
+      "source": "Resolve…",
+      "stage": "A",
+      "group_id": "P7A1-G126"
+    },
+    {
+      "key": "contacts.view.back",
+      "source": "Back to contacts",
+      "stage": "A",
+      "group_id": "P7A1-G127"
+    },
+    {
+      "key": "contacts.view.contact",
+      "source": "Contact",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.filters.participant",
+          "translation": "連絡先"
+        },
+        {
+          "key": "mail.filters.contact",
+          "translation": "連絡先"
+        },
+        {
+          "key": "js.compose.suggest.contact",
+          "translation": "連絡先"
+        }
+      ],
+      "group_id": "P7A1-G128"
+    },
+    {
+      "key": "contacts.view.empty_title",
+      "source": "Select a contact",
+      "stage": "A",
+      "group_id": "P7A1-G129"
+    },
+    {
+      "key": "contacts.view.entry",
+      "source": "Contact entry",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "contacts.view.in_trash",
+      "source": "In the Trash",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "dav.add_account",
+      "source": "Add Account",
+      "stage": "A",
+      "group_id": "P7A1-G130"
+    },
+    {
+      "key": "dav.add_email",
+      "source": "Add email",
+      "stage": "A",
+      "group_id": "P7A1-G131"
+    },
+    {
+      "key": "dav.address_book_name",
+      "source": "Address book name",
+      "stage": "A",
+      "group_id": "P7A1-G132"
+    },
+    {
+      "key": "dav.address_books_to_sync",
+      "source": "Address books to sync",
+      "stage": "A",
+      "group_id": "P7A1-G133"
+    },
+    {
+      "key": "dav.calendar_name",
+      "source": "Calendar name",
+      "stage": "A",
+      "group_id": "P7A1-G134"
+    },
+    {
+      "key": "dav.calendars_to_sync",
+      "source": "Calendars to sync",
+      "stage": "A",
+      "group_id": "P7A1-G135"
+    },
+    {
+      "key": "dav.choose_mail_before",
+      "source": "Choose how",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "dav.create",
+      "source": "Create",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.move.create",
+          "translation": "作成"
+        }
+      ],
+      "group_id": "P7A1-G136"
+    },
+    {
+      "key": "dav.create_account",
+      "source": "Create account",
+      "stage": "A",
+      "group_id": "P7A1-G137"
+    },
+    {
+      "key": "dav.default_for_new",
+      "source": "Default for new contacts",
+      "stage": "A",
+      "group_id": "P7A1-G138"
+    },
+    {
+      "key": "dav.find_address_books",
+      "source": "Find address books",
+      "stage": "A",
+      "group_id": "P7A1-G139"
+    },
+    {
+      "key": "dav.find_calendars",
+      "source": "Find calendars",
+      "stage": "A",
+      "group_id": "P7A1-G140"
+    },
+    {
+      "key": "dav.new_address_book",
+      "source": "New address book",
+      "stage": "A",
+      "group_id": "P7A1-G141"
+    },
+    {
+      "key": "dav.new_calendar",
+      "source": "New calendar",
+      "stage": "A",
+      "group_id": "P7A1-G142"
+    },
+    {
+      "key": "dav.password",
+      "source": "Password or app password",
+      "stage": "A",
+      "group_id": "P7A1-G143"
+    },
+    {
+      "key": "dav.password_keep",
+      "source": "Leave blank to keep current",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "dav.primary",
+      "source": "Primary",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "dav.server_url",
+      "source": "Server URL",
+      "stage": "A",
+      "group_id": "P7A1-G144"
+    },
+    {
+      "key": "js.contacts.avatar.alt",
+      "source": "Contact profile picture",
+      "stage": "A",
+      "group_id": "P7A1-G025"
+    },
+    {
+      "key": "js.contacts.avatar.choose",
+      "source": "Choose image",
+      "stage": "A",
+      "group_id": "P7A1-G145"
+    },
+    {
+      "key": "js.contacts.avatar.read_failed",
+      "source": "Could not read picture",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.avatar.ready",
+      "source": "New picture ready",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.avatar.replace",
+      "source": "Replace",
+      "stage": "A",
+      "group_id": "P7A1-G146"
+    },
+    {
+      "key": "js.contacts.avatar.too_large",
+      "source": "Picture is too large",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.avatar.unsupported",
+      "source": "Unsupported picture",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.avatar.will_remove",
+      "source": "Picture will be removed",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.book_sort.local",
+      "source": "Gofer Local",
+      "stage": "A",
+      "group_id": "P7A1-G147"
+    },
+    {
+      "key": "js.contacts.book_sort.move_all_none",
+      "source": "Move all",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "js.contacts.book_sort.move_none",
+      "source": "Move selected",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "js.contacts.book_sort.select_all",
+      "source": "Select all",
+      "stage": "A",
+      "group_id": "P7A1-G148"
+    },
+    {
+      "key": "js.contacts.book_sort.select_none",
+      "source": "Select none",
+      "stage": "A",
+      "group_id": "P7A1-G149"
+    },
+    {
+      "key": "js.contacts.book_sort.unplace_none",
+      "source": "Send back",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "js.contacts.book_stop.change",
+      "source": "Change…",
+      "stage": "A",
+      "group_id": "P7A1-G150"
+    },
+    {
+      "key": "js.contacts.book_stop.choose",
+      "source": "Choose…",
+      "stage": "A",
+      "group_id": "P7A1-G032"
+    },
+    {
+      "key": "js.contacts.card_field.avatar",
+      "source": "Avatar",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.card_field.avatar",
+          "translation": "アバター"
+        }
+      ],
+      "group_id": "P7A1-G151"
+    },
+    {
+      "key": "js.contacts.card_field.created",
+      "source": "Created",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.card_field.date",
+      "source": "Interaction",
+      "stage": "A",
+      "group_id": "P7A1-G039"
+    },
+    {
+      "key": "js.contacts.card_field.edited",
+      "source": "Edited",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.card_field.email",
+      "source": "Email",
+      "stage": "A",
+      "group_id": "P7A1-G040"
+    },
+    {
+      "key": "js.contacts.card_field.home",
+      "source": "Main location",
+      "stage": "A",
+      "group_id": "P7A1-G041"
+    },
+    {
+      "key": "js.contacts.card_field.messages",
+      "source": "Messages",
+      "stage": "A",
+      "group_id": "P7A1-G017"
+    },
+    {
+      "key": "js.contacts.card_field.name",
+      "source": "Name",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "setup.personal.name",
+          "translation": "名前"
+        }
+      ],
+      "group_id": "P7A1-G042"
+    },
+    {
+      "key": "js.contacts.card_field.notes",
+      "source": "Notes",
+      "stage": "A",
+      "group_id": "P7A1-G043"
+    },
+    {
+      "key": "js.contacts.card_field.organization",
+      "source": "Organization",
+      "stage": "A",
+      "group_id": "P7A1-G044"
+    },
+    {
+      "key": "js.contacts.card_field.phone",
+      "source": "Phone",
+      "stage": "A",
+      "group_id": "P7A1-G045"
+    },
+    {
+      "key": "js.contacts.card_field.sync",
+      "source": "Gofer Sync status",
+      "stage": "A",
+      "group_id": "P7A1-G152"
+    },
+    {
+      "key": "js.contacts.card_field.title",
+      "source": "Job title",
+      "stage": "A",
+      "group_id": "P7A1-G047"
+    },
+    {
+      "key": "js.contacts.column.created",
+      "source": "Created",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.column.date",
+      "source": "Interaction",
+      "stage": "A",
+      "group_id": "P7A1-G039"
+    },
+    {
+      "key": "js.contacts.column.edited",
+      "source": "Edited",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.column.email",
+      "source": "Email",
+      "stage": "A",
+      "group_id": "P7A1-G040"
+    },
+    {
+      "key": "js.contacts.column.home",
+      "source": "Main location",
+      "stage": "A",
+      "group_id": "P7A1-G041"
+    },
+    {
+      "key": "js.contacts.column.messages",
+      "source": "Messages",
+      "stage": "A",
+      "group_id": "P7A1-G017"
+    },
+    {
+      "key": "js.contacts.column.name",
+      "source": "Name",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "setup.personal.name",
+          "translation": "名前"
+        }
+      ],
+      "group_id": "P7A1-G042"
+    },
+    {
+      "key": "js.contacts.column.notes",
+      "source": "Notes",
+      "stage": "A",
+      "group_id": "P7A1-G043"
+    },
+    {
+      "key": "js.contacts.column.organization",
+      "source": "Organization",
+      "stage": "A",
+      "group_id": "P7A1-G044"
+    },
+    {
+      "key": "js.contacts.column.phone",
+      "source": "Phone",
+      "stage": "A",
+      "group_id": "P7A1-G045"
+    },
+    {
+      "key": "js.contacts.column.sync",
+      "source": "Gofer Sync",
+      "stage": "A",
+      "group_id": "P7A1-G046"
+    },
+    {
+      "key": "js.contacts.column.title",
+      "source": "Job title",
+      "stage": "A",
+      "group_id": "P7A1-G047"
+    },
+    {
+      "key": "js.contacts.compose.none",
+      "source": "No email addresses",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.contact",
+      "source": "Contact",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.filters.participant",
+          "translation": "連絡先"
+        },
+        {
+          "key": "mail.filters.contact",
+          "translation": "連絡先"
+        },
+        {
+          "key": "js.compose.suggest.contact",
+          "translation": "連絡先"
+        }
+      ],
+      "group_id": "P7A1-G153"
+    },
+    {
+      "key": "js.contacts.deselect_all",
+      "source": "Deselect all contacts",
+      "stage": "A",
+      "group_id": "P7A1-G154"
+    },
+    {
+      "key": "js.contacts.discard.confirm",
+      "source": "Discard changes",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "js.contacts.discard.keep",
+      "source": "Keep editing",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "js.contacts.email_copied",
+      "source": "Email address copied",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.email_copy_failed",
+      "source": "Couldn't copy the address",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.entry",
+      "source": "Contact entry",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "js.contacts.filter.no_messages",
+      "source": "No messages",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.pagination.none",
+          "translation": "メールはありません"
+        },
+        {
+          "key": "mail.pagination.none",
+          "translation": "メールはありません"
+        }
+      ],
+      "group_id": "P7A1-G070"
+    },
+    {
+      "key": "js.contacts.filter.seen",
+      "source": "Seen in mail",
+      "stage": "A",
+      "group_id": "P7A1-G072"
+    },
+    {
+      "key": "js.contacts.forever.confirm",
+      "source": "Delete forever",
+      "stage": "A",
+      "group_id": "P7A1-G002"
+    },
+    {
+      "key": "js.contacts.forever.deleting",
+      "source": "Deleting contacts…",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.import.failed",
+      "source": "Could not import the contacts",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.import.importing",
+      "source": "Importing…",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.import.nothing_new",
+      "source": "No new contacts to import",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.import.writing",
+      "source": "Writing to the accounts…",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.new",
+      "source": "New contact",
+      "stage": "A",
+      "group_id": "P7A1-G088"
+    },
+    {
+      "key": "js.contacts.no_name",
+      "source": "No name",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.none_open.title",
+      "source": "Select a contact",
+      "stage": "A",
+      "group_id": "P7A1-G129"
+    },
+    {
+      "key": "js.contacts.other_books.loading",
+      "source": "Looking for address books…",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.picker.searching",
+      "source": "Searching contacts…",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.place.duplicate_failed",
+      "source": "Could not duplicate the contact",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.place.duplicating",
+      "source": "Duplicating…",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.place.move_failed",
+      "source": "Could not move the contact",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.place.moving",
+      "source": "Moving…",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.save.saved",
+      "source": "Contact saved",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.search",
+      "source": "Search contacts",
+      "stage": "A",
+      "group_id": "P7A1-G029"
+    },
+    {
+      "key": "js.contacts.select_all",
+      "source": "Select all contacts",
+      "stage": "A",
+      "group_id": "P7A1-G095"
+    },
+    {
+      "key": "js.contacts.select_all_failed",
+      "source": "Couldn't select every contact",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.sidebar.sync_failed",
+      "source": "Couldn't sync contacts",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.sidebar_sync.checking",
+      "source": "Checking connected address books…",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.sidebar_sync.done",
+      "source": "Contacts synced",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.sort.created",
+      "source": "Created",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.sort.last_interaction",
+      "source": "Interaction",
+      "stage": "A",
+      "group_id": "P7A1-G039"
+    },
+    {
+      "key": "js.contacts.sort.name",
+      "source": "Name",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "setup.personal.name",
+          "translation": "名前"
+        }
+      ],
+      "group_id": "P7A1-G042"
+    },
+    {
+      "key": "js.contacts.sort.updated",
+      "source": "Updated",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.sync.complete",
+      "source": "Gofer Sync complete",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.sync.enabled",
+      "source": "Gofer Sync enabled",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.sync.in_progress",
+      "source": "Gofer Sync in progress",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.sync.queued",
+      "source": "Gofer Sync queued",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.sync.remove_places_confirm",
+      "source": "Save and delete there",
+      "stage": "D",
+      "defer_reason": "複数箇所の削除またはデータ移動の影響を確認する必要がある"
+    },
+    {
+      "key": "js.contacts.sync.retry",
+      "source": "Gofer Sync will retry",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.sync.start_failed",
+      "source": "Could not start Gofer Sync",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.sync.status.done",
+      "source": "Synced",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.sync.status.pending",
+      "source": "Sync pending",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.title",
+      "source": "Contacts",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.title",
+          "translation": "連絡先"
+        },
+        {
+          "key": "js.app.contacts",
+          "translation": "連絡先"
+        }
+      ],
+      "group_id": "P7A1-G155"
+    },
+    {
+      "key": "js.contacts.trash.confirm",
+      "source": "Delete and move to Trash",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "js.contacts.trash.empty_failed",
+      "source": "Couldn't empty the Trash",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.trash.move_failed",
+      "source": "Couldn't move to Trash",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.trash.moved_one",
+      "source": "Moved to Trash",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.trash.moving",
+      "source": "Moving contacts to the Trash…",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.trash.restore_failed",
+      "source": "Couldn't restore",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.trash.restored_one",
+      "source": "Restored",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "js.contacts.undo",
+      "source": "Undo",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.undo",
+          "translation": "元に戻す"
+        }
+      ],
+      "group_id": "P7A1-G156"
+    },
+    {
+      "key": "js.contacts.unresolved.keep_failed",
+      "source": "Couldn't keep the contacts",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "js.contacts.unresolved.open",
+      "source": "Open To resolve",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "settings.contact_sync.address_book",
+      "source": "Address book",
+      "stage": "A",
+      "group_id": "P7A1-G021"
+    },
+    {
+      "key": "settings.contact_sync.already",
+      "source": "Contacts already sync",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "settings.contact_sync.app_password",
+      "source": "App password",
+      "stage": "A",
+      "group_id": "P7A1-G157"
+    },
+    {
+      "key": "settings.contact_sync.autodiscover",
+      "source": "Attempt URL autodiscover",
+      "stage": "A",
+      "group_id": "P7A1-G158"
+    },
+    {
+      "key": "settings.contact_sync.base_url",
+      "source": "Base URL",
+      "stage": "A",
+      "group_id": "P7A1-G159"
+    },
+    {
+      "key": "settings.contact_sync.book_name",
+      "source": "Address book name",
+      "stage": "A",
+      "group_id": "P7A1-G132"
+    },
+    {
+      "key": "settings.contact_sync.create",
+      "source": "Create",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.move.create",
+          "translation": "作成"
+        }
+      ],
+      "group_id": "P7A1-G160"
+    },
+    {
+      "key": "settings.contact_sync.default_book",
+      "source": "Default for new contacts",
+      "stage": "A",
+      "group_id": "P7A1-G138"
+    },
+    {
+      "key": "settings.contact_sync.discover_books",
+      "source": "Connect and discover address books",
+      "stage": "A",
+      "group_id": "P7A1-G161"
+    },
+    {
+      "key": "settings.contact_sync.exact_url",
+      "source": "Exact address book URL",
+      "stage": "A",
+      "group_id": "P7A1-G162"
+    },
+    {
+      "key": "settings.contact_sync.find_books",
+      "source": "Find address books",
+      "stage": "A",
+      "group_id": "P7A1-G139"
+    },
+    {
+      "key": "settings.contact_sync.manual_url",
+      "source": "Enter address book URL manually",
+      "stage": "A",
+      "group_id": "P7A1-G163"
+    },
+    {
+      "key": "settings.contact_sync.new_book",
+      "source": "New address book",
+      "stage": "A",
+      "group_id": "P7A1-G141"
+    },
+    {
+      "key": "settings.contact_sync.not_configured",
+      "source": "Not configured",
+      "stage": "B",
+      "defer_reason": "状態・結果・エラー等の短文"
+    },
+    {
+      "key": "settings.contact_sync.optional",
+      "source": "Optional",
+      "stage": "A",
+      "group_id": "P7A1-G164"
+    },
+    {
+      "key": "settings.contact_sync.over",
+      "source": "Sync contacts over",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "settings.contact_sync.password",
+      "source": "Password or app password",
+      "stage": "A",
+      "group_id": "P7A1-G143"
+    },
+    {
+      "key": "settings.contact_sync.rename",
+      "source": "Rename",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.common.rename",
+          "translation": "名前を変更"
+        }
+      ],
+      "group_id": "P7A1-G165"
+    },
+    {
+      "key": "settings.contact_sync.same_as_incoming",
+      "source": "Same as incoming mail",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "settings.contact_sync.selected_books",
+      "source": "Selected address books",
+      "stage": "A",
+      "group_id": "P7A1-G166"
+    },
+    {
+      "key": "settings.contact_sync.title",
+      "source": "Contact sync",
+      "stage": "A",
+      "group_id": "P7A1-G167"
+    },
+    {
+      "key": "settings.contacts.account_contacts",
+      "source": "Account contacts",
+      "stage": "A",
+      "group_id": "P7A1-G168"
+    },
+    {
+      "key": "settings.contacts.account_sync",
+      "source": "Account sync",
+      "stage": "A",
+      "group_id": "P7A1-G169"
+    },
+    {
+      "key": "settings.contacts.allow_again",
+      "source": "Allow again",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "settings.contacts.auto_create_title",
+      "source": "Auto-create observed contacts",
+      "stage": "A",
+      "group_id": "P7A1-G170"
+    },
+    {
+      "key": "settings.contacts.clear_all",
+      "source": "Clear all",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.filters.clear_all",
+          "translation": "すべてクリア"
+        }
+      ]
+    },
+    {
+      "key": "settings.contacts.connect_account",
+      "source": "Connect account",
+      "stage": "A",
+      "group_id": "P7A1-G171"
+    },
+    {
+      "key": "settings.contacts.delete_discovered",
+      "source": "Delete discovered",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "settings.contacts.delete_discovered_title",
+      "source": "Delete discovered contacts",
+      "stage": "A",
+      "group_id": "P7A1-G172"
+    },
+    {
+      "key": "settings.contacts.local_title",
+      "source": "Local contacts",
+      "stage": "A",
+      "group_id": "P7A1-G173"
+    },
+    {
+      "key": "settings.contacts.manage",
+      "source": "Manage",
+      "stage": "A",
+      "group_id": "P7A1-G174"
+    },
+    {
+      "key": "settings.contacts.no_recreate_title",
+      "source": "Do not recreate deleted contacts",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "settings.contacts.provider_default",
+      "source": "Contacts",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.title",
+          "translation": "連絡先"
+        },
+        {
+          "key": "js.app.contacts",
+          "translation": "連絡先"
+        }
+      ],
+      "group_id": "P7A1-G155"
+    },
+    {
+      "key": "settings.contacts.provider_title",
+      "source": "Provider sync",
+      "stage": "A",
+      "group_id": "P7A1-G175"
+    },
+    {
+      "key": "settings.contacts.recipients",
+      "source": "Recipients",
+      "stage": "A",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.filters.to",
+          "translation": "宛先"
+        },
+        {
+          "key": "mail.filters.recipients",
+          "translation": "宛先"
+        }
+      ],
+      "group_id": "P7A1-G176"
+    },
+    {
+      "key": "settings.contacts.senders",
+      "source": "Senders",
+      "stage": "A",
+      "group_id": "P7A1-G177"
+    },
+    {
+      "key": "settings.contacts.sources_title",
+      "source": "Discovery sources",
+      "stage": "A",
+      "group_id": "P7A1-G178"
+    },
+    {
+      "key": "settings.contacts.suppressed_title",
+      "source": "Suppressed contacts",
+      "stage": "C",
+      "defer_reason": "文脈、指示対象または文の組み立てを確認する必要がある"
+    },
+    {
+      "key": "settings.contacts.sync",
+      "source": "Sync",
+      "stage": "A",
+      "group_id": "P7A1-G179"
+    },
+    {
+      "key": "settings.contacts.sync_all",
+      "source": "Sync all accounts",
+      "stage": "A",
+      "group_id": "P7A1-G180"
+    }
+  ],
+  "groups": [
+    {
+      "id": "P7A1-G001",
+      "sources": [
+        "Copy email address"
+      ],
+      "keys": [
+        "contacts.action.copy_email"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G002",
+      "sources": [
+        "Delete forever"
+      ],
+      "keys": [
+        "contacts.action.delete_forever",
+        "js.contacts.forever.confirm"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G003",
+      "sources": [
+        "Delete forever…"
+      ],
+      "keys": [
+        "contacts.action.delete_forever_menu"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G004",
+      "sources": [
+        "Duplicate to…"
+      ],
+      "keys": [
+        "contacts.action.duplicate"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G005",
+      "sources": [
+        "Edit"
+      ],
+      "keys": [
+        "contacts.action.edit"
+      ],
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.compose.link.edit",
+          "translation": "編集"
+        }
+      ]
+    },
+    {
+      "id": "P7A1-G006",
+      "sources": [
+        "Edit contact"
+      ],
+      "keys": [
+        "contacts.action.edit_label"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G007",
+      "sources": [
+        "Edit…"
+      ],
+      "keys": [
+        "contacts.action.edit_menu"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G008",
+      "sources": [
+        "Email contact"
+      ],
+      "keys": [
+        "contacts.action.email"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G009",
+      "sources": [
+        "Export vCard"
+      ],
+      "keys": [
+        "contacts.action.export"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G010",
+      "sources": [
+        "Export vCards"
+      ],
+      "keys": [
+        "contacts.action.export_many"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G011",
+      "sources": [
+        "Show messages"
+      ],
+      "keys": [
+        "contacts.action.messages"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G012",
+      "sources": [
+        "Move to…"
+      ],
+      "keys": [
+        "contacts.action.move"
+      ],
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.actions.move",
+          "translation": "移動…"
+        }
+      ]
+    },
+    {
+      "id": "P7A1-G013",
+      "sources": [
+        "Restore"
+      ],
+      "keys": [
+        "contacts.action.restore"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G014",
+      "sources": [
+        "Restore to…"
+      ],
+      "keys": [
+        "contacts.action.restore_to"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G015",
+      "sources": [
+        "Move to Trash"
+      ],
+      "keys": [
+        "contacts.action.trash"
+      ],
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.delete_all.spam.confirm",
+          "translation": "ゴミ箱に移動"
+        }
+      ]
+    },
+    {
+      "id": "P7A1-G016",
+      "sources": [
+        "Contact actions"
+      ],
+      "keys": [
+        "contacts.actions"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G017",
+      "sources": [
+        "Messages"
+      ],
+      "keys": [
+        "contacts.activity.messages",
+        "contacts.column.messages",
+        "js.contacts.card_field.messages",
+        "js.contacts.column.messages"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G018",
+      "sources": [
+        "(No subject)"
+      ],
+      "keys": [
+        "contacts.activity.no_subject"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G019",
+      "sources": [
+        "Recent activity"
+      ],
+      "keys": [
+        "contacts.activity.recent"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G020",
+      "sources": [
+        "Top 10"
+      ],
+      "keys": [
+        "contacts.activity.top"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G021",
+      "sources": [
+        "Address book"
+      ],
+      "keys": [
+        "contacts.address_book",
+        "settings.contact_sync.address_book"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G022",
+      "sources": [
+        "All contacts"
+      ],
+      "keys": [
+        "contacts.all"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G023",
+      "sources": [
+        "Choose contact profile picture"
+      ],
+      "keys": [
+        "contacts.avatar.choose"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G024",
+      "sources": [
+        "Close profile picture preview"
+      ],
+      "keys": [
+        "contacts.avatar.close"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G025",
+      "sources": [
+        "Contact profile picture"
+      ],
+      "keys": [
+        "contacts.avatar.contact_alt",
+        "js.contacts.avatar.alt"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G026",
+      "sources": [
+        "Remove picture"
+      ],
+      "keys": [
+        "contacts.avatar.remove"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G027",
+      "sources": [
+        "Profile picture"
+      ],
+      "keys": [
+        "contacts.avatar.title"
+      ],
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.avatar.alt",
+          "translation": "プロフィール画像"
+        }
+      ]
+    },
+    {
+      "id": "P7A1-G028",
+      "sources": [
+        "New main location"
+      ],
+      "keys": [
+        "contacts.book_sort.places",
+        "contacts.unresolved.new_home"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G029",
+      "sources": [
+        "Search contacts"
+      ],
+      "keys": [
+        "contacts.book_sort.search",
+        "contacts.search",
+        "js.contacts.search"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G030",
+      "sources": [
+        "Select all"
+      ],
+      "keys": [
+        "contacts.book_sort.select_all"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G031",
+      "sources": [
+        "Choose new main locations"
+      ],
+      "keys": [
+        "contacts.book_sort.title"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G032",
+      "sources": [
+        "Choose…"
+      ],
+      "keys": [
+        "contacts.book_stop.choose",
+        "js.contacts.book_stop.choose"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G033",
+      "sources": [
+        "Card"
+      ],
+      "keys": [
+        "contacts.card_kind.card"
+      ],
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.card_layout.card",
+          "translation": "カード"
+        }
+      ]
+    },
+    {
+      "id": "P7A1-G034",
+      "sources": [
+        "Local card"
+      ],
+      "keys": [
+        "contacts.card_kind.local"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G035",
+      "sources": [
+        "Provider card"
+      ],
+      "keys": [
+        "contacts.card_kind.provider"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G036",
+      "sources": [
+        "Sync target"
+      ],
+      "keys": [
+        "contacts.card_kind.target"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G037",
+      "sources": [
+        "Northwind Studio"
+      ],
+      "keys": [
+        "contacts.card_layout.sample_organization"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G038",
+      "sources": [
+        "Product designer"
+      ],
+      "keys": [
+        "contacts.card_layout.sample_title"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G039",
+      "sources": [
+        "Interaction"
+      ],
+      "keys": [
+        "contacts.column.date",
+        "contacts.sort.last_interaction",
+        "js.contacts.card_field.date",
+        "js.contacts.column.date",
+        "js.contacts.sort.last_interaction"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G040",
+      "sources": [
+        "Email"
+      ],
+      "keys": [
+        "contacts.column.email",
+        "contacts.field.email",
+        "js.contacts.card_field.email",
+        "js.contacts.column.email"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G041",
+      "sources": [
+        "Main location"
+      ],
+      "keys": [
+        "contacts.column.home",
+        "contacts.import.store_in",
+        "contacts.stored_in",
+        "js.contacts.card_field.home",
+        "js.contacts.column.home"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G042",
+      "sources": [
+        "Name"
+      ],
+      "keys": [
+        "contacts.column.name",
+        "contacts.field.name",
+        "contacts.sort.name",
+        "js.contacts.card_field.name",
+        "js.contacts.column.name",
+        "js.contacts.sort.name"
+      ],
+      "reviewed_exact_candidates": [
+        {
+          "key": "setup.personal.name",
+          "translation": "名前"
+        }
+      ]
+    },
+    {
+      "id": "P7A1-G043",
+      "sources": [
+        "Notes"
+      ],
+      "keys": [
+        "contacts.column.notes",
+        "contacts.field.notes",
+        "js.contacts.card_field.notes",
+        "js.contacts.column.notes"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G044",
+      "sources": [
+        "Organization"
+      ],
+      "keys": [
+        "contacts.column.organization",
+        "contacts.field.organization",
+        "js.contacts.card_field.organization",
+        "js.contacts.column.organization"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G045",
+      "sources": [
+        "Phone"
+      ],
+      "keys": [
+        "contacts.column.phone",
+        "contacts.field.phone",
+        "js.contacts.card_field.phone",
+        "js.contacts.column.phone"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G046",
+      "sources": [
+        "Gofer Sync"
+      ],
+      "keys": [
+        "contacts.column.sync",
+        "js.contacts.column.sync"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G047",
+      "sources": [
+        "Job title"
+      ],
+      "keys": [
+        "contacts.column.title",
+        "js.contacts.card_field.title",
+        "js.contacts.column.title"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G048",
+      "sources": [
+        "Add"
+      ],
+      "keys": [
+        "contacts.edit.add"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G049",
+      "sources": [
+        "Add another email"
+      ],
+      "keys": [
+        "contacts.edit.add_email"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G050",
+      "sources": [
+        "Add another phone"
+      ],
+      "keys": [
+        "contacts.edit.add_phone"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G051",
+      "sources": [
+        "Close contact editor"
+      ],
+      "keys": [
+        "contacts.edit.close"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G052",
+      "sources": [
+        "Email label"
+      ],
+      "keys": [
+        "contacts.edit.email_label"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G053",
+      "sources": [
+        "Phone label"
+      ],
+      "keys": [
+        "contacts.edit.phone_label"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G054",
+      "sources": [
+        "Remove email"
+      ],
+      "keys": [
+        "contacts.edit.remove_email"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G055",
+      "sources": [
+        "Remove phone"
+      ],
+      "keys": [
+        "contacts.edit.remove_phone"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G056",
+      "sources": [
+        "Save changes"
+      ],
+      "keys": [
+        "contacts.edit.save"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G057",
+      "sources": [
+        "Save contact"
+      ],
+      "keys": [
+        "contacts.edit.save_contact"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G058",
+      "sources": [
+        "Set up Gofer Sync"
+      ],
+      "keys": [
+        "contacts.edit.setup_sync",
+        "contacts.setup.title"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G059",
+      "sources": [
+        "Export all"
+      ],
+      "keys": [
+        "contacts.export_all"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G060",
+      "sources": [
+        "Additional emails"
+      ],
+      "keys": [
+        "contacts.field.additional_emails"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G061",
+      "sources": [
+        "Additional phones"
+      ],
+      "keys": [
+        "contacts.field.additional_phones"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G062",
+      "sources": [
+        "Empty"
+      ],
+      "keys": [
+        "contacts.field.empty"
+      ],
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.size.empty",
+          "translation": "空"
+        }
+      ]
+    },
+    {
+      "id": "P7A1-G063",
+      "sources": [
+        "Field"
+      ],
+      "keys": [
+        "contacts.field.field"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G064",
+      "sources": [
+        "Title"
+      ],
+      "keys": [
+        "contacts.field.title"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G065",
+      "sources": [
+        "Activity"
+      ],
+      "keys": [
+        "contacts.filters.activity"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G066",
+      "sources": [
+        "Any activity"
+      ],
+      "keys": [
+        "contacts.filters.any_activity"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G067",
+      "sources": [
+        "Any sync location"
+      ],
+      "keys": [
+        "contacts.filters.any_location"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G068",
+      "sources": [
+        "Any origin"
+      ],
+      "keys": [
+        "contacts.filters.any_origin"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G069",
+      "sources": [
+        "Filter contacts"
+      ],
+      "keys": [
+        "contacts.filters.label"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G070",
+      "sources": [
+        "No messages"
+      ],
+      "keys": [
+        "contacts.filters.no_messages",
+        "js.contacts.filter.no_messages"
+      ],
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.pagination.none",
+          "translation": "メールはありません"
+        },
+        {
+          "key": "mail.pagination.none",
+          "translation": "メールはありません"
+        }
+      ]
+    },
+    {
+      "id": "P7A1-G071",
+      "sources": [
+        "Origin"
+      ],
+      "keys": [
+        "contacts.filters.origin"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G072",
+      "sources": [
+        "Seen in mail"
+      ],
+      "keys": [
+        "contacts.filters.seen",
+        "js.contacts.filter.seen"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G073",
+      "sources": [
+        "Google Contacts"
+      ],
+      "keys": [
+        "contacts.google_contacts"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G074",
+      "sources": [
+        "vCard file"
+      ],
+      "keys": [
+        "contacts.import.file"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G075",
+      "sources": [
+        "Gofer local"
+      ],
+      "keys": [
+        "contacts.import.gofer_local"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G076",
+      "sources": [
+        "Gofer Sync"
+      ],
+      "keys": [
+        "contacts.import.gofer_sync"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G077",
+      "sources": [
+        "Import progress"
+      ],
+      "keys": [
+        "contacts.import.progress"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G078",
+      "sources": [
+        "Import contacts"
+      ],
+      "keys": [
+        "contacts.import.submit"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G079",
+      "sources": [
+        "Import vCard"
+      ],
+      "keys": [
+        "contacts.import_vcard"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G080",
+      "sources": [
+        "Suggestions"
+      ],
+      "keys": [
+        "contacts.insight.title"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G081",
+      "sources": [
+        "Alternate"
+      ],
+      "keys": [
+        "contacts.label.alternate"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G082",
+      "sources": [
+        "Assistant"
+      ],
+      "keys": [
+        "contacts.label.assistant"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G083",
+      "sources": [
+        "Fax"
+      ],
+      "keys": [
+        "contacts.label.fax"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G084",
+      "sources": [
+        "Home"
+      ],
+      "keys": [
+        "contacts.label.home"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G085",
+      "sources": [
+        "Mobile"
+      ],
+      "keys": [
+        "contacts.label.mobile"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G086",
+      "sources": [
+        "Other"
+      ],
+      "keys": [
+        "contacts.label.other"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G087",
+      "sources": [
+        "Work"
+      ],
+      "keys": [
+        "contacts.label.work"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G088",
+      "sources": [
+        "New contact"
+      ],
+      "keys": [
+        "contacts.new",
+        "js.contacts.new"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G089",
+      "sources": [
+        "Create contact"
+      ],
+      "keys": [
+        "contacts.new_save"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G090",
+      "sources": [
+        "Look for address books"
+      ],
+      "keys": [
+        "contacts.other_books.discover",
+        "contacts.sidebar_menu.find_books"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G091",
+      "sources": [
+        "Other address books"
+      ],
+      "keys": [
+        "contacts.other_books.title"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G092",
+      "sources": [
+        "Outlook Contacts"
+      ],
+      "keys": [
+        "contacts.outlook_contacts"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G093",
+      "sources": [
+        "Jane Doe"
+      ],
+      "keys": [
+        "contacts.placeholder.name"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G094",
+      "sources": [
+        "Product lead"
+      ],
+      "keys": [
+        "contacts.placeholder.title"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G095",
+      "sources": [
+        "Select all contacts"
+      ],
+      "keys": [
+        "contacts.select.all",
+        "js.contacts.select_all"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G096",
+      "sources": [
+        "Select contact"
+      ],
+      "keys": [
+        "contacts.select.contact"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G097",
+      "sources": [
+        "Select contacts"
+      ],
+      "keys": [
+        "contacts.select.label"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G098",
+      "sources": [
+        "Write to the selected contacts"
+      ],
+      "keys": [
+        "contacts.selection.compose"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G099",
+      "sources": [
+        "Delete the selected contacts forever"
+      ],
+      "keys": [
+        "contacts.selection.delete_forever"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G100",
+      "sources": [
+        "Export the selected contacts"
+      ],
+      "keys": [
+        "contacts.selection.export"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G101",
+      "sources": [
+        "Restore the selected contacts"
+      ],
+      "keys": [
+        "contacts.selection.restore"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G102",
+      "sources": [
+        "Cancel sync setup"
+      ],
+      "keys": [
+        "contacts.setup.cancel"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G103",
+      "sources": [
+        "Choose the primary email"
+      ],
+      "keys": [
+        "contacts.setup.choose_primary.email"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G104",
+      "sources": [
+        "Choose the primary name"
+      ],
+      "keys": [
+        "contacts.setup.choose_primary.name"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G105",
+      "sources": [
+        "Choose the primary notes"
+      ],
+      "keys": [
+        "contacts.setup.choose_primary.notes"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G106",
+      "sources": [
+        "Choose the primary organization"
+      ],
+      "keys": [
+        "contacts.setup.choose_primary.organization"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G107",
+      "sources": [
+        "Choose the primary phone"
+      ],
+      "keys": [
+        "contacts.setup.choose_primary.phone"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G108",
+      "sources": [
+        "Choose the primary title"
+      ],
+      "keys": [
+        "contacts.setup.choose_primary.title"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G109",
+      "sources": [
+        "Email"
+      ],
+      "keys": [
+        "contacts.setup.match_email"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G110",
+      "sources": [
+        "Recommended"
+      ],
+      "keys": [
+        "contacts.setup.recommended"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G111",
+      "sources": [
+        "Review values"
+      ],
+      "keys": [
+        "contacts.setup.review"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G112",
+      "sources": [
+        "Search manually"
+      ],
+      "keys": [
+        "contacts.setup.search_manually"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G113",
+      "sources": [
+        "Account settings"
+      ],
+      "keys": [
+        "contacts.sidebar_menu.account_settings"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G114",
+      "sources": [
+        "Export these contacts"
+      ],
+      "keys": [
+        "contacts.sidebar_menu.export_here"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G115",
+      "sources": [
+        "Import vCard here"
+      ],
+      "keys": [
+        "contacts.sidebar_menu.import_here"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G116",
+      "sources": [
+        "New contact here"
+      ],
+      "keys": [
+        "contacts.sidebar_menu.new_here"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G117",
+      "sources": [
+        "Sync contacts now"
+      ],
+      "keys": [
+        "contacts.sidebar_menu.sync_now"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G118",
+      "sources": [
+        "Sort contacts"
+      ],
+      "keys": [
+        "contacts.sort.label"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G119",
+      "sources": [
+        "Sync all contacts"
+      ],
+      "keys": [
+        "contacts.sync.all"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G120",
+      "sources": [
+        "Enable Gofer Sync"
+      ],
+      "keys": [
+        "contacts.sync.enable"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G121",
+      "sources": [
+        "Sync locations"
+      ],
+      "keys": [
+        "contacts.sync.locations"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G122",
+      "sources": [
+        "Sync now"
+      ],
+      "keys": [
+        "contacts.sync.now"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G123",
+      "sources": [
+        "Sync status"
+      ],
+      "keys": [
+        "contacts.sync.status_label"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G124",
+      "sources": [
+        "Gofer Sync"
+      ],
+      "keys": [
+        "contacts.sync.title"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G125",
+      "sources": [
+        "Empty Trash"
+      ],
+      "keys": [
+        "contacts.trash.empty"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G126",
+      "sources": [
+        "Resolve…"
+      ],
+      "keys": [
+        "contacts.unresolved.open"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G127",
+      "sources": [
+        "Back to contacts"
+      ],
+      "keys": [
+        "contacts.view.back"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G128",
+      "sources": [
+        "Contact"
+      ],
+      "keys": [
+        "contacts.view.contact"
+      ],
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.filters.participant",
+          "translation": "連絡先"
+        },
+        {
+          "key": "mail.filters.contact",
+          "translation": "連絡先"
+        },
+        {
+          "key": "js.compose.suggest.contact",
+          "translation": "連絡先"
+        }
+      ]
+    },
+    {
+      "id": "P7A1-G129",
+      "sources": [
+        "Select a contact"
+      ],
+      "keys": [
+        "contacts.view.empty_title",
+        "js.contacts.none_open.title"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G130",
+      "sources": [
+        "Add Account"
+      ],
+      "keys": [
+        "dav.add_account"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G131",
+      "sources": [
+        "Add email"
+      ],
+      "keys": [
+        "dav.add_email"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G132",
+      "sources": [
+        "Address book name"
+      ],
+      "keys": [
+        "dav.address_book_name",
+        "settings.contact_sync.book_name"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G133",
+      "sources": [
+        "Address books to sync"
+      ],
+      "keys": [
+        "dav.address_books_to_sync"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G134",
+      "sources": [
+        "Calendar name"
+      ],
+      "keys": [
+        "dav.calendar_name"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G135",
+      "sources": [
+        "Calendars to sync"
+      ],
+      "keys": [
+        "dav.calendars_to_sync"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G136",
+      "sources": [
+        "Create"
+      ],
+      "keys": [
+        "dav.create"
+      ],
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.move.create",
+          "translation": "作成"
+        }
+      ]
+    },
+    {
+      "id": "P7A1-G137",
+      "sources": [
+        "Create account"
+      ],
+      "keys": [
+        "dav.create_account"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G138",
+      "sources": [
+        "Default for new contacts"
+      ],
+      "keys": [
+        "dav.default_for_new",
+        "settings.contact_sync.default_book"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G139",
+      "sources": [
+        "Find address books"
+      ],
+      "keys": [
+        "dav.find_address_books",
+        "settings.contact_sync.find_books"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G140",
+      "sources": [
+        "Find calendars"
+      ],
+      "keys": [
+        "dav.find_calendars"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G141",
+      "sources": [
+        "New address book"
+      ],
+      "keys": [
+        "dav.new_address_book",
+        "settings.contact_sync.new_book"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G142",
+      "sources": [
+        "New calendar"
+      ],
+      "keys": [
+        "dav.new_calendar"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G143",
+      "sources": [
+        "Password or app password"
+      ],
+      "keys": [
+        "dav.password",
+        "settings.contact_sync.password"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G144",
+      "sources": [
+        "Server URL"
+      ],
+      "keys": [
+        "dav.server_url"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G145",
+      "sources": [
+        "Choose image"
+      ],
+      "keys": [
+        "js.contacts.avatar.choose"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G146",
+      "sources": [
+        "Replace"
+      ],
+      "keys": [
+        "js.contacts.avatar.replace"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G147",
+      "sources": [
+        "Gofer Local"
+      ],
+      "keys": [
+        "js.contacts.book_sort.local"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G148",
+      "sources": [
+        "Select all"
+      ],
+      "keys": [
+        "js.contacts.book_sort.select_all"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G149",
+      "sources": [
+        "Select none"
+      ],
+      "keys": [
+        "js.contacts.book_sort.select_none"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G150",
+      "sources": [
+        "Change…"
+      ],
+      "keys": [
+        "js.contacts.book_stop.change"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G151",
+      "sources": [
+        "Avatar"
+      ],
+      "keys": [
+        "js.contacts.card_field.avatar"
+      ],
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.card_field.avatar",
+          "translation": "アバター"
+        }
+      ]
+    },
+    {
+      "id": "P7A1-G152",
+      "sources": [
+        "Gofer Sync status"
+      ],
+      "keys": [
+        "js.contacts.card_field.sync"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G153",
+      "sources": [
+        "Contact"
+      ],
+      "keys": [
+        "js.contacts.contact"
+      ],
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.filters.participant",
+          "translation": "連絡先"
+        },
+        {
+          "key": "mail.filters.contact",
+          "translation": "連絡先"
+        },
+        {
+          "key": "js.compose.suggest.contact",
+          "translation": "連絡先"
+        }
+      ]
+    },
+    {
+      "id": "P7A1-G154",
+      "sources": [
+        "Deselect all contacts"
+      ],
+      "keys": [
+        "js.contacts.deselect_all"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G155",
+      "sources": [
+        "Contacts"
+      ],
+      "keys": [
+        "js.contacts.title",
+        "settings.contacts.provider_default"
+      ],
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.title",
+          "translation": "連絡先"
+        },
+        {
+          "key": "js.app.contacts",
+          "translation": "連絡先"
+        }
+      ]
+    },
+    {
+      "id": "P7A1-G156",
+      "sources": [
+        "Undo"
+      ],
+      "keys": [
+        "js.contacts.undo"
+      ],
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.format.undo",
+          "translation": "元に戻す"
+        }
+      ]
+    },
+    {
+      "id": "P7A1-G157",
+      "sources": [
+        "App password"
+      ],
+      "keys": [
+        "settings.contact_sync.app_password"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G158",
+      "sources": [
+        "Attempt URL autodiscover"
+      ],
+      "keys": [
+        "settings.contact_sync.autodiscover"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G159",
+      "sources": [
+        "Base URL"
+      ],
+      "keys": [
+        "settings.contact_sync.base_url"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G160",
+      "sources": [
+        "Create"
+      ],
+      "keys": [
+        "settings.contact_sync.create"
+      ],
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.move.create",
+          "translation": "作成"
+        }
+      ]
+    },
+    {
+      "id": "P7A1-G161",
+      "sources": [
+        "Connect and discover address books"
+      ],
+      "keys": [
+        "settings.contact_sync.discover_books"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G162",
+      "sources": [
+        "Exact address book URL"
+      ],
+      "keys": [
+        "settings.contact_sync.exact_url"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G163",
+      "sources": [
+        "Enter address book URL manually"
+      ],
+      "keys": [
+        "settings.contact_sync.manual_url"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G164",
+      "sources": [
+        "Optional"
+      ],
+      "keys": [
+        "settings.contact_sync.optional"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G165",
+      "sources": [
+        "Rename"
+      ],
+      "keys": [
+        "settings.contact_sync.rename"
+      ],
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.common.rename",
+          "translation": "名前を変更"
+        }
+      ]
+    },
+    {
+      "id": "P7A1-G166",
+      "sources": [
+        "Selected address books"
+      ],
+      "keys": [
+        "settings.contact_sync.selected_books"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G167",
+      "sources": [
+        "Contact sync"
+      ],
+      "keys": [
+        "settings.contact_sync.title"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G168",
+      "sources": [
+        "Account contacts"
+      ],
+      "keys": [
+        "settings.contacts.account_contacts"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G169",
+      "sources": [
+        "Account sync"
+      ],
+      "keys": [
+        "settings.contacts.account_sync"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G170",
+      "sources": [
+        "Auto-create observed contacts"
+      ],
+      "keys": [
+        "settings.contacts.auto_create_title"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G171",
+      "sources": [
+        "Connect account"
+      ],
+      "keys": [
+        "settings.contacts.connect_account"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G172",
+      "sources": [
+        "Delete discovered contacts"
+      ],
+      "keys": [
+        "settings.contacts.delete_discovered_title"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G173",
+      "sources": [
+        "Local contacts"
+      ],
+      "keys": [
+        "settings.contacts.local_title"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G174",
+      "sources": [
+        "Manage"
+      ],
+      "keys": [
+        "settings.contacts.manage"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G175",
+      "sources": [
+        "Provider sync"
+      ],
+      "keys": [
+        "settings.contacts.provider_title"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G176",
+      "sources": [
+        "Recipients"
+      ],
+      "keys": [
+        "settings.contacts.recipients"
+      ],
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.filters.to",
+          "translation": "宛先"
+        },
+        {
+          "key": "mail.filters.recipients",
+          "translation": "宛先"
+        }
+      ]
+    },
+    {
+      "id": "P7A1-G177",
+      "sources": [
+        "Senders"
+      ],
+      "keys": [
+        "settings.contacts.senders"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G178",
+      "sources": [
+        "Discovery sources"
+      ],
+      "keys": [
+        "settings.contacts.sources_title"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G179",
+      "sources": [
+        "Sync"
+      ],
+      "keys": [
+        "settings.contacts.sync"
+      ],
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A1-G180",
+      "sources": [
+        "Sync all accounts"
+      ],
+      "keys": [
+        "settings.contacts.sync_all"
+      ],
+      "reviewed_exact_candidates": []
+    }
+  ],
+  "variants": [
+    {
+      "type": "単数・複数",
+      "sources": [
+        "Contact",
+        "Contacts"
+      ],
+      "keys": [
+        "contacts.view.contact",
+        "js.contacts.contact",
+        "js.contacts.title",
+        "settings.contacts.provider_default"
+      ],
+      "note": "比較候補。意味・用途と記号を確認するまでグループ統合しない。"
+    },
+    {
+      "type": "単数・複数",
+      "sources": [
+        "Export vCard",
+        "Export vCards"
+      ],
+      "keys": [
+        "contacts.action.export",
+        "contacts.action.export_many"
+      ],
+      "note": "比較候補。意味・用途と記号を確認するまでグループ統合しない。"
+    },
+    {
+      "type": "大文字・小文字",
+      "sources": [
+        "Name",
+        "name"
+      ],
+      "keys": [
+        "contacts.column.name",
+        "contacts.field.name",
+        "contacts.sort.name",
+        "js.contacts.card_field.name",
+        "js.contacts.column.name",
+        "js.contacts.sort.name",
+        "contacts.setup.match_name"
+      ],
+      "note": "比較候補。意味・用途と記号を確認するまでグループ統合しない。"
+    },
+    {
+      "type": "大文字・小文字",
+      "sources": [
+        "Phone",
+        "phone"
+      ],
+      "keys": [
+        "contacts.column.phone",
+        "contacts.field.phone",
+        "js.contacts.card_field.phone",
+        "js.contacts.column.phone",
+        "contacts.setup.match_phone"
+      ],
+      "note": "比較候補。意味・用途と記号を確認するまでグループ統合しない。"
+    },
+    {
+      "type": "省略記号",
+      "sources": [
+        "Delete forever",
+        "Delete forever…"
+      ],
+      "keys": [
+        "contacts.action.delete_forever",
+        "js.contacts.forever.confirm",
+        "contacts.action.delete_forever_menu"
+      ],
+      "note": "比較候補。意味・用途と記号を確認するまでグループ統合しない。"
+    },
+    {
+      "type": "省略記号",
+      "sources": [
+        "Edit",
+        "Edit…"
+      ],
+      "keys": [
+        "contacts.action.edit",
+        "contacts.action.edit_menu"
+      ],
+      "note": "比較候補。意味・用途と記号を確認するまでグループ統合しない。"
+    },
+    {
+      "type": "同義候補",
+      "sources": [
+        "Find address books",
+        "Look for address books"
+      ],
+      "keys": [
+        "dav.find_address_books",
+        "settings.contact_sync.find_books",
+        "contacts.other_books.discover",
+        "contacts.sidebar_menu.find_books"
+      ],
+      "note": "比較候補。意味・用途と記号を確認するまでグループ統合しない。"
+    },
+    {
+      "type": "同義候補",
+      "sources": [
+        "Choose…",
+        "Choose a place"
+      ],
+      "keys": [
+        "contacts.book_stop.choose",
+        "js.contacts.book_stop.choose",
+        "contacts.place.choose"
+      ],
+      "note": "比較候補。意味・用途と記号を確認するまでグループ統合しない。"
+    },
+    {
+      "type": "大文字・小文字",
+      "sources": [
+        "Gofer local",
+        "Gofer Local"
+      ],
+      "keys": [
+        "contacts.import.gofer_local",
+        "js.contacts.book_sort.local"
+      ],
+      "note": "比較候補。用途と記号を確認するまで統合しない。"
+    },
+    {
+      "type": "単数・複数",
+      "sources": [
+        "Select contact",
+        "Select contacts"
+      ],
+      "keys": [
+        "contacts.select.contact",
+        "contacts.select.label"
+      ],
+      "note": "比較候補。用途と記号を確認するまで統合しない。"
+    },
+    {
+      "type": "同義候補",
+      "sources": [
+        "Profile picture",
+        "Contact profile picture"
+      ],
+      "keys": [
+        "contacts.avatar.title",
+        "contacts.avatar.contact_alt",
+        "js.contacts.avatar.alt"
+      ],
+      "note": "意味と対象が一致する場合のみ訳語を揃える。"
+    }
+  ],
+  "proposed_batches": [
+    {
+      "id": "P7-A1-1",
+      "groups": [
+        "P7A1-G001",
+        "P7A1-G002",
+        "P7A1-G003",
+        "P7A1-G004",
+        "P7A1-G005",
+        "P7A1-G006",
+        "P7A1-G007",
+        "P7A1-G008",
+        "P7A1-G009",
+        "P7A1-G010",
+        "P7A1-G011",
+        "P7A1-G012",
+        "P7A1-G013",
+        "P7A1-G014",
+        "P7A1-G015",
+        "P7A1-G016",
+        "P7A1-G017",
+        "P7A1-G018",
+        "P7A1-G019",
+        "P7A1-G020",
+        "P7A1-G021",
+        "P7A1-G022",
+        "P7A1-G023",
+        "P7A1-G024",
+        "P7A1-G025",
+        "P7A1-G026",
+        "P7A1-G027",
+        "P7A1-G028",
+        "P7A1-G029",
+        "P7A1-G030",
+        "P7A1-G031",
+        "P7A1-G032",
+        "P7A1-G033",
+        "P7A1-G034",
+        "P7A1-G035",
+        "P7A1-G036",
+        "P7A1-G037",
+        "P7A1-G038",
+        "P7A1-G039",
+        "P7A1-G040",
+        "P7A1-G041",
+        "P7A1-G042",
+        "P7A1-G043",
+        "P7A1-G044",
+        "P7A1-G045",
+        "P7A1-G046",
+        "P7A1-G047",
+        "P7A1-G048",
+        "P7A1-G049",
+        "P7A1-G050",
+        "P7A1-G051",
+        "P7A1-G052",
+        "P7A1-G053",
+        "P7A1-G054",
+        "P7A1-G055",
+        "P7A1-G056",
+        "P7A1-G057",
+        "P7A1-G058",
+        "P7A1-G059",
+        "P7A1-G060",
+        "P7A1-G061",
+        "P7A1-G062",
+        "P7A1-G063",
+        "P7A1-G064",
+        "P7A1-G065",
+        "P7A1-G066",
+        "P7A1-G067",
+        "P7A1-G068",
+        "P7A1-G069",
+        "P7A1-G070",
+        "P7A1-G071",
+        "P7A1-G072",
+        "P7A1-G073",
+        "P7A1-G074",
+        "P7A1-G075",
+        "P7A1-G076",
+        "P7A1-G077",
+        "P7A1-G078",
+        "P7A1-G079",
+        "P7A1-G080",
+        "P7A1-G081",
+        "P7A1-G082",
+        "P7A1-G083",
+        "P7A1-G084",
+        "P7A1-G085",
+        "P7A1-G086",
+        "P7A1-G087",
+        "P7A1-G088",
+        "P7A1-G089",
+        "P7A1-G090"
+      ]
+    },
+    {
+      "id": "P7-A1-2",
+      "groups": [
+        "P7A1-G091",
+        "P7A1-G092",
+        "P7A1-G093",
+        "P7A1-G094",
+        "P7A1-G095",
+        "P7A1-G096",
+        "P7A1-G097",
+        "P7A1-G098",
+        "P7A1-G099",
+        "P7A1-G100",
+        "P7A1-G101",
+        "P7A1-G102",
+        "P7A1-G103",
+        "P7A1-G104",
+        "P7A1-G105",
+        "P7A1-G106",
+        "P7A1-G107",
+        "P7A1-G108",
+        "P7A1-G109",
+        "P7A1-G110",
+        "P7A1-G111",
+        "P7A1-G112",
+        "P7A1-G113",
+        "P7A1-G114",
+        "P7A1-G115",
+        "P7A1-G116",
+        "P7A1-G117",
+        "P7A1-G118",
+        "P7A1-G119",
+        "P7A1-G120",
+        "P7A1-G121",
+        "P7A1-G122",
+        "P7A1-G123",
+        "P7A1-G124",
+        "P7A1-G125",
+        "P7A1-G126",
+        "P7A1-G127",
+        "P7A1-G128",
+        "P7A1-G129",
+        "P7A1-G130",
+        "P7A1-G131",
+        "P7A1-G132",
+        "P7A1-G133",
+        "P7A1-G134",
+        "P7A1-G135",
+        "P7A1-G136",
+        "P7A1-G137",
+        "P7A1-G138",
+        "P7A1-G139",
+        "P7A1-G140",
+        "P7A1-G141",
+        "P7A1-G142",
+        "P7A1-G143",
+        "P7A1-G144",
+        "P7A1-G145",
+        "P7A1-G146",
+        "P7A1-G147",
+        "P7A1-G148",
+        "P7A1-G149",
+        "P7A1-G150",
+        "P7A1-G151",
+        "P7A1-G152",
+        "P7A1-G153",
+        "P7A1-G154",
+        "P7A1-G155",
+        "P7A1-G156",
+        "P7A1-G157",
+        "P7A1-G158",
+        "P7A1-G159",
+        "P7A1-G160",
+        "P7A1-G161",
+        "P7A1-G162",
+        "P7A1-G163",
+        "P7A1-G164",
+        "P7A1-G165",
+        "P7A1-G166",
+        "P7A1-G167",
+        "P7A1-G168",
+        "P7A1-G169",
+        "P7A1-G170",
+        "P7A1-G171",
+        "P7A1-G172",
+        "P7A1-G173",
+        "P7A1-G174",
+        "P7A1-G175",
+        "P7A1-G176",
+        "P7A1-G177",
+        "P7A1-G178",
+        "P7A1-G179",
+        "P7A1-G180"
+      ]
+    }
+  ]
+}
