@@ -739,6 +739,16 @@ G067の空同期先フォールバック、Interactionの通常・ゴミ箱表�
 
 P7-A1-2は98キー／90グループ、初回対訳85行。初回翻訳 `49976f685e06d2f151f88193179f5365db2d1eea` からユーザー確定13キーと機能監査3キーの計16キー／16グループを修正。維持率は82/98キー（83.67%）、74/90グループ（82.22%）、翻訳基準HEADからの最終辞書差分は94キー。修正 `dcdd4301c8cddfd5c4f3eb87ed01d9e9a9c44660` のChatGPT最終独立レビューはPASS。正規スクリプトでreviewed 94、intentional_english 4を登録し、保留はない。
 
-P7-A1-1は133キー（reviewed 129、intentional_english 4）、P7-A1-2は98キー（reviewed 94、intentional_english 4）。固定231キー（reviewed 223、intentional_english 8）の翻訳・レビュー・進捗確定は完了した。連絡先・アドレス帳領域全体の完了ではなく、延期したB 78／C 54／D 3キーを後続工程の対象抽出に反映する。P7-A2の対象調査は未着手。全体進捗はuntranslated 5,750、translated 116、reviewed 1,774、intentional_english 20、context_needed 0、合計7,660。
+P7-A1-1は133キー（reviewed 129、intentional_english 4）、P7-A1-2は98キー（reviewed 94、intentional_english 4）。固定231キー（reviewed 223、intentional_english 8）の翻訳・レビュー・進捗確定は完了した。連絡先・アドレス帳領域全体の完了ではなく、延期したB 78／C 54／D 3キーを後続工程の対象抽出に反映する。P7-A1確定時点ではP7-A2の対象調査は未着手だった。全体進捗はuntranslated 5,750、translated 116、reviewed 1,774、intentional_english 20、context_needed 0、合計7,660。
 
 実機確認には保存先・同期先、最新アクティビティの通常・ゴミ箱表示、メール履歴フィルター、G067の空同期先フォールバック、Gofer Syncの値選択と長い見出し、同期先で削除された連絡先の処理方法選択、サイドバーメニュー、CardDAV／CalDAV接続とURL入力、プロフィール画像の選択・変更を引き継ぐ。ブラウザ・実機確認は未実施。詳細は [P7-A1対象調査](P7A1_SCOPE.md) を参照。
+
+### P7-A2-1：予定の単語・ラベルの翻訳レビューと進捗確定
+
+固定対象102キー／95グループ、初回対訳93行。初回翻訳 `b059957237c9698a33793fed18a976f8d0269a7e` の後、ユーザー直接提案4グループ／5キー、ChatGPT提案・ユーザー承認済み6グループ／6キーを反映し、Codex機能監査追加修正は0キー。初回翻訳維持率は91/102キー（89.22%）、85/95グループ（89.47%）、翻訳基準HEADからの最終辞書差分は102キー。最終翻訳 `4bdcacbd056a782b02390dfd64bd8c326b863fd6` のChatGPT最終独立レビューはPASS。正規進捗スクリプトで全102キーをreviewedに登録し、intentional_english・context_needed・保留は0キー。
+
+静的監査ではGoogle CalendarとCalDAVは基本的にBusy／Free、Outlook由来の既存予定はAway／Tentative／Working elsewhereも保持し、Goferの通常選択肢はBusy／Freeで既存の他の状態も表示されることを確認。G086の送信再試行は送信結果不明時の再送と別操作、G091とG093は同じ欠席回答、メール作成画面と共通する書式11項目の訳文は一致した。プロバイダーとの実動作確認は未実施。
+
+全体進捗はuntranslated 5,648、translated 116、reviewed 1,876、intentional_english 20、context_needed 0、計7,660。P7-A2-2の101キーは未着手で、P7-A2全体は未完了。延期したB 83／C 25／D 5キーと `P7A2_SCOPE.json` の固定集合・バッチは維持する。
+
+後続の実機確認では新しい予定の作成・編集、終日と時刻指定、空き状況とOutlook由来の追加状態、繰り返し頻度・終了条件、個々の予定と予定シリーズの操作範囲、任意参加者・主催者、招待の出欠回答と未回答の「要回答」、回答のキャンセル・送信再試行、メール作成画面との書式用語、日本語見出し・ボタンの表示幅を確認する。ブラウザ・実機確認は未実施。詳細は [P7-A2対象調査](P7A2_SCOPE.md) を参照。
