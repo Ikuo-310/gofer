@@ -508,9 +508,9 @@
       "translation_sha256": "edcb785d4438eb4e0944d294946f271812ff3561a55c24ce17df8a0228aed002"
     },
     "server.msg.security_verification_complete_sensitive_actions_are_available": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "e94d04cafc81e581d25e450ee9ce42510b6ae2f47b1551e31a346845603d34dc",
-      "translation_sha256": "5cd5699e36a8a0832971e82a28905000e61779dfff0341ac1cf093cdb815a1ad"
+      "translation_sha256": "f58cf3456f4fc18a9a1c5affeea1b775ab22f77f1abb02f31c3dc8a0d3bfb6cf"
     },
     "server.msg.that_security_change_expired_or_was_replaced": {
       "status": "translated",
