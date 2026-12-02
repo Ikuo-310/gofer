@@ -19,7 +19,7 @@
 
 ## キー集合と分類方法
 
-接頭辞全体は796キー（mail 382、js.mail 343、folder 8、folders 3、js.folders 42、js.labels 18）。うち60キーは作成・編集・アカウント間転送・予定通知など後続工程へ分離した。残る736キーに、folder/label管理画面で使うsettings.folders系10キーとsettings.account系4キー、閲覧画面のcontacts.avatar.alt/view 2キー、関連server.error 20キー・server.msg 5キー・server.text 35キーを使用文脈から追加した。
+接頭辞全体は796キー（mail 382、js.mail 343、folder 8、folders 3、js.folders 42、js.labels 18）。うち60キーは作成・編集・アカウント間転送・予定通知など後続工程へ分離した。残る736キーに、folder/label管理画面で使うsettings.folders系10キーとsettings.account系4キー、閲覧画面のcontacts.avatar.alt/view 2キー、関連server.error 20キー・server.msg 6キー・server.text 35キーを使用文脈から追加した。
 
 各分類の全キー名、進捗状態、主なテンプレート・コード、依存関係、翻訳注意点はP6B_SCOPE.jsonに格納した。
 
