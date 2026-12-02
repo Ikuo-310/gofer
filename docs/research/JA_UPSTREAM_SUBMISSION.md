@@ -60,6 +60,39 @@
 
 **応用できる点**：辞書・用語集、GoとJS両方の日付書式、言語別リスト結合、利用者に見える文言の翻訳、対象に合うテストは提出時の検討材料となる。**日本語固有の確認**：自然な日付・時刻、助数詞・複数形、引用・返信・転送、フォントと表示幅、メール件名の相互運用は日本語に合わせて判断する。中国語の接頭辞処理を日本語へ機械的に流用しない。**上流で既に利用できる仕組み**：調査時HEADでは `locales/*.json` の埋め込み・列挙、年月日形式のGo／JS処理、中国語接頭辞とリスト結合が存在する。現在の日本語Forkの実装、最新上流との差分、既存テストを提出直前に照合する。言語選択・ロケール登録は差分と現在の仕組みを確認して決め、25ファイルを提出対象として固定しない。
 
+## ルーマニア語PR #179の採用事例
+
+調査日：2026-12-03。[PR #179](https://github.com/cristianadrielbraun/gofer/pull/179) は `mese1000/gofer` の `i18n-romanian` ブランチから上流 `master` へ提出された。提出は2026-11-27 21:33 UTC、マージは2026-12-01 02:54 UTC。PR本文は、UIのルーマニア語 `ro` 辞書、設定の地域・言語からの選択、日・月・年の日付順と24時間制を説明し、`go test ./internal/i18n` の実行と起動したプレビューでのRomânăへの切り替え確認を報告している。これらはPR提出側の報告であり、本調査で再実行したものではない。
+
+マージ直前に[開発者は追加文字列を更新してマージするとコメント](https://github.com/cristianadrielbraun/gofer/pull/179#issuecomment-7299120058)した。[マージコミット `e02c7f6a7e9b979f70a146961a7e965d357bf721`](https://github.com/cristianadrielbraun/gofer/commit/e02c7f6a7e9b979f70a146961a7e965d357bf721) の記録によれば、v0.26.0以降のMarkdown作成形式、OutlookのIMAP IDLE、Gmailのリアルタイム新着メールの文字列を上流に追随し、上流で廃止されたキーを除去し、2要素認証とアドレス帳の用語を統一して用語集を追加した。PRはマージ済み。PR本文に事前相談Issueの記載はなく、リポジトリ内のRomanian関連Issue検索でも該当を確認できなかった。事前相談の有無は**未確認**であり、事前相談が不要になった根拠とはしない。
+
+マージコミットの実差分は次の**7ファイル**。既存5言語の辞書はいずれも `language.name.ro` を1キー追加している。
+
+| ファイル | 変更目的 |
+| --- | --- |
+| `internal/i18n/GLOSSARY-ro.md` | ルーマニア語の正本用語集・文体規定を追加 |
+| `internal/i18n/locales/ro.json` | ルーマニア語辞書を追加 |
+| `internal/i18n/locales/en.json` | 英語でのルーマニア語の言語名を追加 |
+| `internal/i18n/locales/de.json` | ドイツ語での言語名を追加 |
+| `internal/i18n/locales/es.json` | スペイン語での言語名を追加 |
+| `internal/i18n/locales/pt-br.json` | ブラジルポルトガル語での言語名を追加 |
+| `internal/i18n/locales/zh-cn.json` | 簡体字中国語での言語名を追加 |
+
+Go、JavaScript、CSS、テンプレート、テストコード、README、セットアップガイドはこのコミットでは変更されていない。既存実装の自動ロケール列挙を利用した、必要最小限の言語追加の参考事例である。
+
+[ルーマニア語用語集](https://github.com/cristianadrielbraun/gofer/blob/e02c7f6a7e9b979f70a146961a7e965d357bf721/internal/i18n/GLOSSARY-ro.md) はメール、その他の主要用語、文体メモで構成される。利用者への呼びかけを親称の `tu` に統一し、直訳より簡潔で自然なUI文を優先する。既存用語を統一し、文字 `ș`・`ț` はセディーユではなく下にコンマを使う。IMAP、SMTP、JMAP、CalDAV、CardDAV、IDLE、HTML、Markdownなどの技術語は維持する。
+
+用語集は、Goferの単数・複数の2形式だけではルーマニア語の20以上の数に必要な語形を直接表せない問題を説明し、「ラベル：数値」の構成を使う方針を示す。これは製品の複数形処理を変更せず、どの数でも自然になるよう訳文の構成で対応した事例である。
+
+| 比較項目 | 中国語PR #95 | ルーマニア語PR #179 |
+| --- | --- | --- |
+| マージ差分 | 25ファイル | 7ファイル |
+| 辞書・用語集 | 中国語辞書と用語集、既存3言語の追加キー | ルーマニア語辞書と用語集、既存5言語の言語名キー |
+| 実装・テスト | Go／JSの日付・リスト・件名処理、templ・生成コード、Go／JSテストを変更 | 製品実装・テストコードの変更なし。PR本文で既存Goテストと起動プレビューを報告 |
+| 文書 | READMEとセットアップガイドの中国語版・リンクを追加 | README・セットアップガイドの変更なし |
+
+事例の規模は当時の上流実装と各言語の要件に依存する。日本語固有の日付書式などに必要な実装は別途判断し、提出ファイル集合を現時点で固定しない。今回の事例を理由に、日本語プロジェクトの事前相談、v0.26.0後の正式リリース確認、日本語README・ガイドを原則作成しない方針、余計な製品変更の排除、独立レビュー・品質管理、上流追随・最終検証を簡略化しない。最新上流の規定と開発者の指示を優先する。
+
 ## 各言語のREADMEとセットアップガイド
 
 調査時HEADの[Gitツリー](https://api.github.com/repos/cristianadrielbraun/gofer/git/trees/61fe76efd4211de5dae39a1b9a7ae7f74c654ff8?recursive=1)（再帰一覧、truncated=false）ではUI辞書は英語 `en`、ドイツ語 `de`、スペイン語 `es`、ブラジルポルトガル語 `pt-br`、ルーマニア語 `ro`、簡体字中国語 `zh-cn` の6種類。ルートのREADMEは `README.md` と `README.zh-CN.md`、`docs/` のセットアップガイドは `setup.md` と `setup.zh-CN.md` のみである。[英語README](https://github.com/cristianadrielbraun/gofer/blob/61fe76efd4211de5dae39a1b9a7ae7f74c654ff8/README.md) と[英語ガイド](https://github.com/cristianadrielbraun/gofer/blob/61fe76efd4211de5dae39a1b9a7ae7f74c654ff8/docs/setup.md) の言語切替も英語・簡体字中国語を示す。他のUI対応言語について同名の翻訳版は存在しない。READMEの対応言語列挙やCONTRIBUTINGの辞書列挙が実ツリーの全言語と一致しない点にも注意する。
