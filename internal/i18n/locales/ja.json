@@ -3397,7 +3397,7 @@
   "js.mail.deleted.thread_permanently": "スレッドを完全に削除しました",
   "js.mail.deleted.thread_to_trash": "スレッドをゴミ箱に移動しました",
   "js.mail.deselect_all": "メールの選択をすべて解除",
-  "js.mail.drag.refused": "これらのメールをその移動先に移動できません",
+  "js.mail.drag.refused": "これらのメールは指定先に移動できません",
   "js.mail.drag.refused_help": "一部のメールはすでにそのアカウント内にあります。別々に移動してください。",
   "js.mail.empty.folder": "このフォルダーは空です",
   "js.mail.empty.title": "メールはありません",
