@@ -71,6 +71,17 @@ These are the standard Japanese terms for Gofer's interface. Keep new messages c
 | Guest / organizer | 参加者 / 主催者 | Calendar event roles. |
 | Reminder | リマインダー | Calendar alert before an event. |
 | Subscription | 購読 | Read-only calendar feed subscription. Distinguish from user account subscription. |
+| Show as (calendar availability) | 空き状況 | Availability status assigned to a calendar event. Distinct from attendee responses. |
+| Busy (calendar availability) | 予定あり | The event occupies time in the availability schedule. |
+| Free (calendar availability) | 空き時間 | The event exists but does not block availability. |
+| Away (calendar availability) | 不在 | Out-of-office availability status. |
+| Tentative (calendar availability) | 仮の予定 | Tentative availability status. Distinct from an attendee's tentative response. |
+| Working elsewhere (calendar availability) | 別の場所で勤務 | Availability status indicating work at another location. |
+| Accept (invitation response) | 参加 | Accept a calendar invitation. |
+| Decline / Reject (invitation response) | 欠席 | Decline a calendar invitation. |
+| Maybe (invitation response) | 未定 | Tentative attendance response to a calendar invitation. |
+| Optional (calendar attendee) | 参加は任意 | Indicates an attendee whose participation is optional. |
+| Reply (pending calendar invitation indicator) | 要回答 | Compact status indicator for an unanswered calendar invitation. Not a mail reply action. |
 
 In the contacts activity filter, use「メール履歴」for Activity,「すべて」for the unfiltered state, and「メール履歴あり／メール履歴なし」for contacts with or without related messages. These meanings do not apply automatically to other features.
 
