@@ -106,6 +106,10 @@ In the contacts activity filter, use「メール履歴」for Activity,「すべ�
 |---|---|---|
 | Settings | 設定 | UI section. |
 | Appearance | 外観 | Visual theme and layout settings. |
+| Regional | 地域設定 | Settings category or section for language, date and time formats, and time zone. |
+| Infinite scroll | スクロールで自動読み込み | Automatically loads additional messages when scrolling to the edge of the list. |
+| Pagination | ページ送り | Navigation through message pages using previous and next controls. |
+| Activity (katakana spelling) | アクティビティ | Use this spelling without a trailing long vowel mark when transliteration is appropriate. Context-specific translations remain valid. |
 | Theme / style | テーマ / スタイル | Theme colors versus the visual style selector; use the user-facing style names below. |
 | Visual Style | 表示スタイル | Gofer interface style selection. Distinct from color mode and theme colors. |
 | Color Mode | カラーモード | Light or dark appearance mode. |
