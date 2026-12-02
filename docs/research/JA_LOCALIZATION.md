@@ -731,6 +731,14 @@ A（実機前の必須修正）は0件。B（実機確認後に修正要否を�
 
 連絡先・アドレス帳の固定133キー／90グループを対象に、初回対訳86行、ユーザー確定修正22キー、機能監査追加修正3キーを経て最終独立レビューPASS。初回翻訳 `cca1f40ba7eda47ac575f710fd4cada3bdaa7856`、修正 `67731862ccd720e1a4a55be7f3b8ec7aeb134a62`。初回翻訳維持は108/133キー（81.20%）、76/90グループ（84.44%）、最終辞書差分は基準HEAD比129キー。
 
-正規進捗スクリプトでreviewed 129キー、intentional_english 4キーを登録し、P7-A1-1の進捗を確定した。`contacts.import.gofer_local` はGofer Localの英語表記を維持しつつ原文 `Gofer local` の大文字・小文字を正規化したためreviewedとする。原文と完全一致するintentional_englishの契約は変更しない。全体はuntranslated 5,848、translated 116、reviewed 1,680、intentional_english 16、context_needed 0。詳細は [P7-A1対象調査](P7A1_SCOPE.md) に記録する。P7-A1-2の98キーは未着手であり、延期先B 78／C 54／D 3キーは後続工程で対象抽出に反映する。
+正規進捗スクリプトでreviewed 129キー、intentional_english 4キーを登録し、P7-A1-1の進捗を確定した。`contacts.import.gofer_local` はGofer Localの英語表記を維持しつつ原文 `Gofer local` の大文字・小文字を正規化したためreviewedとする。原文と完全一致するintentional_englishの契約は変更しない。全体はuntranslated 5,848、translated 116、reviewed 1,680、intentional_english 16、context_needed 0。詳細は [P7-A1対象調査](P7A1_SCOPE.md) に記録する。P7-A1-1確定時点ではP7-A1-2の98キーは未着手であり、延期先B 78／C 54／D 3キーは後続工程で対象抽出に反映する。
 
 G067の空同期先フォールバック、Interactionの通常・ゴミ箱表示、Activityフィルター、保存先・同期先の表示は、連絡先画面の翻訳が揃った段階で実機確認する。今回ブラウザ・実機確認は未実施。
+
+### P7-A1-2とP7-A1全体の完了
+
+P7-A1-2は98キー／90グループ、初回対訳85行。初回翻訳 `49976f685e06d2f151f88193179f5365db2d1eea` からユーザー確定13キーと機能監査3キーの計16キー／16グループを修正。維持率は82/98キー（83.67%）、74/90グループ（82.22%）、翻訳基準HEADからの最終辞書差分は94キー。修正 `dcdd4301c8cddfd5c4f3eb87ed01d9e9a9c44660` のChatGPT最終独立レビューはPASS。正規スクリプトでreviewed 94、intentional_english 4を登録し、保留はない。
+
+P7-A1-1は133キー（reviewed 129、intentional_english 4）、P7-A1-2は98キー（reviewed 94、intentional_english 4）。固定231キー（reviewed 223、intentional_english 8）の翻訳・レビュー・進捗確定は完了した。連絡先・アドレス帳領域全体の完了ではなく、延期したB 78／C 54／D 3キーを後続工程の対象抽出に反映する。P7-A2の対象調査は未着手。全体進捗はuntranslated 5,750、translated 116、reviewed 1,774、intentional_english 20、context_needed 0、合計7,660。
+
+実機確認には保存先・同期先、最新アクティビティの通常・ゴミ箱表示、メール履歴フィルター、G067の空同期先フォールバック、Gofer Syncの値選択と長い見出し、同期先で削除された連絡先の処理方法選択、サイドバーメニュー、CardDAV／CalDAV接続とURL入力、プロフィール画像の選択・変更を引き継ぐ。ブラウザ・実機確認は未実施。詳細は [P7-A1対象調査](P7A1_SCOPE.md) を参照。
