@@ -57,6 +57,11 @@ These are the standard Japanese terms for Gofer's interface. Keep new messages c
 | Sync target (contacts) | 同期先 | A location where changes to the contact are written. |
 | Origin (contacts) | 取得元 | How the contact was created, detected, imported, or synced; distinct from its storage location. |
 | Alternate (contact field label) | 予備 | Label for an additional email address or phone number. |
+| Primary (contact sync setup) | メインの／すべての同期先で使用する | Use「メインの」for primary email addresses and phone numbers; other values remain additional synchronized fields. For name, notes, organization and title, use「すべての同期先で使用する」when selecting the value written to every synchronized location. |
+| Resolve (contact deletion during sync) | 処理方法を選択 | Opens the resolver for a contact deleted from one of its synchronized locations. The user chooses whether to keep it, delete it everywhere, or decide later. |
+| Avatar (contacts) | プロフィール画像 | Profile image associated with a contact. Keep consistent with Profile picture. |
+| Discovery sources (contacts) | 検出元 | Message participant types used for automatic contact discovery, such as senders and recipients. |
+| Provider sync (contacts) | プロバイダーとの同期 | Contact synchronization with a connected external account. Distinct from Gofer Sync. |
 | Google Contacts | Google コンタクト | Japanese name of the external service. |
 | Gofer Sync | Gofer Sync | Gofer's contact synchronization feature; retain the English name. |
 | Gofer Local | Gofer Local | Gofer's local storage location for contacts; retain the English name and capitalization. |
