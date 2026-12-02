@@ -3268,7 +3268,7 @@
   "js.folders.restore_failed": "フォルダーをゴミ箱から取り出せませんでした",
   "js.folders.restored": "「{name}」をゴミ箱から取り出しました",
   "js.folders.move_failed": "フォルダーを移動できませんでした",
-  "js.folders.moved_into": "「{name}」を{folder}の中に移動しました",
+  "js.folders.moved_into": "「{name}」を{folder}に移動しました",
   "js.folders.trash": "ゴミ箱",
   "js.labels.count.one": "{count}個のラベル",
   "js.labels.count.other": "{count}個のラベル",
