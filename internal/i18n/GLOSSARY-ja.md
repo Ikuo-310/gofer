@@ -114,6 +114,12 @@ In the contacts activity filter, use「メール履歴」for Activity,「すべ�
 | Custom (visual style) | カスタム | User-facing name of the Custom visual style. |
 | Express (visual style) | エクスプレス | User-facing name of the Express visual style. |
 | Minimal (visual style) | ミニマル | User-facing name of the Minimal visual style. |
+| Base (theme builder) | ベースモード | Light or dark base selection used to generate a custom theme. |
+| Primary color (theme) | メインカラー | Primary color used in the theme builder and individual theme color settings. |
+| Secondary color (theme) | サブカラー | Secondary color used in the theme builder and individual theme color settings. |
+| Tint (theme) | 色合い | Theme tint setting. |
+| Focus ring | フォーカス枠 | Visual focus indicator around interactive controls. |
+| Reading pane | メール閲覧領域 | Area used to display and read email messages. |
 | Sync / synchronization | 同期 / 同期処理 | Action or process. |
 | Sync interval | 同期間隔 | Repeat interval, e.g.「5分ごと」. |
 | Polling | ポーリング / 定期確認 | Use「ポーリング」in technical diagnostics; use「定期確認」for a user-facing interval label. |
