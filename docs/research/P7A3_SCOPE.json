@@ -1,0 +1,7290 @@
+{
+  "version": 1,
+  "translation_head": "f05ea192a4c238af7002924c618c6c8f9ed82ccb",
+  "research_head": "68dcd88d760937e05fabd69ac120d3da842f124a",
+  "status": "provisional_for_independent_review",
+  "counts": {
+    "initial": 321,
+    "A": 277,
+    "B": 13,
+    "C": 31,
+    "D": 0,
+    "groups": 275,
+    "unique_english_A": 251,
+    "exact_repeated_groups": 2,
+    "reviewed_reference_keys": 45,
+    "reviewed_reference_groups": 45,
+    "different_use_same_source": 23
+  },
+  "entries": [
+    {
+      "key": "appearance.colors.amber",
+      "source": "Amber",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G001"
+    },
+    {
+      "key": "appearance.colors.blue",
+      "source": "Blue",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G002",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.blue",
+          "translation": "青"
+        }
+      ]
+    },
+    {
+      "key": "appearance.colors.green",
+      "source": "Green",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G003",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.green",
+          "translation": "緑"
+        }
+      ]
+    },
+    {
+      "key": "appearance.colors.orange",
+      "source": "Orange",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G004",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.orange",
+          "translation": "オレンジ"
+        }
+      ]
+    },
+    {
+      "key": "appearance.colors.pink",
+      "source": "Pink",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G005",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.pink",
+          "translation": "ピンク"
+        }
+      ]
+    },
+    {
+      "key": "appearance.colors.red",
+      "source": "Red",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G006",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.red",
+          "translation": "赤"
+        }
+      ]
+    },
+    {
+      "key": "appearance.colors.slate",
+      "source": "Slate",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G007"
+    },
+    {
+      "key": "appearance.colors.teal",
+      "source": "Teal",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G008",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.teal",
+          "translation": "青緑"
+        }
+      ]
+    },
+    {
+      "key": "appearance.colors.violet",
+      "source": "Violet",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G009"
+    },
+    {
+      "key": "appearance.default_icon",
+      "source": "Default icon",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G010"
+    },
+    {
+      "key": "appearance.filled",
+      "source": "Filled",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G011"
+    },
+    {
+      "key": "appearance.folder_title",
+      "source": "Folder appearance",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G012"
+    },
+    {
+      "key": "appearance.icon",
+      "source": "Icon",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G013"
+    },
+    {
+      "key": "appearance.icon_color",
+      "source": "Icon color",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G014"
+    },
+    {
+      "key": "appearance.icon_style",
+      "source": "Icon style",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G015"
+    },
+    {
+      "key": "appearance.icons.bookmark",
+      "source": "Bookmark",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G016"
+    },
+    {
+      "key": "appearance.icons.briefcase-business",
+      "source": "Work",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G017",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.label.work",
+          "translation": "勤務先"
+        }
+      ]
+    },
+    {
+      "key": "appearance.icons.camera",
+      "source": "Camera",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G018"
+    },
+    {
+      "key": "appearance.icons.code-xml",
+      "source": "Code",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G019",
+      "reviewed_exact_candidates": [
+        {
+          "key": "calendar.format.code",
+          "translation": "コードブロック"
+        }
+      ]
+    },
+    {
+      "key": "appearance.icons.file-text",
+      "source": "Document",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G020",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.compose.kind.doc",
+          "translation": "文書"
+        }
+      ]
+    },
+    {
+      "key": "appearance.icons.flag",
+      "source": "Flag",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G021"
+    },
+    {
+      "key": "appearance.icons.graduation-cap",
+      "source": "Education",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G022"
+    },
+    {
+      "key": "appearance.icons.heart",
+      "source": "Heart",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G023"
+    },
+    {
+      "key": "appearance.icons.house",
+      "source": "Home",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G024",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.label.home",
+          "translation": "自宅"
+        }
+      ]
+    },
+    {
+      "key": "appearance.icons.lightbulb",
+      "source": "Ideas",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G025"
+    },
+    {
+      "key": "appearance.icons.plane",
+      "source": "Travel",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G026"
+    },
+    {
+      "key": "appearance.icons.receipt",
+      "source": "Receipt",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G027"
+    },
+    {
+      "key": "appearance.icons.shopping-bag",
+      "source": "Shopping",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G028"
+    },
+    {
+      "key": "appearance.icons.tag",
+      "source": "Tag",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G029",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.filters.tag",
+          "translation": "タグ"
+        },
+        {
+          "key": "mail.filters.tag",
+          "translation": "タグ"
+        }
+      ]
+    },
+    {
+      "key": "appearance.icons.users",
+      "source": "People",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G030",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.filters.cat.audience",
+          "translation": "送受信者"
+        },
+        {
+          "key": "mail.search.group.people",
+          "translation": "送受信者"
+        }
+      ]
+    },
+    {
+      "key": "appearance.icons.wallet",
+      "source": "Wallet",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G031"
+    },
+    {
+      "key": "appearance.icons.wrench",
+      "source": "Tools",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G032"
+    },
+    {
+      "key": "appearance.outlined",
+      "source": "Outlined",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G033"
+    },
+    {
+      "key": "appearance.reset",
+      "source": "Reset to default",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G034",
+      "context_note": "フォルダーのアイコン・色等を既定に戻す操作。"
+    },
+    {
+      "key": "appearance.scheduled_title",
+      "source": "Scheduled view",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G035",
+      "context_note": "送信予約ビューの外観設定。予定カレンダーの予定と混同しない。"
+    },
+    {
+      "key": "js.appearance.folder_title",
+      "source": "Folder appearance",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G012"
+    },
+    {
+      "key": "js.appearance.tag_title",
+      "source": "Tag appearance",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G036"
+    },
+    {
+      "key": "js.appearance.view_title",
+      "source": "View appearance",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G037"
+    },
+    {
+      "key": "js.settings.address_book.choose",
+      "source": "Choose address books",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G238"
+    },
+    {
+      "key": "js.settings.address_book.default",
+      "source": "Default for new contacts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G239",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.default_for_new",
+          "translation": "新しい連絡先の既定の保存先"
+        },
+        {
+          "key": "settings.contact_sync.default_book",
+          "translation": "新しい連絡先の既定の保存先"
+        }
+      ]
+    },
+    {
+      "key": "js.settings.address_book.delete",
+      "source": "Delete address book",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G240"
+    },
+    {
+      "key": "js.settings.address_book.delete_short",
+      "source": "Delete",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G241",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.delete",
+          "translation": "削除"
+        },
+        {
+          "key": "js.mail.card_field.deleteAction",
+          "translation": "削除"
+        },
+        {
+          "key": "js.mail.action.delete",
+          "translation": "削除"
+        },
+        {
+          "key": "mail.card_action.delete",
+          "translation": "削除"
+        },
+        {
+          "key": "calendar.delete",
+          "translation": "予定の削除"
+        }
+      ],
+      "context_note": "アドレス帳の削除アイコンの短いツールチップ。対象名は別のアクセシビリティ文言にある。"
+    },
+    {
+      "key": "js.settings.address_book.deleting",
+      "source": "Deleting the address book…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "アドレス帳の削除処理中の状態表示。"
+    },
+    {
+      "key": "js.settings.address_book.deleting_short",
+      "source": "Deleting…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "削除処理中の短い状態表示。"
+    },
+    {
+      "key": "js.settings.address_book.generic",
+      "source": "address book",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "名前付き文言に埋め込むアドレス帳の代替名。引用や文の組み立てを確認する。"
+    },
+    {
+      "key": "js.settings.address_book.looking_jmap",
+      "source": "Looking up JMAP address books…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "JMAPアドレス帳の検索処理中。"
+    },
+    {
+      "key": "js.settings.address_book.name",
+      "source": "Address book name",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G242",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.address_book_name",
+          "translation": "アドレス帳の名前"
+        },
+        {
+          "key": "settings.contact_sync.book_name",
+          "translation": "アドレス帳の名前"
+        }
+      ]
+    },
+    {
+      "key": "js.settings.address_book.new",
+      "source": "New address book",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G243",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.new_address_book",
+          "translation": "新しいアドレス帳"
+        },
+        {
+          "key": "settings.contact_sync.new_book",
+          "translation": "新しいアドレス帳"
+        }
+      ]
+    },
+    {
+      "key": "js.settings.address_book.preparing",
+      "source": "Preparing CardDAV discovery…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "CardDAV検出の準備中。"
+    },
+    {
+      "key": "js.settings.address_book.rename_title",
+      "source": "Rename address book",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G244"
+    },
+    {
+      "key": "js.settings.address_book.renaming",
+      "source": "Renaming…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "名前変更処理中。"
+    },
+    {
+      "key": "js.settings.address_book.untitled",
+      "source": "Address book",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G245",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.address_book",
+          "translation": "アドレス帳"
+        },
+        {
+          "key": "settings.contact_sync.address_book",
+          "translation": "アドレス帳"
+        }
+      ]
+    },
+    {
+      "key": "js.settings.autosave.no_conditions",
+      "source": "No conditions",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "自動保存条件がない状態表示。"
+    },
+    {
+      "key": "js.settings.color.invalid",
+      "source": "Invalid",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "色の入力値が無効である状態表示。"
+    },
+    {
+      "key": "js.settings.dav.signing_in",
+      "source": "Signing in…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "DAV接続のサインイン処理中。"
+    },
+    {
+      "key": "js.settings.discovery.choose",
+      "source": "Choose a configuration to apply",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G246"
+    },
+    {
+      "key": "js.settings.discovery.discover",
+      "source": "Discover settings",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G247"
+    },
+    {
+      "key": "js.settings.discovery.discovering",
+      "source": "Discovering…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "設定の検出処理中。"
+    },
+    {
+      "key": "js.settings.discovery.provider_generic",
+      "source": "provider",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "プロバイダー名の代替文字列として組み立て表示に使う。"
+    },
+    {
+      "key": "js.settings.discovery.source.default",
+      "source": "Discovery",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G248"
+    },
+    {
+      "key": "js.settings.discovery.source.heuristic",
+      "source": "Common hostnames",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G249"
+    },
+    {
+      "key": "js.settings.discovery.source.mx",
+      "source": "Provider via MX",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G250"
+    },
+    {
+      "key": "js.settings.discovery.source.provider_xml",
+      "source": "Provider XML",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G251"
+    },
+    {
+      "key": "js.settings.identity.open_mail_security",
+      "source": "Open Mail security",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G252"
+    },
+    {
+      "key": "js.settings.microsoft.finishing",
+      "source": "Finishing…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "Microsoft接続の処理中。"
+    },
+    {
+      "key": "js.settings.regional.timezone.browser",
+      "source": "Browser timezone",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G175",
+      "context_note": "ブラウザーから取得したタイムゾーンを示す選択肢。"
+    },
+    {
+      "key": "js.settings.rules.clear",
+      "source": "Clear activity",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G253",
+      "context_note": "メールルールの活動履歴を消す確認操作。ルール本体やメールは削除しない。"
+    },
+    {
+      "key": "js.settings.rules.delete",
+      "source": "Delete rule",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G254"
+    },
+    {
+      "key": "js.settings.rules.delete_selected",
+      "source": "Delete rules",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G255"
+    },
+    {
+      "key": "js.settings.signature.choose",
+      "source": "Choose a signature to delete",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G256"
+    },
+    {
+      "key": "js.settings.signature.delete",
+      "source": "Delete signature",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G257"
+    },
+    {
+      "key": "js.settings.status.saved",
+      "source": "Saved",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "設定保存の結果表示。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.compose.draft.saved",
+          "translation": "保存済み"
+        }
+      ]
+    },
+    {
+      "key": "js.settings.theme.default_name",
+      "source": "My theme",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G059"
+    },
+    {
+      "key": "js.settings.theme.edit_title.classic",
+      "source": "Edit Classic colors",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G060"
+    },
+    {
+      "key": "js.settings.theme.edit_title.custom",
+      "source": "Edit Custom colors",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G061"
+    },
+    {
+      "key": "js.settings.theme.edit_title.minimal",
+      "source": "Edit Minimal colors",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G062"
+    },
+    {
+      "key": "js.settings.theme.no_colors_changed",
+      "source": "No colors changed",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "テーマの色の変更がない状態表示。"
+    },
+    {
+      "key": "js.settings.theme.same_as_primary",
+      "source": "Same as primary",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G063",
+      "context_note": "テーマ編集時にロゴまたは二次色が主色を継承する表示。"
+    },
+    {
+      "key": "js.settings.theme.same_as_secondary",
+      "source": "Same as secondary",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G064"
+    },
+    {
+      "key": "settings.advanced.prefetch_title",
+      "source": "Pre-fetch on hover",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G258"
+    },
+    {
+      "key": "settings.advanced.title",
+      "source": "Advanced",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G259"
+    },
+    {
+      "key": "settings.appearance.classic",
+      "source": "Classic",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G038"
+    },
+    {
+      "key": "settings.appearance.classic_description",
+      "source": "Warm tones, soft rounded",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "スタイルの特徴を説明する文言。"
+    },
+    {
+      "key": "settings.appearance.custom",
+      "source": "Custom",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G039"
+    },
+    {
+      "key": "settings.appearance.express",
+      "source": "Express",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G040"
+    },
+    {
+      "key": "settings.appearance.express_description",
+      "source": "Retro bevelled silver",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "スタイルの特徴を説明する文言。"
+    },
+    {
+      "key": "settings.appearance.express_no_dark",
+      "source": "Express has no dark mode",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "defer_reason": "Expressのダークモード非対応を示す状態・説明。"
+    },
+    {
+      "key": "settings.appearance.fonts.body",
+      "source": "Text",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G041"
+    },
+    {
+      "key": "settings.appearance.fonts.heading",
+      "source": "Headings",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G042"
+    },
+    {
+      "key": "settings.appearance.fonts.title",
+      "source": "Fonts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G043"
+    },
+    {
+      "key": "settings.appearance.minimal",
+      "source": "Minimal",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G044"
+    },
+    {
+      "key": "settings.appearance.minimal_description",
+      "source": "Clean, flat, sharp edges",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "スタイルの特徴を説明する文言。"
+    },
+    {
+      "key": "settings.appearance.mode.dark",
+      "source": "Dark",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G046",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.body_style.dark",
+          "translation": "ダーク"
+        }
+      ]
+    },
+    {
+      "key": "settings.appearance.mode.light",
+      "source": "Light",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G047",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.body_style.light",
+          "translation": "ライト"
+        }
+      ]
+    },
+    {
+      "key": "settings.appearance.mode_title",
+      "source": "Color Mode",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G045"
+    },
+    {
+      "key": "settings.appearance.style_title",
+      "source": "Visual Style",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G048"
+    },
+    {
+      "key": "settings.appearance.weights.bolder",
+      "source": "Bolder",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G049"
+    },
+    {
+      "key": "settings.appearance.weights.controls",
+      "source": "Controls",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G050"
+    },
+    {
+      "key": "settings.appearance.weights.details",
+      "source": "Details",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G051",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.source.details",
+          "translation": "詳細"
+        }
+      ]
+    },
+    {
+      "key": "settings.appearance.weights.headings",
+      "source": "Headings",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G052"
+    },
+    {
+      "key": "settings.appearance.weights.lighter",
+      "source": "Lighter",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G053"
+    },
+    {
+      "key": "settings.appearance.weights.lists",
+      "source": "Lists",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G054"
+    },
+    {
+      "key": "settings.appearance.weights.much_bolder",
+      "source": "Much bolder",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G055"
+    },
+    {
+      "key": "settings.appearance.weights.much_lighter",
+      "source": "Much lighter",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G056"
+    },
+    {
+      "key": "settings.appearance.weights.navigation",
+      "source": "Navigation",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G057"
+    },
+    {
+      "key": "settings.appearance.weights.title",
+      "source": "Text weight",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G058"
+    },
+    {
+      "key": "settings.back_to_inbox",
+      "source": "Back to inbox",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G260"
+    },
+    {
+      "key": "settings.categories",
+      "source": "Categories",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G261"
+    },
+    {
+      "key": "settings.diagnostics.pages",
+      "source": "Diagnostics",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G262"
+    },
+    {
+      "key": "settings.list.group.title",
+      "source": "Group by conversation (threads)",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G176"
+    },
+    {
+      "key": "settings.list.mark_read.immediately",
+      "source": "Immediately",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G177"
+    },
+    {
+      "key": "settings.list.mark_read.never",
+      "source": "Never",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G178"
+    },
+    {
+      "key": "settings.list.mark_read.title",
+      "source": "Automatically mark email read after",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "既読までの待ち時間選択肢と組み合わせる説明的な文言。"
+    },
+    {
+      "key": "settings.list.navigation.infinite",
+      "source": "Infinite scroll",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G179"
+    },
+    {
+      "key": "settings.list.navigation.pagination",
+      "source": "Pagination",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G180"
+    },
+    {
+      "key": "settings.list.navigation.title",
+      "source": "List navigation",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G181"
+    },
+    {
+      "key": "settings.list.sender.both",
+      "source": "Name and email",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G182"
+    },
+    {
+      "key": "settings.list.sender.title",
+      "source": "Sender display",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G183"
+    },
+    {
+      "key": "settings.list.subject_threading.late_replies_title",
+      "source": "Group replies at any time",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G184"
+    },
+    {
+      "key": "settings.list.subject_threading.max_title",
+      "source": "Conversation size limit",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G185"
+    },
+    {
+      "key": "settings.list.subject_threading.max_unit",
+      "source": "messages",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "数値入力の直後に表示するメール件数の単位。"
+    },
+    {
+      "key": "settings.list.subject_threading.regroup_button",
+      "source": "Regroup",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G186"
+    },
+    {
+      "key": "settings.list.subject_threading.regroup_title",
+      "source": "Regroup existing mail",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G187"
+    },
+    {
+      "key": "settings.list.subject_threading.title",
+      "source": "Group by subject",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G188"
+    },
+    {
+      "key": "settings.list.subject_threading.window_title",
+      "source": "Time window",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G189"
+    },
+    {
+      "key": "settings.list.subject_threading.window_unit",
+      "source": "days",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "数値入力の直後に表示する期間の単位。"
+    },
+    {
+      "key": "settings.list.thread_order.newest",
+      "source": "Newest first",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G190"
+    },
+    {
+      "key": "settings.list.thread_order.oldest",
+      "source": "Oldest first",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G191"
+    },
+    {
+      "key": "settings.list.thread_order.title",
+      "source": "Thread order",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G192"
+    },
+    {
+      "key": "settings.list.title",
+      "source": "List view",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G193"
+    },
+    {
+      "key": "settings.local_folders.export",
+      "source": "Export them",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "前文の対象を指す代名詞を含み、対象と操作を文脈で確認する必要がある。"
+    },
+    {
+      "key": "settings.notifications.appearance_title",
+      "source": "Mail notification appearance",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G194"
+    },
+    {
+      "key": "settings.notifications.content.hidden",
+      "source": "Hidden",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G196"
+    },
+    {
+      "key": "settings.notifications.content.preview",
+      "source": "Subject and preview",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G197"
+    },
+    {
+      "key": "settings.notifications.content.subject",
+      "source": "Subject",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G198",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.card_field.subject",
+          "translation": "件名"
+        },
+        {
+          "key": "js.mail.column.subject",
+          "translation": "件名"
+        },
+        {
+          "key": "js.mail.sort.subject",
+          "translation": "件名"
+        },
+        {
+          "key": "mail.column.subject",
+          "translation": "件名"
+        },
+        {
+          "key": "mail.sort.subject",
+          "translation": "件名"
+        },
+        {
+          "key": "js.mail.filters.subject",
+          "translation": "件名"
+        }
+      ],
+      "context_note": "通知内容としてメール件名を選ぶ。"
+    },
+    {
+      "key": "settings.notifications.content_field",
+      "source": "Content",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G195",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.filters.cat.content",
+          "translation": "内容"
+        },
+        {
+          "key": "mail.search.group.content",
+          "translation": "内容"
+        }
+      ]
+    },
+    {
+      "key": "settings.notifications.example",
+      "source": "Example notification",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G199"
+    },
+    {
+      "key": "settings.notifications.icon.avatar",
+      "source": "Sender avatar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G201"
+    },
+    {
+      "key": "settings.notifications.icon.gofer",
+      "source": "Gofer logo",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G202"
+    },
+    {
+      "key": "settings.notifications.icon_field",
+      "source": "Icon",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G200"
+    },
+    {
+      "key": "settings.notifications.mode.auto",
+      "source": "Auto",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G203"
+    },
+    {
+      "key": "settings.notifications.mode.browser_tab",
+      "source": "Browser tab",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G204"
+    },
+    {
+      "key": "settings.notifications.mode.web_push",
+      "source": "Web Push",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G205"
+    },
+    {
+      "key": "settings.notifications.test",
+      "source": "Send test",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G206"
+    },
+    {
+      "key": "settings.notifications.title",
+      "source": "Desktop notifications",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G207"
+    },
+    {
+      "key": "settings.notifications.title.auto",
+      "source": "Sender or message count",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G209"
+    },
+    {
+      "key": "settings.notifications.title.count",
+      "source": "Message count",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G210"
+    },
+    {
+      "key": "settings.notifications.title.gofer",
+      "source": "Gofer",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G211"
+    },
+    {
+      "key": "settings.notifications.title.sender",
+      "source": "Sender",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G212",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.card_field.from",
+          "translation": "差出人"
+        },
+        {
+          "key": "js.mail.sort.sender",
+          "translation": "差出人"
+        },
+        {
+          "key": "mail.sort.sender",
+          "translation": "差出人"
+        }
+      ]
+    },
+    {
+      "key": "settings.notifications.title_field",
+      "source": "Title",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G208",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.field.title",
+          "translation": "役職"
+        },
+        {
+          "key": "calendar.create.title_label",
+          "translation": "タイトル"
+        }
+      ],
+      "context_note": "通知のタイトル部分の設定名。テーマのタイトルとは異なる。"
+    },
+    {
+      "key": "settings.panes.calendar",
+      "source": "Calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G213",
+      "reviewed_exact_candidates": [
+        {
+          "key": "app.calendar",
+          "translation": "カレンダー"
+        },
+        {
+          "key": "js.app.calendar",
+          "translation": "カレンダー"
+        },
+        {
+          "key": "calendar.calendar",
+          "translation": "カレンダー"
+        }
+      ]
+    },
+    {
+      "key": "settings.panes.contacts",
+      "source": "Contacts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G214",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.title",
+          "translation": "連絡先"
+        },
+        {
+          "key": "js.app.contacts",
+          "translation": "連絡先"
+        },
+        {
+          "key": "js.contacts.title",
+          "translation": "連絡先"
+        },
+        {
+          "key": "settings.contacts.provider_default",
+          "translation": "連絡先"
+        }
+      ]
+    },
+    {
+      "key": "settings.panes.list",
+      "source": "No reading pane",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G215",
+      "context_note": "メールの閲覧ペインを表示しないレイアウトの選択肢。"
+    },
+    {
+      "key": "settings.panes.mail",
+      "source": "Email",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G216",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.column.email",
+          "translation": "メールアドレス"
+        },
+        {
+          "key": "contacts.field.email",
+          "translation": "メールアドレス"
+        },
+        {
+          "key": "js.contacts.card_field.email",
+          "translation": "メールアドレス"
+        },
+        {
+          "key": "js.contacts.column.email",
+          "translation": "メールアドレス"
+        },
+        {
+          "key": "contacts.setup.match_email",
+          "translation": "メールアドレス"
+        }
+      ]
+    },
+    {
+      "key": "settings.panes.mail_calendar_sidebar_phones_title",
+      "source": "Also show on small screens",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G217"
+    },
+    {
+      "key": "settings.panes.mail_calendar_sidebar_title",
+      "source": "Show calendar sidebar in Mail",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G218"
+    },
+    {
+      "key": "settings.panes.side",
+      "source": "Side by side",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G219"
+    },
+    {
+      "key": "settings.panes.stacked",
+      "source": "Stacked",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G220"
+    },
+    {
+      "key": "settings.panes.title",
+      "source": "Pane layout",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G221"
+    },
+    {
+      "key": "settings.regional.card.title",
+      "source": "Regional",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G222"
+    },
+    {
+      "key": "settings.regional.date_format.title",
+      "source": "Date format",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G223"
+    },
+    {
+      "key": "settings.regional.time_format.title",
+      "source": "Time format",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G224"
+    },
+    {
+      "key": "settings.regional.timezone.title",
+      "source": "Timezone",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G225",
+      "context_note": "ユーザーが選ぶタイムゾーン。ブラウザー検出値と区別する。"
+    },
+    {
+      "key": "settings.regional.week_start.monday",
+      "source": "Monday",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G226"
+    },
+    {
+      "key": "settings.regional.week_start.saturday",
+      "source": "Saturday",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G227"
+    },
+    {
+      "key": "settings.regional.week_start.sunday",
+      "source": "Sunday",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G228"
+    },
+    {
+      "key": "settings.regional.week_start.title",
+      "source": "First day of the week",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G229"
+    },
+    {
+      "key": "settings.section.about.title",
+      "source": "About",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G263"
+    },
+    {
+      "key": "settings.section.accounts.title",
+      "source": "Accounts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G264",
+      "context_note": "Gofer全体設定内のアカウントカテゴリ。個別アカウントの設定値と区別する。"
+    },
+    {
+      "key": "settings.section.advanced.title",
+      "source": "Advanced",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G265"
+    },
+    {
+      "key": "settings.section.appearance.title",
+      "source": "Appearance",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G266"
+    },
+    {
+      "key": "settings.section.compose-display.title",
+      "source": "Compose and display",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G267"
+    },
+    {
+      "key": "settings.section.contacts.title",
+      "source": "Contacts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G268",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.title",
+          "translation": "連絡先"
+        },
+        {
+          "key": "js.app.contacts",
+          "translation": "連絡先"
+        },
+        {
+          "key": "js.contacts.title",
+          "translation": "連絡先"
+        },
+        {
+          "key": "settings.contacts.provider_default",
+          "translation": "連絡先"
+        }
+      ]
+    },
+    {
+      "key": "settings.section.diagnostics.title",
+      "source": "Diagnostics",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G269"
+    },
+    {
+      "key": "settings.section.export-import.title",
+      "source": "Export and import",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G270"
+    },
+    {
+      "key": "settings.section.operations.title",
+      "source": "Mail operations",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G271"
+    },
+    {
+      "key": "settings.section.regional.title",
+      "source": "Regional",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G272"
+    },
+    {
+      "key": "settings.section.rules.title",
+      "source": "Rules",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G273"
+    },
+    {
+      "key": "settings.section.security.title",
+      "source": "Security",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G274"
+    },
+    {
+      "key": "settings.switch.enable",
+      "source": "Enable",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G275",
+      "context_note": "デスクトップ通知などのスイッチの有効化ラベル。"
+    },
+    {
+      "key": "settings.theme.base",
+      "source": "Base",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G065"
+    },
+    {
+      "key": "settings.theme.builder",
+      "source": "Theme builder",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G066"
+    },
+    {
+      "key": "settings.theme.builder_hint",
+      "source": "Base, colors, tint and look",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマ設定の内容を説明する短い案内文。"
+    },
+    {
+      "key": "settings.theme.color.accent",
+      "source": "Accent",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G133"
+    },
+    {
+      "key": "settings.theme.color.accent-foreground",
+      "source": "Text on accent",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G134"
+    },
+    {
+      "key": "settings.theme.color.background",
+      "source": "Background",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G135"
+    },
+    {
+      "key": "settings.theme.color.border",
+      "source": "Border",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G136"
+    },
+    {
+      "key": "settings.theme.color.brass",
+      "source": "Detail",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G137"
+    },
+    {
+      "key": "settings.theme.color.card",
+      "source": "Card",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G138",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.card_layout.card",
+          "translation": "カード"
+        },
+        {
+          "key": "contacts.card_kind.card",
+          "translation": "カード"
+        }
+      ]
+    },
+    {
+      "key": "settings.theme.color.card-foreground",
+      "source": "Text on cards",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G139"
+    },
+    {
+      "key": "settings.theme.color.copper",
+      "source": "Message links",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G140"
+    },
+    {
+      "key": "settings.theme.color.destructive",
+      "source": "Destructive",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G141"
+    },
+    {
+      "key": "settings.theme.color.foreground",
+      "source": "Text",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G142"
+    },
+    {
+      "key": "settings.theme.color.gofer-logo",
+      "source": "Logo",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G143"
+    },
+    {
+      "key": "settings.theme.color.ink",
+      "source": "Ink",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G144"
+    },
+    {
+      "key": "settings.theme.color.input",
+      "source": "Input border",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G145"
+    },
+    {
+      "key": "settings.theme.color.muted",
+      "source": "Muted",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G146"
+    },
+    {
+      "key": "settings.theme.color.muted-foreground",
+      "source": "Secondary text",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G147"
+    },
+    {
+      "key": "settings.theme.color.paper",
+      "source": "Message background",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G148"
+    },
+    {
+      "key": "settings.theme.color.paper-foreground",
+      "source": "Message text",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G149"
+    },
+    {
+      "key": "settings.theme.color.popover",
+      "source": "Menu",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G150"
+    },
+    {
+      "key": "settings.theme.color.popover-foreground",
+      "source": "Text in menus",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G151"
+    },
+    {
+      "key": "settings.theme.color.primary",
+      "source": "Primary",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G152",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.calendar_sync.primary",
+          "translation": "メイン"
+        }
+      ]
+    },
+    {
+      "key": "settings.theme.color.primary-foreground",
+      "source": "Text on primary",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G153"
+    },
+    {
+      "key": "settings.theme.color.ring",
+      "source": "Focus ring",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G154"
+    },
+    {
+      "key": "settings.theme.color.secondary",
+      "source": "Secondary",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G155"
+    },
+    {
+      "key": "settings.theme.color.secondary-foreground",
+      "source": "Text on secondary",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G156"
+    },
+    {
+      "key": "settings.theme.color.sidebar",
+      "source": "Sidebar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G157"
+    },
+    {
+      "key": "settings.theme.color.sidebar-accent",
+      "source": "Sidebar accent",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G158"
+    },
+    {
+      "key": "settings.theme.color.sidebar-accent-foreground",
+      "source": "Text on sidebar accent",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G159"
+    },
+    {
+      "key": "settings.theme.color.sidebar-border",
+      "source": "Sidebar border",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G160"
+    },
+    {
+      "key": "settings.theme.color.sidebar-foreground",
+      "source": "Sidebar text",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G161"
+    },
+    {
+      "key": "settings.theme.color.sidebar-primary",
+      "source": "Sidebar primary",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G162"
+    },
+    {
+      "key": "settings.theme.color.sidebar-primary-foreground",
+      "source": "Text on sidebar primary",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G163"
+    },
+    {
+      "key": "settings.theme.color.sidebar-ring",
+      "source": "Sidebar focus ring",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G164"
+    },
+    {
+      "key": "settings.theme.contrast",
+      "source": "Contrast",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G067"
+    },
+    {
+      "key": "settings.theme.contrast.high",
+      "source": "High",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G068"
+    },
+    {
+      "key": "settings.theme.contrast.highest",
+      "source": "Highest",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G069"
+    },
+    {
+      "key": "settings.theme.contrast.normal",
+      "source": "Normal",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G070",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.size.normal",
+          "translation": "標準"
+        }
+      ]
+    },
+    {
+      "key": "settings.theme.corners",
+      "source": "Corners",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G071"
+    },
+    {
+      "key": "settings.theme.corners.large",
+      "source": "Large",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G072",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.size.large",
+          "translation": "大"
+        }
+      ]
+    },
+    {
+      "key": "settings.theme.corners.medium",
+      "source": "Medium",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G073"
+    },
+    {
+      "key": "settings.theme.corners.small",
+      "source": "Small",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G074",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.size.small",
+          "translation": "小"
+        }
+      ]
+    },
+    {
+      "key": "settings.theme.corners.square",
+      "source": "Square",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G075"
+    },
+    {
+      "key": "settings.theme.dark_base",
+      "source": "Dark base",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G076"
+    },
+    {
+      "key": "settings.theme.delete",
+      "source": "Delete theme",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G077"
+    },
+    {
+      "key": "settings.theme.depth",
+      "source": "Buttons and surfaces",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G078"
+    },
+    {
+      "key": "settings.theme.depth.flat",
+      "source": "Flat",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G079"
+    },
+    {
+      "key": "settings.theme.depth.raised",
+      "source": "Raised",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G080"
+    },
+    {
+      "key": "settings.theme.discard",
+      "source": "Discard color changes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G081",
+      "context_note": "選択したスタイルの色変更を破棄する操作。"
+    },
+    {
+      "key": "settings.theme.discard_confirm",
+      "source": "Discard changes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G082",
+      "context_note": "スタイルの色変更を破棄する確認ボタン。"
+    },
+    {
+      "key": "settings.theme.duplicate",
+      "source": "Duplicate",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G083"
+    },
+    {
+      "key": "settings.theme.edit_colors",
+      "source": "Edit colors",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G084"
+    },
+    {
+      "key": "settings.theme.edit_custom",
+      "source": "Edit the Custom theme",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G085"
+    },
+    {
+      "key": "settings.theme.edit_each",
+      "source": "Edit each color",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G086"
+    },
+    {
+      "key": "settings.theme.edit_each_hint",
+      "source": "Fine-tune single colors by hand",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "個々の色の調整方法を説明する短い案内文。"
+    },
+    {
+      "key": "settings.theme.group.accent",
+      "source": "Accent",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G165"
+    },
+    {
+      "key": "settings.theme.group.borders",
+      "source": "Borders",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G166"
+    },
+    {
+      "key": "settings.theme.group.muted",
+      "source": "Muted",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G167"
+    },
+    {
+      "key": "settings.theme.group.page",
+      "source": "Page",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G168"
+    },
+    {
+      "key": "settings.theme.group.panels",
+      "source": "Panels",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G169"
+    },
+    {
+      "key": "settings.theme.group.primary",
+      "source": "Primary",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G170",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.calendar_sync.primary",
+          "translation": "メイン"
+        }
+      ]
+    },
+    {
+      "key": "settings.theme.group.reading_pane",
+      "source": "Reading pane",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G171"
+    },
+    {
+      "key": "settings.theme.group.secondary",
+      "source": "Secondary",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G172"
+    },
+    {
+      "key": "settings.theme.group.sidebar",
+      "source": "Sidebar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G173"
+    },
+    {
+      "key": "settings.theme.group.status",
+      "source": "Status",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G174",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.filters.status",
+          "translation": "状態"
+        },
+        {
+          "key": "mail.filters.cat.status",
+          "translation": "状態"
+        }
+      ]
+    },
+    {
+      "key": "settings.theme.hint.accent",
+      "source": "Hovered and highlighted items",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.border",
+      "source": "Lines between areas",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.brass",
+      "source": "Small decorative details",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.card",
+      "source": "Cards and panels",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.copper",
+      "source": "Links and highlights in messages",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.destructive",
+      "source": "Delete and error",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.foreground",
+      "source": "Main text",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.ink",
+      "source": "Strong text and fine lines",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.input",
+      "source": "Edges of fields",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.muted",
+      "source": "Quiet backgrounds",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.muted-foreground",
+      "source": "Dates, hints and labels",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.paper",
+      "source": "Behind message bodies",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.popover",
+      "source": "Menus and popovers",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.primary",
+      "source": "Main buttons, links and selection",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.ring",
+      "source": "Outline around the focused control",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.secondary",
+      "source": "Secondary buttons and chips",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.sidebar",
+      "source": "Sidebar background",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.sidebar-accent",
+      "source": "Hovered folders",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.sidebar-primary",
+      "source": "Active folder and counts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.hint.success",
+      "source": "Confirmations",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "defer_reason": "テーマの各色が使われる場所・役割を説明する文言。"
+    },
+    {
+      "key": "settings.theme.light_base",
+      "source": "Light base",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G087"
+    },
+    {
+      "key": "settings.theme.logo",
+      "source": "Logo color",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G088"
+    },
+    {
+      "key": "settings.theme.logo.copper",
+      "source": "Gofer copper",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G089"
+    },
+    {
+      "key": "settings.theme.logo.same_as_secondary",
+      "source": "Same as secondary",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G064"
+    },
+    {
+      "key": "settings.theme.name",
+      "source": "Name",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G090",
+      "reviewed_exact_candidates": [
+        {
+          "key": "setup.personal.name",
+          "translation": "名前"
+        },
+        {
+          "key": "contacts.column.name",
+          "translation": "名前"
+        },
+        {
+          "key": "contacts.field.name",
+          "translation": "名前"
+        },
+        {
+          "key": "contacts.sort.name",
+          "translation": "名前"
+        },
+        {
+          "key": "js.contacts.card_field.name",
+          "translation": "名前"
+        },
+        {
+          "key": "js.contacts.column.name",
+          "translation": "名前"
+        },
+        {
+          "key": "js.contacts.sort.name",
+          "translation": "名前"
+        },
+        {
+          "key": "calendar.subscription.name",
+          "translation": "カレンダーの名前"
+        }
+      ]
+    },
+    {
+      "key": "settings.theme.new",
+      "source": "New theme",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G091"
+    },
+    {
+      "key": "settings.theme.other_color",
+      "source": "Choose another color",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G092"
+    },
+    {
+      "key": "settings.theme.preset.amber",
+      "source": "Amber",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G093"
+    },
+    {
+      "key": "settings.theme.preset.blue",
+      "source": "Blue",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G094",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.blue",
+          "translation": "青"
+        }
+      ]
+    },
+    {
+      "key": "settings.theme.preset.green",
+      "source": "Green",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G095",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.green",
+          "translation": "緑"
+        }
+      ]
+    },
+    {
+      "key": "settings.theme.preset.indigo",
+      "source": "Indigo",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G096"
+    },
+    {
+      "key": "settings.theme.preset.orange",
+      "source": "Orange",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G097",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.orange",
+          "translation": "オレンジ"
+        }
+      ]
+    },
+    {
+      "key": "settings.theme.preset.pink",
+      "source": "Pink",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G098",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.pink",
+          "translation": "ピンク"
+        }
+      ]
+    },
+    {
+      "key": "settings.theme.preset.red",
+      "source": "Red",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G099",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.red",
+          "translation": "赤"
+        }
+      ]
+    },
+    {
+      "key": "settings.theme.preset.slate",
+      "source": "Slate",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G100"
+    },
+    {
+      "key": "settings.theme.preset.teal",
+      "source": "Teal",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G101",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.teal",
+          "translation": "青緑"
+        }
+      ]
+    },
+    {
+      "key": "settings.theme.preset.violet",
+      "source": "Violet",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G102"
+    },
+    {
+      "key": "settings.theme.preview",
+      "source": "Preview",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G103",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.card_field.preview",
+          "translation": "プレビュー"
+        }
+      ]
+    },
+    {
+      "key": "settings.theme.preview.account",
+      "source": "Personal",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G105"
+    },
+    {
+      "key": "settings.theme.preview.date_2",
+      "source": "Yesterday",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G106",
+      "context_note": "固定の日付プレビュー文字列。実際の相対日付とは別キー。"
+    },
+    {
+      "key": "settings.theme.preview.date_3",
+      "source": "Thu",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G107",
+      "context_note": "固定の曜日プレビュー文字列。実際の曜日書式とは別キー。"
+    },
+    {
+      "key": "settings.theme.preview.label",
+      "source": "Travel",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G108"
+    },
+    {
+      "key": "settings.theme.preview.search",
+      "source": "Search",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G109",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.search",
+          "translation": "検索"
+        },
+        {
+          "key": "js.mail.filters.search",
+          "translation": "検索"
+        }
+      ]
+    },
+    {
+      "key": "settings.theme.preview.subject_1",
+      "source": "Trip to the coast",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G110"
+    },
+    {
+      "key": "settings.theme.preview.subject_2",
+      "source": "Garden plans",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G111"
+    },
+    {
+      "key": "settings.theme.preview.subject_3",
+      "source": "Book club",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G112"
+    },
+    {
+      "key": "settings.theme.preview_title",
+      "source": "Theme preview",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G104"
+    },
+    {
+      "key": "settings.theme.primary",
+      "source": "Primary color",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G113"
+    },
+    {
+      "key": "settings.theme.reset_all",
+      "source": "Reset all",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G114",
+      "context_note": "現在開いているテーマ色エディターの全色を初期化する操作。"
+    },
+    {
+      "key": "settings.theme.save",
+      "source": "Save theme",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G115"
+    },
+    {
+      "key": "settings.theme.save_colors",
+      "source": "Save colors",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G116"
+    },
+    {
+      "key": "settings.theme.secondary",
+      "source": "Secondary color",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G117"
+    },
+    {
+      "key": "settings.theme.sidebar",
+      "source": "Sidebar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G118"
+    },
+    {
+      "key": "settings.theme.sidebar.darker",
+      "source": "Darker than the panes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G119"
+    },
+    {
+      "key": "settings.theme.sidebar.lighter",
+      "source": "Lighter than the panes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G120"
+    },
+    {
+      "key": "settings.theme.strength",
+      "source": "Tint strength",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G121"
+    },
+    {
+      "key": "settings.theme.strength.strong",
+      "source": "Strong",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G122"
+    },
+    {
+      "key": "settings.theme.strength.strongest",
+      "source": "Strongest",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G123"
+    },
+    {
+      "key": "settings.theme.strength.subtle",
+      "source": "Subtle",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G124"
+    },
+    {
+      "key": "settings.theme.suggestion.analogous",
+      "source": "Analogous",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G125"
+    },
+    {
+      "key": "settings.theme.suggestion.complementary",
+      "source": "Complementary",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G126"
+    },
+    {
+      "key": "settings.theme.suggestion.muted_primary",
+      "source": "Muted primary",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G127"
+    },
+    {
+      "key": "settings.theme.suggestion.neutral",
+      "source": "Neutral",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G128"
+    },
+    {
+      "key": "settings.theme.suggestion.same_as_primary",
+      "source": "Same as primary",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G129",
+      "context_note": "ロゴ色の選択肢。JS側の同原文は他の色にも使うため別グループ。"
+    },
+    {
+      "key": "settings.theme.suggestion.split_complementary",
+      "source": "Split complementary",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G130"
+    },
+    {
+      "key": "settings.theme.suggestion.triadic",
+      "source": "Triadic",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G131"
+    },
+    {
+      "key": "settings.theme.tint",
+      "source": "Tint",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G132"
+    },
+    {
+      "key": "settings.title_unread.all",
+      "source": "All folders",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G230"
+    },
+    {
+      "key": "settings.title_unread.inboxes",
+      "source": "Inboxes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G231"
+    },
+    {
+      "key": "settings.title_unread.title",
+      "source": "Unread count in tab title",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G232"
+    },
+    {
+      "key": "settings.translation.button_title",
+      "source": "Read-pane translate button",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G233"
+    },
+    {
+      "key": "settings.translation.google_basic",
+      "source": "Google Web Translate (Basic)",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G234"
+    },
+    {
+      "key": "settings.translation.service_title",
+      "source": "Translation service",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G235"
+    },
+    {
+      "key": "settings.translation.target_title",
+      "source": "Translate to",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G236",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.translate.to",
+          "translation": "翻訳先"
+        }
+      ]
+    },
+    {
+      "key": "settings.translation.title",
+      "source": "Translation",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "group_id": "P7A3-G237"
+    }
+  ],
+  "groups": [
+    {
+      "id": "P7A3-G001",
+      "sources": [
+        "Amber"
+      ],
+      "keys": [
+        "appearance.colors.amber"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグのアイコンに指定する色の選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G002",
+      "sources": [
+        "Blue"
+      ],
+      "keys": [
+        "appearance.colors.blue"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグのアイコンに指定する色の選択肢。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.blue",
+          "translation": "青"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G003",
+      "sources": [
+        "Green"
+      ],
+      "keys": [
+        "appearance.colors.green"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグのアイコンに指定する色の選択肢。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.green",
+          "translation": "緑"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G004",
+      "sources": [
+        "Orange"
+      ],
+      "keys": [
+        "appearance.colors.orange"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグのアイコンに指定する色の選択肢。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.orange",
+          "translation": "オレンジ"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G005",
+      "sources": [
+        "Pink"
+      ],
+      "keys": [
+        "appearance.colors.pink"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグのアイコンに指定する色の選択肢。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.pink",
+          "translation": "ピンク"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G006",
+      "sources": [
+        "Red"
+      ],
+      "keys": [
+        "appearance.colors.red"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグのアイコンに指定する色の選択肢。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.red",
+          "translation": "赤"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G007",
+      "sources": [
+        "Slate"
+      ],
+      "keys": [
+        "appearance.colors.slate"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグのアイコンに指定する色の選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G008",
+      "sources": [
+        "Teal"
+      ],
+      "keys": [
+        "appearance.colors.teal"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグのアイコンに指定する色の選択肢。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.teal",
+          "translation": "青緑"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G009",
+      "sources": [
+        "Violet"
+      ],
+      "keys": [
+        "appearance.colors.violet"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグのアイコンに指定する色の選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G010",
+      "sources": [
+        "Default icon"
+      ],
+      "keys": [
+        "appearance.default_icon"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグ・ビューの外観設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G011",
+      "sources": [
+        "Filled"
+      ],
+      "keys": [
+        "appearance.filled"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグ・ビューの外観設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G012",
+      "sources": [
+        "Folder appearance"
+      ],
+      "keys": [
+        "appearance.folder_title",
+        "js.appearance.folder_title"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグ・ビューの外観設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G013",
+      "sources": [
+        "Icon"
+      ],
+      "keys": [
+        "appearance.icon"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグ・ビューの外観設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G014",
+      "sources": [
+        "Icon color"
+      ],
+      "keys": [
+        "appearance.icon_color"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグ・ビューの外観設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G015",
+      "sources": [
+        "Icon style"
+      ],
+      "keys": [
+        "appearance.icon_style"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグ・ビューの外観設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G016",
+      "sources": [
+        "Bookmark"
+      ],
+      "keys": [
+        "appearance.icons.bookmark"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダーのアイコン選択肢の名前。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G017",
+      "sources": [
+        "Work"
+      ],
+      "keys": [
+        "appearance.icons.briefcase-business"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダーのアイコン選択肢の名前。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.label.work",
+          "translation": "勤務先"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G018",
+      "sources": [
+        "Camera"
+      ],
+      "keys": [
+        "appearance.icons.camera"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダーのアイコン選択肢の名前。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G019",
+      "sources": [
+        "Code"
+      ],
+      "keys": [
+        "appearance.icons.code-xml"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダーのアイコン選択肢の名前。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "calendar.format.code",
+          "translation": "コードブロック"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G020",
+      "sources": [
+        "Document"
+      ],
+      "keys": [
+        "appearance.icons.file-text"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダーのアイコン選択肢の名前。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.compose.kind.doc",
+          "translation": "文書"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G021",
+      "sources": [
+        "Flag"
+      ],
+      "keys": [
+        "appearance.icons.flag"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダーのアイコン選択肢の名前。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G022",
+      "sources": [
+        "Education"
+      ],
+      "keys": [
+        "appearance.icons.graduation-cap"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダーのアイコン選択肢の名前。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G023",
+      "sources": [
+        "Heart"
+      ],
+      "keys": [
+        "appearance.icons.heart"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダーのアイコン選択肢の名前。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G024",
+      "sources": [
+        "Home"
+      ],
+      "keys": [
+        "appearance.icons.house"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダーのアイコン選択肢の名前。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.label.home",
+          "translation": "自宅"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G025",
+      "sources": [
+        "Ideas"
+      ],
+      "keys": [
+        "appearance.icons.lightbulb"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダーのアイコン選択肢の名前。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G026",
+      "sources": [
+        "Travel"
+      ],
+      "keys": [
+        "appearance.icons.plane"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダーのアイコン選択肢の名前。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G027",
+      "sources": [
+        "Receipt"
+      ],
+      "keys": [
+        "appearance.icons.receipt"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダーのアイコン選択肢の名前。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G028",
+      "sources": [
+        "Shopping"
+      ],
+      "keys": [
+        "appearance.icons.shopping-bag"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダーのアイコン選択肢の名前。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G029",
+      "sources": [
+        "Tag"
+      ],
+      "keys": [
+        "appearance.icons.tag"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダーのアイコン選択肢の名前。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.filters.tag",
+          "translation": "タグ"
+        },
+        {
+          "key": "mail.filters.tag",
+          "translation": "タグ"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G030",
+      "sources": [
+        "People"
+      ],
+      "keys": [
+        "appearance.icons.users"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダーのアイコン選択肢の名前。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.filters.cat.audience",
+          "translation": "送受信者"
+        },
+        {
+          "key": "mail.search.group.people",
+          "translation": "送受信者"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G031",
+      "sources": [
+        "Wallet"
+      ],
+      "keys": [
+        "appearance.icons.wallet"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダーのアイコン選択肢の名前。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G032",
+      "sources": [
+        "Tools"
+      ],
+      "keys": [
+        "appearance.icons.wrench"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダーのアイコン選択肢の名前。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G033",
+      "sources": [
+        "Outlined"
+      ],
+      "keys": [
+        "appearance.outlined"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグ・ビューの外観設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G034",
+      "sources": [
+        "Reset to default"
+      ],
+      "keys": [
+        "appearance.reset"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグ・ビューの外観設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G035",
+      "sources": [
+        "Scheduled view"
+      ],
+      "keys": [
+        "appearance.scheduled_title"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグ・ビューの外観設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G036",
+      "sources": [
+        "Tag appearance"
+      ],
+      "keys": [
+        "js.appearance.tag_title"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグ・ビューの外観設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G037",
+      "sources": [
+        "View appearance"
+      ],
+      "keys": [
+        "js.appearance.view_title"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "フォルダー・タグ・ビューの外観設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G038",
+      "sources": [
+        "Classic"
+      ],
+      "keys": [
+        "settings.appearance.classic"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G039",
+      "sources": [
+        "Custom"
+      ],
+      "keys": [
+        "settings.appearance.custom"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G040",
+      "sources": [
+        "Express"
+      ],
+      "keys": [
+        "settings.appearance.express"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G041",
+      "sources": [
+        "Text"
+      ],
+      "keys": [
+        "settings.appearance.fonts.body"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G042",
+      "sources": [
+        "Headings"
+      ],
+      "keys": [
+        "settings.appearance.fonts.heading"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G043",
+      "sources": [
+        "Fonts"
+      ],
+      "keys": [
+        "settings.appearance.fonts.title"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G044",
+      "sources": [
+        "Minimal"
+      ],
+      "keys": [
+        "settings.appearance.minimal"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G045",
+      "sources": [
+        "Color Mode"
+      ],
+      "keys": [
+        "settings.appearance.mode_title"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G046",
+      "sources": [
+        "Dark"
+      ],
+      "keys": [
+        "settings.appearance.mode.dark"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.body_style.dark",
+          "translation": "ダーク"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G047",
+      "sources": [
+        "Light"
+      ],
+      "keys": [
+        "settings.appearance.mode.light"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.body_style.light",
+          "translation": "ライト"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G048",
+      "sources": [
+        "Visual Style"
+      ],
+      "keys": [
+        "settings.appearance.style_title"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G049",
+      "sources": [
+        "Bolder"
+      ],
+      "keys": [
+        "settings.appearance.weights.bolder"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G050",
+      "sources": [
+        "Controls"
+      ],
+      "keys": [
+        "settings.appearance.weights.controls"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G051",
+      "sources": [
+        "Details"
+      ],
+      "keys": [
+        "settings.appearance.weights.details"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.source.details",
+          "translation": "詳細"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G052",
+      "sources": [
+        "Headings"
+      ],
+      "keys": [
+        "settings.appearance.weights.headings"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G053",
+      "sources": [
+        "Lighter"
+      ],
+      "keys": [
+        "settings.appearance.weights.lighter"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G054",
+      "sources": [
+        "Lists"
+      ],
+      "keys": [
+        "settings.appearance.weights.lists"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G055",
+      "sources": [
+        "Much bolder"
+      ],
+      "keys": [
+        "settings.appearance.weights.much_bolder"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G056",
+      "sources": [
+        "Much lighter"
+      ],
+      "keys": [
+        "settings.appearance.weights.much_lighter"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G057",
+      "sources": [
+        "Navigation"
+      ],
+      "keys": [
+        "settings.appearance.weights.navigation"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G058",
+      "sources": [
+        "Text weight"
+      ],
+      "keys": [
+        "settings.appearance.weights.title"
+      ],
+      "category": "外観・アイコン・文字",
+      "context": "表示スタイル、フォントまたは文字の太さの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G059",
+      "sources": [
+        "My theme"
+      ],
+      "keys": [
+        "js.settings.theme.default_name"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G060",
+      "sources": [
+        "Edit Classic colors"
+      ],
+      "keys": [
+        "js.settings.theme.edit_title.classic"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G061",
+      "sources": [
+        "Edit Custom colors"
+      ],
+      "keys": [
+        "js.settings.theme.edit_title.custom"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G062",
+      "sources": [
+        "Edit Minimal colors"
+      ],
+      "keys": [
+        "js.settings.theme.edit_title.minimal"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G063",
+      "sources": [
+        "Same as primary"
+      ],
+      "keys": [
+        "js.settings.theme.same_as_primary"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G064",
+      "sources": [
+        "Same as secondary"
+      ],
+      "keys": [
+        "js.settings.theme.same_as_secondary",
+        "settings.theme.logo.same_as_secondary"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G065",
+      "sources": [
+        "Base"
+      ],
+      "keys": [
+        "settings.theme.base"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G066",
+      "sources": [
+        "Theme builder"
+      ],
+      "keys": [
+        "settings.theme.builder"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G067",
+      "sources": [
+        "Contrast"
+      ],
+      "keys": [
+        "settings.theme.contrast"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G068",
+      "sources": [
+        "High"
+      ],
+      "keys": [
+        "settings.theme.contrast.high"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G069",
+      "sources": [
+        "Highest"
+      ],
+      "keys": [
+        "settings.theme.contrast.highest"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G070",
+      "sources": [
+        "Normal"
+      ],
+      "keys": [
+        "settings.theme.contrast.normal"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.size.normal",
+          "translation": "標準"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G071",
+      "sources": [
+        "Corners"
+      ],
+      "keys": [
+        "settings.theme.corners"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G072",
+      "sources": [
+        "Large"
+      ],
+      "keys": [
+        "settings.theme.corners.large"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.size.large",
+          "translation": "大"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G073",
+      "sources": [
+        "Medium"
+      ],
+      "keys": [
+        "settings.theme.corners.medium"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G074",
+      "sources": [
+        "Small"
+      ],
+      "keys": [
+        "settings.theme.corners.small"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.size.small",
+          "translation": "小"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G075",
+      "sources": [
+        "Square"
+      ],
+      "keys": [
+        "settings.theme.corners.square"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G076",
+      "sources": [
+        "Dark base"
+      ],
+      "keys": [
+        "settings.theme.dark_base"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G077",
+      "sources": [
+        "Delete theme"
+      ],
+      "keys": [
+        "settings.theme.delete"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G078",
+      "sources": [
+        "Buttons and surfaces"
+      ],
+      "keys": [
+        "settings.theme.depth"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G079",
+      "sources": [
+        "Flat"
+      ],
+      "keys": [
+        "settings.theme.depth.flat"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G080",
+      "sources": [
+        "Raised"
+      ],
+      "keys": [
+        "settings.theme.depth.raised"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G081",
+      "sources": [
+        "Discard color changes"
+      ],
+      "keys": [
+        "settings.theme.discard"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G082",
+      "sources": [
+        "Discard changes"
+      ],
+      "keys": [
+        "settings.theme.discard_confirm"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G083",
+      "sources": [
+        "Duplicate"
+      ],
+      "keys": [
+        "settings.theme.duplicate"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G084",
+      "sources": [
+        "Edit colors"
+      ],
+      "keys": [
+        "settings.theme.edit_colors"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G085",
+      "sources": [
+        "Edit the Custom theme"
+      ],
+      "keys": [
+        "settings.theme.edit_custom"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G086",
+      "sources": [
+        "Edit each color"
+      ],
+      "keys": [
+        "settings.theme.edit_each"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G087",
+      "sources": [
+        "Light base"
+      ],
+      "keys": [
+        "settings.theme.light_base"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G088",
+      "sources": [
+        "Logo color"
+      ],
+      "keys": [
+        "settings.theme.logo"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G089",
+      "sources": [
+        "Gofer copper"
+      ],
+      "keys": [
+        "settings.theme.logo.copper"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G090",
+      "sources": [
+        "Name"
+      ],
+      "keys": [
+        "settings.theme.name"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "setup.personal.name",
+          "translation": "名前"
+        },
+        {
+          "key": "contacts.column.name",
+          "translation": "名前"
+        },
+        {
+          "key": "contacts.field.name",
+          "translation": "名前"
+        },
+        {
+          "key": "contacts.sort.name",
+          "translation": "名前"
+        },
+        {
+          "key": "js.contacts.card_field.name",
+          "translation": "名前"
+        },
+        {
+          "key": "js.contacts.column.name",
+          "translation": "名前"
+        },
+        {
+          "key": "js.contacts.sort.name",
+          "translation": "名前"
+        },
+        {
+          "key": "calendar.subscription.name",
+          "translation": "カレンダーの名前"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G091",
+      "sources": [
+        "New theme"
+      ],
+      "keys": [
+        "settings.theme.new"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G092",
+      "sources": [
+        "Choose another color"
+      ],
+      "keys": [
+        "settings.theme.other_color"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G093",
+      "sources": [
+        "Amber"
+      ],
+      "keys": [
+        "settings.theme.preset.amber"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマの配色プリセット名。アイコン色とは別用途。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G094",
+      "sources": [
+        "Blue"
+      ],
+      "keys": [
+        "settings.theme.preset.blue"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマの配色プリセット名。アイコン色とは別用途。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.blue",
+          "translation": "青"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G095",
+      "sources": [
+        "Green"
+      ],
+      "keys": [
+        "settings.theme.preset.green"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマの配色プリセット名。アイコン色とは別用途。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.green",
+          "translation": "緑"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G096",
+      "sources": [
+        "Indigo"
+      ],
+      "keys": [
+        "settings.theme.preset.indigo"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマの配色プリセット名。アイコン色とは別用途。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G097",
+      "sources": [
+        "Orange"
+      ],
+      "keys": [
+        "settings.theme.preset.orange"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマの配色プリセット名。アイコン色とは別用途。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.orange",
+          "translation": "オレンジ"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G098",
+      "sources": [
+        "Pink"
+      ],
+      "keys": [
+        "settings.theme.preset.pink"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマの配色プリセット名。アイコン色とは別用途。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.pink",
+          "translation": "ピンク"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G099",
+      "sources": [
+        "Red"
+      ],
+      "keys": [
+        "settings.theme.preset.red"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマの配色プリセット名。アイコン色とは別用途。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.red",
+          "translation": "赤"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G100",
+      "sources": [
+        "Slate"
+      ],
+      "keys": [
+        "settings.theme.preset.slate"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマの配色プリセット名。アイコン色とは別用途。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G101",
+      "sources": [
+        "Teal"
+      ],
+      "keys": [
+        "settings.theme.preset.teal"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマの配色プリセット名。アイコン色とは別用途。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.color.teal",
+          "translation": "青緑"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G102",
+      "sources": [
+        "Violet"
+      ],
+      "keys": [
+        "settings.theme.preset.violet"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマの配色プリセット名。アイコン色とは別用途。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G103",
+      "sources": [
+        "Preview"
+      ],
+      "keys": [
+        "settings.theme.preview"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.card_field.preview",
+          "translation": "プレビュー"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G104",
+      "sources": [
+        "Theme preview"
+      ],
+      "keys": [
+        "settings.theme.preview_title"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G105",
+      "sources": [
+        "Personal"
+      ],
+      "keys": [
+        "settings.theme.preview.account"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "テーマのプレビューに表示する見本文言。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G106",
+      "sources": [
+        "Yesterday"
+      ],
+      "keys": [
+        "settings.theme.preview.date_2"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "テーマのプレビューに表示する見本文言。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G107",
+      "sources": [
+        "Thu"
+      ],
+      "keys": [
+        "settings.theme.preview.date_3"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "テーマのプレビューに表示する見本文言。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G108",
+      "sources": [
+        "Travel"
+      ],
+      "keys": [
+        "settings.theme.preview.label"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "テーマのプレビューに表示する見本文言。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G109",
+      "sources": [
+        "Search"
+      ],
+      "keys": [
+        "settings.theme.preview.search"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "テーマのプレビューに表示する見本文言。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.search",
+          "translation": "検索"
+        },
+        {
+          "key": "js.mail.filters.search",
+          "translation": "検索"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G110",
+      "sources": [
+        "Trip to the coast"
+      ],
+      "keys": [
+        "settings.theme.preview.subject_1"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "テーマの見本に表示する架空のメール件名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G111",
+      "sources": [
+        "Garden plans"
+      ],
+      "keys": [
+        "settings.theme.preview.subject_2"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "テーマの見本に表示する架空のメール件名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G112",
+      "sources": [
+        "Book club"
+      ],
+      "keys": [
+        "settings.theme.preview.subject_3"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "テーマの見本に表示する架空のメール件名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G113",
+      "sources": [
+        "Primary color"
+      ],
+      "keys": [
+        "settings.theme.primary"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G114",
+      "sources": [
+        "Reset all"
+      ],
+      "keys": [
+        "settings.theme.reset_all"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G115",
+      "sources": [
+        "Save theme"
+      ],
+      "keys": [
+        "settings.theme.save"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G116",
+      "sources": [
+        "Save colors"
+      ],
+      "keys": [
+        "settings.theme.save_colors"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G117",
+      "sources": [
+        "Secondary color"
+      ],
+      "keys": [
+        "settings.theme.secondary"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G118",
+      "sources": [
+        "Sidebar"
+      ],
+      "keys": [
+        "settings.theme.sidebar"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G119",
+      "sources": [
+        "Darker than the panes"
+      ],
+      "keys": [
+        "settings.theme.sidebar.darker"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G120",
+      "sources": [
+        "Lighter than the panes"
+      ],
+      "keys": [
+        "settings.theme.sidebar.lighter"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G121",
+      "sources": [
+        "Tint strength"
+      ],
+      "keys": [
+        "settings.theme.strength"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G122",
+      "sources": [
+        "Strong"
+      ],
+      "keys": [
+        "settings.theme.strength.strong"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G123",
+      "sources": [
+        "Strongest"
+      ],
+      "keys": [
+        "settings.theme.strength.strongest"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G124",
+      "sources": [
+        "Subtle"
+      ],
+      "keys": [
+        "settings.theme.strength.subtle"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G125",
+      "sources": [
+        "Analogous"
+      ],
+      "keys": [
+        "settings.theme.suggestion.analogous"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G126",
+      "sources": [
+        "Complementary"
+      ],
+      "keys": [
+        "settings.theme.suggestion.complementary"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G127",
+      "sources": [
+        "Muted primary"
+      ],
+      "keys": [
+        "settings.theme.suggestion.muted_primary"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G128",
+      "sources": [
+        "Neutral"
+      ],
+      "keys": [
+        "settings.theme.suggestion.neutral"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G129",
+      "sources": [
+        "Same as primary"
+      ],
+      "keys": [
+        "settings.theme.suggestion.same_as_primary"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G130",
+      "sources": [
+        "Split complementary"
+      ],
+      "keys": [
+        "settings.theme.suggestion.split_complementary"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G131",
+      "sources": [
+        "Triadic"
+      ],
+      "keys": [
+        "settings.theme.suggestion.triadic"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G132",
+      "sources": [
+        "Tint"
+      ],
+      "keys": [
+        "settings.theme.tint"
+      ],
+      "category": "テーマ作成・プレビュー",
+      "context": "カスタムテーマ・配色の設定または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G133",
+      "sources": [
+        "Accent"
+      ],
+      "keys": [
+        "settings.theme.color.accent"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G134",
+      "sources": [
+        "Text on accent"
+      ],
+      "keys": [
+        "settings.theme.color.accent-foreground"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G135",
+      "sources": [
+        "Background"
+      ],
+      "keys": [
+        "settings.theme.color.background"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G136",
+      "sources": [
+        "Border"
+      ],
+      "keys": [
+        "settings.theme.color.border"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G137",
+      "sources": [
+        "Detail"
+      ],
+      "keys": [
+        "settings.theme.color.brass"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G138",
+      "sources": [
+        "Card"
+      ],
+      "keys": [
+        "settings.theme.color.card"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.card_layout.card",
+          "translation": "カード"
+        },
+        {
+          "key": "contacts.card_kind.card",
+          "translation": "カード"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G139",
+      "sources": [
+        "Text on cards"
+      ],
+      "keys": [
+        "settings.theme.color.card-foreground"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G140",
+      "sources": [
+        "Message links"
+      ],
+      "keys": [
+        "settings.theme.color.copper"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G141",
+      "sources": [
+        "Destructive"
+      ],
+      "keys": [
+        "settings.theme.color.destructive"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G142",
+      "sources": [
+        "Text"
+      ],
+      "keys": [
+        "settings.theme.color.foreground"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G143",
+      "sources": [
+        "Logo"
+      ],
+      "keys": [
+        "settings.theme.color.gofer-logo"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G144",
+      "sources": [
+        "Ink"
+      ],
+      "keys": [
+        "settings.theme.color.ink"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G145",
+      "sources": [
+        "Input border"
+      ],
+      "keys": [
+        "settings.theme.color.input"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G146",
+      "sources": [
+        "Muted"
+      ],
+      "keys": [
+        "settings.theme.color.muted"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G147",
+      "sources": [
+        "Secondary text"
+      ],
+      "keys": [
+        "settings.theme.color.muted-foreground"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G148",
+      "sources": [
+        "Message background"
+      ],
+      "keys": [
+        "settings.theme.color.paper"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G149",
+      "sources": [
+        "Message text"
+      ],
+      "keys": [
+        "settings.theme.color.paper-foreground"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G150",
+      "sources": [
+        "Menu"
+      ],
+      "keys": [
+        "settings.theme.color.popover"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G151",
+      "sources": [
+        "Text in menus"
+      ],
+      "keys": [
+        "settings.theme.color.popover-foreground"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G152",
+      "sources": [
+        "Primary"
+      ],
+      "keys": [
+        "settings.theme.color.primary"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.calendar_sync.primary",
+          "translation": "メイン"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G153",
+      "sources": [
+        "Text on primary"
+      ],
+      "keys": [
+        "settings.theme.color.primary-foreground"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G154",
+      "sources": [
+        "Focus ring"
+      ],
+      "keys": [
+        "settings.theme.color.ring"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G155",
+      "sources": [
+        "Secondary"
+      ],
+      "keys": [
+        "settings.theme.color.secondary"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G156",
+      "sources": [
+        "Text on secondary"
+      ],
+      "keys": [
+        "settings.theme.color.secondary-foreground"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G157",
+      "sources": [
+        "Sidebar"
+      ],
+      "keys": [
+        "settings.theme.color.sidebar"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G158",
+      "sources": [
+        "Sidebar accent"
+      ],
+      "keys": [
+        "settings.theme.color.sidebar-accent"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G159",
+      "sources": [
+        "Text on sidebar accent"
+      ],
+      "keys": [
+        "settings.theme.color.sidebar-accent-foreground"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G160",
+      "sources": [
+        "Sidebar border"
+      ],
+      "keys": [
+        "settings.theme.color.sidebar-border"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G161",
+      "sources": [
+        "Sidebar text"
+      ],
+      "keys": [
+        "settings.theme.color.sidebar-foreground"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G162",
+      "sources": [
+        "Sidebar primary"
+      ],
+      "keys": [
+        "settings.theme.color.sidebar-primary"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G163",
+      "sources": [
+        "Text on sidebar primary"
+      ],
+      "keys": [
+        "settings.theme.color.sidebar-primary-foreground"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G164",
+      "sources": [
+        "Sidebar focus ring"
+      ],
+      "keys": [
+        "settings.theme.color.sidebar-ring"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマ内の個別色の対象・役割を表すラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G165",
+      "sources": [
+        "Accent"
+      ],
+      "keys": [
+        "settings.theme.group.accent"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマの個別色をまとめる見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G166",
+      "sources": [
+        "Borders"
+      ],
+      "keys": [
+        "settings.theme.group.borders"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマの個別色をまとめる見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G167",
+      "sources": [
+        "Muted"
+      ],
+      "keys": [
+        "settings.theme.group.muted"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマの個別色をまとめる見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G168",
+      "sources": [
+        "Page"
+      ],
+      "keys": [
+        "settings.theme.group.page"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマの個別色をまとめる見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G169",
+      "sources": [
+        "Panels"
+      ],
+      "keys": [
+        "settings.theme.group.panels"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマの個別色をまとめる見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G170",
+      "sources": [
+        "Primary"
+      ],
+      "keys": [
+        "settings.theme.group.primary"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマの個別色をまとめる見出し。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.calendar_sync.primary",
+          "translation": "メイン"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G171",
+      "sources": [
+        "Reading pane"
+      ],
+      "keys": [
+        "settings.theme.group.reading_pane"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマの個別色をまとめる見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G172",
+      "sources": [
+        "Secondary"
+      ],
+      "keys": [
+        "settings.theme.group.secondary"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマの個別色をまとめる見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G173",
+      "sources": [
+        "Sidebar"
+      ],
+      "keys": [
+        "settings.theme.group.sidebar"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマの個別色をまとめる見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G174",
+      "sources": [
+        "Status"
+      ],
+      "keys": [
+        "settings.theme.group.status"
+      ],
+      "category": "テーマ個別色",
+      "context": "テーマの個別色をまとめる見出し。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.filters.status",
+          "translation": "状態"
+        },
+        {
+          "key": "mail.filters.cat.status",
+          "translation": "状態"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G175",
+      "sources": [
+        "Browser timezone"
+      ],
+      "keys": [
+        "js.settings.regional.timezone.browser"
+      ],
+      "category": "表示・通知・地域",
+      "context": "日付・時刻・週の開始日・タイムゾーンの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G176",
+      "sources": [
+        "Group by conversation (threads)"
+      ],
+      "keys": [
+        "settings.list.group.title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール一覧または会話表示の設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G177",
+      "sources": [
+        "Immediately"
+      ],
+      "keys": [
+        "settings.list.mark_read.immediately"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール一覧または会話表示の設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G178",
+      "sources": [
+        "Never"
+      ],
+      "keys": [
+        "settings.list.mark_read.never"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール一覧または会話表示の設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G179",
+      "sources": [
+        "Infinite scroll"
+      ],
+      "keys": [
+        "settings.list.navigation.infinite"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール一覧または会話表示の設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G180",
+      "sources": [
+        "Pagination"
+      ],
+      "keys": [
+        "settings.list.navigation.pagination"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール一覧または会話表示の設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G181",
+      "sources": [
+        "List navigation"
+      ],
+      "keys": [
+        "settings.list.navigation.title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール一覧または会話表示の設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G182",
+      "sources": [
+        "Name and email"
+      ],
+      "keys": [
+        "settings.list.sender.both"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール一覧または会話表示の設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G183",
+      "sources": [
+        "Sender display"
+      ],
+      "keys": [
+        "settings.list.sender.title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール一覧または会話表示の設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G184",
+      "sources": [
+        "Group replies at any time"
+      ],
+      "keys": [
+        "settings.list.subject_threading.late_replies_title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール一覧または会話表示の設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G185",
+      "sources": [
+        "Conversation size limit"
+      ],
+      "keys": [
+        "settings.list.subject_threading.max_title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール一覧または会話表示の設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G186",
+      "sources": [
+        "Regroup"
+      ],
+      "keys": [
+        "settings.list.subject_threading.regroup_button"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール一覧または会話表示の設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G187",
+      "sources": [
+        "Regroup existing mail"
+      ],
+      "keys": [
+        "settings.list.subject_threading.regroup_title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール一覧または会話表示の設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G188",
+      "sources": [
+        "Group by subject"
+      ],
+      "keys": [
+        "settings.list.subject_threading.title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール一覧または会話表示の設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G189",
+      "sources": [
+        "Time window"
+      ],
+      "keys": [
+        "settings.list.subject_threading.window_title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール一覧または会話表示の設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G190",
+      "sources": [
+        "Newest first"
+      ],
+      "keys": [
+        "settings.list.thread_order.newest"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール一覧または会話表示の設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G191",
+      "sources": [
+        "Oldest first"
+      ],
+      "keys": [
+        "settings.list.thread_order.oldest"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール一覧または会話表示の設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G192",
+      "sources": [
+        "Thread order"
+      ],
+      "keys": [
+        "settings.list.thread_order.title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール一覧または会話表示の設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G193",
+      "sources": [
+        "List view"
+      ],
+      "keys": [
+        "settings.list.title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール一覧または会話表示の設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G194",
+      "sources": [
+        "Mail notification appearance"
+      ],
+      "keys": [
+        "settings.notifications.appearance_title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G195",
+      "sources": [
+        "Content"
+      ],
+      "keys": [
+        "settings.notifications.content_field"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.filters.cat.content",
+          "translation": "内容"
+        },
+        {
+          "key": "mail.search.group.content",
+          "translation": "内容"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G196",
+      "sources": [
+        "Hidden"
+      ],
+      "keys": [
+        "settings.notifications.content.hidden"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G197",
+      "sources": [
+        "Subject and preview"
+      ],
+      "keys": [
+        "settings.notifications.content.preview"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G198",
+      "sources": [
+        "Subject"
+      ],
+      "keys": [
+        "settings.notifications.content.subject"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.card_field.subject",
+          "translation": "件名"
+        },
+        {
+          "key": "js.mail.column.subject",
+          "translation": "件名"
+        },
+        {
+          "key": "js.mail.sort.subject",
+          "translation": "件名"
+        },
+        {
+          "key": "mail.column.subject",
+          "translation": "件名"
+        },
+        {
+          "key": "mail.sort.subject",
+          "translation": "件名"
+        },
+        {
+          "key": "js.mail.filters.subject",
+          "translation": "件名"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G199",
+      "sources": [
+        "Example notification"
+      ],
+      "keys": [
+        "settings.notifications.example"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G200",
+      "sources": [
+        "Icon"
+      ],
+      "keys": [
+        "settings.notifications.icon_field"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G201",
+      "sources": [
+        "Sender avatar"
+      ],
+      "keys": [
+        "settings.notifications.icon.avatar"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G202",
+      "sources": [
+        "Gofer logo"
+      ],
+      "keys": [
+        "settings.notifications.icon.gofer"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G203",
+      "sources": [
+        "Auto"
+      ],
+      "keys": [
+        "settings.notifications.mode.auto"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G204",
+      "sources": [
+        "Browser tab"
+      ],
+      "keys": [
+        "settings.notifications.mode.browser_tab"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G205",
+      "sources": [
+        "Web Push"
+      ],
+      "keys": [
+        "settings.notifications.mode.web_push"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G206",
+      "sources": [
+        "Send test"
+      ],
+      "keys": [
+        "settings.notifications.test"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G207",
+      "sources": [
+        "Desktop notifications"
+      ],
+      "keys": [
+        "settings.notifications.title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G208",
+      "sources": [
+        "Title"
+      ],
+      "keys": [
+        "settings.notifications.title_field"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.field.title",
+          "translation": "役職"
+        },
+        {
+          "key": "calendar.create.title_label",
+          "translation": "タイトル"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G209",
+      "sources": [
+        "Sender or message count"
+      ],
+      "keys": [
+        "settings.notifications.title.auto"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G210",
+      "sources": [
+        "Message count"
+      ],
+      "keys": [
+        "settings.notifications.title.count"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G211",
+      "sources": [
+        "Gofer"
+      ],
+      "keys": [
+        "settings.notifications.title.gofer"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G212",
+      "sources": [
+        "Sender"
+      ],
+      "keys": [
+        "settings.notifications.title.sender"
+      ],
+      "category": "表示・通知・地域",
+      "context": "デスクトップ通知の設定項目または選択肢。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.card_field.from",
+          "translation": "差出人"
+        },
+        {
+          "key": "js.mail.sort.sender",
+          "translation": "差出人"
+        },
+        {
+          "key": "mail.sort.sender",
+          "translation": "差出人"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G213",
+      "sources": [
+        "Calendar"
+      ],
+      "keys": [
+        "settings.panes.calendar"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール・連絡先・カレンダーのペイン配置設定。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "app.calendar",
+          "translation": "カレンダー"
+        },
+        {
+          "key": "js.app.calendar",
+          "translation": "カレンダー"
+        },
+        {
+          "key": "calendar.calendar",
+          "translation": "カレンダー"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G214",
+      "sources": [
+        "Contacts"
+      ],
+      "keys": [
+        "settings.panes.contacts"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール・連絡先・カレンダーのペイン配置設定。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.title",
+          "translation": "連絡先"
+        },
+        {
+          "key": "js.app.contacts",
+          "translation": "連絡先"
+        },
+        {
+          "key": "js.contacts.title",
+          "translation": "連絡先"
+        },
+        {
+          "key": "settings.contacts.provider_default",
+          "translation": "連絡先"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G215",
+      "sources": [
+        "No reading pane"
+      ],
+      "keys": [
+        "settings.panes.list"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール・連絡先・カレンダーのペイン配置設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G216",
+      "sources": [
+        "Email"
+      ],
+      "keys": [
+        "settings.panes.mail"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール・連絡先・カレンダーのペイン配置設定。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.column.email",
+          "translation": "メールアドレス"
+        },
+        {
+          "key": "contacts.field.email",
+          "translation": "メールアドレス"
+        },
+        {
+          "key": "js.contacts.card_field.email",
+          "translation": "メールアドレス"
+        },
+        {
+          "key": "js.contacts.column.email",
+          "translation": "メールアドレス"
+        },
+        {
+          "key": "contacts.setup.match_email",
+          "translation": "メールアドレス"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G217",
+      "sources": [
+        "Also show on small screens"
+      ],
+      "keys": [
+        "settings.panes.mail_calendar_sidebar_phones_title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール・連絡先・カレンダーのペイン配置設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G218",
+      "sources": [
+        "Show calendar sidebar in Mail"
+      ],
+      "keys": [
+        "settings.panes.mail_calendar_sidebar_title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール・連絡先・カレンダーのペイン配置設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G219",
+      "sources": [
+        "Side by side"
+      ],
+      "keys": [
+        "settings.panes.side"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール・連絡先・カレンダーのペイン配置設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G220",
+      "sources": [
+        "Stacked"
+      ],
+      "keys": [
+        "settings.panes.stacked"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール・連絡先・カレンダーのペイン配置設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G221",
+      "sources": [
+        "Pane layout"
+      ],
+      "keys": [
+        "settings.panes.title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール・連絡先・カレンダーのペイン配置設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G222",
+      "sources": [
+        "Regional"
+      ],
+      "keys": [
+        "settings.regional.card.title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "日付・時刻・週の開始日・タイムゾーンの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G223",
+      "sources": [
+        "Date format"
+      ],
+      "keys": [
+        "settings.regional.date_format.title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "日付・時刻・週の開始日・タイムゾーンの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G224",
+      "sources": [
+        "Time format"
+      ],
+      "keys": [
+        "settings.regional.time_format.title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "日付・時刻・週の開始日・タイムゾーンの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G225",
+      "sources": [
+        "Timezone"
+      ],
+      "keys": [
+        "settings.regional.timezone.title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "日付・時刻・週の開始日・タイムゾーンの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G226",
+      "sources": [
+        "Monday"
+      ],
+      "keys": [
+        "settings.regional.week_start.monday"
+      ],
+      "category": "表示・通知・地域",
+      "context": "日付・時刻・週の開始日・タイムゾーンの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G227",
+      "sources": [
+        "Saturday"
+      ],
+      "keys": [
+        "settings.regional.week_start.saturday"
+      ],
+      "category": "表示・通知・地域",
+      "context": "日付・時刻・週の開始日・タイムゾーンの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G228",
+      "sources": [
+        "Sunday"
+      ],
+      "keys": [
+        "settings.regional.week_start.sunday"
+      ],
+      "category": "表示・通知・地域",
+      "context": "日付・時刻・週の開始日・タイムゾーンの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G229",
+      "sources": [
+        "First day of the week"
+      ],
+      "keys": [
+        "settings.regional.week_start.title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "日付・時刻・週の開始日・タイムゾーンの設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G230",
+      "sources": [
+        "All folders"
+      ],
+      "keys": [
+        "settings.title_unread.all"
+      ],
+      "category": "表示・通知・地域",
+      "context": "設定画面の項目または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G231",
+      "sources": [
+        "Inboxes"
+      ],
+      "keys": [
+        "settings.title_unread.inboxes"
+      ],
+      "category": "表示・通知・地域",
+      "context": "設定画面の項目または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G232",
+      "sources": [
+        "Unread count in tab title"
+      ],
+      "keys": [
+        "settings.title_unread.title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "設定画面の項目または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G233",
+      "sources": [
+        "Read-pane translate button"
+      ],
+      "keys": [
+        "settings.translation.button_title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール閲覧画面の翻訳サービス設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G234",
+      "sources": [
+        "Google Web Translate (Basic)"
+      ],
+      "keys": [
+        "settings.translation.google_basic"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール閲覧画面の翻訳サービス設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G235",
+      "sources": [
+        "Translation service"
+      ],
+      "keys": [
+        "settings.translation.service_title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール閲覧画面の翻訳サービス設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G236",
+      "sources": [
+        "Translate to"
+      ],
+      "keys": [
+        "settings.translation.target_title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール閲覧画面の翻訳サービス設定。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.translate.to",
+          "translation": "翻訳先"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G237",
+      "sources": [
+        "Translation"
+      ],
+      "keys": [
+        "settings.translation.title"
+      ],
+      "category": "表示・通知・地域",
+      "context": "メール閲覧画面の翻訳サービス設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G238",
+      "sources": [
+        "Choose address books"
+      ],
+      "keys": [
+        "js.settings.address_book.choose"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "アカウントのアドレス帳管理における操作またはラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G239",
+      "sources": [
+        "Default for new contacts"
+      ],
+      "keys": [
+        "js.settings.address_book.default"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "アカウントのアドレス帳管理における操作またはラベル。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.default_for_new",
+          "translation": "新しい連絡先の既定の保存先"
+        },
+        {
+          "key": "settings.contact_sync.default_book",
+          "translation": "新しい連絡先の既定の保存先"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G240",
+      "sources": [
+        "Delete address book"
+      ],
+      "keys": [
+        "js.settings.address_book.delete"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "アカウントのアドレス帳管理における操作またはラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G241",
+      "sources": [
+        "Delete"
+      ],
+      "keys": [
+        "js.settings.address_book.delete_short"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "アカウントのアドレス帳管理における操作またはラベル。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.delete",
+          "translation": "削除"
+        },
+        {
+          "key": "js.mail.card_field.deleteAction",
+          "translation": "削除"
+        },
+        {
+          "key": "js.mail.action.delete",
+          "translation": "削除"
+        },
+        {
+          "key": "mail.card_action.delete",
+          "translation": "削除"
+        },
+        {
+          "key": "calendar.delete",
+          "translation": "予定の削除"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G242",
+      "sources": [
+        "Address book name"
+      ],
+      "keys": [
+        "js.settings.address_book.name"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "アカウントのアドレス帳管理における操作またはラベル。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.address_book_name",
+          "translation": "アドレス帳の名前"
+        },
+        {
+          "key": "settings.contact_sync.book_name",
+          "translation": "アドレス帳の名前"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G243",
+      "sources": [
+        "New address book"
+      ],
+      "keys": [
+        "js.settings.address_book.new"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "アカウントのアドレス帳管理における操作またはラベル。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.new_address_book",
+          "translation": "新しいアドレス帳"
+        },
+        {
+          "key": "settings.contact_sync.new_book",
+          "translation": "新しいアドレス帳"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G244",
+      "sources": [
+        "Rename address book"
+      ],
+      "keys": [
+        "js.settings.address_book.rename_title"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "アカウントのアドレス帳管理における操作またはラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G245",
+      "sources": [
+        "Address book"
+      ],
+      "keys": [
+        "js.settings.address_book.untitled"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "アカウントのアドレス帳管理における操作またはラベル。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.address_book",
+          "translation": "アドレス帳"
+        },
+        {
+          "key": "settings.contact_sync.address_book",
+          "translation": "アドレス帳"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G246",
+      "sources": [
+        "Choose a configuration to apply"
+      ],
+      "keys": [
+        "js.settings.discovery.choose"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "アカウント接続設定の検出結果・操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G247",
+      "sources": [
+        "Discover settings"
+      ],
+      "keys": [
+        "js.settings.discovery.discover"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "アカウント接続設定の検出結果・操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G248",
+      "sources": [
+        "Discovery"
+      ],
+      "keys": [
+        "js.settings.discovery.source.default"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "アカウント接続設定の検出結果・操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G249",
+      "sources": [
+        "Common hostnames"
+      ],
+      "keys": [
+        "js.settings.discovery.source.heuristic"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "アカウント接続設定の検出結果・操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G250",
+      "sources": [
+        "Provider via MX"
+      ],
+      "keys": [
+        "js.settings.discovery.source.mx"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "アカウント接続設定の検出結果・操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G251",
+      "sources": [
+        "Provider XML"
+      ],
+      "keys": [
+        "js.settings.discovery.source.provider_xml"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "アカウント接続設定の検出結果・操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G252",
+      "sources": [
+        "Open Mail security"
+      ],
+      "keys": [
+        "js.settings.identity.open_mail_security"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面の項目または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G253",
+      "sources": [
+        "Clear activity"
+      ],
+      "keys": [
+        "js.settings.rules.clear"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "メールルール管理の操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G254",
+      "sources": [
+        "Delete rule"
+      ],
+      "keys": [
+        "js.settings.rules.delete"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "メールルール管理の操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G255",
+      "sources": [
+        "Delete rules"
+      ],
+      "keys": [
+        "js.settings.rules.delete_selected"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "メールルール管理の操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G256",
+      "sources": [
+        "Choose a signature to delete"
+      ],
+      "keys": [
+        "js.settings.signature.choose"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面の項目または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G257",
+      "sources": [
+        "Delete signature"
+      ],
+      "keys": [
+        "js.settings.signature.delete"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面の項目または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G258",
+      "sources": [
+        "Pre-fetch on hover"
+      ],
+      "keys": [
+        "settings.advanced.prefetch_title"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面の項目または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G259",
+      "sources": [
+        "Advanced"
+      ],
+      "keys": [
+        "settings.advanced.title"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面の項目または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G260",
+      "sources": [
+        "Back to inbox"
+      ],
+      "keys": [
+        "settings.back_to_inbox"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面の項目または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G261",
+      "sources": [
+        "Categories"
+      ],
+      "keys": [
+        "settings.categories"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面の項目または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G262",
+      "sources": [
+        "Diagnostics"
+      ],
+      "keys": [
+        "settings.diagnostics.pages"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面の項目または操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G263",
+      "sources": [
+        "About"
+      ],
+      "keys": [
+        "settings.section.about.title"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面のカテゴリ名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G264",
+      "sources": [
+        "Accounts"
+      ],
+      "keys": [
+        "settings.section.accounts.title"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面のカテゴリ名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G265",
+      "sources": [
+        "Advanced"
+      ],
+      "keys": [
+        "settings.section.advanced.title"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面のカテゴリ名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G266",
+      "sources": [
+        "Appearance"
+      ],
+      "keys": [
+        "settings.section.appearance.title"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面のカテゴリ名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G267",
+      "sources": [
+        "Compose and display"
+      ],
+      "keys": [
+        "settings.section.compose-display.title"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面のカテゴリ名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G268",
+      "sources": [
+        "Contacts"
+      ],
+      "keys": [
+        "settings.section.contacts.title"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面のカテゴリ名。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.title",
+          "translation": "連絡先"
+        },
+        {
+          "key": "js.app.contacts",
+          "translation": "連絡先"
+        },
+        {
+          "key": "js.contacts.title",
+          "translation": "連絡先"
+        },
+        {
+          "key": "settings.contacts.provider_default",
+          "translation": "連絡先"
+        }
+      ]
+    },
+    {
+      "id": "P7A3-G269",
+      "sources": [
+        "Diagnostics"
+      ],
+      "keys": [
+        "settings.section.diagnostics.title"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面のカテゴリ名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G270",
+      "sources": [
+        "Export and import"
+      ],
+      "keys": [
+        "settings.section.export-import.title"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面のカテゴリ名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G271",
+      "sources": [
+        "Mail operations"
+      ],
+      "keys": [
+        "settings.section.operations.title"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面のカテゴリ名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G272",
+      "sources": [
+        "Regional"
+      ],
+      "keys": [
+        "settings.section.regional.title"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面のカテゴリ名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G273",
+      "sources": [
+        "Rules"
+      ],
+      "keys": [
+        "settings.section.rules.title"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面のカテゴリ名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G274",
+      "sources": [
+        "Security"
+      ],
+      "keys": [
+        "settings.section.security.title"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面のカテゴリ名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A3-G275",
+      "sources": [
+        "Enable"
+      ],
+      "keys": [
+        "settings.switch.enable"
+      ],
+      "category": "設定カテゴリ・操作",
+      "context": "設定画面の項目または操作。",
+      "reviewed_exact_candidates": []
+    }
+  ],
+  "same_source_different_uses": [
+    {
+      "source": "Amber",
+      "groups": [
+        "P7A3-G001",
+        "P7A3-G093"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Blue",
+      "groups": [
+        "P7A3-G002",
+        "P7A3-G094"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Green",
+      "groups": [
+        "P7A3-G003",
+        "P7A3-G095"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Orange",
+      "groups": [
+        "P7A3-G004",
+        "P7A3-G097"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Pink",
+      "groups": [
+        "P7A3-G005",
+        "P7A3-G098"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Red",
+      "groups": [
+        "P7A3-G006",
+        "P7A3-G099"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Slate",
+      "groups": [
+        "P7A3-G007",
+        "P7A3-G100"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Teal",
+      "groups": [
+        "P7A3-G008",
+        "P7A3-G101"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Violet",
+      "groups": [
+        "P7A3-G009",
+        "P7A3-G102"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Icon",
+      "groups": [
+        "P7A3-G013",
+        "P7A3-G200"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Travel",
+      "groups": [
+        "P7A3-G026",
+        "P7A3-G108"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Text",
+      "groups": [
+        "P7A3-G041",
+        "P7A3-G142"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Headings",
+      "groups": [
+        "P7A3-G042",
+        "P7A3-G052"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Same as primary",
+      "groups": [
+        "P7A3-G063",
+        "P7A3-G129"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Sidebar",
+      "groups": [
+        "P7A3-G118",
+        "P7A3-G157",
+        "P7A3-G173"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Accent",
+      "groups": [
+        "P7A3-G133",
+        "P7A3-G165"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Muted",
+      "groups": [
+        "P7A3-G146",
+        "P7A3-G167"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Primary",
+      "groups": [
+        "P7A3-G152",
+        "P7A3-G170"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Secondary",
+      "groups": [
+        "P7A3-G155",
+        "P7A3-G172"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Contacts",
+      "groups": [
+        "P7A3-G214",
+        "P7A3-G268"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Regional",
+      "groups": [
+        "P7A3-G222",
+        "P7A3-G272"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Advanced",
+      "groups": [
+        "P7A3-G259",
+        "P7A3-G265"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    },
+    {
+      "source": "Diagnostics",
+      "groups": [
+        "P7A3-G262",
+        "P7A3-G269"
+      ],
+      "note": "同じ原文でも用途が異なるため別グループ。訳語の共通化は文脈を確認して判断する。"
+    }
+  ],
+  "related_keys": [
+    {
+      "kind": "numeric_unit",
+      "keys": [
+        "settings.list.subject_threading.window_title",
+        "settings.list.subject_threading.window_unit"
+      ],
+      "note": "期間設定の数値入力と単位は別要素。単位はC、項目名はA。語順と表示位置は後続工程で確認する。"
+    },
+    {
+      "kind": "numeric_unit",
+      "keys": [
+        "settings.list.subject_threading.max_title",
+        "settings.list.subject_threading.max_unit"
+      ],
+      "note": "件数設定の数値入力と単位は別要素。単位はC、項目名はA。対象がメール数であることを保つ。"
+    },
+    {
+      "kind": "option_dependency",
+      "keys": [
+        "settings.list.mark_read.title",
+        "settings.list.mark_read.immediately",
+        "settings.list.mark_read.never"
+      ],
+      "note": "既読までの待ち時間の項目名はC。Aの選択肢は対象外の時間選択肢と合わせて確認する。",
+      "related_outside_scope": [
+        "settings.list.mark_read.after.one",
+        "settings.list.mark_read.after.other",
+        "settings.list.mark_read.description"
+      ]
+    },
+    {
+      "kind": "matching_ui",
+      "keys": [
+        "settings.theme.discard",
+        "settings.theme.discard_confirm",
+        "settings.theme.reset_all"
+      ],
+      "note": "破棄と初期化は異なる操作。確認ダイアログと編集画面で対象範囲を維持する。"
+    },
+    {
+      "kind": "matching_ui",
+      "keys": [
+        "settings.regional.week_start.monday",
+        "settings.regional.week_start.saturday",
+        "settings.regional.week_start.sunday",
+        "settings.regional.week_start.title"
+      ],
+      "note": "週の開始日の項目と選択肢を同じ作業単位にまとめる。"
+    },
+    {
+      "kind": "assembly",
+      "keys": [
+        "js.settings.address_book.generic",
+        "js.settings.address_book.delete_short"
+      ],
+      "related_outside_scope": [
+        "js.settings.address_book.delete_named"
+      ],
+      "note": "アドレス帳名がない場合の代替名を名前付きアクセシビリティ文言に挿入する。"
+    }
+  ],
+  "proposed_batches": [
+    {
+      "id": "P7-A3-1",
+      "description": "外観・フォルダー表示、フォント、テーマの色見本とプレビュー",
+      "group_count": 81,
+      "key_count": 82,
+      "groups": [
+        "P7A3-G001",
+        "P7A3-G002",
+        "P7A3-G003",
+        "P7A3-G004",
+        "P7A3-G005",
+        "P7A3-G006",
+        "P7A3-G007",
+        "P7A3-G008",
+        "P7A3-G009",
+        "P7A3-G010",
+        "P7A3-G011",
+        "P7A3-G012",
+        "P7A3-G013",
+        "P7A3-G014",
+        "P7A3-G015",
+        "P7A3-G016",
+        "P7A3-G017",
+        "P7A3-G018",
+        "P7A3-G019",
+        "P7A3-G020",
+        "P7A3-G021",
+        "P7A3-G022",
+        "P7A3-G023",
+        "P7A3-G024",
+        "P7A3-G025",
+        "P7A3-G026",
+        "P7A3-G027",
+        "P7A3-G028",
+        "P7A3-G029",
+        "P7A3-G030",
+        "P7A3-G031",
+        "P7A3-G032",
+        "P7A3-G033",
+        "P7A3-G034",
+        "P7A3-G035",
+        "P7A3-G036",
+        "P7A3-G037",
+        "P7A3-G038",
+        "P7A3-G039",
+        "P7A3-G040",
+        "P7A3-G041",
+        "P7A3-G042",
+        "P7A3-G043",
+        "P7A3-G044",
+        "P7A3-G045",
+        "P7A3-G046",
+        "P7A3-G047",
+        "P7A3-G048",
+        "P7A3-G049",
+        "P7A3-G050",
+        "P7A3-G051",
+        "P7A3-G052",
+        "P7A3-G053",
+        "P7A3-G054",
+        "P7A3-G055",
+        "P7A3-G056",
+        "P7A3-G057",
+        "P7A3-G058",
+        "P7A3-G060",
+        "P7A3-G061",
+        "P7A3-G062",
+        "P7A3-G093",
+        "P7A3-G094",
+        "P7A3-G095",
+        "P7A3-G096",
+        "P7A3-G097",
+        "P7A3-G098",
+        "P7A3-G099",
+        "P7A3-G100",
+        "P7A3-G101",
+        "P7A3-G102",
+        "P7A3-G103",
+        "P7A3-G104",
+        "P7A3-G105",
+        "P7A3-G106",
+        "P7A3-G107",
+        "P7A3-G108",
+        "P7A3-G109",
+        "P7A3-G110",
+        "P7A3-G111",
+        "P7A3-G112"
+      ]
+    },
+    {
+      "id": "P7-A3-2",
+      "description": "テーマの作成・編集・破棄と個別色",
+      "group_count": 93,
+      "key_count": 94,
+      "groups": [
+        "P7A3-G059",
+        "P7A3-G063",
+        "P7A3-G064",
+        "P7A3-G065",
+        "P7A3-G066",
+        "P7A3-G067",
+        "P7A3-G068",
+        "P7A3-G069",
+        "P7A3-G070",
+        "P7A3-G071",
+        "P7A3-G072",
+        "P7A3-G073",
+        "P7A3-G074",
+        "P7A3-G075",
+        "P7A3-G076",
+        "P7A3-G077",
+        "P7A3-G078",
+        "P7A3-G079",
+        "P7A3-G080",
+        "P7A3-G081",
+        "P7A3-G082",
+        "P7A3-G083",
+        "P7A3-G084",
+        "P7A3-G085",
+        "P7A3-G086",
+        "P7A3-G087",
+        "P7A3-G088",
+        "P7A3-G089",
+        "P7A3-G090",
+        "P7A3-G091",
+        "P7A3-G092",
+        "P7A3-G113",
+        "P7A3-G114",
+        "P7A3-G115",
+        "P7A3-G116",
+        "P7A3-G117",
+        "P7A3-G118",
+        "P7A3-G119",
+        "P7A3-G120",
+        "P7A3-G121",
+        "P7A3-G122",
+        "P7A3-G123",
+        "P7A3-G124",
+        "P7A3-G125",
+        "P7A3-G126",
+        "P7A3-G127",
+        "P7A3-G128",
+        "P7A3-G129",
+        "P7A3-G130",
+        "P7A3-G131",
+        "P7A3-G132",
+        "P7A3-G133",
+        "P7A3-G134",
+        "P7A3-G135",
+        "P7A3-G136",
+        "P7A3-G137",
+        "P7A3-G138",
+        "P7A3-G139",
+        "P7A3-G140",
+        "P7A3-G141",
+        "P7A3-G142",
+        "P7A3-G143",
+        "P7A3-G144",
+        "P7A3-G145",
+        "P7A3-G146",
+        "P7A3-G147",
+        "P7A3-G148",
+        "P7A3-G149",
+        "P7A3-G150",
+        "P7A3-G151",
+        "P7A3-G152",
+        "P7A3-G153",
+        "P7A3-G154",
+        "P7A3-G155",
+        "P7A3-G156",
+        "P7A3-G157",
+        "P7A3-G158",
+        "P7A3-G159",
+        "P7A3-G160",
+        "P7A3-G161",
+        "P7A3-G162",
+        "P7A3-G163",
+        "P7A3-G164",
+        "P7A3-G165",
+        "P7A3-G166",
+        "P7A3-G167",
+        "P7A3-G168",
+        "P7A3-G169",
+        "P7A3-G170",
+        "P7A3-G171",
+        "P7A3-G172",
+        "P7A3-G173",
+        "P7A3-G174"
+      ]
+    },
+    {
+      "id": "P7-A3-3",
+      "description": "メール表示・通知・地域、設定カテゴリ、アカウント関連操作",
+      "group_count": 101,
+      "key_count": 101,
+      "groups": [
+        "P7A3-G175",
+        "P7A3-G176",
+        "P7A3-G177",
+        "P7A3-G178",
+        "P7A3-G179",
+        "P7A3-G180",
+        "P7A3-G181",
+        "P7A3-G182",
+        "P7A3-G183",
+        "P7A3-G184",
+        "P7A3-G185",
+        "P7A3-G186",
+        "P7A3-G187",
+        "P7A3-G188",
+        "P7A3-G189",
+        "P7A3-G190",
+        "P7A3-G191",
+        "P7A3-G192",
+        "P7A3-G193",
+        "P7A3-G194",
+        "P7A3-G195",
+        "P7A3-G196",
+        "P7A3-G197",
+        "P7A3-G198",
+        "P7A3-G199",
+        "P7A3-G200",
+        "P7A3-G201",
+        "P7A3-G202",
+        "P7A3-G203",
+        "P7A3-G204",
+        "P7A3-G205",
+        "P7A3-G206",
+        "P7A3-G207",
+        "P7A3-G208",
+        "P7A3-G209",
+        "P7A3-G210",
+        "P7A3-G211",
+        "P7A3-G212",
+        "P7A3-G213",
+        "P7A3-G214",
+        "P7A3-G215",
+        "P7A3-G216",
+        "P7A3-G217",
+        "P7A3-G218",
+        "P7A3-G219",
+        "P7A3-G220",
+        "P7A3-G221",
+        "P7A3-G222",
+        "P7A3-G223",
+        "P7A3-G224",
+        "P7A3-G225",
+        "P7A3-G226",
+        "P7A3-G227",
+        "P7A3-G228",
+        "P7A3-G229",
+        "P7A3-G230",
+        "P7A3-G231",
+        "P7A3-G232",
+        "P7A3-G233",
+        "P7A3-G234",
+        "P7A3-G235",
+        "P7A3-G236",
+        "P7A3-G237",
+        "P7A3-G238",
+        "P7A3-G239",
+        "P7A3-G240",
+        "P7A3-G241",
+        "P7A3-G242",
+        "P7A3-G243",
+        "P7A3-G244",
+        "P7A3-G245",
+        "P7A3-G246",
+        "P7A3-G247",
+        "P7A3-G248",
+        "P7A3-G249",
+        "P7A3-G250",
+        "P7A3-G251",
+        "P7A3-G252",
+        "P7A3-G253",
+        "P7A3-G254",
+        "P7A3-G255",
+        "P7A3-G256",
+        "P7A3-G257",
+        "P7A3-G258",
+        "P7A3-G259",
+        "P7A3-G260",
+        "P7A3-G261",
+        "P7A3-G262",
+        "P7A3-G263",
+        "P7A3-G264",
+        "P7A3-G265",
+        "P7A3-G266",
+        "P7A3-G267",
+        "P7A3-G268",
+        "P7A3-G269",
+        "P7A3-G270",
+        "P7A3-G271",
+        "P7A3-G272",
+        "P7A3-G273",
+        "P7A3-G274",
+        "P7A3-G275"
+      ]
+    }
+  ]
+}
