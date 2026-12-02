@@ -71,6 +71,21 @@ These are the standard Japanese terms for Gofer's interface. Keep new messages c
 | Guest / organizer | 参加者 / 主催者 | Calendar event roles. |
 | Reminder | リマインダー | Calendar alert before an event. |
 | Subscription | 購読 | Read-only calendar feed subscription. Distinguish from user account subscription. |
+| Visibility (calendar event) | 予定の公開範囲 | Visibility of an event to other users. Distinct from showing or hiding a calendar in the UI. |
+| Default visibility (calendar event) | 既定の公開範囲 | Option that uses the default visibility rather than explicitly marking the event private. |
+| Calendar view | カレンダーの表示形式 | Selection of the calendar display mode. |
+| Day (calendar view) | 1日表示 | Single-day calendar view. |
+| 3 days (calendar view) | 3日間表示 | Three-day calendar view. |
+| Week (calendar view) | 週間表示 | Weekly calendar view. |
+| Work week (calendar view) | 平日表示 | Calendar view displaying Monday through Friday. |
+| Month (calendar view) | 月間表示 | Monthly calendar view. |
+| Subscriptions (calendar list) | 購読カレンダー | Heading for the list of subscribed calendar feeds. |
+| Remove subscription (calendar) | 購読を解除 | Removes the feed subscription from Gofer without deleting the original calendar. |
+| Refresh (calendar subscription interval) | 更新間隔 | Automatic retrieval interval of a subscribed calendar feed. Not an immediate refresh action. |
+| Calendar address (subscription) | カレンダーのURL | URL input for subscribing to an external calendar feed. |
+| Discover calendars | カレンダーを探す | Discover calendars available in a connected external account. |
+| Refresh calendars (event synchronization) | カレンダーを同期 | Synchronizes calendar and event data with connected providers. |
+| Refresh calendars (account settings discovery) | カレンダー一覧を更新 | Refreshes the list of calendars available in a connected account. |
 | Show as (calendar availability) | 空き状況 | Availability status assigned to a calendar event. Distinct from attendee responses. |
 | Busy (calendar availability) | 予定あり | The event occupies time in the availability schedule. |
 | Free (calendar availability) | 空き時間 | The event exists but does not block availability. |
