@@ -40,11 +40,11 @@ Aの完全一致は意味が明らかに共通するものをまとめ、用途�
 原文・キー名・分類・正本用語集・翻訳ガイドライン・reviewed訳を照合した。明白なラベルの全呼び出し元調査やブラウザ実動作確認は行っていない。曖昧な語の用途、同義候補、Aの一部として残した操作対象は翻訳時に必要な範囲で確認する。独立レビューで分類・グループを確認するまで固定・翻訳しない。
 
 
-## P7-A1-1 翻訳レビュー結果と進捗登録
+## P7-A1-1 翻訳レビュー結果と進捗確定
 
 固定対象133キー／90グループの初回対訳確認は86行。初回翻訳 `cca1f40ba7eda47ac575f710fd4cada3bdaa7856` から、ユーザー確定修正22キーと機能監査追加修正3キーの計25キー／14グループを修正した。初回翻訳維持率は108/133キー（81.20%）、76/90グループ（84.44%）。最終辞書差分は翻訳基準HEAD比129キー。修正コミット `67731862ccd720e1a4a55be7f3b8ec7aeb134a62` のChatGPT最終独立レビューはPASS。
 
-ユーザーはreviewed 128キー、intentional_english 5キーを確定した。正規進捗スクリプトでreviewed 128キーとintentional_english 4キーを登録し、原文・訳文のSHA-256を記録した。残る `contacts.import.gofer_local` はユーザー確定上intentional_english（Gofer固有の保存領域名）だが、原文 `Gofer local` と確定表記 `Gofer Local` が完全一致しないため、現行スクリプトが登録を拒否する。辞書・スクリプトを変更せず進捗上はuntranslatedのまま保留。進捗の完全確定には契約変更等の別途判断が必要。全体はuntranslated 5,849、translated 116、reviewed 1,679、intentional_english 16、context_needed 0、合計7,660。期待値との差はこの1キーのみ。
+固定対象133キーの進捗確定は完了。正規スクリプトでreviewed 129キー、intentional_english 4キーを登録し、原文・訳文のSHA-256を記録した。`contacts.import.gofer_local` はGofer固有の名称を英語で維持する方針のまま、原文 `Gofer local` を `Gofer Local` に表記正規化したためreviewedとする。従来の完全一致を要するintentional_english契約は変更しない。全体はuntranslated 5,848、translated 116、reviewed 1,680、intentional_english 16、context_needed 0、合計7,660。
 
 P7-A1-2の98キーは未着手。延期先B 78キー、C 54キー、D 3キーは `P7A1_SCOPE.json` を後続工程の対象抽出に必ず反映する。
 

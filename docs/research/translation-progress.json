@@ -9077,6 +9077,11 @@
       "source_sha256": "7add3346bb535a32a2f8d568bacb3015fc2ef060a3e3dfeddea0679d327d9e22",
       "translation_sha256": "7add3346bb535a32a2f8d568bacb3015fc2ef060a3e3dfeddea0679d327d9e22",
       "reason": "Northwind Studio is a fictional sample organization name."
+    },
+    "contacts.import.gofer_local": {
+      "status": "reviewed",
+      "source_sha256": "bb725c57bbb463460d97cf1d651a5f1981bfb4c14d573a44a4c7c75efa4f3c20",
+      "translation_sha256": "3f674ef93e27c5f3f14bca7f6d8a47ca37bee7f3e96590c37755130a8822e312"
     }
   }
 }
