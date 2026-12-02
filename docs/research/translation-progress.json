@@ -5734,7 +5734,7 @@
     "js.folders.moved_into": {
       "status": "reviewed",
       "source_sha256": "6249151133e4df1b7199ebc9faaadd0b94d53b89e461e3dbe333c989b354fc9c",
-      "translation_sha256": "160b779453f880c74921e57e4557314a14ff123daa584dcc17cf4bf96f78d2bc"
+      "translation_sha256": "05f941eef3549a03850fe8be0128114001ce8d61bba7af022943c52448179c12"
     },
     "js.folders.moved_to": {
       "status": "reviewed",
