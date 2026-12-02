@@ -498,3 +498,19 @@ After／Beforeは指定日を含む比較条件であり、ユーザー判断に
 P6-B2aの111キーはすべて `reviewed`。全体7,660キーの最新進捗は、未翻訳6,761、翻訳済み118、レビュー済み777、意図的な英語維持4、文脈確認待ち0。
 
 P6-Bの完了済みはP6-B1aが95キー `reviewed`・1キー `intentional_english`、P6-B1bが135キー `reviewed`、P6-B1cが39キー `reviewed`、P6-B2aが111キー `reviewed`。合計は381キー（`reviewed` 380、`intentional_english` 1）で、P6-B全体の固定対象813キー中381キーが完了した。
+
+
+### P6-B2b 検索構文・検索範囲の翻訳完了
+
+P6-B2bの固定対象76キーを初回翻訳し、独立監査とChatGPTによる最終独立レビューを完了した。ユーザー指定で3キー、Codex独立監査で追加2キーを修正し、ChatGPT最終レビューによる追加修正は0キー。重複を除く修正は5キー、初回翻訳から変更不要は71キー、意図的な英語維持と文脈確認待ちは各0キーである。初回翻訳コミットは `94b2cd9e1515a778ac880c00c4c26a4e8acc72a0`、独立監査コミットは `485e080186d84e50cba31aab9a24dc8ef0301870`。ChatGPTによる最終独立レビューはPASS。
+
+- フォルダー変更の `{folders}` にはフォルダー数を含む文字列全体が渡される。ユーザー判断でテンプレート側とJavaScript側を「{folders}を変更」に統一した。展開例は「3個のフォルダーを変更」「3個のフォルダーとサブフォルダーを変更」。ChatGPTも `assets/js/mail-search.js` と `internal/views/mail_search.templ` を直接確認した。明示的に選択できる上限は200フォルダーで、サブフォルダーを含める指定は別に扱われる。
+- Goferに同期済みのメールのみを検索する仕様と、ローカルフォルダーを検索対象に含める仕様を区別した。無効化されたローカルフォルダーに保存済みのメールも、フォルダーを有効化せず検索対象に含められる。情報アイコンのaria-labelに使う `mail.search.scope.local_about` はユーザー指定により「ローカルフォルダーの検索について」に確定した。独立監査では `mail.search.scope.local_help` を明確化し、`mail.search.folders.help` を自然な案内文に改善した。
+- 検索構文の入力値 `pdf, image, document, spreadsheet, presentation, archive, audio, video` は英語のまま維持した。これらは翻訳済み説明文内の技術的な入力値であり、キー全体をintentional_englishとはしない。サイズ検索はKB・MB・GBを受け付け、単位省略時はMBとして扱う。
+- `js.mail.scoped.failed` は検索結果内の選択メールに対する操作の失敗を示し、検索範囲の変更失敗ではないため現行訳を維持した。
+
+翻訳・独立監査では辞書のJSON構文、キー集合・重複・空値、プレースホルダー、複数形、対象外不変、検索構文の入力値を確認し、`test-i18n-dates.cjs`、`test-client-navigation.cjs`、`test-mail-filters.cjs`、`test-mail-search.cjs`、`git diff --check` を実施した。Goテスト、CI、Dockerビルド、Portainer実機検証、ブラウザ確認は未実施で、P6-C完了後の統合検証へ引き継ぐ。
+
+P6-B2はP6-B2a 111キーとP6-B2b 76キーの全187キーがreviewedとなり、翻訳・レビューを完了した。P6-B全813キーのうち、P6-B1a 96キー（reviewed 95、intentional_english 1）、P6-B1b 135キー、P6-B1c 39キー、P6-B2a 111キー、P6-B2b 76キーの合計457キー（reviewed 456、intentional_english 1）が完了した。
+
+全体進捗はuntranslated 6,685、translated 118、reviewed 853、intentional_english 4、context_needed 0の合計7,660キー。
