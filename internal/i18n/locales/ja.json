@@ -4107,7 +4107,7 @@
   "mail.filters.categories": "フィルターのカテゴリー",
   "mail.filters.clear_all": "すべてクリア",
   "mail.filters.contact": "連絡先",
-  "mail.filters.contact_help": "すべてのメールから、選択したメールアドレスが差出人または宛先に含まれるものを検索します。",
+  "mail.filters.contact_help": "指定したメールアドレスから送信されたメール、またはそのアドレス宛てのメールを、すべてのメールから検索します。",
   "mail.filters.contact_min": "連絡先を検索するには2文字以上入力してください。",
   "mail.filters.contact_placeholder": "名前またはメールアドレスで連絡先を検索",
   "mail.filters.contact_search": "名前またはメールアドレスを入力",
