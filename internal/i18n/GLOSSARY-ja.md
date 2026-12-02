@@ -106,7 +106,14 @@ In the contacts activity filter, use「メール履歴」for Activity,「すべ�
 |---|---|---|
 | Settings | 設定 | UI section. |
 | Appearance | 外観 | Visual theme and layout settings. |
-| Theme / style | テーマ / スタイル | Theme colors versus Classic/Minimal/Express style selector. |
+| Theme / style | テーマ / スタイル | Theme colors versus the visual style selector; use the user-facing style names below. |
+| Visual Style | 表示スタイル | Gofer interface style selection. Distinct from color mode and theme colors. |
+| Color Mode | カラーモード | Light or dark appearance mode. |
+| Text weight | 文字の太さ | Font weight settings for individual interface areas. Distinct from font family and font size. |
+| Classic (visual style) | クラシック | User-facing name of the Classic visual style. |
+| Custom (visual style) | カスタム | User-facing name of the Custom visual style. |
+| Express (visual style) | エクスプレス | User-facing name of the Express visual style. |
+| Minimal (visual style) | ミニマル | User-facing name of the Minimal visual style. |
 | Sync / synchronization | 同期 / 同期処理 | Action or process. |
 | Sync interval | 同期間隔 | Repeat interval, e.g.「5分ごと」. |
 | Polling | ポーリング / 定期確認 | Use「ポーリング」in technical diagnostics; use「定期確認」for a user-facing interval label. |
@@ -156,7 +163,27 @@ In the contacts activity filter, use「メール履歴」for Activity,「すべ�
 
 ## Keep in English
 
-Product, protocol, and standard names: Gofer, Gmail, Outlook, iCloud, IMAP, SMTP, JMAP, CalDAV, CardDAV, OAuth, Web Push, Passkey when used as a branded feature name, Classic, Minimal, Express. Do not translate code, URLs, host names, protocol identifiers, account/provider names, or external setting labels when exact matching is needed.
+Product, protocol, and standard names: Gofer, Gmail, Outlook, iCloud, IMAP, SMTP, JMAP, CalDAV, CardDAV, OAuth, Web Push, Passkey when used as a branded feature name. Do not translate code, URLs, host names, protocol identifiers, account/provider names, or external setting labels when exact matching is needed. User-facing visual style names use the Japanese terms above; keep internal identifiers, CSS classes, setting values and theme IDs unchanged.
+
+## Color names
+
+Use these names consistently for folder icon colors, theme presets and compose colors. Gray and Slate are distinct. Violet and Purple both use「紫」in the current UI; reconsider if they must be distinguished within the same set of choices.
+
+| English | 日本語 | Usage |
+|---|---|---|
+| Amber | アンバー | Folder icon and theme preset color. |
+| Blue | 青 | Folder icon, theme preset and compose color. |
+| Green | 緑 | Folder icon, theme preset and compose color. |
+| Orange | オレンジ | Folder icon, theme preset and compose color. |
+| Pink | ピンク | Folder icon, theme preset and compose color. |
+| Red | 赤 | Folder icon, theme preset and compose color. |
+| Slate | スレートグレー | Folder icon and theme preset color; distinct from Gray. |
+| Teal | 青緑 | Folder icon, theme preset and compose color. |
+| Violet | 紫 | Folder icon and theme preset color. |
+| Indigo | インディゴ | Theme preset color. |
+| Gray | グレー | Compose color; distinct from Slate. |
+| Purple | 紫 | Compose color. |
+| Yellow | 黄 | Compose color. |
 
 ## Service setup and network
 
