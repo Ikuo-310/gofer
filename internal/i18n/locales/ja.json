@@ -3699,7 +3699,7 @@
   "js.outgoing.send_now_label": "メールを今すぐ送信",
   "js.outgoing.status.ambiguous": "要確認",
   "js.outgoing.status.canceled": "キャンセル済み",
-  "js.outgoing.status.copy_ambiguous": "送信済みメールの保存状況は要確認",
+  "js.outgoing.status.copy_ambiguous": "送信済みメールの保存状況を要確認",
   "js.outgoing.status.copy_failed": "送信済みメールの保存に失敗",
   "js.outgoing.status.copy_pending": "送信済みメールの保存待ち",
   "js.outgoing.status.failed": "失敗",
