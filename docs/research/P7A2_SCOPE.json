@@ -2,16 +2,16 @@
   "version": 1,
   "translation_head": "e7725b3d58ce7e90858a1f8ffc3b7c7644a0ee6f",
   "research_head": "37f1261bb081f14e5fdffd2992946804292e1996",
-  "status": "provisional_for_independent_review",
+  "status": "completed",
   "counts": {
     "initial": 316,
     "A": 203,
     "B": 83,
     "C": 25,
     "D": 5,
-    "groups": 193,
+    "groups": 194,
     "unique_english_A": 188,
-    "exact_repeated_groups": 10,
+    "exact_repeated_groups": 9,
     "reviewed_reference_keys": 30,
     "reviewed_reference_groups": 29
   },
@@ -1734,7 +1734,7 @@
       "initial_difficulty": "A",
       "status": "untranslated",
       "stage": "A",
-      "group_id": "P7A2-G190"
+      "group_id": "P7A2-G194"
     },
     {
       "key": "calendar.teams.retry",
@@ -2795,7 +2795,7 @@
       "initial_difficulty": "A",
       "status": "untranslated",
       "stage": "A",
-      "group_id": "P7A2-G190"
+      "group_id": "P7A2-G195"
     },
     {
       "key": "settings.calendar_sync.selected",
@@ -5118,18 +5118,6 @@
       "reviewed_exact_candidates": []
     },
     {
-      "id": "P7A2-G190",
-      "sources": [
-        "Refresh calendars"
-      ],
-      "keys": [
-        "calendar.sync.refresh_all",
-        "settings.calendar_sync.refresh"
-      ],
-      "category": "共通・同期",
-      "reviewed_exact_candidates": []
-    },
-    {
       "id": "P7A2-G191",
       "sources": [
         "Untitled calendar"
@@ -5180,6 +5168,32 @@
           "translation": "元に戻す"
         }
       ]
+    },
+    {
+      "id": "P7A2-G194",
+      "sources": [
+        "Refresh calendars"
+      ],
+      "keys": [
+        "calendar.sync.refresh_all"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": [],
+      "confirmed_translation": "カレンダーを同期",
+      "split_from": "P7A2-G190"
+    },
+    {
+      "id": "P7A2-G195",
+      "sources": [
+        "Refresh calendars"
+      ],
+      "keys": [
+        "settings.calendar_sync.refresh"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": [],
+      "confirmed_translation": "カレンダー一覧を更新",
+      "split_from": "P7A2-G190"
     }
   ],
   "related_keys": [
@@ -5372,7 +5386,7 @@
         "カレンダー管理・接続",
         "共通・同期"
       ],
-      "group_count": 98,
+      "group_count": 99,
       "key_count": 101,
       "groups": [
         "P7A2-G097",
@@ -5468,12 +5482,35 @@
         "P7A2-G187",
         "P7A2-G188",
         "P7A2-G189",
-        "P7A2-G190",
+        "P7A2-G194",
+        "P7A2-G195",
         "P7A2-G191",
         "P7A2-G192",
         "P7A2-G193",
         "P7A2-G055"
       ]
     }
-  ]
+  ],
+  "group_history": [
+    {
+      "id": "P7A2-G190",
+      "sources": [
+        "Refresh calendars"
+      ],
+      "keys": [
+        "calendar.sync.refresh_all",
+        "settings.calendar_sync.refresh"
+      ],
+      "category": "共通・同期",
+      "reviewed_exact_candidates": [],
+      "status": "split",
+      "replaced_by": [
+        "P7A2-G194",
+        "P7A2-G195"
+      ],
+      "reason": "サイドバーの予定データ同期と設定画面のカレンダー一覧再検出は異なる操作であり、確定訳を分ける。",
+      "batch": "P7-A2-2"
+    }
+  ],
+  "entry_status_basis": "entries.status は基準調査時点の進捗。現行状態は translation-progress.json を参照。"
 }
