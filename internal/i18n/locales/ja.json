@@ -7030,7 +7030,7 @@
   "settings.theme.hint.success": "Confirmations",
   "settings.theme.light_base": "ライトベース",
   "settings.theme.logo": "ロゴの色",
-  "settings.theme.logo.copper": "Goferの色",
+  "settings.theme.logo.copper": "Goferアイコンの色",
   "settings.theme.logo.same_as_secondary": "サブカラーと同じ",
   "settings.theme.logo_hint": "The Gofer logo in the sidebar. It follows the primary color unless you pick another.",
   "settings.theme.modes_note": "Light and dark mode each have their own colors.",
