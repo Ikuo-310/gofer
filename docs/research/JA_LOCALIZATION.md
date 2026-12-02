@@ -514,3 +514,30 @@ P6-B2bの固定対象76キーを初回翻訳し、独立監査とChatGPTによ�
 P6-B2はP6-B2a 111キーとP6-B2b 76キーの全187キーがreviewedとなり、翻訳・レビューを完了した。P6-B全813キーのうち、P6-B1a 96キー（reviewed 95、intentional_english 1）、P6-B1b 135キー、P6-B1c 39キー、P6-B2a 111キー、P6-B2b 76キーの合計457キー（reviewed 456、intentional_english 1）が完了した。
 
 全体進捗はuntranslated 6,685、translated 118、reviewed 853、intentional_english 4、context_needed 0の合計7,660キー。
+
+
+### P6-B3 メール閲覧・スレッド・受信メール情報
+
+P6-B3の固定対象133キーを初回翻訳し、独立監査とChatGPTによる最終独立レビューを完了した。ユーザー指定5キー、Codex独立監査による追加5キーを修正し、ChatGPT最終レビューによる追加修正は0キー。重複を除いた修正総数は10キー、初回翻訳から変更不要は123キー、文脈確認待ちは0キー。初回翻訳コミットは `b2b7c82cf072caa818509653b7e3aad4e05f9422`、独立監査コミットは `c1270fc8b92d1a4baddfc94fd6208143d66253e7`。ChatGPTによる最終独立レビューはPASS。
+
+正本用語集に従い、メールヘッダー項目の標準的な英字略称として `mail.field.cc` はCC、`mail.field.bcc` はBCCを使用する。原文のCc／Bccから大文字表記へ変更しており、原文と辞書値が異なるため、両キーともreviewedとして登録した。P6-B3はreviewed 133キー、intentional_english 0キー、context_needed 0キーである。
+
+- メール本文のダーク、ライト、オリジナルの状態文言は現在の表示状態を示すツールチップやアクセシビリティラベルに使用される。ユーザー指定と独立監査により文末を「表示しています。」に統一し、選択肢に合わせ「オリジナルスタイル」とした。
+- `js.mail.body.no_response` はブラウザーに依存しない「拡張機能」を維持し、「ブラウザーの拡張機能」に変更した。
+- `js.mail.translate.selected_language` は `languageLabel()` における言語名の代替文字列であり、操作ラベルではない。ChatGPTも `assets/js/app.js` を直接確認した。他の文言と組み合わせるため、ユーザー判断で「選択した言語」を維持した。
+- ユーザー指定により `mail.source.raw` と `mail.source.truncated` を「RAWデータ」で統一した。ChatGPTも `internal/views/mail_source.templ` を直接確認し、RAW表示ボタンがメールソース全体を別タブで開く操作であることを確認した。
+- リモートコンテンツの一度だけの表示、個別メールへの継続許可、差出人への継続許可を区別した。`mail.remote.always_email` の対象はメールアドレスではなく個別のメールであり、`mail.remote.always_sender` は独立監査により「この差出人のメールでは常に表示」に改善した。
+- `mail.thread.cc` の先頭の読点を全角スペースに変更し、CCのみの場合の不要な読点を解消した。ChatGPTも `internal/views/mailview.templ` の宛先・CC連結処理と確定辞書値を直接確認した。展開例は「宛先：佐藤、他2人　CC：鈴木、他1人」。
+- `mail.source.warning.envelope_domain` の `{envelope}` と `{from}` はメールアドレス全体ではなくドメイン名であるため、独立監査で両方をドメインと明示した。ChatGPTも `internal/mail/message/source_report.go` を直接確認した。DKIM署名ドメインの不一致、認証結果の未記録、認証チェック失敗を区別し、Gofer自身が署名を検証せず受信サーバーの認証結果を読み取るという制約を維持した。
+
+#### 辞書翻訳だけでは解決できないi18n実装上の課題
+
+以下は辞書翻訳の未完了とは別の、後工程で扱うi18n実装上の未対応箇所である。ChatGPTもGitHub上の `internal/handler/user_mail_body_error.go` の実装を直接確認した。今回は製品実装を変更していない。
+
+- 恒久的なOAuthエラー時、`writeEmailBodyError()` は `server.msg.this_account_needs_to_be_reconnected_before` から再接続通知を取得するが、Gmail／Outlookのアカウント情報を取得できた場合はメールアドレス入りの動的な英語文で上書きする。既存の固定文照合によるローカライズ機構では動的な英文を適切に翻訳できず、辞書翻訳だけでは解決できない。
+- `messageTooLargeFailure()` は、大きなメールを自動ダウンロードしない場合にメールサイズまたは制限値を埋め込んだ動的な英語の説明を生成する。固定の辞書訳だけでは解決できない。
+- 同じ `messageTooLargeFailure()` は、Goferのメール表示上限を超える場合にもメールサイズや表示上限値を含む動的な英語を生成する。固定の辞書訳だけでは解決できない。
+
+翻訳・監査時に辞書構文、キー集合、重複・空値、プレースホルダー、複数形、組み立て表示、対象外の不変、`test-i18n-dates.cjs`、`test-client-navigation.cjs`、`git diff --check` を確認した。Goテスト、CI、Dockerビルド、Portainer実機検証、ブラウザ確認は未実施であり、P6-C完了後の統合検証へ引き継ぐ。
+
+進捗登録はP6-B1a 96キー（reviewed 95、intentional_english 1）、P6-B1b 135、P6-B1c 39、P6-B2a 111、P6-B2b 76、P6-B3 133で、P6-B全813キー中590キー（reviewed 589、intentional_english 1）が完了した。全体進捗はuntranslated 6,552、translated 118、reviewed 986、intentional_english 4、context_needed 0の合計7,660キー。
