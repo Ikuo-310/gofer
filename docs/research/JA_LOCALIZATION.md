@@ -566,3 +566,26 @@ P6-B4aの固定対象139キーを初回翻訳し、独立監査とChatGPTによ�
 翻訳・監査では辞書のJSON構文、英日キー集合、重複・欠落・空値、プレースホルダー、複数形、組み立て表示、対象外不変、`test-i18n-dates.cjs`、`test-client-navigation.cjs`、`test-folder-picker.cjs`、`git diff --check` を確認した。`test-folder-visibility.cjs` は上記のとおりCRLF環境で失敗、LFスナップショットでPASS。Goテスト、CI、Dockerビルド、Portainer実機検証、ブラウザ確認は未実施で、P6-C完了後の統合検証へ引き継ぐ。
 
 P6-BはP6-B1a 96キー（reviewed 95、intentional_english 1）、P6-B1b 135、P6-B1c 39、P6-B2a 111、P6-B2b 76、P6-B3 133、P6-B4a 139の合計729キー（reviewed 728、intentional_english 1）が完了した。P6-B固定対象813キー中、残るP6-B4bは84キー。全体進捗はuntranslated 6,413、translated 118、reviewed 1,125、intentional_english 4、context_needed 0の合計7,660キー。
+
+
+### P6-B4b メール移動・ラベル適用・メールボックス容量
+
+P6-B4bの固定対象84キーを初回翻訳し、独立監査とChatGPTによる最終独立レビューを完了した。ユーザー承認済みの指定訳4キーとCodex独立監査の追加1キーで監査時点の変更は5キー。そのうち1キーをChatGPT最終レビュー指摘により初回翻訳へ戻した。最終的に初回翻訳から変更したのは4キー、初回翻訳を維持したのは80キー。意図的な英語維持と文脈確認待ちは各0キー。初回翻訳コミットは `3ffae603602fb40b08891a46122325b1a630084e`、独立監査コミットは `a29a820a287a12c980a506bb226eede808f0ff28`、最終レビュー指摘対応コミットは `7324b12a0619e7a2d8984c1f8de15a9ac588e544`。ChatGPTによる最終独立レビューはPASS。
+
+- Gmailのラベルそのものの作成・削除とメールへの付与・解除を区別し、付与は「ラベルを付ける」、解除は「ラベルを外す」とした。新規ラベルは対象メールに付くがメールは元の場所に残り、Goferの「タグ」に表示され、`/` で階層化できる。`js.mail.labels.open_failed` はラベル選択ダイアログの読み込み失敗を示し、「ラベル一覧を表示できませんでした」に確定した。ChatGPTも `assets/js/app.js` を直接確認した。
+- `js.mail.labels.some_failed` はメールへのラベル付与・解除の失敗を集約する通知である。初回翻訳「一部のラベルを変更できませんでした」を独立監査で「一部のラベルを付け外しできませんでした」にしたが、包括的な「変更」の方が日本語UIのエラー通知として自然であるとユーザーおよびChatGPTが判断し、独立監査の修正を無条件に採用せず初回翻訳に戻して確定した。
+- メール操作に必要な役割のフォルダーがアカウントで使用できない場合の通知と、フォルダーの割り当て設定を開く操作を区別した。P6-B4aの「フォルダーの割り当て」と標準フォルダー名の確定訳を維持した。
+- 個別・複数のメール、個別・複数のスレッド、フォルダー自体の移動を区別した。移動先選択ダイアログに自然な表現を用い、表示例は「メール3通の移動先」「選択したスレッドの移動先」「スレッド2件を仕事に移動しました」。フォルダー作成完了とメール移動完了を区別した。`mail.move.local_only` は接続先メールサーバーではなくGoferのローカルフォルダーに付く注記のため「Goferの保存領域のみ」とした。
+- メールサーバーが報告するメールサイズとGofer側に保存したメール本文・添付ファイル・画像の容量を区別した。On this deviceはWebブラウザーを操作する端末ではなくGofer側の保存容量を指す。`mail.size.on_device` は「Goferの保存容量」、`mail.size.on_server` は「メールサーバー上」、`mail.size.locally` は「Goferに{size}保存」。ChatGPTも `internal/views/mailbox_size.templ` を直接確認し、単独ラベルと数値に続く組み立て表示の両方で使用されることを確認した。表示例は「2.4 GB メールサーバー上 · 1.5 GB Goferの保存容量」。同じメールが複数フォルダーに属する場合の重複計上は実データの重複保存を意味しない。`mail.size.unmeasured.one` と `mail.size.unmeasured.other` は未計測なのがメールのデータサイズであることを明示した。
+
+#### 辞書翻訳だけでは解決できない潜在的な課題
+
+`assets/js/app.js` の `showMissingFolderToast()` は既知のフォルダー役割以外について、サーバーから渡された役割識別子を `js.mail.missing_folder.other` と `js.mail.missing_folder.choose_other` の `{role}` にそのまま渡す。辞書翻訳を完了しても識別子自体は日本語化されない。ChatGPTもGitHub上の関連実装を直接確認した。現在の通常運用で未知の役割識別子が実際に渡されることまでは確認されていないため、潜在的なi18n実装上の課題として扱う。今回は製品実装を変更していない。
+
+#### P6-B4aの個別修正予定
+
+ユーザー指摘により `js.folders.moved_into` の「「{name}」を{folder}の中に移動しました」は、`js.folders.moved_to` と統一して「「{name}」を{folder}に移動しました」へ修正予定。今回の進捗更新では日本語辞書と当該キーの進捗エントリーを変更せず、別タスクで個別修正と最終レビューを実施した後、正規の進捗管理スクリプトで訳文ハッシュを更新する。P6-B固定対象813キーはすべて翻訳・レビュー・進捗登録済みだが、最終的な工程完了確認はこの対応後に行う。
+
+翻訳・監査時に辞書のJSON構文、英日キー集合、重複・欠落・空値、プレースホルダー、複数形、組み立て表示、対象外不変、`test-i18n-dates.cjs`、`test-client-navigation.cjs`、`test-folder-picker.cjs`、`git diff --check` を確認した。最終レビュー指摘対応では指定訳・対象1キー・辞書整合・プレースホルダー・`git diff --check` を検証し、Nodeテストの再実行は行っていない。Goテスト、CI、Dockerビルド、Portainer実機検証、ブラウザ確認は未実施で、P6-C完了後の統合検証へ引き継ぐ。
+
+P6-B全813キーはP6-B1a 96（reviewed 95、intentional_english 1）、P6-B1b 135、P6-B1c 39、P6-B2a 111、P6-B2b 76、P6-B3 133、P6-B4a 139、P6-B4b 84の合計で、reviewed 812、intentional_english 1。全体進捗はuntranslated 6,329、translated 118、reviewed 1,209、intentional_english 4、context_needed 0の合計7,660キー。
