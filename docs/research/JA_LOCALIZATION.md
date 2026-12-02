@@ -651,3 +651,17 @@ P6-B全体の完了にあたり、`translation-progress.cjs validate`、`report`
 翻訳・監査時に辞書のJSON構文、英日キー集合、重複・空値、プレースホルダー、複数形、組み立て表示、対象外不変を確認した。`test-i18n-dates.cjs`、`test-client-navigation.cjs`、`test-compose-one-time-from.cjs`、`test-compose-menus.cjs`、`git diff --check` は成功。ビルド、CI、実機・ブラウザ検証は未実施であり、P6-C完了後の統合検証に引き継ぐ。
 
 P6-C1登録後の全体7,660キーはuntranslated 6,225、translated 118、reviewed 1,313、intentional_english 4、context_needed 0。翻訳完了1,435キー（18.73%）、レビュー完了1,317キー（17.19%）。進捗・文書のChatGPT最終レビューがPASSするまでP6-C2初回翻訳は開始しない。
+
+### P6-C2：本文・書式・返信／転送の引用の翻訳完了
+
+固定対象は `P6C_SCOPE.json` のP6-C2全90キー。初回翻訳、ユーザー対訳確認、日本語品質の独立監査、ChatGPTによる最終独立レビューを完了し、最終レビューはPASS。進捗状態はreviewed 82キー、intentional_english 8キー、文脈確認待ち0キー。初回翻訳コミットは `a9939d168742f7590d2703f5feb858680e378b6c`、最終確定コミットは `10c0b9af3d4e84fe083f23e0d0808a62906e92a8`。
+
+日本語翻訳対象82キーのうち初回翻訳からの変更は4キーで、すべてユーザー確定修正。独立監査による追加修正は0キー。初回翻訳を維持したのは78キーで、維持率は78 / 82 = **95.12%**。英語維持8キーは母数に含めない。この値は変更履歴を示すもので、翻訳の絶対的な正答率ではない。新規i18n実装課題は見つかっていない。
+
+主な確定修正は、Highlightを「文字の背景色」とし、外部画像が単に非表示なのではなく作成中のメールに含まれていないことを明確化したこと、Inline imageを「インライン画像」、リンク編集ダイアログのText to showを「表示テキスト」としたことである。
+
+返信時の引用ヘッダーと転送ヘッダーはGoferの操作UIではなく、送信メール本文として受信者も目にする。メールの国際的な利用を考慮したユーザー判断により、`js.compose.quote.wrote`、`js.compose.quote.wrote_on`、`js.compose.forward.title`、`js.compose.forward.from`、`js.compose.forward.date`、`js.compose.forward.subject`、`js.compose.forward.to`、`js.compose.forward.cc` の8キーは英語原文を維持し、intentional_englishに理由を記録した。日付書式と製品実装は変更していない。
+
+翻訳・監査時の `test-i18n-dates.cjs`、`test-client-navigation.cjs`、`test-compose-menus.cjs`、`git diff --check` はPASS。`test-compose-quote-language.cjs` は通常実行ではCRLF依存の関数抽出エラーとなり、読み込み時にLF正規化した環境ではPASS。この問題は未解消でありP6-C完了後の統合検証に引き継ぐ。ビルド、ブラウザー、実機検証は未実施。
+
+P6-C2登録後の全体7,660キーはuntranslated 6,135、translated 118、reviewed 1,395、intentional_english 12、context_needed 0。翻訳完了1,525キー（19.91%）、レビュー完了1,407キー（18.37%）。進捗・文書のChatGPT最終レビューがPASSするまでP6-C3初回翻訳は開始しない。
