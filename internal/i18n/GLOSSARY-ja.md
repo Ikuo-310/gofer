@@ -433,3 +433,27 @@ In setup and recovery flows, translate the user-visible result rather than inter
 | Webhook notifications | Webhook通知 | Outlook account notification option. |
 
 Apply Working / Not working wording to webhook or similar system operating states, not indiscriminately to other contexts. Test connection remains「接続テスト」; in Outlook webhook settings it tests Microsoft's reachability to Gofer's notification URL by creating subscriptions.
+
+## Administration: accounts, history and diagnostics
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Management Owner | 管理者 | The management-only identity created during initial setup. This specific usage does not replace Owner「所有者」for data or mailbox ownership. Explain how it differs from an ordinary administrator when translating the later setup descriptions. |
+| Management account | 管理者アカウント | The administrator's own management account. |
+| Management administrator | 管理者 | The administrator role in the management console. |
+| Management user | 管理用ユーザー | A user of the management console. |
+| Webmail user | 一般ユーザー | A Gofer user as distinct from a management identity or an external mail account;「Goferの一般ユーザー」remains appropriate where clarification is needed. |
+| Webmail account (admin diagnostic scope) | 一般ユーザー | The selector uses a Gofer user ID. Do not apply this to an external provider's mail account. |
+| People (admin navigation) | ユーザー管理 | Navigation category containing users, groups and administrators. For mail search and filters, People is「送受信者」; the established appearance icon label is「人々」and remains subject to later review. |
+| Actor / Affected account | 操作者 / 対象アカウント | Columns in administrative and security history; the actor and affected Gofer account are distinct. |
+| Avatar checks | プロフィール画像のチェック | Administration's avatar diagnostics. |
+| Require password change | パスワードの変更を要求 | An administrator requires another Gofer user to change their password. |
+| Instance policy / Management policy | システム全体のポリシー / 管理者向けポリシー | Authentication requirements by scope; distinguish from a user's individual requirement. |
+| Pending (user) | 招待承認待ち | A Gofer user whose enrollment is pending. An invitation may also be unissued, expired or revoked; distinguish the invitation's own state. |
+| Idle / Waiting / Pending (processing) | 停止中 / 待機中 / 実行待ち | A diagnostic run that is not running, a process waiting, and queued work respectively. Keep the server and JS Idle labels consistent. |
+| Verifying… | 本人確認中… | Additional administrator identity verification in progress. |
+| Latest administrative changes | 最新の管理操作履歴 | The management overview's recent administrative history. For recorded administrative changes,「管理操作履歴」is a reference term, not approval of other untranslated keys. |
+| Save retention | 保存 | The confirmation button within a retention-settings dialog; use the established common action name. |
+| Security activity settings | セキュリティの履歴設定 | Security-history retention settings. |
+| Domain brand fallback / Website icon fallback | ドメインブランドによる代替 / Webサイトのアイコンによる代替 | Avatar provider roles for BIMI and the website icon. |
+| Primary hash lookup / Open hash fallback | 優先ハッシュ検索 / オープンなハッシュ検索による代替 | Avatar provider roles for Gravatar and Libravatar respectively. |
