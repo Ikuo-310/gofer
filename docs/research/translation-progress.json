@@ -14862,7 +14862,7 @@
     "admin.value.pending": {
       "status": "reviewed",
       "source_sha256": "331551b0de4157c9abc7b72b61b96a2a928fd6db3cdf029c1fc44b08ad633aa6",
-      "translation_sha256": "95bc0013d49b9c6ee1ad9596966d7ee4221c591415b10aea9221eb947b420ba4"
+      "translation_sha256": "c77350d76b44e54d6fdb70de1119a6d222196e11c6d6e2ed011dc2a64e9baf35"
     },
     "admin.value.required": {
       "status": "reviewed",
