@@ -1,0 +1,3905 @@
+{
+  "version": 1,
+  "release": "v0.26.0",
+  "translation_head": "8b1245251284a26bb11f26285a8058a759fac9ee",
+  "research_head": "15ae39b2fb4231d17be7c24bc04393367af52f7a",
+  "status": "provisional_for_independent_review",
+  "counts": {
+    "initial": 105,
+    "A": 73,
+    "B": 31,
+    "C": 1,
+    "D": 0,
+    "groups": 73,
+    "unique_english_A": 69,
+    "reviewed_reference_keys": 24,
+    "reviewed_reference_groups": 24,
+    "reviewed_reference_pairs": 60,
+    "stale_reviewed_exact_matches": 0,
+    "different_use_same_source": 3,
+    "by_category": {
+      "背景メール処理": {
+        "A": 42,
+        "B": 5,
+        "C": 0,
+        "D": 0,
+        "total": 47
+      },
+      "同期設定": {
+        "A": 10,
+        "B": 1,
+        "C": 0,
+        "D": 0,
+        "total": 11
+      },
+      "同期・修復": {
+        "A": 10,
+        "B": 25,
+        "C": 0,
+        "D": 0,
+        "total": 35
+      },
+      "Outlook通知": {
+        "A": 8,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "total": 9
+      },
+      "統合フォルダー・タグ": {
+        "A": 3,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "total": 3
+      }
+    }
+  },
+  "entries": [
+    {
+      "key": "js.settings.operations.refresh_failed",
+      "source": "Couldn't refresh",
+      "current_translation": "Couldn't refresh",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "一覧更新に失敗したときのJSの状態表示",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "assets/js/settings.js"
+      ],
+      "defer_reason": "一覧更新に失敗したときのJSの状態表示を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.settings.sync.none_selected",
+      "source": "None selected",
+      "current_translation": "None selected",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "IMAPのリアルタイム／定期確認の各領域が空のときJSが表示する状態",
+      "reviewed_exact_candidates": [],
+      "category": "同期設定",
+      "usage": [
+        "assets/js/settings-page.js"
+      ],
+      "defer_reason": "IMAPのリアルタイム／定期確認の各領域が空のときJSが表示する状態を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.account",
+      "source": "Account",
+      "current_translation": "Account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "同期進捗で名称とIDが取得できないアカウントの代替名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.card_field.account",
+          "source": "Account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "hash_valid": true,
+          "context_comparison": "アカウントを示す表示名だが、参照先はメール欄・フィルター・署名設定で表示場所が異なる。"
+        },
+        {
+          "key": "js.mail.filters.account_id",
+          "source": "Account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "hash_valid": true,
+          "context_comparison": "アカウントを示す表示名だが、参照先はメール欄・フィルター・署名設定で表示場所が異なる。"
+        },
+        {
+          "key": "mail.filters.account",
+          "source": "Account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "hash_valid": true,
+          "context_comparison": "アカウントを示す表示名だが、参照先はメール欄・フィルター・署名設定で表示場所が異なる。"
+        },
+        {
+          "key": "settings.signatures.account",
+          "source": "Account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "hash_valid": true,
+          "context_comparison": "アカウントを示す表示名だが、参照先はメール欄・フィルター・署名設定で表示場所が異なる。"
+        }
+      ],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "group_id": "P7A7-G001"
+    },
+    {
+      "key": "js.sync.already_title",
+      "source": "Mail sync already running",
+      "current_translation": "Mail sync already running",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "新規同期開始要求に対して既に処理中と返された際の通知タイトル",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "新規同期開始要求に対して既に処理中と返された際の通知タイトルを示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.cancel_failed",
+      "source": "Could not cancel sync",
+      "current_translation": "Could not cancel sync",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "同期キャンセル要求の通信が失敗した通知タイトル",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "同期キャンセル要求の通信が失敗した通知タイトルを示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.cancelling",
+      "source": "Cancelling mail sync",
+      "current_translation": "Cancelling mail sync",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "メール同期のキャンセル要求中に表示する通知タイトル",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "メール同期のキャンセル要求中に表示する通知タイトルを示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.cancelling_repair",
+      "source": "Cancelling Gmail repair",
+      "current_translation": "Cancelling Gmail repair",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "Gmail修復のキャンセル要求中に表示する通知タイトル",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "Gmail修復のキャンセル要求中に表示する通知タイトルを示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.checking_mailboxes",
+      "source": "Checking connected mailboxes…",
+      "current_translation": "Checking connected mailboxes…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "通常同期を開始した直後のメールボックス確認中の通知説明",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "通常同期を開始した直後のメールボックス確認中の通知説明を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.dialog.already",
+      "source": "Mail sync is already running",
+      "current_translation": "Mail sync is already running",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "同期開始要求が既存実行中と判定された進捗ダイアログの副題",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "同期開始要求が既存実行中と判定された進捗ダイアログの副題を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.dialog.cancelled",
+      "source": "Sync cancelled",
+      "current_translation": "Sync cancelled",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "同期キャンセル完了時の進捗ダイアログ副題",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "同期キャンセル完了時の進捗ダイアログ副題を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.dialog.finished",
+      "source": "Sync finished",
+      "current_translation": "Sync finished",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "同期正常終了時の進捗ダイアログ副題",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "同期正常終了時の進捗ダイアログ副題を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.dialog.issues",
+      "source": "Sync finished with issues",
+      "current_translation": "Sync finished with issues",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "問題を伴う同期終了時の進捗ダイアログ副題",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "問題を伴う同期終了時の進捗ダイアログ副題を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.dialog.not_started",
+      "source": "Sync could not start",
+      "current_translation": "Sync could not start",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "同期開始失敗で対象数がゼロの進捗ダイアログ副題",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "同期開始失敗で対象数がゼロの進捗ダイアログ副題を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.dialog.running",
+      "source": "Sync is running",
+      "current_translation": "Sync is running",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "同期実行中の進捗ダイアログ副題",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "同期実行中の進捗ダイアログ副題を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.folder",
+      "source": "Folder",
+      "current_translation": "Folder",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "同期進捗で名称とIDが取得できないフォルダーの代替名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "rules.field.folder",
+          "source": "Folder",
+          "translation": "フォルダー",
+          "source_sha256": "74ccd43303847f2655300641a934959cdb11689ce171aa0f00faa92917fbd340",
+          "translation_sha256": "8fb0c8f299b0b94720fd43c1face849a3790d6c9b3a9b4379af96c6e3876f1c7",
+          "hash_valid": true,
+          "context_comparison": "メールルールの条件対象の欄名で、同期対象の代替名とは表示役割が異なる。"
+        }
+      ],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "group_id": "P7A7-G002"
+    },
+    {
+      "key": "js.sync.issues",
+      "source": "Mail sync issues",
+      "current_translation": "Mail sync issues",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "同期の問題一覧の見出し",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "group_id": "P7A7-G003"
+    },
+    {
+      "key": "js.sync.meta.no_polled",
+      "source": "No polled folders",
+      "current_translation": "No polled folders",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "定期確認対象フォルダーがなくIDLE除外がある場合のアカウント進捗",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "定期確認対象フォルダーがなくIDLE除外がある場合のアカウント進捗を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.meta.waiting",
+      "source": "Waiting for account",
+      "current_translation": "Waiting for account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "アカウントの同期キュー待ちを示す進捗詳細",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "アカウントの同期キュー待ちを示す進捗詳細を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.mode.complete",
+      "source": "Sync complete",
+      "current_translation": "Sync complete",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "件数のない通常同期の完了を示す進捗モードの表示",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "件数のない通常同期の完了を示す進捗モードの表示を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.mode.repair_complete",
+      "source": "Repair complete",
+      "current_translation": "Repair complete",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "件数のないGmail修復完了を示す進捗モードの表示",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "件数のないGmail修復完了を示す進捗モードの表示を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.mode.repairing_one",
+      "source": "Repairing Gmail account",
+      "current_translation": "Repairing Gmail account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "件数のないGmailアカウント修復中の進捗表示",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "件数のないGmailアカウント修復中の進捗表示を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.preparing_repair",
+      "source": "Preparing Gmail repair…",
+      "current_translation": "Preparing Gmail repair…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "Gmail修復開始直後の準備中通知の説明",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "Gmail修復開始直後の準備中通知の説明を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.regular",
+      "source": "Regular sync",
+      "current_translation": "Regular sync",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "進捗ダイアログでGmail修復と区別する通常同期モード名",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "group_id": "P7A7-G004"
+    },
+    {
+      "key": "js.sync.repair_and_sync",
+      "source": "Repair and sync running",
+      "current_translation": "Repair and sync running",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "通常同期とGmail修復が同時に実行されている通知タイトル",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "通常同期とGmail修復が同時に実行されている通知タイトルを示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.repair_cancelled",
+      "source": "Gmail repair cancelled",
+      "current_translation": "Gmail repair cancelled",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "Gmail修復キャンセル完了の通知タイトル",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "Gmail修復キャンセル完了の通知タイトルを示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.repair_complete",
+      "source": "Gmail repair complete",
+      "current_translation": "Gmail repair complete",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "Gmail修復正常終了の通知タイトル",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "Gmail修復正常終了の通知タイトルを示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.repair_partial",
+      "source": "Gmail repair partly finished",
+      "current_translation": "Gmail repair partly finished",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "Gmail修復が部分的に終了した通知タイトル",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "Gmail修復が部分的に終了した通知タイトルを示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.repairing_gmail",
+      "source": "Repairing Gmail",
+      "current_translation": "Repairing Gmail",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "Gmail修復の実行中通知タイトルと一覧の読み込み表示",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js",
+        "assets/js/virtual-scroll.js"
+      ],
+      "defer_reason": "Gmail修復の実行中通知タイトルと一覧の読み込み表示を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.status.cancelled",
+      "source": "Cancelled",
+      "current_translation": "Cancelled",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "対象アカウントまたはフォルダーの同期キャンセル済み状態",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "group_id": "P7A7-G005"
+    },
+    {
+      "key": "js.sync.status.done",
+      "source": "Done",
+      "current_translation": "Done",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "対象アカウントまたはフォルダーの同期完了状態",
+      "reviewed_exact_candidates": [
+        {
+          "key": "common.done",
+          "source": "Done",
+          "translation": "完了",
+          "source_sha256": "11a6767d5674c7e45f7e00dc525762275b3a48491ad6045427d2609cc496c516",
+          "translation_sha256": "1031639454032f27aee34d14d86df41c568e65621bb6b7bd802bde092551b870",
+          "hash_valid": true,
+          "context_comparison": "共通画面の完了操作／表示で、同期対象の完了状態とは文脈が異なる。"
+        }
+      ],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "group_id": "P7A7-G006"
+    },
+    {
+      "key": "js.sync.status.queued",
+      "source": "Queued",
+      "current_translation": "Queued",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "同期対象アカウントのキュー待ち状態",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.outgoing.status.queued",
+          "source": "Queued",
+          "translation": "送信待ち",
+          "source_sha256": "661ff40a07e037bbd5f7d4ec97a4df1503096ca910e7c9e2d7a4e9abd4e4e1a0",
+          "translation_sha256": "467e907fd7aae358884ce6ec8ff70f17b98841454ace66b7b7e8977a3155584f",
+          "hash_valid": true,
+          "context_comparison": "送信待ちの状態であり、対象処理が異なる。日時欄であれば役割も異なる。"
+        }
+      ],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "group_id": "P7A7-G007"
+    },
+    {
+      "key": "js.sync.status.running",
+      "source": "Already running",
+      "current_translation": "Already running",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "別の処理が実行中で今回スキップされた対象の状態",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "group_id": "P7A7-G008"
+    },
+    {
+      "key": "js.sync.status.waiting",
+      "source": "Waiting",
+      "current_translation": "Waiting",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "同期対象の既定の待機状態",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "group_id": "P7A7-G009"
+    },
+    {
+      "key": "js.sync.sync_cancelled",
+      "source": "Mail sync cancelled",
+      "current_translation": "Mail sync cancelled",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "通常同期のキャンセル完了通知タイトル",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "通常同期のキャンセル完了通知タイトルを示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.sync_partial",
+      "source": "Mail sync partly finished",
+      "current_translation": "Mail sync partly finished",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "通常同期の部分完了通知タイトル",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "通常同期の部分完了通知タイトルを示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.synced",
+      "source": "Mail synced",
+      "current_translation": "Mail synced",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "通常同期の正常終了通知タイトル",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "defer_reason": "通常同期の正常終了通知タイトルを示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "js.sync.view_progress",
+      "source": "View progress",
+      "current_translation": "View progress",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "同期進捗ダイアログを開く通知内ボタン",
+      "reviewed_exact_candidates": [],
+      "category": "同期・修復",
+      "usage": [
+        "assets/js/app.js"
+      ],
+      "group_id": "P7A7-G010"
+    },
+    {
+      "key": "settings.operations.action.archive",
+      "source": "Archive",
+      "current_translation": "Archive",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "メール変更の操作履歴でメールをアーカイブへ移す操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.archive",
+          "source": "Archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "js.mail.card_field.archiveAction",
+          "source": "Archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "js.mail.action.archive",
+          "source": "Archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "mail.card_action.archive",
+          "source": "Archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "folder.archive",
+          "source": "Archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2",
+          "hash_valid": true,
+          "context_comparison": "アーカイブフォルダー名であり、操作の来歴名とは役割が異なる。"
+        },
+        {
+          "key": "js.compose.kind.archive",
+          "source": "Archive",
+          "translation": "圧縮ファイル",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "cde84687410b3c261f905b77a4a1de67c86133a72894dc882356739cc8f07238",
+          "hash_valid": true,
+          "context_comparison": "圧縮ファイルの種類であり、メールのアーカイブ操作とは異なる。"
+        },
+        {
+          "key": "rules.action.archive",
+          "source": "Archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2",
+          "hash_valid": true,
+          "context_comparison": "メールルールがメールへ行う操作の選択肢で、今回の操作来歴とは表示役割が異なる。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ",
+        "internal/views/admin_diagnostics_operations.templ"
+      ],
+      "group_id": "P7A7-G011"
+    },
+    {
+      "key": "settings.operations.action.delete",
+      "source": "Delete",
+      "current_translation": "Delete",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "メール変更の操作履歴で削除操作の名前",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.delete",
+          "source": "Delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "js.mail.card_field.deleteAction",
+          "source": "Delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "js.mail.action.delete",
+          "source": "Delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "mail.card_action.delete",
+          "source": "Delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "calendar.delete",
+          "source": "Delete",
+          "translation": "予定の削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "a14cee81840539828e5fdaa684234202412a3b5172a3cbd5aaf6d7937b66d341",
+          "hash_valid": true,
+          "context_comparison": "予定に対する操作であり、メール操作とは対象が異なる。"
+        },
+        {
+          "key": "js.settings.address_book.delete_short",
+          "source": "Delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "hash_valid": true,
+          "context_comparison": "アカウントまたはアドレス帳の削除であり、対象が異なる。"
+        },
+        {
+          "key": "settings.account.delete",
+          "source": "Delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "hash_valid": true,
+          "context_comparison": "アカウントまたはアドレス帳の削除であり、対象が異なる。"
+        },
+        {
+          "key": "rules.bulk.delete",
+          "source": "Delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "hash_valid": true,
+          "context_comparison": "メールルールがメールへ行う操作の選択肢で、今回の操作来歴とは表示役割が異なる。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ",
+        "internal/views/admin_diagnostics_operations.templ"
+      ],
+      "group_id": "P7A7-G012"
+    },
+    {
+      "key": "settings.operations.action.empty_folder",
+      "source": "Empty folder",
+      "current_translation": "Empty folder",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "メール変更の操作履歴でフォルダーを空にする操作名",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ",
+        "internal/views/admin_diagnostics_operations.templ"
+      ],
+      "group_id": "P7A7-G013"
+    },
+    {
+      "key": "settings.operations.action.label_add",
+      "source": "Add label",
+      "current_translation": "Add label",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "メール変更の操作履歴でラベルを付与する操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.labels.add",
+          "source": "Add label",
+          "translation": "ラベルを付ける",
+          "source_sha256": "e3488b9096633f44715db32c920d4dca61461ac9030c4ca20da272a6472a46a6",
+          "translation_sha256": "eb3041208be7f4e337319b065dfa0eb7eb675a976e9de9356a3eb31ddab1b331",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "rules.action.label",
+          "source": "Add label",
+          "translation": "ラベルを付ける",
+          "source_sha256": "e3488b9096633f44715db32c920d4dca61461ac9030c4ca20da272a6472a46a6",
+          "translation_sha256": "eb3041208be7f4e337319b065dfa0eb7eb675a976e9de9356a3eb31ddab1b331",
+          "hash_valid": true,
+          "context_comparison": "メールルールがメールへ行う操作の選択肢で、今回の操作来歴とは表示役割が異なる。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ",
+        "internal/views/admin_diagnostics_operations.templ"
+      ],
+      "group_id": "P7A7-G014"
+    },
+    {
+      "key": "settings.operations.action.label_remove",
+      "source": "Remove label",
+      "current_translation": "Remove label",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "メール変更の操作履歴でラベルを外す操作名",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ",
+        "internal/views/admin_diagnostics_operations.templ"
+      ],
+      "group_id": "P7A7-G015"
+    },
+    {
+      "key": "settings.operations.action.mark_folder_read",
+      "source": "Mark folder as read",
+      "current_translation": "Mark folder as read",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "メール変更の操作履歴でフォルダー内を既読にする操作名",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ",
+        "internal/views/admin_diagnostics_operations.templ"
+      ],
+      "group_id": "P7A7-G016"
+    },
+    {
+      "key": "settings.operations.action.mark_read",
+      "source": "Mark as read",
+      "current_translation": "Mark as read",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "メール変更の操作履歴でメールを既読にする操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.action.mark_read",
+          "source": "Mark as read",
+          "translation": "既読にする",
+          "source_sha256": "50c8b81faf51e7d1433c62086339c8eed71f7577278b1b797e684b3da3465b73",
+          "translation_sha256": "d482614d52e7ccb69541aa26910f7dd5ca849ce8a76400432d5ebd6769b638b0",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "mail.actions.mark_read",
+          "source": "Mark as read",
+          "translation": "既読にする",
+          "source_sha256": "50c8b81faf51e7d1433c62086339c8eed71f7577278b1b797e684b3da3465b73",
+          "translation_sha256": "d482614d52e7ccb69541aa26910f7dd5ca849ce8a76400432d5ebd6769b638b0",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "rules.action.mark_read",
+          "source": "Mark as read",
+          "translation": "既読にする",
+          "source_sha256": "50c8b81faf51e7d1433c62086339c8eed71f7577278b1b797e684b3da3465b73",
+          "translation_sha256": "d482614d52e7ccb69541aa26910f7dd5ca849ce8a76400432d5ebd6769b638b0",
+          "hash_valid": true,
+          "context_comparison": "メールルールがメールへ行う操作の選択肢で、今回の操作来歴とは表示役割が異なる。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ",
+        "internal/views/admin_diagnostics_operations.templ"
+      ],
+      "group_id": "P7A7-G017"
+    },
+    {
+      "key": "settings.operations.action.mark_unread",
+      "source": "Mark as unread",
+      "current_translation": "Mark as unread",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "メール変更の操作履歴でメールを未読にする操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.action.mark_unread",
+          "source": "Mark as unread",
+          "translation": "未読にする",
+          "source_sha256": "2c19d584bf8ad518f53b352bd41eb71714ffc130b6ec1dad8b4de26d4501ec77",
+          "translation_sha256": "8e9eb5ef36489a8bd22c2017ec65b7faccfb5d7d0bdcee2d2ebab333b5d296b7",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "mail.actions.mark_unread",
+          "source": "Mark as unread",
+          "translation": "未読にする",
+          "source_sha256": "2c19d584bf8ad518f53b352bd41eb71714ffc130b6ec1dad8b4de26d4501ec77",
+          "translation_sha256": "8e9eb5ef36489a8bd22c2017ec65b7faccfb5d7d0bdcee2d2ebab333b5d296b7",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ",
+        "internal/views/admin_diagnostics_operations.templ"
+      ],
+      "group_id": "P7A7-G018"
+    },
+    {
+      "key": "settings.operations.action.move",
+      "source": "Move",
+      "current_translation": "Move",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "メール変更の操作履歴でメールを移動する操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.move.confirm",
+          "source": "Move",
+          "translation": "移動",
+          "source_sha256": "6ecc3df6bffdd06c58cd4f6e276929e119c8f653c53f5a6a5a5e66dfa1c3fc93",
+          "translation_sha256": "de2596ff85520b36a78110aba0914c332db890cdc3bbd27e730b2b2c03408536",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "mail.move.confirm",
+          "source": "Move",
+          "translation": "移動",
+          "source_sha256": "6ecc3df6bffdd06c58cd4f6e276929e119c8f653c53f5a6a5a5e66dfa1c3fc93",
+          "translation_sha256": "de2596ff85520b36a78110aba0914c332db890cdc3bbd27e730b2b2c03408536",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "js.calendar.move.action",
+          "source": "Move",
+          "translation": "予定を移動",
+          "source_sha256": "6ecc3df6bffdd06c58cd4f6e276929e119c8f653c53f5a6a5a5e66dfa1c3fc93",
+          "translation_sha256": "8727de146e6d2bf371458081fe5c564cfb6140d8ddcec35c7d4d788761b2f949",
+          "hash_valid": true,
+          "context_comparison": "予定に対する操作であり、メール操作とは対象が異なる。"
+        },
+        {
+          "key": "mail.to_account.move",
+          "source": "Move",
+          "translation": "移動",
+          "source_sha256": "6ecc3df6bffdd06c58cd4f6e276929e119c8f653c53f5a6a5a5e66dfa1c3fc93",
+          "translation_sha256": "de2596ff85520b36a78110aba0914c332db890cdc3bbd27e730b2b2c03408536",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ",
+        "internal/views/admin_diagnostics_operations.templ"
+      ],
+      "group_id": "P7A7-G019"
+    },
+    {
+      "key": "settings.operations.action.not_spam",
+      "source": "Not spam",
+      "current_translation": "Not spam",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "メール変更の操作履歴で迷惑メール指定を解除する操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.action.not_spam",
+          "source": "Not spam",
+          "translation": "迷惑メールではないと指定",
+          "source_sha256": "df9b161730d05d1d10d451413b6f04afb822d98c31b35ca16615d458cd1e711e",
+          "translation_sha256": "7ff3e2ec0324cc894c73c26ca2f9ff063921c78a4e492fe677679130103c5499",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "mail.actions.not_spam",
+          "source": "Not spam",
+          "translation": "迷惑メールではないと指定",
+          "source_sha256": "df9b161730d05d1d10d451413b6f04afb822d98c31b35ca16615d458cd1e711e",
+          "translation_sha256": "7ff3e2ec0324cc894c73c26ca2f9ff063921c78a4e492fe677679130103c5499",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ",
+        "internal/views/admin_diagnostics_operations.templ"
+      ],
+      "group_id": "P7A7-G020"
+    },
+    {
+      "key": "settings.operations.action.spam",
+      "source": "Report spam",
+      "current_translation": "Report spam",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "メール変更の操作履歴で迷惑メールを報告する操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.action.report_spam",
+          "source": "Report spam",
+          "translation": "迷惑メールとして報告",
+          "source_sha256": "147b4a0af88e76be1ddf0e5319b7ca0c537455d8a5c8c5c19694adb50e57fd90",
+          "translation_sha256": "2a0f990d68e809443a2954a9068de1b75583a68362c0ab83bbc495ac212b8272",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "mail.actions.report_spam",
+          "source": "Report spam",
+          "translation": "迷惑メールとして報告",
+          "source_sha256": "147b4a0af88e76be1ddf0e5319b7ca0c537455d8a5c8c5c19694adb50e57fd90",
+          "translation_sha256": "2a0f990d68e809443a2954a9068de1b75583a68362c0ab83bbc495ac212b8272",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ",
+        "internal/views/admin_diagnostics_operations.templ"
+      ],
+      "group_id": "P7A7-G021"
+    },
+    {
+      "key": "settings.operations.action.star",
+      "source": "Star",
+      "current_translation": "Star",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "メール変更の操作履歴でスターを付ける操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.star",
+          "source": "Star",
+          "translation": "スターを付ける",
+          "source_sha256": "e357d396871d10121ee7921467cae8c0671d97275f7bb97e7ecfcf00970b5d27",
+          "translation_sha256": "212ae22d1b3d55585de379d2cbdcab92e19fc478d75e359dc129129e611224e2",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "js.mail.card_field.starred",
+          "source": "Star",
+          "translation": "スター",
+          "source_sha256": "e357d396871d10121ee7921467cae8c0671d97275f7bb97e7ecfcf00970b5d27",
+          "translation_sha256": "0a0804d45959f75990675c656fb897d678778a7b4dd0ddc15e5eab324c118a80",
+          "hash_valid": true,
+          "context_comparison": "メールのスター状態を表す項目名であり、操作名ではない。"
+        },
+        {
+          "key": "js.mail.action.star",
+          "source": "Star",
+          "translation": "スターを付ける",
+          "source_sha256": "e357d396871d10121ee7921467cae8c0671d97275f7bb97e7ecfcf00970b5d27",
+          "translation_sha256": "212ae22d1b3d55585de379d2cbdcab92e19fc478d75e359dc129129e611224e2",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "rules.action.star",
+          "source": "Star",
+          "translation": "スターを付ける",
+          "source_sha256": "e357d396871d10121ee7921467cae8c0671d97275f7bb97e7ecfcf00970b5d27",
+          "translation_sha256": "212ae22d1b3d55585de379d2cbdcab92e19fc478d75e359dc129129e611224e2",
+          "hash_valid": true,
+          "context_comparison": "メールルールがメールへ行う操作の選択肢で、今回の操作来歴とは表示役割が異なる。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ",
+        "internal/views/admin_diagnostics_operations.templ"
+      ],
+      "group_id": "P7A7-G022"
+    },
+    {
+      "key": "settings.operations.action.unarchive",
+      "source": "Move to Inbox",
+      "current_translation": "Move to Inbox",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "メール変更の操作履歴で受信トレイへ戻す操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.action.move_to_inbox",
+          "source": "Move to Inbox",
+          "translation": "受信トレイに移動",
+          "source_sha256": "54fe6084dfc1aac114e599b1886457901178a416e7de5af6861f9364120cbe30",
+          "translation_sha256": "389230c18c4eb04a6a006646985087bde1948cbab8c01f488f427db646a0b64b",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "mail.actions.move_to_inbox",
+          "source": "Move to Inbox",
+          "translation": "受信トレイに移動",
+          "source_sha256": "54fe6084dfc1aac114e599b1886457901178a416e7de5af6861f9364120cbe30",
+          "translation_sha256": "389230c18c4eb04a6a006646985087bde1948cbab8c01f488f427db646a0b64b",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ",
+        "internal/views/admin_diagnostics_operations.templ"
+      ],
+      "group_id": "P7A7-G023"
+    },
+    {
+      "key": "settings.operations.action.unstar",
+      "source": "Unstar",
+      "current_translation": "Unstar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "メール変更の操作履歴でスターを外す操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.action.unstar",
+          "source": "Unstar",
+          "translation": "スターを外す",
+          "source_sha256": "318e826a75161b9fc8a151769b564e9ae26f98448eb35381a50433600ac81843",
+          "translation_sha256": "0f40e5760dfb73de4fa74de1fa57da67c4dff153853656bf533587785774bf0b",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "mail.actions.unstar",
+          "source": "Unstar",
+          "translation": "スターを外す",
+          "source_sha256": "318e826a75161b9fc8a151769b564e9ae26f98448eb35381a50433600ac81843",
+          "translation_sha256": "0f40e5760dfb73de4fa74de1fa57da67c4dff153853656bf533587785774bf0b",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ",
+        "internal/views/admin_diagnostics_operations.templ"
+      ],
+      "group_id": "P7A7-G024"
+    },
+    {
+      "key": "settings.operations.background",
+      "source": "Background mail work",
+      "current_translation": "Background mail work",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "保留中のメール処理一覧の見出し",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G025"
+    },
+    {
+      "key": "settings.operations.choose_sent",
+      "source": "Choose a Sent folder",
+      "current_translation": "Choose a Sent folder",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "送信済みフォルダー未設定時に役割設定を開くリンク",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.missing_folder.choose_sent",
+          "source": "Choose a Sent folder",
+          "translation": "送信済み用のフォルダーを選択",
+          "source_sha256": "6319b99ab2922e8196693eca91992a8b88b70882266d83084e5fb2887c9f71bb",
+          "translation_sha256": "52a4f608ba8b7f180829161b714251bed95de8798f929e0a903a0602b0119be2",
+          "hash_valid": true,
+          "context_comparison": "送信済みフォルダー未設定時に同じ役割設定を開く操作である。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G026"
+    },
+    {
+      "key": "settings.operations.details",
+      "source": "Details",
+      "current_translation": "Details",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "個別メール処理の詳細を開く見出し",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.source.details",
+          "source": "Details",
+          "translation": "詳細",
+          "source_sha256": "45989de49fb7f66dfe17a8fc26f3a02c7abcd74f7e8e6cf9f39fa0e3775780df",
+          "translation_sha256": "9652e7b5f69922bdce983e3534b7b370bd965dce40e4f7ec2f39a443eed006d6",
+          "hash_valid": true,
+          "context_comparison": "別機能の詳細表示であり、詳細の対象が異なる。"
+        },
+        {
+          "key": "settings.appearance.weights.details",
+          "source": "Details",
+          "translation": "詳細",
+          "source_sha256": "45989de49fb7f66dfe17a8fc26f3a02c7abcd74f7e8e6cf9f39fa0e3775780df",
+          "translation_sha256": "9652e7b5f69922bdce983e3534b7b370bd965dce40e4f7ec2f39a443eed006d6",
+          "hash_valid": true,
+          "context_comparison": "別機能の詳細表示であり、詳細の対象が異なる。"
+        },
+        {
+          "key": "js.mail.transfer.details",
+          "source": "Details",
+          "translation": "詳細",
+          "source_sha256": "45989de49fb7f66dfe17a8fc26f3a02c7abcd74f7e8e6cf9f39fa0e3775780df",
+          "translation_sha256": "9652e7b5f69922bdce983e3534b7b370bd965dce40e4f7ec2f39a443eed006d6",
+          "hash_valid": true,
+          "context_comparison": "別機能の詳細表示であり、詳細の対象が異なる。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G027"
+    },
+    {
+      "key": "settings.operations.details.account",
+      "source": "Account",
+      "current_translation": "Account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "個別メール処理のコピー可能な詳細内のアカウント欄名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.card_field.account",
+          "source": "Account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "hash_valid": true,
+          "context_comparison": "アカウントを示す表示名だが、参照先はメール欄・フィルター・署名設定で表示場所が異なる。"
+        },
+        {
+          "key": "js.mail.filters.account_id",
+          "source": "Account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "hash_valid": true,
+          "context_comparison": "アカウントを示す表示名だが、参照先はメール欄・フィルター・署名設定で表示場所が異なる。"
+        },
+        {
+          "key": "mail.filters.account",
+          "source": "Account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "hash_valid": true,
+          "context_comparison": "アカウントを示す表示名だが、参照先はメール欄・フィルター・署名設定で表示場所が異なる。"
+        },
+        {
+          "key": "settings.signatures.account",
+          "source": "Account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "hash_valid": true,
+          "context_comparison": "アカウントを示す表示名だが、参照先はメール欄・フィルター・署名設定で表示場所が異なる。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G028"
+    },
+    {
+      "key": "settings.operations.details.attempts",
+      "source": "Attempts",
+      "current_translation": "Attempts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "個別メール処理の試行回数欄名",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G029"
+    },
+    {
+      "key": "settings.operations.details.change",
+      "source": "Change",
+      "current_translation": "Change",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "個別メール処理のコピー可能な詳細内の変更内容欄名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "rules.bulk.change",
+          "source": "Change",
+          "translation": "一括操作",
+          "source_sha256": "c0bf75bd78bf9572596720d596bd5a20a5b9145cde0fe50dec1e783cb184d69b",
+          "translation_sha256": "c4772b99689bcc9845944aa6cd7ada3bac233f9f61d92bc6334742633345c48c",
+          "hash_valid": true,
+          "context_comparison": "ルール一覧の一括操作メニューであり、処理詳細の変更内容欄とは異なる。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G030"
+    },
+    {
+      "key": "settings.operations.details.copy",
+      "source": "Copy details",
+      "current_translation": "Copy details",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "個別メール処理の詳細をクリップボードにコピーするボタン",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G031"
+    },
+    {
+      "key": "settings.operations.details.error",
+      "source": "Error",
+      "current_translation": "Error",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "個別メール処理のエラー詳細欄名",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G032"
+    },
+    {
+      "key": "settings.operations.details.last_change",
+      "source": "Last change",
+      "current_translation": "Last change",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "個別メール処理の最終更新日時欄名",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G033"
+    },
+    {
+      "key": "settings.operations.details.next_try",
+      "source": "Next try",
+      "current_translation": "Next try",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "個別メール処理の次回試行予定日時欄名",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G034"
+    },
+    {
+      "key": "settings.operations.details.queued",
+      "source": "Queued",
+      "current_translation": "Queued",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "個別メール処理のキュー登録日時欄名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.outgoing.status.queued",
+          "source": "Queued",
+          "translation": "送信待ち",
+          "source_sha256": "661ff40a07e037bbd5f7d4ec97a4df1503096ca910e7c9e2d7a4e9abd4e4e1a0",
+          "translation_sha256": "467e907fd7aae358884ce6ec8ff70f17b98841454ace66b7b7e8977a3155584f",
+          "hash_valid": true,
+          "context_comparison": "送信待ちの状態であり、対象処理が異なる。日時欄であれば役割も異なる。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G035"
+    },
+    {
+      "key": "settings.operations.details.reference",
+      "source": "Reference",
+      "current_translation": "Reference",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "個別メール処理の識別子欄名",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G036"
+    },
+    {
+      "key": "settings.operations.group.title.empty_folder",
+      "source": "Empty a folder",
+      "current_translation": "Empty a folder",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "グループ化されたフォルダーを空にする操作で対象名がない場合の見出し",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G037"
+    },
+    {
+      "key": "settings.operations.group.title.mark_folder_read",
+      "source": "Mark a folder as read",
+      "current_translation": "Mark a folder as read",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "グループ化されたフォルダー既読化操作で対象名がない場合の見出し",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G038"
+    },
+    {
+      "key": "settings.operations.live",
+      "source": "Updates as work changes",
+      "current_translation": "Updates as work changes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "背景メール処理の一覧が更新に追随することを示す状態説明",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "defer_reason": "背景メール処理の一覧が更新に追随することを示す状態説明を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "settings.operations.not_scheduled",
+      "source": "Not scheduled",
+      "current_translation": "Not scheduled",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "処理の次回予定日時がない場合の代替表示",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "defer_reason": "処理の次回予定日時がない場合の代替表示を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "settings.operations.reconcile_now",
+      "source": "Reconcile now",
+      "current_translation": "Reconcile now",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "結果不明の処理を照合する実行ボタン",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G039"
+    },
+    {
+      "key": "settings.operations.refresh",
+      "source": "Refresh",
+      "current_translation": "Refresh",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "背景メール処理の一覧を更新するボタン",
+      "reviewed_exact_candidates": [
+        {
+          "key": "calendar.subscription.refresh",
+          "source": "Refresh",
+          "translation": "更新間隔",
+          "source_sha256": "0e91610117029a62a478b7fa7df0b8598bebe3ab1e192d4b1882e310719c9671",
+          "translation_sha256": "4be57d1f58e515c4274d2186d70a4a7604061c741f05e0afcc73cc427fa7409b",
+          "hash_valid": true,
+          "context_comparison": "購読間隔の設定であり、即時更新ボタンではない。"
+        },
+        {
+          "key": "calendar.mail.refresh",
+          "source": "Refresh",
+          "translation": "更新",
+          "source_sha256": "0e91610117029a62a478b7fa7df0b8598bebe3ab1e192d4b1882e310719c9671",
+          "translation_sha256": "3055a035f0eb7a8b00ddc95c65ab5de8fc1df0436e13adfb45607bdaa03673fc",
+          "hash_valid": true,
+          "context_comparison": "カレンダー表示の更新操作であり、背景処理一覧の更新とは対象が異なる。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G040"
+    },
+    {
+      "key": "settings.operations.retry_now",
+      "source": "Retry now",
+      "current_translation": "Retry now",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "失敗した個別処理を再試行するボタン",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G041"
+    },
+    {
+      "key": "settings.operations.state.blocked",
+      "source": "Blocked",
+      "current_translation": "Blocked",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "背景メール処理が実行を阻まれている状態",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G042"
+    },
+    {
+      "key": "settings.operations.state.in_progress",
+      "source": "In progress",
+      "current_translation": "In progress",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "背景メール処理を実行中の状態",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G043"
+    },
+    {
+      "key": "settings.operations.state.queued",
+      "source": "Queued",
+      "current_translation": "Queued",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "背景メール処理の実行待ち状態",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.outgoing.status.queued",
+          "source": "Queued",
+          "translation": "送信待ち",
+          "source_sha256": "661ff40a07e037bbd5f7d4ec97a4df1503096ca910e7c9e2d7a4e9abd4e4e1a0",
+          "translation_sha256": "467e907fd7aae358884ce6ec8ff70f17b98841454ace66b7b7e8977a3155584f",
+          "hash_valid": true,
+          "context_comparison": "送信待ちの状態であり、対象処理が異なる。日時欄であれば役割も異なる。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G044"
+    },
+    {
+      "key": "settings.operations.state.reconcile",
+      "source": "Needs reconciliation",
+      "current_translation": "Needs reconciliation",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "背景メール処理の結果が不明で照合を要する状態",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "defer_reason": "背景メール処理の結果が不明で照合を要する状態を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "settings.operations.state.waiting",
+      "source": "Waiting",
+      "current_translation": "Waiting",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "背景メール処理の既定の待機状態",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G045"
+    },
+    {
+      "key": "settings.operations.state.waiting_copy",
+      "source": "Waiting to copy",
+      "current_translation": "Waiting to copy",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "context_note": "送信済みメールのコピーがまだ実行待ちである状態",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "defer_reason": "送信済みメールのコピーがまだ実行待ちである状態を示す処理中・結果・状態の表示であり、独立した名称ではない。"
+    },
+    {
+      "key": "settings.operations.title",
+      "source": "Mail operations",
+      "current_translation": "Mail operations",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "メール操作設定カードの見出し",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.section.operations.title",
+          "source": "Mail operations",
+          "translation": "メールの処理",
+          "source_sha256": "8214a78cae5e8569336cad88df624d67ce91e69a092a4991c8978410bf03f4d1",
+          "translation_sha256": "dcdb9db0d5ce9d51ac2ebc54628454136d08249991c5b390062f87bfd678f41b",
+          "hash_valid": true,
+          "context_comparison": "同じ設定画面へのナビゲーション名で、処理カード見出しと対応する。"
+        }
+      ],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G046"
+    },
+    {
+      "key": "settings.operations.type.draft",
+      "source": "Draft sync",
+      "current_translation": "Draft sync",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "IMAPまたはプロバイダーへの下書き反映の処理種別",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G047"
+    },
+    {
+      "key": "settings.operations.type.label",
+      "source": "Label change",
+      "current_translation": "Label change",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "ラベル付与や解除に対応するキューの処理種別",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G048"
+    },
+    {
+      "key": "settings.operations.type.message",
+      "source": "Message change",
+      "current_translation": "Message change",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "メールの状態・移動などを反映するキューの処理種別",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G049"
+    },
+    {
+      "key": "settings.operations.type.other",
+      "source": "Mail operation",
+      "current_translation": "Mail operation",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "上記の種別に一致しないメール処理の代替種別",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G050"
+    },
+    {
+      "key": "settings.operations.type.sent_copy",
+      "source": "Sent copy",
+      "current_translation": "Sent copy",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "送信後に送信済みフォルダーへ保存するコピーの処理種別",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G051"
+    },
+    {
+      "key": "settings.operations.undo",
+      "source": "Undo in Gofer",
+      "current_translation": "Undo in Gofer",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "保留中の変更をGofer内で戻す確認操作",
+      "reviewed_exact_candidates": [],
+      "category": "背景メール処理",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G052"
+    },
+    {
+      "key": "settings.outlook_push.not_working",
+      "source": "Not working",
+      "current_translation": "Not working",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "Outlookの必要なWebhook購読の少なくとも一つが失敗した状態",
+      "reviewed_exact_candidates": [],
+      "category": "Outlook通知",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G053"
+    },
+    {
+      "key": "settings.outlook_push.scheduled",
+      "source": "Scheduled checks",
+      "current_translation": "Scheduled checks",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "Outlookアカウントのプッシュ通知を使わない定期確認の選択肢",
+      "reviewed_exact_candidates": [],
+      "category": "Outlook通知",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G054"
+    },
+    {
+      "key": "settings.outlook_push.setup_2",
+      "source": " with ",
+      "current_translation": " with ",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "context_note": "Webhook有効化案内で環境変数のコード要素間を結ぶ断片",
+      "reviewed_exact_candidates": [],
+      "category": "Outlook通知",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "defer_reason": "環境変数を囲む別DOM要素と結合する文の断片であり前後を合わせて翻訳する。"
+    },
+    {
+      "key": "settings.outlook_push.starting",
+      "source": "Starting",
+      "current_translation": "Starting",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "Outlookの必要なWebhook購読の準備中状態",
+      "reviewed_exact_candidates": [],
+      "category": "Outlook通知",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G055"
+    },
+    {
+      "key": "settings.outlook_push.test",
+      "source": "Test connection",
+      "current_translation": "Test connection",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "Outlook Webhookの購読と通知URL到達を調べる操作",
+      "reviewed_exact_candidates": [],
+      "category": "Outlook通知",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G056"
+    },
+    {
+      "key": "settings.outlook_push.webhooks",
+      "source": "Webhook notifications",
+      "current_translation": "Webhook notifications",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "OutlookアカウントのWebhook通知を使う選択肢",
+      "reviewed_exact_candidates": [],
+      "category": "Outlook通知",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G057"
+    },
+    {
+      "key": "settings.outlook_push.why",
+      "source": "Why webhook notifications aren't working",
+      "current_translation": "Why webhook notifications aren't working",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "Webhookが機能しない理由を開く情報ボタンのARIAラベル",
+      "reviewed_exact_candidates": [],
+      "category": "Outlook通知",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G058"
+    },
+    {
+      "key": "settings.outlook_push.why_unavailable",
+      "source": "Why webhook notifications are unavailable",
+      "current_translation": "Why webhook notifications are unavailable",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "Webhookが利用できない構成の理由を開く情報ボタンのARIAラベル",
+      "reviewed_exact_candidates": [],
+      "category": "Outlook通知",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G059"
+    },
+    {
+      "key": "settings.outlook_push.working",
+      "source": "Working",
+      "current_translation": "Working",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "Outlookの必要なWebhook購読がすべて正常な状態",
+      "reviewed_exact_candidates": [],
+      "category": "Outlook通知",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G060"
+    },
+    {
+      "key": "settings.sync.api_title_gmail",
+      "source": "Gmail API sync",
+      "current_translation": "Gmail API sync",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "Gmail API方式のアカウント設定カード見出し",
+      "reviewed_exact_candidates": [],
+      "category": "同期設定",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G061"
+    },
+    {
+      "key": "settings.sync.api_title_jmap",
+      "source": "JMAP sync",
+      "current_translation": "JMAP sync",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "JMAP方式のアカウント設定カード見出し",
+      "reviewed_exact_candidates": [],
+      "category": "同期設定",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G062"
+    },
+    {
+      "key": "settings.sync.api_title_outlook",
+      "source": "Outlook Graph sync",
+      "current_translation": "Outlook Graph sync",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "Outlook Graph方式のアカウント設定カード見出し",
+      "reviewed_exact_candidates": [],
+      "category": "同期設定",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G063"
+    },
+    {
+      "key": "settings.sync.frequency_title",
+      "source": "Sync Frequency",
+      "current_translation": "Sync Frequency",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "共通の定期確認間隔を設定するカード見出し",
+      "reviewed_exact_candidates": [],
+      "category": "同期設定",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G064"
+    },
+    {
+      "key": "settings.sync.idle_fallback_label",
+      "source": "Show IDLE fallback reason",
+      "current_translation": "Show IDLE fallback reason",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "IDLEが定期確認へフォールバックした理由アイコンのARIAラベル",
+      "reviewed_exact_candidates": [],
+      "category": "同期設定",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G065"
+    },
+    {
+      "key": "settings.sync.mode_title",
+      "source": "Account Sync Mode",
+      "current_translation": "Account Sync Mode",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "アカウントごとの同期方式と対象を設定するカード見出し",
+      "reviewed_exact_candidates": [],
+      "category": "同期設定",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G066"
+    },
+    {
+      "key": "settings.sync.realtime",
+      "source": "Real-time",
+      "current_translation": "Real-time",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "IMAPのIDLE対象フォルダーを表示するリアルタイム領域の見出し",
+      "reviewed_exact_candidates": [],
+      "category": "同期設定",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G067"
+    },
+    {
+      "key": "settings.sync.realtime_note",
+      "source": "Real-time note",
+      "current_translation": "Real-time note",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "IMAPリアルタイム接続の注意を開くボタンに表示されるラベル",
+      "reviewed_exact_candidates": [],
+      "category": "同期設定",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G068"
+    },
+    {
+      "key": "settings.sync.realtime_note_label",
+      "source": "Show real-time sync note",
+      "current_translation": "Show real-time sync note",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "IMAPリアルタイム接続の注意を開くボタンのARIAラベル",
+      "reviewed_exact_candidates": [],
+      "category": "同期設定",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G069"
+    },
+    {
+      "key": "settings.sync.tab_sync",
+      "source": "Sync settings",
+      "current_translation": "Sync settings",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "同期設定のタブ名",
+      "reviewed_exact_candidates": [],
+      "category": "同期設定",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G070"
+    },
+    {
+      "key": "settings.unified.enable_title",
+      "source": "Enable unified folders",
+      "current_translation": "Enable unified folders",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "統合フォルダーの表示を切り替えるスイッチ項目名",
+      "reviewed_exact_candidates": [],
+      "category": "統合フォルダー・タグ",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G071"
+    },
+    {
+      "key": "settings.unified.title",
+      "source": "Unified folders",
+      "current_translation": "Unified folders",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "統合フォルダー設定タブとカード、ナビゲーションの名称",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.unified_folders",
+          "source": "Unified folders",
+          "translation": "統合フォルダー",
+          "source_sha256": "51db9b31d058ca1ef0ddf2f9597500d5763a2e0cbb977c365e9440182dacd38d",
+          "translation_sha256": "db9000002eef638675a28717cf23e114bafe7acf21a9f391c0ff417a4c3201a1",
+          "hash_valid": true,
+          "context_comparison": "同じ統合フォルダーの表示名であり、設定画面の見出しと対応する。"
+        }
+      ],
+      "category": "統合フォルダー・タグ",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G072"
+    },
+    {
+      "key": "settings.unified.tags_title",
+      "source": "Unified tags",
+      "current_translation": "Unified tags",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "context_note": "複数アカウントのタグをまとめた設定カードの見出し",
+      "reviewed_exact_candidates": [],
+      "category": "統合フォルダー・タグ",
+      "usage": [
+        "internal/views/settings.templ"
+      ],
+      "group_id": "P7A7-G073"
+    }
+  ],
+  "groups": [
+    {
+      "id": "P7A7-G001",
+      "sources": [
+        "Account"
+      ],
+      "keys": [
+        "js.sync.account"
+      ],
+      "category": "同期・修復",
+      "context": "同期進捗で名称とIDが取得できないアカウントの代替名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.card_field.account",
+          "source": "Account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "hash_valid": true,
+          "context_comparison": "アカウントを示す表示名だが、参照先はメール欄・フィルター・署名設定で表示場所が異なる。"
+        },
+        {
+          "key": "js.mail.filters.account_id",
+          "source": "Account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "hash_valid": true,
+          "context_comparison": "アカウントを示す表示名だが、参照先はメール欄・フィルター・署名設定で表示場所が異なる。"
+        },
+        {
+          "key": "mail.filters.account",
+          "source": "Account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "hash_valid": true,
+          "context_comparison": "アカウントを示す表示名だが、参照先はメール欄・フィルター・署名設定で表示場所が異なる。"
+        },
+        {
+          "key": "settings.signatures.account",
+          "source": "Account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "hash_valid": true,
+          "context_comparison": "アカウントを示す表示名だが、参照先はメール欄・フィルター・署名設定で表示場所が異なる。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G002",
+      "sources": [
+        "Folder"
+      ],
+      "keys": [
+        "js.sync.folder"
+      ],
+      "category": "同期・修復",
+      "context": "同期進捗で名称とIDが取得できないフォルダーの代替名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "rules.field.folder",
+          "source": "Folder",
+          "translation": "フォルダー",
+          "source_sha256": "74ccd43303847f2655300641a934959cdb11689ce171aa0f00faa92917fbd340",
+          "translation_sha256": "8fb0c8f299b0b94720fd43c1face849a3790d6c9b3a9b4379af96c6e3876f1c7",
+          "hash_valid": true,
+          "context_comparison": "メールルールの条件対象の欄名で、同期対象の代替名とは表示役割が異なる。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G003",
+      "sources": [
+        "Mail sync issues"
+      ],
+      "keys": [
+        "js.sync.issues"
+      ],
+      "category": "同期・修復",
+      "context": "同期の問題一覧の見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G004",
+      "sources": [
+        "Regular sync"
+      ],
+      "keys": [
+        "js.sync.regular"
+      ],
+      "category": "同期・修復",
+      "context": "進捗ダイアログでGmail修復と区別する通常同期モード名",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G005",
+      "sources": [
+        "Cancelled"
+      ],
+      "keys": [
+        "js.sync.status.cancelled"
+      ],
+      "category": "同期・修復",
+      "context": "対象アカウントまたはフォルダーの同期キャンセル済み状態",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G006",
+      "sources": [
+        "Done"
+      ],
+      "keys": [
+        "js.sync.status.done"
+      ],
+      "category": "同期・修復",
+      "context": "対象アカウントまたはフォルダーの同期完了状態",
+      "reviewed_exact_candidates": [
+        {
+          "key": "common.done",
+          "source": "Done",
+          "translation": "完了",
+          "source_sha256": "11a6767d5674c7e45f7e00dc525762275b3a48491ad6045427d2609cc496c516",
+          "translation_sha256": "1031639454032f27aee34d14d86df41c568e65621bb6b7bd802bde092551b870",
+          "hash_valid": true,
+          "context_comparison": "共通画面の完了操作／表示で、同期対象の完了状態とは文脈が異なる。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G007",
+      "sources": [
+        "Queued"
+      ],
+      "keys": [
+        "js.sync.status.queued"
+      ],
+      "category": "同期・修復",
+      "context": "同期対象アカウントのキュー待ち状態",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.outgoing.status.queued",
+          "source": "Queued",
+          "translation": "送信待ち",
+          "source_sha256": "661ff40a07e037bbd5f7d4ec97a4df1503096ca910e7c9e2d7a4e9abd4e4e1a0",
+          "translation_sha256": "467e907fd7aae358884ce6ec8ff70f17b98841454ace66b7b7e8977a3155584f",
+          "hash_valid": true,
+          "context_comparison": "送信待ちの状態であり、対象処理が異なる。日時欄であれば役割も異なる。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G008",
+      "sources": [
+        "Already running"
+      ],
+      "keys": [
+        "js.sync.status.running"
+      ],
+      "category": "同期・修復",
+      "context": "別の処理が実行中で今回スキップされた対象の状態",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G009",
+      "sources": [
+        "Waiting"
+      ],
+      "keys": [
+        "js.sync.status.waiting"
+      ],
+      "category": "同期・修復",
+      "context": "同期対象の既定の待機状態",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G010",
+      "sources": [
+        "View progress"
+      ],
+      "keys": [
+        "js.sync.view_progress"
+      ],
+      "category": "同期・修復",
+      "context": "同期進捗ダイアログを開く通知内ボタン",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G011",
+      "sources": [
+        "Archive"
+      ],
+      "keys": [
+        "settings.operations.action.archive"
+      ],
+      "category": "背景メール処理",
+      "context": "メール変更の操作履歴でメールをアーカイブへ移す操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.archive",
+          "source": "Archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "js.mail.card_field.archiveAction",
+          "source": "Archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "js.mail.action.archive",
+          "source": "Archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "mail.card_action.archive",
+          "source": "Archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "folder.archive",
+          "source": "Archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2",
+          "hash_valid": true,
+          "context_comparison": "アーカイブフォルダー名であり、操作の来歴名とは役割が異なる。"
+        },
+        {
+          "key": "js.compose.kind.archive",
+          "source": "Archive",
+          "translation": "圧縮ファイル",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "cde84687410b3c261f905b77a4a1de67c86133a72894dc882356739cc8f07238",
+          "hash_valid": true,
+          "context_comparison": "圧縮ファイルの種類であり、メールのアーカイブ操作とは異なる。"
+        },
+        {
+          "key": "rules.action.archive",
+          "source": "Archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2",
+          "hash_valid": true,
+          "context_comparison": "メールルールがメールへ行う操作の選択肢で、今回の操作来歴とは表示役割が異なる。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G012",
+      "sources": [
+        "Delete"
+      ],
+      "keys": [
+        "settings.operations.action.delete"
+      ],
+      "category": "背景メール処理",
+      "context": "メール変更の操作履歴で削除操作の名前",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.delete",
+          "source": "Delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "js.mail.card_field.deleteAction",
+          "source": "Delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "js.mail.action.delete",
+          "source": "Delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "mail.card_action.delete",
+          "source": "Delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "calendar.delete",
+          "source": "Delete",
+          "translation": "予定の削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "a14cee81840539828e5fdaa684234202412a3b5172a3cbd5aaf6d7937b66d341",
+          "hash_valid": true,
+          "context_comparison": "予定に対する操作であり、メール操作とは対象が異なる。"
+        },
+        {
+          "key": "js.settings.address_book.delete_short",
+          "source": "Delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "hash_valid": true,
+          "context_comparison": "アカウントまたはアドレス帳の削除であり、対象が異なる。"
+        },
+        {
+          "key": "settings.account.delete",
+          "source": "Delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "hash_valid": true,
+          "context_comparison": "アカウントまたはアドレス帳の削除であり、対象が異なる。"
+        },
+        {
+          "key": "rules.bulk.delete",
+          "source": "Delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "hash_valid": true,
+          "context_comparison": "メールルールがメールへ行う操作の選択肢で、今回の操作来歴とは表示役割が異なる。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G013",
+      "sources": [
+        "Empty folder"
+      ],
+      "keys": [
+        "settings.operations.action.empty_folder"
+      ],
+      "category": "背景メール処理",
+      "context": "メール変更の操作履歴でフォルダーを空にする操作名",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G014",
+      "sources": [
+        "Add label"
+      ],
+      "keys": [
+        "settings.operations.action.label_add"
+      ],
+      "category": "背景メール処理",
+      "context": "メール変更の操作履歴でラベルを付与する操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.labels.add",
+          "source": "Add label",
+          "translation": "ラベルを付ける",
+          "source_sha256": "e3488b9096633f44715db32c920d4dca61461ac9030c4ca20da272a6472a46a6",
+          "translation_sha256": "eb3041208be7f4e337319b065dfa0eb7eb675a976e9de9356a3eb31ddab1b331",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "rules.action.label",
+          "source": "Add label",
+          "translation": "ラベルを付ける",
+          "source_sha256": "e3488b9096633f44715db32c920d4dca61461ac9030c4ca20da272a6472a46a6",
+          "translation_sha256": "eb3041208be7f4e337319b065dfa0eb7eb675a976e9de9356a3eb31ddab1b331",
+          "hash_valid": true,
+          "context_comparison": "メールルールがメールへ行う操作の選択肢で、今回の操作来歴とは表示役割が異なる。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G015",
+      "sources": [
+        "Remove label"
+      ],
+      "keys": [
+        "settings.operations.action.label_remove"
+      ],
+      "category": "背景メール処理",
+      "context": "メール変更の操作履歴でラベルを外す操作名",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G016",
+      "sources": [
+        "Mark folder as read"
+      ],
+      "keys": [
+        "settings.operations.action.mark_folder_read"
+      ],
+      "category": "背景メール処理",
+      "context": "メール変更の操作履歴でフォルダー内を既読にする操作名",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G017",
+      "sources": [
+        "Mark as read"
+      ],
+      "keys": [
+        "settings.operations.action.mark_read"
+      ],
+      "category": "背景メール処理",
+      "context": "メール変更の操作履歴でメールを既読にする操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.action.mark_read",
+          "source": "Mark as read",
+          "translation": "既読にする",
+          "source_sha256": "50c8b81faf51e7d1433c62086339c8eed71f7577278b1b797e684b3da3465b73",
+          "translation_sha256": "d482614d52e7ccb69541aa26910f7dd5ca849ce8a76400432d5ebd6769b638b0",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "mail.actions.mark_read",
+          "source": "Mark as read",
+          "translation": "既読にする",
+          "source_sha256": "50c8b81faf51e7d1433c62086339c8eed71f7577278b1b797e684b3da3465b73",
+          "translation_sha256": "d482614d52e7ccb69541aa26910f7dd5ca849ce8a76400432d5ebd6769b638b0",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "rules.action.mark_read",
+          "source": "Mark as read",
+          "translation": "既読にする",
+          "source_sha256": "50c8b81faf51e7d1433c62086339c8eed71f7577278b1b797e684b3da3465b73",
+          "translation_sha256": "d482614d52e7ccb69541aa26910f7dd5ca849ce8a76400432d5ebd6769b638b0",
+          "hash_valid": true,
+          "context_comparison": "メールルールがメールへ行う操作の選択肢で、今回の操作来歴とは表示役割が異なる。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G018",
+      "sources": [
+        "Mark as unread"
+      ],
+      "keys": [
+        "settings.operations.action.mark_unread"
+      ],
+      "category": "背景メール処理",
+      "context": "メール変更の操作履歴でメールを未読にする操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.action.mark_unread",
+          "source": "Mark as unread",
+          "translation": "未読にする",
+          "source_sha256": "2c19d584bf8ad518f53b352bd41eb71714ffc130b6ec1dad8b4de26d4501ec77",
+          "translation_sha256": "8e9eb5ef36489a8bd22c2017ec65b7faccfb5d7d0bdcee2d2ebab333b5d296b7",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "mail.actions.mark_unread",
+          "source": "Mark as unread",
+          "translation": "未読にする",
+          "source_sha256": "2c19d584bf8ad518f53b352bd41eb71714ffc130b6ec1dad8b4de26d4501ec77",
+          "translation_sha256": "8e9eb5ef36489a8bd22c2017ec65b7faccfb5d7d0bdcee2d2ebab333b5d296b7",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G019",
+      "sources": [
+        "Move"
+      ],
+      "keys": [
+        "settings.operations.action.move"
+      ],
+      "category": "背景メール処理",
+      "context": "メール変更の操作履歴でメールを移動する操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.move.confirm",
+          "source": "Move",
+          "translation": "移動",
+          "source_sha256": "6ecc3df6bffdd06c58cd4f6e276929e119c8f653c53f5a6a5a5e66dfa1c3fc93",
+          "translation_sha256": "de2596ff85520b36a78110aba0914c332db890cdc3bbd27e730b2b2c03408536",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "mail.move.confirm",
+          "source": "Move",
+          "translation": "移動",
+          "source_sha256": "6ecc3df6bffdd06c58cd4f6e276929e119c8f653c53f5a6a5a5e66dfa1c3fc93",
+          "translation_sha256": "de2596ff85520b36a78110aba0914c332db890cdc3bbd27e730b2b2c03408536",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "js.calendar.move.action",
+          "source": "Move",
+          "translation": "予定を移動",
+          "source_sha256": "6ecc3df6bffdd06c58cd4f6e276929e119c8f653c53f5a6a5a5e66dfa1c3fc93",
+          "translation_sha256": "8727de146e6d2bf371458081fe5c564cfb6140d8ddcec35c7d4d788761b2f949",
+          "hash_valid": true,
+          "context_comparison": "予定に対する操作であり、メール操作とは対象が異なる。"
+        },
+        {
+          "key": "mail.to_account.move",
+          "source": "Move",
+          "translation": "移動",
+          "source_sha256": "6ecc3df6bffdd06c58cd4f6e276929e119c8f653c53f5a6a5a5e66dfa1c3fc93",
+          "translation_sha256": "de2596ff85520b36a78110aba0914c332db890cdc3bbd27e730b2b2c03408536",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G020",
+      "sources": [
+        "Not spam"
+      ],
+      "keys": [
+        "settings.operations.action.not_spam"
+      ],
+      "category": "背景メール処理",
+      "context": "メール変更の操作履歴で迷惑メール指定を解除する操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.action.not_spam",
+          "source": "Not spam",
+          "translation": "迷惑メールではないと指定",
+          "source_sha256": "df9b161730d05d1d10d451413b6f04afb822d98c31b35ca16615d458cd1e711e",
+          "translation_sha256": "7ff3e2ec0324cc894c73c26ca2f9ff063921c78a4e492fe677679130103c5499",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "mail.actions.not_spam",
+          "source": "Not spam",
+          "translation": "迷惑メールではないと指定",
+          "source_sha256": "df9b161730d05d1d10d451413b6f04afb822d98c31b35ca16615d458cd1e711e",
+          "translation_sha256": "7ff3e2ec0324cc894c73c26ca2f9ff063921c78a4e492fe677679130103c5499",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G021",
+      "sources": [
+        "Report spam"
+      ],
+      "keys": [
+        "settings.operations.action.spam"
+      ],
+      "category": "背景メール処理",
+      "context": "メール変更の操作履歴で迷惑メールを報告する操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.action.report_spam",
+          "source": "Report spam",
+          "translation": "迷惑メールとして報告",
+          "source_sha256": "147b4a0af88e76be1ddf0e5319b7ca0c537455d8a5c8c5c19694adb50e57fd90",
+          "translation_sha256": "2a0f990d68e809443a2954a9068de1b75583a68362c0ab83bbc495ac212b8272",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "mail.actions.report_spam",
+          "source": "Report spam",
+          "translation": "迷惑メールとして報告",
+          "source_sha256": "147b4a0af88e76be1ddf0e5319b7ca0c537455d8a5c8c5c19694adb50e57fd90",
+          "translation_sha256": "2a0f990d68e809443a2954a9068de1b75583a68362c0ab83bbc495ac212b8272",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G022",
+      "sources": [
+        "Star"
+      ],
+      "keys": [
+        "settings.operations.action.star"
+      ],
+      "category": "背景メール処理",
+      "context": "メール変更の操作履歴でスターを付ける操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.star",
+          "source": "Star",
+          "translation": "スターを付ける",
+          "source_sha256": "e357d396871d10121ee7921467cae8c0671d97275f7bb97e7ecfcf00970b5d27",
+          "translation_sha256": "212ae22d1b3d55585de379d2cbdcab92e19fc478d75e359dc129129e611224e2",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "js.mail.card_field.starred",
+          "source": "Star",
+          "translation": "スター",
+          "source_sha256": "e357d396871d10121ee7921467cae8c0671d97275f7bb97e7ecfcf00970b5d27",
+          "translation_sha256": "0a0804d45959f75990675c656fb897d678778a7b4dd0ddc15e5eab324c118a80",
+          "hash_valid": true,
+          "context_comparison": "メールのスター状態を表す項目名であり、操作名ではない。"
+        },
+        {
+          "key": "js.mail.action.star",
+          "source": "Star",
+          "translation": "スターを付ける",
+          "source_sha256": "e357d396871d10121ee7921467cae8c0671d97275f7bb97e7ecfcf00970b5d27",
+          "translation_sha256": "212ae22d1b3d55585de379d2cbdcab92e19fc478d75e359dc129129e611224e2",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "rules.action.star",
+          "source": "Star",
+          "translation": "スターを付ける",
+          "source_sha256": "e357d396871d10121ee7921467cae8c0671d97275f7bb97e7ecfcf00970b5d27",
+          "translation_sha256": "212ae22d1b3d55585de379d2cbdcab92e19fc478d75e359dc129129e611224e2",
+          "hash_valid": true,
+          "context_comparison": "メールルールがメールへ行う操作の選択肢で、今回の操作来歴とは表示役割が異なる。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G023",
+      "sources": [
+        "Move to Inbox"
+      ],
+      "keys": [
+        "settings.operations.action.unarchive"
+      ],
+      "category": "背景メール処理",
+      "context": "メール変更の操作履歴で受信トレイへ戻す操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.action.move_to_inbox",
+          "source": "Move to Inbox",
+          "translation": "受信トレイに移動",
+          "source_sha256": "54fe6084dfc1aac114e599b1886457901178a416e7de5af6861f9364120cbe30",
+          "translation_sha256": "389230c18c4eb04a6a006646985087bde1948cbab8c01f488f427db646a0b64b",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "mail.actions.move_to_inbox",
+          "source": "Move to Inbox",
+          "translation": "受信トレイに移動",
+          "source_sha256": "54fe6084dfc1aac114e599b1886457901178a416e7de5af6861f9364120cbe30",
+          "translation_sha256": "389230c18c4eb04a6a006646985087bde1948cbab8c01f488f427db646a0b64b",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G024",
+      "sources": [
+        "Unstar"
+      ],
+      "keys": [
+        "settings.operations.action.unstar"
+      ],
+      "category": "背景メール処理",
+      "context": "メール変更の操作履歴でスターを外す操作名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.action.unstar",
+          "source": "Unstar",
+          "translation": "スターを外す",
+          "source_sha256": "318e826a75161b9fc8a151769b564e9ae26f98448eb35381a50433600ac81843",
+          "translation_sha256": "0f40e5760dfb73de4fa74de1fa57da67c4dff153853656bf533587785774bf0b",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        },
+        {
+          "key": "mail.actions.unstar",
+          "source": "Unstar",
+          "translation": "スターを外す",
+          "source_sha256": "318e826a75161b9fc8a151769b564e9ae26f98448eb35381a50433600ac81843",
+          "translation_sha256": "0f40e5760dfb73de4fa74de1fa57da67c4dff153853656bf533587785774bf0b",
+          "hash_valid": true,
+          "context_comparison": "メールに対する操作の表示名だが、今回の処理来歴と表示役割が異なり得る。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G025",
+      "sources": [
+        "Background mail work"
+      ],
+      "keys": [
+        "settings.operations.background"
+      ],
+      "category": "背景メール処理",
+      "context": "保留中のメール処理一覧の見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G026",
+      "sources": [
+        "Choose a Sent folder"
+      ],
+      "keys": [
+        "settings.operations.choose_sent"
+      ],
+      "category": "背景メール処理",
+      "context": "送信済みフォルダー未設定時に役割設定を開くリンク",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.missing_folder.choose_sent",
+          "source": "Choose a Sent folder",
+          "translation": "送信済み用のフォルダーを選択",
+          "source_sha256": "6319b99ab2922e8196693eca91992a8b88b70882266d83084e5fb2887c9f71bb",
+          "translation_sha256": "52a4f608ba8b7f180829161b714251bed95de8798f929e0a903a0602b0119be2",
+          "hash_valid": true,
+          "context_comparison": "送信済みフォルダー未設定時に同じ役割設定を開く操作である。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G027",
+      "sources": [
+        "Details"
+      ],
+      "keys": [
+        "settings.operations.details"
+      ],
+      "category": "背景メール処理",
+      "context": "個別メール処理の詳細を開く見出し",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.source.details",
+          "source": "Details",
+          "translation": "詳細",
+          "source_sha256": "45989de49fb7f66dfe17a8fc26f3a02c7abcd74f7e8e6cf9f39fa0e3775780df",
+          "translation_sha256": "9652e7b5f69922bdce983e3534b7b370bd965dce40e4f7ec2f39a443eed006d6",
+          "hash_valid": true,
+          "context_comparison": "別機能の詳細表示であり、詳細の対象が異なる。"
+        },
+        {
+          "key": "settings.appearance.weights.details",
+          "source": "Details",
+          "translation": "詳細",
+          "source_sha256": "45989de49fb7f66dfe17a8fc26f3a02c7abcd74f7e8e6cf9f39fa0e3775780df",
+          "translation_sha256": "9652e7b5f69922bdce983e3534b7b370bd965dce40e4f7ec2f39a443eed006d6",
+          "hash_valid": true,
+          "context_comparison": "別機能の詳細表示であり、詳細の対象が異なる。"
+        },
+        {
+          "key": "js.mail.transfer.details",
+          "source": "Details",
+          "translation": "詳細",
+          "source_sha256": "45989de49fb7f66dfe17a8fc26f3a02c7abcd74f7e8e6cf9f39fa0e3775780df",
+          "translation_sha256": "9652e7b5f69922bdce983e3534b7b370bd965dce40e4f7ec2f39a443eed006d6",
+          "hash_valid": true,
+          "context_comparison": "別機能の詳細表示であり、詳細の対象が異なる。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G028",
+      "sources": [
+        "Account"
+      ],
+      "keys": [
+        "settings.operations.details.account"
+      ],
+      "category": "背景メール処理",
+      "context": "個別メール処理のコピー可能な詳細内のアカウント欄名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.card_field.account",
+          "source": "Account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "hash_valid": true,
+          "context_comparison": "アカウントを示す表示名だが、参照先はメール欄・フィルター・署名設定で表示場所が異なる。"
+        },
+        {
+          "key": "js.mail.filters.account_id",
+          "source": "Account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "hash_valid": true,
+          "context_comparison": "アカウントを示す表示名だが、参照先はメール欄・フィルター・署名設定で表示場所が異なる。"
+        },
+        {
+          "key": "mail.filters.account",
+          "source": "Account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "hash_valid": true,
+          "context_comparison": "アカウントを示す表示名だが、参照先はメール欄・フィルター・署名設定で表示場所が異なる。"
+        },
+        {
+          "key": "settings.signatures.account",
+          "source": "Account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "hash_valid": true,
+          "context_comparison": "アカウントを示す表示名だが、参照先はメール欄・フィルター・署名設定で表示場所が異なる。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G029",
+      "sources": [
+        "Attempts"
+      ],
+      "keys": [
+        "settings.operations.details.attempts"
+      ],
+      "category": "背景メール処理",
+      "context": "個別メール処理の試行回数欄名",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G030",
+      "sources": [
+        "Change"
+      ],
+      "keys": [
+        "settings.operations.details.change"
+      ],
+      "category": "背景メール処理",
+      "context": "個別メール処理のコピー可能な詳細内の変更内容欄名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "rules.bulk.change",
+          "source": "Change",
+          "translation": "一括操作",
+          "source_sha256": "c0bf75bd78bf9572596720d596bd5a20a5b9145cde0fe50dec1e783cb184d69b",
+          "translation_sha256": "c4772b99689bcc9845944aa6cd7ada3bac233f9f61d92bc6334742633345c48c",
+          "hash_valid": true,
+          "context_comparison": "ルール一覧の一括操作メニューであり、処理詳細の変更内容欄とは異なる。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G031",
+      "sources": [
+        "Copy details"
+      ],
+      "keys": [
+        "settings.operations.details.copy"
+      ],
+      "category": "背景メール処理",
+      "context": "個別メール処理の詳細をクリップボードにコピーするボタン",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G032",
+      "sources": [
+        "Error"
+      ],
+      "keys": [
+        "settings.operations.details.error"
+      ],
+      "category": "背景メール処理",
+      "context": "個別メール処理のエラー詳細欄名",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G033",
+      "sources": [
+        "Last change"
+      ],
+      "keys": [
+        "settings.operations.details.last_change"
+      ],
+      "category": "背景メール処理",
+      "context": "個別メール処理の最終更新日時欄名",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G034",
+      "sources": [
+        "Next try"
+      ],
+      "keys": [
+        "settings.operations.details.next_try"
+      ],
+      "category": "背景メール処理",
+      "context": "個別メール処理の次回試行予定日時欄名",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G035",
+      "sources": [
+        "Queued"
+      ],
+      "keys": [
+        "settings.operations.details.queued"
+      ],
+      "category": "背景メール処理",
+      "context": "個別メール処理のキュー登録日時欄名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.outgoing.status.queued",
+          "source": "Queued",
+          "translation": "送信待ち",
+          "source_sha256": "661ff40a07e037bbd5f7d4ec97a4df1503096ca910e7c9e2d7a4e9abd4e4e1a0",
+          "translation_sha256": "467e907fd7aae358884ce6ec8ff70f17b98841454ace66b7b7e8977a3155584f",
+          "hash_valid": true,
+          "context_comparison": "送信待ちの状態であり、対象処理が異なる。日時欄であれば役割も異なる。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G036",
+      "sources": [
+        "Reference"
+      ],
+      "keys": [
+        "settings.operations.details.reference"
+      ],
+      "category": "背景メール処理",
+      "context": "個別メール処理の識別子欄名",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G037",
+      "sources": [
+        "Empty a folder"
+      ],
+      "keys": [
+        "settings.operations.group.title.empty_folder"
+      ],
+      "category": "背景メール処理",
+      "context": "グループ化されたフォルダーを空にする操作で対象名がない場合の見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G038",
+      "sources": [
+        "Mark a folder as read"
+      ],
+      "keys": [
+        "settings.operations.group.title.mark_folder_read"
+      ],
+      "category": "背景メール処理",
+      "context": "グループ化されたフォルダー既読化操作で対象名がない場合の見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G039",
+      "sources": [
+        "Reconcile now"
+      ],
+      "keys": [
+        "settings.operations.reconcile_now"
+      ],
+      "category": "背景メール処理",
+      "context": "結果不明の処理を照合する実行ボタン",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G040",
+      "sources": [
+        "Refresh"
+      ],
+      "keys": [
+        "settings.operations.refresh"
+      ],
+      "category": "背景メール処理",
+      "context": "背景メール処理の一覧を更新するボタン",
+      "reviewed_exact_candidates": [
+        {
+          "key": "calendar.subscription.refresh",
+          "source": "Refresh",
+          "translation": "更新間隔",
+          "source_sha256": "0e91610117029a62a478b7fa7df0b8598bebe3ab1e192d4b1882e310719c9671",
+          "translation_sha256": "4be57d1f58e515c4274d2186d70a4a7604061c741f05e0afcc73cc427fa7409b",
+          "hash_valid": true,
+          "context_comparison": "購読間隔の設定であり、即時更新ボタンではない。"
+        },
+        {
+          "key": "calendar.mail.refresh",
+          "source": "Refresh",
+          "translation": "更新",
+          "source_sha256": "0e91610117029a62a478b7fa7df0b8598bebe3ab1e192d4b1882e310719c9671",
+          "translation_sha256": "3055a035f0eb7a8b00ddc95c65ab5de8fc1df0436e13adfb45607bdaa03673fc",
+          "hash_valid": true,
+          "context_comparison": "カレンダー表示の更新操作であり、背景処理一覧の更新とは対象が異なる。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G041",
+      "sources": [
+        "Retry now"
+      ],
+      "keys": [
+        "settings.operations.retry_now"
+      ],
+      "category": "背景メール処理",
+      "context": "失敗した個別処理を再試行するボタン",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G042",
+      "sources": [
+        "Blocked"
+      ],
+      "keys": [
+        "settings.operations.state.blocked"
+      ],
+      "category": "背景メール処理",
+      "context": "背景メール処理が実行を阻まれている状態",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G043",
+      "sources": [
+        "In progress"
+      ],
+      "keys": [
+        "settings.operations.state.in_progress"
+      ],
+      "category": "背景メール処理",
+      "context": "背景メール処理を実行中の状態",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G044",
+      "sources": [
+        "Queued"
+      ],
+      "keys": [
+        "settings.operations.state.queued"
+      ],
+      "category": "背景メール処理",
+      "context": "背景メール処理の実行待ち状態",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.outgoing.status.queued",
+          "source": "Queued",
+          "translation": "送信待ち",
+          "source_sha256": "661ff40a07e037bbd5f7d4ec97a4df1503096ca910e7c9e2d7a4e9abd4e4e1a0",
+          "translation_sha256": "467e907fd7aae358884ce6ec8ff70f17b98841454ace66b7b7e8977a3155584f",
+          "hash_valid": true,
+          "context_comparison": "送信待ちの状態であり、対象処理が異なる。日時欄であれば役割も異なる。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G045",
+      "sources": [
+        "Waiting"
+      ],
+      "keys": [
+        "settings.operations.state.waiting"
+      ],
+      "category": "背景メール処理",
+      "context": "背景メール処理の既定の待機状態",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G046",
+      "sources": [
+        "Mail operations"
+      ],
+      "keys": [
+        "settings.operations.title"
+      ],
+      "category": "背景メール処理",
+      "context": "メール操作設定カードの見出し",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.section.operations.title",
+          "source": "Mail operations",
+          "translation": "メールの処理",
+          "source_sha256": "8214a78cae5e8569336cad88df624d67ce91e69a092a4991c8978410bf03f4d1",
+          "translation_sha256": "dcdb9db0d5ce9d51ac2ebc54628454136d08249991c5b390062f87bfd678f41b",
+          "hash_valid": true,
+          "context_comparison": "同じ設定画面へのナビゲーション名で、処理カード見出しと対応する。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G047",
+      "sources": [
+        "Draft sync"
+      ],
+      "keys": [
+        "settings.operations.type.draft"
+      ],
+      "category": "背景メール処理",
+      "context": "IMAPまたはプロバイダーへの下書き反映の処理種別",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G048",
+      "sources": [
+        "Label change"
+      ],
+      "keys": [
+        "settings.operations.type.label"
+      ],
+      "category": "背景メール処理",
+      "context": "ラベル付与や解除に対応するキューの処理種別",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G049",
+      "sources": [
+        "Message change"
+      ],
+      "keys": [
+        "settings.operations.type.message"
+      ],
+      "category": "背景メール処理",
+      "context": "メールの状態・移動などを反映するキューの処理種別",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G050",
+      "sources": [
+        "Mail operation"
+      ],
+      "keys": [
+        "settings.operations.type.other"
+      ],
+      "category": "背景メール処理",
+      "context": "上記の種別に一致しないメール処理の代替種別",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G051",
+      "sources": [
+        "Sent copy"
+      ],
+      "keys": [
+        "settings.operations.type.sent_copy"
+      ],
+      "category": "背景メール処理",
+      "context": "送信後に送信済みフォルダーへ保存するコピーの処理種別",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G052",
+      "sources": [
+        "Undo in Gofer"
+      ],
+      "keys": [
+        "settings.operations.undo"
+      ],
+      "category": "背景メール処理",
+      "context": "保留中の変更をGofer内で戻す確認操作",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G053",
+      "sources": [
+        "Not working"
+      ],
+      "keys": [
+        "settings.outlook_push.not_working"
+      ],
+      "category": "Outlook通知",
+      "context": "Outlookの必要なWebhook購読の少なくとも一つが失敗した状態",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G054",
+      "sources": [
+        "Scheduled checks"
+      ],
+      "keys": [
+        "settings.outlook_push.scheduled"
+      ],
+      "category": "Outlook通知",
+      "context": "Outlookアカウントのプッシュ通知を使わない定期確認の選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G055",
+      "sources": [
+        "Starting"
+      ],
+      "keys": [
+        "settings.outlook_push.starting"
+      ],
+      "category": "Outlook通知",
+      "context": "Outlookの必要なWebhook購読の準備中状態",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G056",
+      "sources": [
+        "Test connection"
+      ],
+      "keys": [
+        "settings.outlook_push.test"
+      ],
+      "category": "Outlook通知",
+      "context": "Outlook Webhookの購読と通知URL到達を調べる操作",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G057",
+      "sources": [
+        "Webhook notifications"
+      ],
+      "keys": [
+        "settings.outlook_push.webhooks"
+      ],
+      "category": "Outlook通知",
+      "context": "OutlookアカウントのWebhook通知を使う選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G058",
+      "sources": [
+        "Why webhook notifications aren't working"
+      ],
+      "keys": [
+        "settings.outlook_push.why"
+      ],
+      "category": "Outlook通知",
+      "context": "Webhookが機能しない理由を開く情報ボタンのARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G059",
+      "sources": [
+        "Why webhook notifications are unavailable"
+      ],
+      "keys": [
+        "settings.outlook_push.why_unavailable"
+      ],
+      "category": "Outlook通知",
+      "context": "Webhookが利用できない構成の理由を開く情報ボタンのARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G060",
+      "sources": [
+        "Working"
+      ],
+      "keys": [
+        "settings.outlook_push.working"
+      ],
+      "category": "Outlook通知",
+      "context": "Outlookの必要なWebhook購読がすべて正常な状態",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G061",
+      "sources": [
+        "Gmail API sync"
+      ],
+      "keys": [
+        "settings.sync.api_title_gmail"
+      ],
+      "category": "同期設定",
+      "context": "Gmail API方式のアカウント設定カード見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G062",
+      "sources": [
+        "JMAP sync"
+      ],
+      "keys": [
+        "settings.sync.api_title_jmap"
+      ],
+      "category": "同期設定",
+      "context": "JMAP方式のアカウント設定カード見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G063",
+      "sources": [
+        "Outlook Graph sync"
+      ],
+      "keys": [
+        "settings.sync.api_title_outlook"
+      ],
+      "category": "同期設定",
+      "context": "Outlook Graph方式のアカウント設定カード見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G064",
+      "sources": [
+        "Sync Frequency"
+      ],
+      "keys": [
+        "settings.sync.frequency_title"
+      ],
+      "category": "同期設定",
+      "context": "共通の定期確認間隔を設定するカード見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G065",
+      "sources": [
+        "Show IDLE fallback reason"
+      ],
+      "keys": [
+        "settings.sync.idle_fallback_label"
+      ],
+      "category": "同期設定",
+      "context": "IDLEが定期確認へフォールバックした理由アイコンのARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G066",
+      "sources": [
+        "Account Sync Mode"
+      ],
+      "keys": [
+        "settings.sync.mode_title"
+      ],
+      "category": "同期設定",
+      "context": "アカウントごとの同期方式と対象を設定するカード見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G067",
+      "sources": [
+        "Real-time"
+      ],
+      "keys": [
+        "settings.sync.realtime"
+      ],
+      "category": "同期設定",
+      "context": "IMAPのIDLE対象フォルダーを表示するリアルタイム領域の見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G068",
+      "sources": [
+        "Real-time note"
+      ],
+      "keys": [
+        "settings.sync.realtime_note"
+      ],
+      "category": "同期設定",
+      "context": "IMAPリアルタイム接続の注意を開くボタンに表示されるラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G069",
+      "sources": [
+        "Show real-time sync note"
+      ],
+      "keys": [
+        "settings.sync.realtime_note_label"
+      ],
+      "category": "同期設定",
+      "context": "IMAPリアルタイム接続の注意を開くボタンのARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G070",
+      "sources": [
+        "Sync settings"
+      ],
+      "keys": [
+        "settings.sync.tab_sync"
+      ],
+      "category": "同期設定",
+      "context": "同期設定のタブ名",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G071",
+      "sources": [
+        "Enable unified folders"
+      ],
+      "keys": [
+        "settings.unified.enable_title"
+      ],
+      "category": "統合フォルダー・タグ",
+      "context": "統合フォルダーの表示を切り替えるスイッチ項目名",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A7-G072",
+      "sources": [
+        "Unified folders"
+      ],
+      "keys": [
+        "settings.unified.title"
+      ],
+      "category": "統合フォルダー・タグ",
+      "context": "統合フォルダー設定タブとカード、ナビゲーションの名称",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.unified_folders",
+          "source": "Unified folders",
+          "translation": "統合フォルダー",
+          "source_sha256": "51db9b31d058ca1ef0ddf2f9597500d5763a2e0cbb977c365e9440182dacd38d",
+          "translation_sha256": "db9000002eef638675a28717cf23e114bafe7acf21a9f391c0ff417a4c3201a1",
+          "hash_valid": true,
+          "context_comparison": "同じ統合フォルダーの表示名であり、設定画面の見出しと対応する。"
+        }
+      ]
+    },
+    {
+      "id": "P7A7-G073",
+      "sources": [
+        "Unified tags"
+      ],
+      "keys": [
+        "settings.unified.tags_title"
+      ],
+      "category": "統合フォルダー・タグ",
+      "context": "複数アカウントのタグをまとめた設定カードの見出し",
+      "reviewed_exact_candidates": []
+    }
+  ],
+  "different_use_same_source": [
+    {
+      "source": "Account",
+      "keys": [
+        "js.sync.account",
+        "settings.operations.details.account"
+      ],
+      "reason": "同期対象の名称欠落時の代替名と、処理詳細コピーの欄名。"
+    },
+    {
+      "source": "Queued",
+      "keys": [
+        "js.sync.status.queued",
+        "settings.operations.state.queued",
+        "settings.operations.details.queued"
+      ],
+      "reason": "同期対象の状態、背景メール処理の状態、処理の登録日時欄という異なる対象と役割。"
+    },
+    {
+      "source": "Waiting",
+      "keys": [
+        "js.sync.status.waiting",
+        "settings.operations.state.waiting"
+      ],
+      "reason": "同期対象と背景メール処理という別の処理系の状態。"
+    }
+  ],
+  "related_keys": [
+    {
+      "keys": [
+        "settings.operations.origin.rule",
+        "settings.operations.origin.rule_deleted",
+        "settings.operations.origin.you"
+      ],
+      "note": "操作名をactionとして中点区切りで挿入。"
+    },
+    {
+      "keys": [
+        "settings.operations.group.title.empty_folder.folder",
+        "settings.operations.group.title.mark_folder_read.folder",
+        "settings.operations.group.title.move.one",
+        "settings.operations.group.title.move.other"
+      ],
+      "note": "対象フォルダー名や件数を含むグループ見出し。複数形と組み合わせを確認。"
+    },
+    {
+      "keys": [
+        "js.sync.issues.one",
+        "js.sync.issues.other",
+        "mail.sync.issues.one",
+        "mail.sync.issues.other"
+      ],
+      "note": "同期問題件数の複数形とARIA表示。"
+    },
+    {
+      "keys": [
+        "settings.outlook_push.setup_1",
+        "settings.outlook_push.setup_3",
+        "settings.outlook_push.setup_4"
+      ],
+      "note": "環境変数・URLのcode要素とsetup_2を同一段落に連結。"
+    },
+    {
+      "keys": [
+        "settings.sync.realtime_note_text",
+        "settings.sync.frequency_description",
+        "settings.sync.mode_description_imap",
+        "settings.sync.mode_description_whole",
+        "js.settings.sync.polling_title",
+        "settings.sync.polling"
+      ],
+      "note": "説明・サーバー表示とJS更新時の同期間隔見出し。"
+    },
+    {
+      "keys": [
+        "settings.unified.description",
+        "settings.unified.tags_description",
+        "mail.unified_folders"
+      ],
+      "note": "統合フォルダーとタグの説明および確定訳。"
+    },
+    {
+      "keys": [
+        "settings.operations.undo.title",
+        "settings.operations.undo.group",
+        "settings.operations.parked.folder_removed"
+      ],
+      "note": "Gofer内の取り消し確認と対象範囲。"
+    }
+  ],
+  "intentional_english_candidates": [],
+  "stale_reviewed_exact_matches": [],
+  "proposed_batches": [
+    {
+      "id": "P7-A7-1",
+      "description": "再分類後のA候補全体",
+      "dependency": "独立レビューとユーザー承認、正本用語集・既存確定訳との用途確認",
+      "groups": [
+        "P7A7-G001",
+        "P7A7-G002",
+        "P7A7-G003",
+        "P7A7-G004",
+        "P7A7-G005",
+        "P7A7-G006",
+        "P7A7-G007",
+        "P7A7-G008",
+        "P7A7-G009",
+        "P7A7-G010",
+        "P7A7-G011",
+        "P7A7-G012",
+        "P7A7-G013",
+        "P7A7-G014",
+        "P7A7-G015",
+        "P7A7-G016",
+        "P7A7-G017",
+        "P7A7-G018",
+        "P7A7-G019",
+        "P7A7-G020",
+        "P7A7-G021",
+        "P7A7-G022",
+        "P7A7-G023",
+        "P7A7-G024",
+        "P7A7-G025",
+        "P7A7-G026",
+        "P7A7-G027",
+        "P7A7-G028",
+        "P7A7-G029",
+        "P7A7-G030",
+        "P7A7-G031",
+        "P7A7-G032",
+        "P7A7-G033",
+        "P7A7-G034",
+        "P7A7-G035",
+        "P7A7-G036",
+        "P7A7-G037",
+        "P7A7-G038",
+        "P7A7-G039",
+        "P7A7-G040",
+        "P7A7-G041",
+        "P7A7-G042",
+        "P7A7-G043",
+        "P7A7-G044",
+        "P7A7-G045",
+        "P7A7-G046",
+        "P7A7-G047",
+        "P7A7-G048",
+        "P7A7-G049",
+        "P7A7-G050",
+        "P7A7-G051",
+        "P7A7-G052",
+        "P7A7-G053",
+        "P7A7-G054",
+        "P7A7-G055",
+        "P7A7-G056",
+        "P7A7-G057",
+        "P7A7-G058",
+        "P7A7-G059",
+        "P7A7-G060",
+        "P7A7-G061",
+        "P7A7-G062",
+        "P7A7-G063",
+        "P7A7-G064",
+        "P7A7-G065",
+        "P7A7-G066",
+        "P7A7-G067",
+        "P7A7-G068",
+        "P7A7-G069",
+        "P7A7-G070",
+        "P7A7-G071",
+        "P7A7-G072",
+        "P7A7-G073"
+      ],
+      "keys": [
+        "js.sync.account",
+        "js.sync.folder",
+        "js.sync.issues",
+        "js.sync.regular",
+        "js.sync.status.cancelled",
+        "js.sync.status.done",
+        "js.sync.status.queued",
+        "js.sync.status.running",
+        "js.sync.status.waiting",
+        "js.sync.view_progress",
+        "settings.operations.action.archive",
+        "settings.operations.action.delete",
+        "settings.operations.action.empty_folder",
+        "settings.operations.action.label_add",
+        "settings.operations.action.label_remove",
+        "settings.operations.action.mark_folder_read",
+        "settings.operations.action.mark_read",
+        "settings.operations.action.mark_unread",
+        "settings.operations.action.move",
+        "settings.operations.action.not_spam",
+        "settings.operations.action.spam",
+        "settings.operations.action.star",
+        "settings.operations.action.unarchive",
+        "settings.operations.action.unstar",
+        "settings.operations.background",
+        "settings.operations.choose_sent",
+        "settings.operations.details",
+        "settings.operations.details.account",
+        "settings.operations.details.attempts",
+        "settings.operations.details.change",
+        "settings.operations.details.copy",
+        "settings.operations.details.error",
+        "settings.operations.details.last_change",
+        "settings.operations.details.next_try",
+        "settings.operations.details.queued",
+        "settings.operations.details.reference",
+        "settings.operations.group.title.empty_folder",
+        "settings.operations.group.title.mark_folder_read",
+        "settings.operations.reconcile_now",
+        "settings.operations.refresh",
+        "settings.operations.retry_now",
+        "settings.operations.state.blocked",
+        "settings.operations.state.in_progress",
+        "settings.operations.state.queued",
+        "settings.operations.state.waiting",
+        "settings.operations.title",
+        "settings.operations.type.draft",
+        "settings.operations.type.label",
+        "settings.operations.type.message",
+        "settings.operations.type.other",
+        "settings.operations.type.sent_copy",
+        "settings.operations.undo",
+        "settings.outlook_push.not_working",
+        "settings.outlook_push.scheduled",
+        "settings.outlook_push.starting",
+        "settings.outlook_push.test",
+        "settings.outlook_push.webhooks",
+        "settings.outlook_push.why",
+        "settings.outlook_push.why_unavailable",
+        "settings.outlook_push.working",
+        "settings.sync.api_title_gmail",
+        "settings.sync.api_title_jmap",
+        "settings.sync.api_title_outlook",
+        "settings.sync.frequency_title",
+        "settings.sync.idle_fallback_label",
+        "settings.sync.mode_title",
+        "settings.sync.realtime",
+        "settings.sync.realtime_note",
+        "settings.sync.realtime_note_label",
+        "settings.sync.tab_sync",
+        "settings.unified.enable_title",
+        "settings.unified.title",
+        "settings.unified.tags_title"
+      ]
+    }
+  ]
+}
