@@ -1,0 +1,3318 @@
+{
+  "version": 1,
+  "release": "v0.26.0",
+  "translation_head": "0dacd47ecd24e8df317c79c2eb4ca69cd07498d6",
+  "research_head": "d926cec5222b47039c0147d08cad3164a81716b9",
+  "status": "provisional_for_independent_review",
+  "counts": {
+    "initial": 88,
+    "A": 86,
+    "B": 2,
+    "C": 0,
+    "D": 0,
+    "groups": 86,
+    "unique_english_A": 84,
+    "reviewed_reference_keys": 9,
+    "reviewed_reference_pairs": 9,
+    "stale_reviewed_exact_matches": 0,
+    "by_category": {
+      "イベント・アクティビティ": {
+        "A": 23,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "total": 23
+      },
+      "外部サービスによるサインイン": {
+        "A": 9,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "total": 9
+      },
+      "ローカル・パスキー・パスワード": {
+        "A": 16,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "total": 16
+      },
+      "共通見出し": {
+        "A": 2,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "total": 2
+      },
+      "リカバリーコード": {
+        "A": 8,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "total": 8
+      },
+      "セッション・本人確認": {
+        "A": 14,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "total": 14
+      },
+      "認証アプリ・TOTP": {
+        "A": 10,
+        "B": 1,
+        "C": 0,
+        "D": 0,
+        "total": 11
+      },
+      "Microsoftデバイス認証": {
+        "A": 4,
+        "B": 1,
+        "C": 0,
+        "D": 0,
+        "total": 5
+      }
+    }
+  },
+  "entries": [
+    {
+      "key": "security.activity.events",
+      "source": "Security activity events",
+      "current_translation": "Security activity events",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/views/password_security.templ:918"
+      ],
+      "context_note": "本人のセキュリティ履歴ダイアログ内イベント一覧のアクセシブル名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G001",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.activity.view",
+      "source": "View activity",
+      "current_translation": "View activity",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/views/password_security.templ:842"
+      ],
+      "context_note": "本人のセキュリティ履歴一覧を開くボタン",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G002",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.apps.connect",
+      "source": "Connect",
+      "current_translation": "Connect",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "外部サービスによるサインイン",
+      "usage": [
+        "internal/views/password_security.templ:1113"
+      ],
+      "context_note": "Google／MicrosoftのGoferサインインIDを関連付けるボタン。プロバイダー設定済み・未接続・本人確認済みの場合",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G003",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.apps.description",
+        "security.apps.scope",
+        "security.apps.disconnect_confirm",
+        "security.apps.verify_note"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.apps.connected",
+      "source": "Connected",
+      "current_translation": "Connected",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "外部サービスによるサインイン",
+      "usage": [
+        "internal/views/password_security.templ:620",
+        "internal/views/password_security.templ:1106"
+      ],
+      "context_note": "外部サインインIDの関連付け済み状態。メール接続状態ではない",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G004",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.apps.description",
+        "security.apps.scope",
+        "security.apps.disconnect_confirm",
+        "security.apps.verify_note"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.apps.connected_identities",
+      "source": "Connected sign-in identities",
+      "current_translation": "Connected sign-in identities",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "外部サービスによるサインイン",
+      "usage": [
+        "internal/views/password_security.templ:607"
+      ],
+      "context_note": "OIDCの関連付け済みサインインID一覧のアクセシブル名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G005",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.apps.description",
+        "security.apps.scope",
+        "security.apps.disconnect_confirm",
+        "security.apps.verify_note"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.apps.disconnect",
+      "source": "Disconnect",
+      "current_translation": "Disconnect",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "外部サービスによるサインイン",
+      "usage": [
+        "internal/views/password_security.templ:622",
+        "internal/views/password_security.templ:626",
+        "internal/views/password_security.templ:1134",
+        "internal/views/password_security.templ:1136"
+      ],
+      "context_note": "GoferサインインIDの関連付けを解除する操作・確認見出し。最後の認証手段等では制限される",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G006",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.apps.description",
+        "security.apps.scope",
+        "security.apps.disconnect_confirm",
+        "security.apps.verify_note"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.apps.learn",
+      "source": "Learn what application sign-in authorizes",
+      "current_translation": "Learn what application sign-in authorizes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "外部サービスによるサインイン",
+      "usage": [
+        "internal/views/password_security.templ:647"
+      ],
+      "context_note": "外部サービスでのGoferサインインが認可する範囲の説明を開くボタンのアクセシブル名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G007",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.apps.description",
+        "security.apps.scope",
+        "security.apps.disconnect_confirm",
+        "security.apps.verify_note"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.apps.not_configured_short",
+      "source": "Not configured",
+      "current_translation": "Not configured",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "外部サービスによるサインイン",
+      "usage": [
+        "internal/views/password_security.templ:1104"
+      ],
+      "context_note": "サインインプロバイダーがインスタンスで未設定の表示",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G008",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.apps.description",
+        "security.apps.scope",
+        "security.apps.disconnect_confirm",
+        "security.apps.verify_note"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.apps.not_connected",
+      "source": "Not connected",
+      "current_translation": "Not connected",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "外部サービスによるサインイン",
+      "usage": [
+        "internal/views/password_security.templ:1109"
+      ],
+      "context_note": "設定済みサインインプロバイダーにIDを関連付けていない状態",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G009",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.apps.description",
+        "security.apps.scope",
+        "security.apps.disconnect_confirm",
+        "security.apps.verify_note"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.apps.providers",
+      "source": "Sign-in providers",
+      "current_translation": "Sign-in providers",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "外部サービスによるサインイン",
+      "usage": [
+        "internal/views/password_security.templ:602"
+      ],
+      "context_note": "Goferサインイン用プロバイダー一覧のアクセシブル名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G010",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.apps.description",
+        "security.apps.scope",
+        "security.apps.disconnect_confirm",
+        "security.apps.verify_note"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.apps.title",
+      "source": "Application sign-in",
+      "current_translation": "Application sign-in",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "外部サービスによるサインイン",
+      "usage": [
+        "internal/views/password_security.templ:592"
+      ],
+      "context_note": "外部IDを使うGoferサインインの設定カード見出し",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G011",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.apps.description",
+        "security.apps.scope",
+        "security.apps.disconnect_confirm",
+        "security.apps.verify_note"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.actor.system",
+      "source": "System",
+      "current_translation": "System",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/admin_security_events.go:36"
+      ],
+      "context_note": "管理者のイベント一覧で主体ユーザー名が空のときの代替表示",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G012",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.subject.instance",
+      "source": "Instance",
+      "current_translation": "Instance",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/admin_security_events.go:40"
+      ],
+      "context_note": "管理者のイベント一覧で対象ユーザー名が空のときの代替表示",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G013",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.account_disabled",
+      "source": "Account disabled",
+      "current_translation": "Account disabled",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:138"
+      ],
+      "context_note": "管理者がGoferユーザーを無効にしたイベント名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G014",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.account_enabled",
+      "source": "Account enabled",
+      "current_translation": "Account enabled",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:140"
+      ],
+      "context_note": "管理者がGoferユーザーを有効にしたイベント名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G015",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.credential_changed",
+      "source": "Security credential changed",
+      "current_translation": "Security credential changed",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:149"
+      ],
+      "context_note": "認証情報の変更成功イベント名。パスワード、TOTP、パスキー等を含みうる",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G016",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.deletion_started",
+      "source": "User deletion started",
+      "current_translation": "User deletion started",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:142"
+      ],
+      "context_note": "管理者によるユーザー削除の開始イベント名。削除完了ではない",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G017",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.identity_linked",
+      "source": "Sign-in identity connected",
+      "current_translation": "Sign-in identity connected",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:187"
+      ],
+      "context_note": "Goferサインイン用外部IDの関連付け成功イベント名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G018",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.identity_unlinked",
+      "source": "Sign-in identity disconnected",
+      "current_translation": "Sign-in identity disconnected",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:192"
+      ],
+      "context_note": "Goferサインイン用外部IDの関連付け解除成功イベント名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G019",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.invitation_issued",
+      "source": "Enrollment invitation issued",
+      "current_translation": "Enrollment invitation issued",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:155"
+      ],
+      "context_note": "Goferユーザー登録用の招待発行イベント名。再発行も含む",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G020",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.invitation_revoked",
+      "source": "Enrollment invitation revoked",
+      "current_translation": "Enrollment invitation revoked",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:157"
+      ],
+      "context_note": "ユーザー登録用招待の失効イベント名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G021",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.local_recovery",
+      "source": "Local account recovery started",
+      "current_translation": "Local account recovery started",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:168"
+      ],
+      "context_note": "ローカル操作によるアカウント復旧の開始イベント名。復旧完了ではない",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G022",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.password_change_required",
+      "source": "Password change required",
+      "current_translation": "Password change required",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:146"
+      ],
+      "context_note": "管理者が対象ユーザーにパスワード変更を必須に設定したイベント名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G023",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.policy_changed",
+      "source": "Security policy changed",
+      "current_translation": "Security policy changed",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:184"
+      ],
+      "context_note": "セキュリティポリシー変更イベント名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G024",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.recovery_code_used",
+      "source": "Recovery code used",
+      "current_translation": "Recovery code used",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:153"
+      ],
+      "context_note": "リカバリーコード使用イベント名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G025",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.reset_requested",
+      "source": "Password reset requested",
+      "current_translation": "Password reset requested",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:164"
+      ],
+      "context_note": "ユーザーがパスワードリセットを要求したイベント名。リセット完了ではない",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G026",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.setup_issued",
+      "source": "Setup access issued",
+      "current_translation": "Setup access issued",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:170"
+      ],
+      "context_note": "インスタンス初期化時のセットアップアクセストークン発行イベント名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G027",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.setup_rotated",
+      "source": "Setup access rotated",
+      "current_translation": "Setup access rotated",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:172"
+      ],
+      "context_note": "ローカル操作によるセットアップアクセストークンの更新イベント名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G028",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.setup_verified",
+      "source": "Setup access verified",
+      "current_translation": "Setup access verified",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:174"
+      ],
+      "context_note": "セットアップアクセストークンの検証成功イベント名。セットアップ完了ではない",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G029",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.signed_in",
+      "source": "Signed in",
+      "current_translation": "Signed in",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:127"
+      ],
+      "context_note": "Goferへのサインイン成功イベント名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G030",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.signed_out",
+      "source": "Session signed out",
+      "current_translation": "Session signed out",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:134"
+      ],
+      "context_note": "セッション失効成功のイベント名。履歴の日時欄と区別",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G031",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.event.title.user_deleted",
+      "source": "User deleted",
+      "current_translation": "User deleted",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "イベント・アクティビティ",
+      "usage": [
+        "internal/handler/security_events.go:144"
+      ],
+      "context_note": "管理者によるユーザー削除完了イベント名。開始とは別",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G032",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.local.identifier",
+      "source": "Local sign-in identifier",
+      "current_translation": "Local sign-in identifier",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ローカル・パスキー・パスワード",
+      "usage": [
+        "internal/views/password_security.templ:379"
+      ],
+      "context_note": "ローカルサインイン識別子の定義リストにつくアクセシブル名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G033",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.local.title",
+      "source": "Local sign-in",
+      "current_translation": "Local sign-in",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ローカル・パスキー・パスワード",
+      "usage": [
+        "internal/views/password_security.templ:376"
+      ],
+      "context_note": "Goferのローカル認証方式のカード見出し",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G034",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.mail.title",
+      "source": "Mail security",
+      "current_translation": "Mail security",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "共通見出し",
+      "usage": [
+        "internal/views/password_security.templ:889"
+      ],
+      "context_note": "メールセキュリティ設定カードの見出し",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G035",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.page_title",
+      "source": "Security settings",
+      "current_translation": "Security settings",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "共通見出し",
+      "usage": [
+        "internal/views/password_security.templ:293"
+      ],
+      "context_note": "設定ページのブラウザタイトル用のセキュリティ設定名。page.titleで包む",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G036",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.passkey",
+      "source": "Passkey",
+      "current_translation": "Passkey",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ローカル・パスキー・パスワード",
+      "usage": [
+        "internal/views/password_security.templ:237",
+        "internal/views/admin_verification.templ:78",
+        "internal/handler/passkey_security.go:149",
+        "internal/handler/security_sessions.go:109"
+      ],
+      "context_note": "追加本人確認画面のパスキー方式の名称",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G037",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.passkeys.add",
+      "source": "Add passkey",
+      "current_translation": "Add passkey",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ローカル・パスキー・パスワード",
+      "usage": [
+        "internal/views/password_security.templ:465",
+        "internal/views/password_security.templ:471",
+        "internal/views/password_security.templ:495"
+      ],
+      "context_note": "パスキー登録ダイアログの起動・見出し・登録送信。直近の本人確認が必要",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G038",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.passkeys.extra_totp_confirm",
+      "source": "Confirm change",
+      "current_translation": "Confirm change",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ローカル・パスキー・パスワード",
+      "usage": [
+        "internal/views/password_security.templ:555",
+        "internal/views/password_security.templ:580"
+      ],
+      "context_note": "パスキー使用時の追加TOTP要件の変更を確認するボタン。設定変更自体の確認でありコード入力ではない",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G039",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.passkeys.name",
+      "source": "Passkey name",
+      "current_translation": "Passkey name",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ローカル・パスキー・パスワード",
+      "usage": [
+        "internal/views/password_security.templ:486"
+      ],
+      "context_note": "新しく登録するパスキーの名称入力欄",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G040",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.passkeys.registered",
+      "source": "Registered passkeys",
+      "current_translation": "Registered passkeys",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ローカル・パスキー・パスワード",
+      "usage": [
+        "internal/views/password_security.templ:503"
+      ],
+      "context_note": "登録済みパスキーの一覧のアクセシブル名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G041",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.passkeys.remove",
+      "source": "Remove passkey",
+      "current_translation": "Remove passkey",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ローカル・パスキー・パスワード",
+      "usage": [
+        "internal/views/password_security.templ:516",
+        "internal/views/password_security.templ:518"
+      ],
+      "context_note": "個別パスキーの削除ボタン・確認見出し。削除可否と本人確認に依存",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G042",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.passkeys.title",
+      "source": "Passkeys",
+      "current_translation": "Passkeys",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ローカル・パスキー・パスワード",
+      "usage": [
+        "internal/views/password_security.templ:462"
+      ],
+      "context_note": "パスキー管理カードの見出し",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G043",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.password.change",
+      "source": "Change password",
+      "current_translation": "Change password",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ローカル・パスキー・パスワード",
+      "usage": [
+        "internal/views/password_security.templ:391",
+        "internal/views/password_security.templ:397",
+        "internal/views/password_security.templ:450"
+      ],
+      "context_note": "既存パスワードの変更ダイアログの起動・見出し・送信。MFA必須なら直近本人確認が必要",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G044",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.password.confirm",
+      "source": "Confirm new password",
+      "current_translation": "Confirm new password",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ローカル・パスキー・パスワード",
+      "usage": [
+        "internal/views/password_security.templ:434"
+      ],
+      "context_note": "変更フォームの新しいパスワード再入力欄",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G045",
+      "reviewed_exact_candidates": [
+        {
+          "key": "signin.change.confirm",
+          "source": "Confirm new password",
+          "translation": "新しいパスワードを確認",
+          "status": "reviewed",
+          "source_sha256": "bf000421aeb39493cf8044ec73846d7da8ca97b7166208c0d1172a17ba23a388",
+          "translation_sha256": "933e510f3ff59589f860edeb8a7dafce34a211fb228860ea1410965cd5a302c7",
+          "hash_matches": true,
+          "usage": [
+            "internal/views/required_password_change.templ:44",
+            "internal/views/enrollment_redemption.templ:218"
+          ],
+          "comparison": "両方ともパスワード変更時の新しいパスワードの再入力欄。強制変更／登録画面と設定画面という違いがある。"
+        }
+      ],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.password.current",
+      "source": "Current password",
+      "current_translation": "Current password",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ローカル・パスキー・パスワード",
+      "usage": [
+        "internal/views/password_security.templ:408"
+      ],
+      "context_note": "変更フォームの現在のパスワード入力欄",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G046",
+      "reviewed_exact_candidates": [
+        {
+          "key": "signin.change.current",
+          "source": "Current password",
+          "translation": "現在のパスワード",
+          "status": "reviewed",
+          "source_sha256": "72ed2bd767cef62711f4293e17fef76dfe2858fe169db0a6b5c757193d45aa0c",
+          "translation_sha256": "d26d12df3fd82f4ff75db595dee8f1ee9632e957c70e414ba9f3fcf9e38895de",
+          "hash_matches": true,
+          "usage": [
+            "internal/views/required_password_change.templ:35"
+          ],
+          "comparison": "どちらもパスワード変更時の現在のパスワード入力欄。"
+        }
+      ],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.password.new",
+      "source": "New password",
+      "current_translation": "New password",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ローカル・パスキー・パスワード",
+      "usage": [
+        "internal/views/password_security.templ:419"
+      ],
+      "context_note": "変更フォームの新しいパスワード入力欄",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G047",
+      "reviewed_exact_candidates": [
+        {
+          "key": "signin.change.new",
+          "source": "New password",
+          "translation": "新しいパスワード",
+          "status": "reviewed",
+          "source_sha256": "3dd9df4441fb348f669bdae9739d50a873549c30e3344415f6ea098d9050db81",
+          "translation_sha256": "9c300d866ab2420e1e11e44e823cc9e8e0aec5c8ba18c72ba70c60120c6637fd",
+          "hash_matches": true,
+          "usage": [
+            "internal/views/required_password_change.templ:39",
+            "internal/views/enrollment_redemption.templ:203"
+          ],
+          "comparison": "どちらも新しいパスワード入力欄。参照には変更と登録の画面がある。"
+        }
+      ],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.password.not_set",
+      "source": "Not set",
+      "current_translation": "Not set",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ローカル・パスキー・パスワード",
+      "usage": [
+        "internal/views/password_security.templ:1004"
+      ],
+      "context_note": "パスワード未設定の状態。ローカルID未設定とは別",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G048",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.password.set",
+      "source": "Set",
+      "current_translation": "Set",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ローカル・パスキー・パスワード",
+      "usage": [
+        "internal/views/password_security.templ:1002"
+      ],
+      "context_note": "パスワード設定済み状態。設定する操作ではない",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G049",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.recovery.different_batch",
+      "source": "Generate a different batch",
+      "current_translation": "Generate a different batch",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "リカバリーコード",
+      "usage": [
+        "internal/views/password_security.templ:755"
+      ],
+      "context_note": "保存確認前の仮コードを破棄し、別の仮バッチ生成を開始する操作",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G050",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.recovery.shown_once",
+        "security.recovery.saved_check",
+        "security.recovery.generate_note",
+        "security.recovery.revoke_confirm"
+      ],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "signin.codes.replace",
+          "source": "Replace these recovery codes",
+          "translation": "このリカバリーコードを置き換える",
+          "status": "reviewed",
+          "source_sha256": "ecc1758670983ddd76712a9b321dce9732ae99ac435cb0c226d2785c79907f2b",
+          "translation_sha256": "eab79e3dbd6346db394f0186f188bd4aff5a9e0ff6ac87cbffda2d14821f2b35",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「保存確認前の仮コードを破棄し、別の仮バッチ生成を開始する操作」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/login.templ:519"
+          ]
+        },
+        {
+          "key": "signin.repair_codes.replace",
+          "source": "Replace these new recovery codes",
+          "translation": "この新しいリカバリーコードを置き換える",
+          "status": "reviewed",
+          "source_sha256": "3f82f0612d129f95b469cdab5adf4d25aac1be8caec35ebcfab23fe34ff04d0b",
+          "translation_sha256": "6a055ae3699e896ff0d15c969512335fa436915b4e3ce77a4d90448cf3733c70",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「保存確認前の仮コードを破棄し、別の仮バッチ生成を開始する操作」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/login.templ:593"
+          ]
+        }
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.recovery.generate",
+      "source": "Generate new recovery codes",
+      "current_translation": "Generate new recovery codes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "リカバリーコード",
+      "usage": [
+        "internal/views/password_security.templ:768"
+      ],
+      "context_note": "有効なTOTPと直近本人確認がある場合に新しい仮リカバリーコードを生成する操作",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G051",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.recovery.shown_once",
+        "security.recovery.saved_check",
+        "security.recovery.generate_note",
+        "security.recovery.revoke_confirm"
+      ],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "signin.codes.generate",
+          "source": "Generate recovery codes",
+          "translation": "リカバリーコードを生成",
+          "status": "reviewed",
+          "source_sha256": "b6baac5b55e832cacd7fce594179d57a635ed9e1d5bd8659d3a6ce08959b9aae",
+          "translation_sha256": "0ae50147e0061af9fe12c6730ad066ad4b4487a39113950049b5bb8ce6ef6fa5",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「有効なTOTPと直近本人確認がある場合に新しい仮リカバリーコードを生成する操作」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/setup.templ:458",
+            "internal/views/login.templ:526"
+          ]
+        },
+        {
+          "key": "signin.repair_codes.generate",
+          "source": "Generate fresh recovery codes",
+          "translation": "新しいリカバリーコードを生成",
+          "status": "reviewed",
+          "source_sha256": "baeba9b054aec8946fde01e68f74645c88e2749a15eeb6c18b014d50aac8a8cc",
+          "translation_sha256": "f00f84873900baf7e51ab91a0d37dfc10feea68770bfe87d29a7161427646b90",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「有効なTOTPと直近本人確認がある場合に新しい仮リカバリーコードを生成する操作」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/login.templ:600"
+          ]
+        }
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.recovery.new_codes",
+      "source": "New recovery codes",
+      "current_translation": "New recovery codes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "リカバリーコード",
+      "usage": [
+        "internal/views/password_security.templ:731",
+        "internal/views/login.templ:493",
+        "internal/views/login.templ:567"
+      ],
+      "context_note": "新規コード一覧のアクセシブル名。設定画面のほかログイン復旧画面でも使用",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G052",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.recovery.shown_once",
+        "security.recovery.saved_check",
+        "security.recovery.generate_note",
+        "security.recovery.revoke_confirm"
+      ],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "signin.title.repair_codes",
+          "source": "Gofer - Save New Recovery Codes",
+          "translation": "Gofer - 新しいリカバリーコードを保存",
+          "status": "reviewed",
+          "source_sha256": "2445ee70f82a88e21d0669189cdbdb27760e20170d758488c77bbd5e781248fb",
+          "translation_sha256": "d91e10e38d879e70a7ce53eb24cb6c8f85cb3c0aaaf479abf2fed48d2353277f",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「新規コード一覧のアクセシブル名。設定画面のほかログイン復旧画面でも使用」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/login.templ:544"
+          ]
+        }
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.recovery.replace",
+      "source": "Replace old recovery codes",
+      "current_translation": "Replace old recovery codes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "リカバリーコード",
+      "usage": [
+        "internal/views/password_security.templ:748"
+      ],
+      "context_note": "保存確認後、仮コードを有効化し、旧未使用コードを失効させる確定操作",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G053",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.recovery.shown_once",
+        "security.recovery.saved_check",
+        "security.recovery.generate_note",
+        "security.recovery.revoke_confirm"
+      ],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "setup.recovery.acknowledged_note",
+          "source": "Only the code hashes remain in the encrypted setup draft. No recovery credential or user has been created yet.",
+          "translation": "リカバリーコードは暗号化されたセットアップ情報にハッシュとして一時保存されています。セットアップが完了するまでリカバリーコードは有効にならず、ユーザーアカウントも作成されません。",
+          "status": "reviewed",
+          "source_sha256": "4230420dc348a1ee39a37612d8b3f3f442846b7911cc4122d35ca1330af1be52",
+          "translation_sha256": "0521980f7017aec6c26190110d43edff491f32dba03b2e88c8af1b3b63ecba0a",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「保存確認後、仮コードを有効化し、旧未使用コードを失効させる確定操作」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/setup.templ:423"
+          ]
+        },
+        {
+          "key": "signin.repair_codes.description",
+          "source": "Completing this page replaces the old authenticator and remaining old recovery codes, revokes earlier sessions, and signs you in.",
+          "translation": "認証アプリの再設定が完了すると以前の2段階認証情報とリカバリーコードが無効になります。既存のセッションはすべて無効になり、この端末で自動的にサインインします。",
+          "status": "reviewed",
+          "source_sha256": "830d3ee0f0b4686725e14fb0b0262a4d3b1a0a8b36ce2f40add15e112c4cebbb",
+          "translation_sha256": "245ab45e129ab887cc7a3d906f36dea0b9e58fb7433e9dfdc02265191e599e92",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「保存確認後、仮コードを有効化し、旧未使用コードを失効させる確定操作」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/login.templ:557"
+          ]
+        }
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.recovery.revoke",
+      "source": "Revoke recovery codes",
+      "current_translation": "Revoke recovery codes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "リカバリーコード",
+      "usage": [
+        "internal/views/password_security.templ:775"
+      ],
+      "context_note": "未使用で有効なリカバリーコードを失効させる操作",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G054",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.recovery.shown_once",
+        "security.recovery.saved_check",
+        "security.recovery.generate_note",
+        "security.recovery.revoke_confirm"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.recovery.revoke_action",
+      "source": "Revoke codes",
+      "current_translation": "Revoke codes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "リカバリーコード",
+      "usage": [
+        "internal/views/password_security.templ:771"
+      ],
+      "context_note": "リカバリーコード失効の確認ダイアログに渡す操作名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G055",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.recovery.shown_once",
+        "security.recovery.saved_check",
+        "security.recovery.generate_note",
+        "security.recovery.revoke_confirm"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.recovery.save_title",
+      "source": "Save the new recovery codes",
+      "current_translation": "Save the new recovery codes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "リカバリーコード",
+      "usage": [
+        "internal/views/password_security.templ:728"
+      ],
+      "context_note": "仮生成した新コードの保存と保存確認を促すパネル見出し",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G056",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.recovery.shown_once",
+        "security.recovery.saved_check",
+        "security.recovery.generate_note",
+        "security.recovery.revoke_confirm"
+      ],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "signin.codes.title",
+          "source": "Save your recovery codes",
+          "translation": "リカバリーコードを保存",
+          "status": "reviewed",
+          "source_sha256": "816913b64fb0c9ca5239e5e4894bcb0a750acf4424cd2a5be01397da8259ea4d",
+          "translation_sha256": "3751c6b5ee8fe76037fcfa5b3bb22ec36fafb7a743eefec62d06578b8b1b04da",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「仮生成した新コードの保存と保存確認を促すパネル見出し」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/login.templ:482"
+          ]
+        },
+        {
+          "key": "signin.repair_codes.title",
+          "source": "Save fresh recovery codes",
+          "translation": "新しいリカバリーコードを保存",
+          "status": "reviewed",
+          "source_sha256": "bf804e7a5b89feeac37fd635bdad034668fadbf1fd2f7ecf6f14cf7294385c0c",
+          "translation_sha256": "a5ee37ba46b4427570dbb186bf8079e1fbe438b3e46ca29d4ec0209666a915af",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「仮生成した新コードの保存と保存確認を促すパネル見出し」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/login.templ:556"
+          ]
+        }
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.recovery.title",
+      "source": "Recovery codes",
+      "current_translation": "Recovery codes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "リカバリーコード",
+      "usage": [
+        "internal/views/password_security.templ:721"
+      ],
+      "context_note": "リカバリーコード管理カードの見出し",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G057",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.recovery.shown_once",
+        "security.recovery.saved_check",
+        "security.recovery.generate_note",
+        "security.recovery.revoke_confirm"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.sessions.active",
+      "source": "Active",
+      "current_translation": "Active",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "セッション・本人確認",
+      "usage": [
+        "internal/views/password_security.templ:1173"
+      ],
+      "context_note": "現在以外で有効なセッションの状態バッジ",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G058",
+      "reviewed_exact_candidates": [
+        {
+          "key": "rules.active",
+          "source": "Active",
+          "translation": "ルールを有効にする",
+          "status": "reviewed",
+          "source_sha256": "92340695899bd2d86223e4a007620e0d6502fc0e08809773634c7e0743764a9c",
+          "translation_sha256": "b11197fa41113a7c74a89723396de0ae52a4f5077d836e7e9cb5aebdab8592c5",
+          "hash_matches": true,
+          "usage": [
+            "internal/views/mail_rules.templ:691"
+          ],
+          "comparison": "参照はルールを有効にする操作・設定。対象はセッションの有効状態バッジで用途が異なる。"
+        }
+      ],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.sessions.current",
+        "security.sessions.signed_in_at",
+        "security.sessions.last_active_at",
+        "security.sessions.signed_out_at",
+        "security.sessions.revoke_others_confirm"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.sessions.last_active",
+      "source": "Last active",
+      "current_translation": "Last active",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "セッション・本人確認",
+      "usage": [
+        "internal/views/password_security.templ:1158"
+      ],
+      "context_note": "セッションの最終利用日時を示す読み上げ用項目名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G059",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.sessions.current",
+        "security.sessions.signed_in_at",
+        "security.sessions.last_active_at",
+        "security.sessions.signed_out_at",
+        "security.sessions.revoke_others_confirm"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.sessions.list",
+      "source": "Current and recent sessions",
+      "current_translation": "Current and recent sessions",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "セッション・本人確認",
+      "usage": [
+        "internal/views/password_security.templ:1146"
+      ],
+      "context_note": "現在と最近のセッション一覧のアクセシブル名。履歴一覧でも同じ行部品を使用",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G060",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.sessions.current",
+        "security.sessions.signed_in_at",
+        "security.sessions.last_active_at",
+        "security.sessions.signed_out_at",
+        "security.sessions.revoke_others_confirm"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.sessions.older",
+      "source": "Older sessions",
+      "current_translation": "Older sessions",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "セッション・本人確認",
+      "usage": [
+        "internal/views/password_security.templ:808"
+      ],
+      "context_note": "過去のセッション履歴ダイアログ見出し",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G061",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.sessions.current",
+        "security.sessions.signed_in_at",
+        "security.sessions.last_active_at",
+        "security.sessions.signed_out_at",
+        "security.sessions.revoke_others_confirm"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.sessions.revoke_others",
+      "source": "Sign out all other sessions",
+      "current_translation": "Sign out all other sessions",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "セッション・本人確認",
+      "usage": [
+        "internal/views/password_security.templ:793"
+      ],
+      "context_note": "現在以外の全有効セッションを失効させる確認操作",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G062",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.sessions.current",
+        "security.sessions.signed_in_at",
+        "security.sessions.last_active_at",
+        "security.sessions.signed_out_at",
+        "security.sessions.revoke_others_confirm"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.sessions.show_older",
+      "source": "Show older",
+      "current_translation": "Show older",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "セッション・本人確認",
+      "usage": [
+        "internal/views/password_security.templ:801"
+      ],
+      "context_note": "省略された過去のセッションをダイアログで開く操作",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G063",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.sessions.current",
+        "security.sessions.signed_in_at",
+        "security.sessions.last_active_at",
+        "security.sessions.signed_out_at",
+        "security.sessions.revoke_others_confirm"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.sessions.sign_out",
+      "source": "Sign out",
+      "current_translation": "Sign out",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "セッション・本人確認",
+      "usage": [
+        "internal/views/password_security.templ:1175"
+      ],
+      "context_note": "現在以外の有効セッションを個別に失効させる確認操作",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G064",
+      "reviewed_exact_candidates": [
+        {
+          "key": "signin.sign_out",
+          "source": "Sign out",
+          "translation": "サインアウト",
+          "status": "reviewed",
+          "source_sha256": "48f0d3d397d49f135f116d947a805b49f084f637154a8e9913e7233a11dc16a0",
+          "translation_sha256": "7c23a49225382d4adb4ac3e365842732409679822c2ae73802ae7ee2c44be795",
+          "hash_matches": true,
+          "usage": [
+            "internal/views/required_password_change.templ:55"
+          ],
+          "comparison": "どちらもサインアウト操作。参照は現在のセッション、対象は他の個別セッションを失効する。"
+        }
+      ],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.sessions.current",
+        "security.sessions.signed_in_at",
+        "security.sessions.last_active_at",
+        "security.sessions.signed_out_at",
+        "security.sessions.revoke_others_confirm"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.sessions.signed_in",
+      "source": "Signed in",
+      "current_translation": "Signed in",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "セッション・本人確認",
+      "usage": [
+        "internal/views/password_security.templ:1154"
+      ],
+      "context_note": "セッションのサインイン日時についての読み上げ用項目名。イベント名ではない",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G065",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.sessions.current",
+        "security.sessions.signed_in_at",
+        "security.sessions.last_active_at",
+        "security.sessions.signed_out_at",
+        "security.sessions.revoke_others_confirm"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.sessions.signed_out",
+      "source": "Signed out",
+      "current_translation": "Signed out",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "セッション・本人確認",
+      "usage": [
+        "internal/views/password_security.templ:1163",
+        "internal/views/password_security.templ:1178"
+      ],
+      "context_note": "無効になったセッションの状態バッジと終了日時の読み上げ用項目名。終了理由は手動サインアウトに限らない",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G066",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.sessions.current",
+        "security.sessions.signed_in_at",
+        "security.sessions.last_active_at",
+        "security.sessions.signed_out_at",
+        "security.sessions.revoke_others_confirm"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.sessions.title",
+      "source": "Sessions",
+      "current_translation": "Sessions",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "セッション・本人確認",
+      "usage": [
+        "internal/views/password_security.templ:789"
+      ],
+      "context_note": "セッション管理カードの見出し",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G067",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.sessions.current",
+        "security.sessions.signed_in_at",
+        "security.sessions.last_active_at",
+        "security.sessions.signed_out_at",
+        "security.sessions.revoke_others_confirm"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.sign_in_again",
+      "source": "Sign in again",
+      "current_translation": "Sign in again",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "セッション・本人確認",
+      "usage": [
+        "internal/views/password_security.templ:276"
+      ],
+      "context_note": "追加認証手段がないときログアウトして再サインインするボタン",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G068",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "signin.title.sign_in",
+          "source": "Gofer - Sign In",
+          "translation": "Gofer - サインイン",
+          "status": "reviewed",
+          "source_sha256": "a39d2f5bfc880828361aad67aecfd2e29b2afc27526b527ae9316006166fa142",
+          "translation_sha256": "ceae47828222fa66bf8dfafd5331fbf15922f8e28975b98a0289ecaec0276f3e",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「追加認証手段がないときログアウトして再サインインするボタン」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/login.templ:51"
+          ]
+        }
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.start_over",
+      "source": "Start over",
+      "current_translation": "Start over",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "認証アプリ・TOTP",
+      "usage": [
+        "internal/views/password_security.templ:709"
+      ],
+      "context_note": "TOTP設定途中のチャレンジを作り直す操作",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G069",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.totp.code_label.replace",
+      "source": "Code from the new authenticator",
+      "current_translation": "Code from the new authenticator",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "認証アプリ・TOTP",
+      "usage": [
+        "internal/views/password_security.templ:152",
+        "internal/views/password_security.templ:684"
+      ],
+      "context_note": "再設定用の新しい認証アプリから得るコードの入力欄",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G070",
+      "reviewed_exact_candidates": [
+        {
+          "key": "signin.enroll.code_label",
+          "source": "Code from the new authenticator",
+          "translation": "新しい2段階認証アプリの認証コード",
+          "status": "reviewed",
+          "source_sha256": "b635a0aa305f08eff424adb42df2a167cb07e9d2fb5485957a0d0e68db8a7732",
+          "translation_sha256": "84928256b29cd75db83802dc6590633acd6fcbf3911ebe631369e0270c4a34f9",
+          "hash_matches": true,
+          "usage": [
+            "internal/views/login.templ:443"
+          ],
+          "comparison": "どちらも新しい認証アプリのコード入力欄。参照はサインイン時の必須登録、対象は設定画面の再設定。"
+        }
+      ],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.totp.verify_description.new",
+        "security.totp.verify_description.replace",
+        "security.totp.turn_off_confirm",
+        "security.totp.submit.new"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.totp.manual_key",
+      "source": "Manual setup key",
+      "current_translation": "Manual setup key",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "認証アプリ・TOTP",
+      "usage": [
+        "internal/views/password_security.templ:688",
+        "internal/views/login.templ:377",
+        "internal/views/login.templ:435"
+      ],
+      "context_note": "TOTP新規設定・再設定の手動設定用秘密キーの表示ラベル",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G071",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.totp.verify_description.new",
+        "security.totp.verify_description.replace",
+        "security.totp.turn_off_confirm",
+        "security.totp.submit.new"
+      ],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "setup.mfa.key_label",
+          "source": "Manual authenticator setup key",
+          "translation": "2段階認証アプリの手動設定用セットアップキー",
+          "status": "reviewed",
+          "source_sha256": "bebbe8bfe6e8be28b0b29f4f9b272e99bdb9efb5f91318e08811bab13b1424ec",
+          "translation_sha256": "14508f9181892114f00b093ba0fab2824f2deee44977261f77a580248ad0b678",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「TOTP新規設定・再設定の手動設定用秘密キーの表示ラベル」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/setup.templ:359"
+          ]
+        }
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.totp.manual_key_label.new",
+      "source": "New authenticator manual setup key",
+      "current_translation": "New authenticator manual setup key",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "認証アプリ・TOTP",
+      "usage": [
+        "internal/views/password_security.templ:152",
+        "internal/views/password_security.templ:684"
+      ],
+      "context_note": "新規登録の手動セットアップキーにつくアクセシブル名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G072",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.totp.verify_description.new",
+        "security.totp.verify_description.replace",
+        "security.totp.turn_off_confirm",
+        "security.totp.submit.new"
+      ],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "setup.mfa.key_label",
+          "source": "Manual authenticator setup key",
+          "translation": "2段階認証アプリの手動設定用セットアップキー",
+          "status": "reviewed",
+          "source_sha256": "bebbe8bfe6e8be28b0b29f4f9b272e99bdb9efb5f91318e08811bab13b1424ec",
+          "translation_sha256": "14508f9181892114f00b093ba0fab2824f2deee44977261f77a580248ad0b678",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「新規登録の手動セットアップキーにつくアクセシブル名」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/setup.templ:359"
+          ]
+        }
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.totp.manual_key_label.replace",
+      "source": "Replacement authenticator manual setup key",
+      "current_translation": "Replacement authenticator manual setup key",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "認証アプリ・TOTP",
+      "usage": [
+        "internal/views/password_security.templ:152",
+        "internal/views/password_security.templ:684"
+      ],
+      "context_note": "再設定用の手動セットアップキーにつくアクセシブル名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G073",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.totp.verify_description.new",
+        "security.totp.verify_description.replace",
+        "security.totp.turn_off_confirm",
+        "security.totp.submit.new"
+      ],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "setup.mfa.key_label",
+          "source": "Manual authenticator setup key",
+          "translation": "2段階認証アプリの手動設定用セットアップキー",
+          "status": "reviewed",
+          "source_sha256": "bebbe8bfe6e8be28b0b29f4f9b272e99bdb9efb5f91318e08811bab13b1424ec",
+          "translation_sha256": "14508f9181892114f00b093ba0fab2824f2deee44977261f77a580248ad0b678",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「再設定用の手動セットアップキーにつくアクセシブル名」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/setup.templ:359"
+          ]
+        }
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.totp.set_up",
+      "source": "Set up an authenticator app",
+      "current_translation": "Set up an authenticator app",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "認証アプリ・TOTP",
+      "usage": [
+        "internal/views/password_security.templ:668"
+      ],
+      "context_note": "TOTP認証情報がないときの認証アプリ新規設定開始ボタン",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G074",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.totp.verify_description.new",
+        "security.totp.verify_description.replace",
+        "security.totp.turn_off_confirm",
+        "security.totp.submit.new"
+      ],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "signin.enroll.title",
+          "source": "Set up an authenticator",
+          "translation": "2段階認証アプリを設定",
+          "status": "reviewed",
+          "source_sha256": "457256d3c1b965b722457cd87a7c79e383633fb04f29fc3233c6896b431ebea2",
+          "translation_sha256": "2bb3bae7779a9fbd922bd3e2b27681475ef63e1a3c21586373815ff6e5f0d910",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「TOTP認証情報がないときの認証アプリ新規設定開始ボタン」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/login.templ:424"
+          ]
+        }
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.totp.submit.replace",
+      "source": "Replace authenticator app",
+      "current_translation": "Replace authenticator app",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "認証アプリ・TOTP",
+      "usage": [
+        "internal/views/password_security.templ:666"
+      ],
+      "context_note": "既存TOTPがある際の再設定開始ボタンと、新しいコード検証後の確定ボタンで共用",
+      "classification_reason": "同一キーが再設定開始と新コード検証後の確定送信の両方を表す。操作段階を周辺説明と合わせて判断する。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "defer_reason": "開始時と確定時に同じラベルを使うため、新しい認証情報が有効になる時点を誤認させない表現を両画面で検討する。",
+      "related_outside_keys": [
+        "security.totp.verify_description.new",
+        "security.totp.verify_description.replace",
+        "security.totp.turn_off_confirm",
+        "security.totp.submit.new",
+        "security.totp.verify_description.replace",
+        "security.totp.submit.new"
+      ],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "signin.repair.title",
+          "source": "Replace your authenticator",
+          "translation": "2段階認証アプリを再設定",
+          "status": "reviewed",
+          "source_sha256": "4a8203ad1d0400487e3e68f44b71a220a7331587400cea3b505b091a35bf0e90",
+          "translation_sha256": "09d9dafc059c2963b44fdf952648858585bbb2fbc4c7e4c09cdf0f87e6684351",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「既存TOTPがある際の再設定開始ボタンと、新しいコード検証後の確定ボタンで共用」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/login.templ:366"
+          ]
+        },
+        {
+          "key": "signin.repair.verify",
+          "source": "Verify replacement authenticator",
+          "translation": "新しい2段階認証アプリを確認",
+          "status": "reviewed",
+          "source_sha256": "2d0dba33eefaa115504cac169129f9cb9b8d92aa8dd72058e67914101ed65f28",
+          "translation_sha256": "78b5389a698715a4747a3c631a44fdc942729234cef2eba39e5fce18e8ffd198",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「既存TOTPがある際の再設定開始ボタンと、新しいコード検証後の確定ボタンで共用」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/login.templ:389"
+          ]
+        }
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.totp.title",
+      "source": "Authenticator app (TOTP)",
+      "current_translation": "Authenticator app (TOTP)",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "認証アプリ・TOTP",
+      "usage": [
+        "internal/views/password_security.templ:659"
+      ],
+      "context_note": "TOTP認証アプリ設定カードの見出し",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G075",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.totp.verify_description.new",
+        "security.totp.verify_description.replace",
+        "security.totp.turn_off_confirm",
+        "security.totp.submit.new"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.totp.turn_off",
+      "source": "Turn off",
+      "current_translation": "Turn off",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "認証アプリ・TOTP",
+      "usage": [
+        "internal/views/password_security.templ:672",
+        "internal/views/password_security.templ:674"
+      ],
+      "context_note": "TOTPを無効にする確認操作。代替認証手段やポリシーによって制限",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G076",
+      "reviewed_exact_candidates": [
+        {
+          "key": "rules.bulk.turn_off",
+          "source": "Turn off",
+          "translation": "無効にする",
+          "status": "reviewed",
+          "source_sha256": "06f0e210b27d4d6215fba1ac31899dd4e95c6281888e2f107cfd19ed1dfda23f",
+          "translation_sha256": "110db530fb74dcaf884e403cf74783c13d070adb37d4395da141ad88d3a5fd40",
+          "hash_matches": true,
+          "usage": [
+            "internal/views/mail_rules.templ:427"
+          ],
+          "comparison": "どちらも無効化操作。参照はメールルール、対象はTOTP認証情報で影響対象が異なる。"
+        }
+      ],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.totp.verify_description.new",
+        "security.totp.verify_description.replace",
+        "security.totp.turn_off_confirm",
+        "security.totp.submit.new"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.totp.verify_title.new",
+      "source": "Verify the new authenticator",
+      "current_translation": "Verify the new authenticator",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "認証アプリ・TOTP",
+      "usage": [
+        "internal/views/password_security.templ:152",
+        "internal/views/password_security.templ:684"
+      ],
+      "context_note": "新しい認証アプリからのコード入力を求める新規設定パネル見出し",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G077",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.totp.verify_description.new",
+        "security.totp.verify_description.replace",
+        "security.totp.turn_off_confirm",
+        "security.totp.submit.new"
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.totp.verify_title.replace",
+      "source": "Verify the replacement authenticator",
+      "current_translation": "Verify the replacement authenticator",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "認証アプリ・TOTP",
+      "usage": [
+        "internal/views/password_security.templ:152",
+        "internal/views/password_security.templ:684"
+      ],
+      "context_note": "再設定用の認証アプリからのコード入力を求めるパネル見出し",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G078",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [
+        "security.totp.verify_description.new",
+        "security.totp.verify_description.replace",
+        "security.totp.turn_off_confirm",
+        "security.totp.submit.new"
+      ],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "signin.repair.verify",
+          "source": "Verify replacement authenticator",
+          "translation": "新しい2段階認証アプリを確認",
+          "status": "reviewed",
+          "source_sha256": "2d0dba33eefaa115504cac169129f9cb9b8d92aa8dd72058e67914101ed65f28",
+          "translation_sha256": "78b5389a698715a4747a3c631a44fdc942729234cef2eba39e5fce18e8ffd198",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「再設定用の認証アプリからのコード入力を求めるパネル見出し」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/login.templ:389"
+          ]
+        }
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.username.not_set",
+      "source": "Not set",
+      "current_translation": "Not set",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ローカル・パスキー・パスワード",
+      "usage": [
+        "internal/views/password_security.templ:139"
+      ],
+      "context_note": "Goferローカルサインインのユーザー名が空の状態。パスワードの設定状態とは別",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G079",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.verify.code",
+      "source": "Authenticator app code",
+      "current_translation": "Authenticator app code",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "セッション・本人確認",
+      "usage": [
+        "internal/views/password_security.templ:249",
+        "internal/views/password_security.templ:253",
+        "internal/views/admin_verification.templ:102",
+        "internal/views/admin_verification.templ:109"
+      ],
+      "context_note": "重要操作前の追加本人確認画面で認証アプリコードを入力する欄",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G080",
+      "reviewed_exact_candidates": [
+        {
+          "key": "signin.mfa.code_label",
+          "source": "Authenticator app code",
+          "translation": "2段階認証アプリの認証コード",
+          "status": "reviewed",
+          "source_sha256": "3c5be7a8d6aec498a79d3f794a8383e292bccc1de4523d0d6e321e95c50d9192",
+          "translation_sha256": "7c74baa59d9ca73044f000735707a4a73d3f36d990e202614cc0069f6d68cbac",
+          "hash_matches": true,
+          "usage": [
+            "internal/views/login.templ:250"
+          ],
+          "comparison": "どちらも認証アプリコードの入力欄。参照はサインイン時の追加認証、対象は重要操作前の本人確認。"
+        }
+      ],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "signin.mfa.code_label",
+          "source": "Authenticator app code",
+          "translation": "2段階認証アプリの認証コード",
+          "status": "reviewed",
+          "source_sha256": "3c5be7a8d6aec498a79d3f794a8383e292bccc1de4523d0d6e321e95c50d9192",
+          "translation_sha256": "7c74baa59d9ca73044f000735707a4a73d3f36d990e202614cc0069f6d68cbac",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「重要操作前の追加本人確認画面で認証アプリコードを入力する欄」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/login.templ:250"
+          ]
+        }
+      ],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.verify.code_button",
+      "source": "Verify code",
+      "current_translation": "Verify code",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "セッション・本人確認",
+      "usage": [
+        "internal/views/password_security.templ:265",
+        "internal/views/admin_verification.templ:120"
+      ],
+      "context_note": "追加本人確認画面で入力済みTOTPコードを検証する送信ボタン",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G081",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "security.verify.passkey_button",
+      "source": "Verify with a passkey",
+      "current_translation": "Verify with a passkey",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "セッション・本人確認",
+      "usage": [
+        "internal/views/password_security.templ:239",
+        "internal/views/admin_verification.templ:82"
+      ],
+      "context_note": "追加本人確認を登録済みパスキーで行うボタン",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G082",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "signin.device.copy",
+      "source": "Copy code",
+      "current_translation": "Copy code",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "Microsoftデバイス認証",
+      "usage": [
+        "internal/views/microsoft_device_signin.templ:61"
+      ],
+      "context_note": "Outlookメール接続に使うMicrosoftデバイスコードのコピーアイコンのアクセシブル名",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G083",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "signin.device.open",
+      "source": "Copy code and open Microsoft",
+      "current_translation": "Copy code and open Microsoft",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "Microsoftデバイス認証",
+      "usage": [
+        "internal/views/microsoft_device_signin.templ:68"
+      ],
+      "context_note": "デバイスコードのコピーを試みMicrosoft認証画面を開くリンク。コピー成功は保証されない",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G084",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "signin.device.step_paste",
+      "source": "2. Paste it at Microsoft",
+      "current_translation": "2. Paste it at Microsoft",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "Microsoftデバイス認証",
+      "usage": [
+        "internal/views/microsoft_device_signin.templ:66"
+      ],
+      "context_note": "Outlook接続の番号付き手順2。手順1でコピーしたコードをMicrosoftへ貼り付ける指示",
+      "classification_reason": "番号付きの第2手順で、手順1のコードとMicrosoft画面への誘導に依存する。周辺手順とまとめて翻訳する。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "defer_reason": "手順1、コード、画面を開く操作との順序・指示対象を保つ必要がある。",
+      "related_outside_keys": [
+        "signin.device.step_copy",
+        "signin.device.or_go"
+      ],
+      "related_candidate_keys": [
+        "signin.device.open"
+      ]
+    },
+    {
+      "key": "signin.device.title",
+      "source": "Connect Outlook",
+      "current_translation": "Connect Outlook",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "Microsoftデバイス認証",
+      "usage": [
+        "internal/views/microsoft_device_signin.templ:51"
+      ],
+      "context_note": "Outlookメールアカウント接続のデバイス認証画面見出し",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G085",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.add_account.outlook_title",
+          "source": "Connect Outlook",
+          "translation": "Outlookに接続",
+          "status": "reviewed",
+          "source_sha256": "4ee9afd49e4cbc3ceb871eee8d75bd85908bad644043121c7cdc62456a7d7a93",
+          "translation_sha256": "fadd0c0857fb69a5ce747a281fe275b86fc51d28fd12e6b71184f53794fd2103",
+          "hash_matches": true,
+          "usage": [
+            "internal/views/settings.templ:3970"
+          ],
+          "comparison": "どちらもOutlookメールアカウント接続の見出し。参照は接続方式選択、対象はMicrosoftデバイスコード画面。"
+        }
+      ],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "related_candidate_keys": []
+    },
+    {
+      "key": "signin.title.device",
+      "source": "Gofer - Connect Outlook",
+      "current_translation": "Gofer - Connect Outlook",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "Microsoftデバイス認証",
+      "usage": [
+        "internal/views/microsoft_device_signin.templ:31"
+      ],
+      "context_note": "Outlookメール接続デバイス認証画面のブラウザタイトル。既存Gofer - 形式と照合",
+      "classification_reason": "単独の名称・見出し・操作・短い状態または日時項目として扱う。",
+      "group": "G086",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null,
+      "related_outside_keys": [],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "signin.title.sign_in",
+          "source": "Gofer - Sign In",
+          "translation": "Gofer - サインイン",
+          "status": "reviewed",
+          "source_sha256": "a39d2f5bfc880828361aad67aecfd2e29b2afc27526b527ae9316006166fa142",
+          "translation_sha256": "ceae47828222fa66bf8dfafd5331fbf15922f8e28975b98a0289ecaec0276f3e",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「Outlookメール接続デバイス認証画面のブラウザタイトル。既存Gofer - 形式と照合」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/login.templ:51"
+          ]
+        },
+        {
+          "key": "signin.title.repair",
+          "source": "Gofer - Repair Your Authenticator",
+          "translation": "Gofer - 2段階認証アプリを再設定",
+          "status": "reviewed",
+          "source_sha256": "b058498083d024d9147dbceedfaeca04893a518b6e832a1ed39c25082b522c43",
+          "translation_sha256": "38b77b95f3f80fa09403d5c16744a04861924aacd17d355182f08f085a5bf571",
+          "hash_matches": true,
+          "comparison": "認証・設定の用語に共通点がある。参照はセットアップ／サインイン・復旧フロー、対象は「Outlookメール接続デバイス認証画面のブラウザタイトル。既存Gofer - 形式と照合」。確定操作の時点・対象は一致するとは限らない。",
+          "usage": [
+            "internal/views/login.templ:354"
+          ]
+        }
+      ],
+      "related_candidate_keys": []
+    }
+  ],
+  "groups": [
+    {
+      "id": "G001",
+      "source": "Security activity events",
+      "keys": [
+        "security.activity.events"
+      ],
+      "purpose": "本人のセキュリティ履歴ダイアログ内イベント一覧のアクセシブル名"
+    },
+    {
+      "id": "G002",
+      "source": "View activity",
+      "keys": [
+        "security.activity.view"
+      ],
+      "purpose": "本人のセキュリティ履歴一覧を開くボタン"
+    },
+    {
+      "id": "G003",
+      "source": "Connect",
+      "keys": [
+        "security.apps.connect"
+      ],
+      "purpose": "Google／MicrosoftのGoferサインインIDを関連付けるボタン。プロバイダー設定済み・未接続・本人確認済みの場合"
+    },
+    {
+      "id": "G004",
+      "source": "Connected",
+      "keys": [
+        "security.apps.connected"
+      ],
+      "purpose": "外部サインインIDの関連付け済み状態。メール接続状態ではない"
+    },
+    {
+      "id": "G005",
+      "source": "Connected sign-in identities",
+      "keys": [
+        "security.apps.connected_identities"
+      ],
+      "purpose": "OIDCの関連付け済みサインインID一覧のアクセシブル名"
+    },
+    {
+      "id": "G006",
+      "source": "Disconnect",
+      "keys": [
+        "security.apps.disconnect"
+      ],
+      "purpose": "GoferサインインIDの関連付けを解除する操作・確認見出し。最後の認証手段等では制限される"
+    },
+    {
+      "id": "G007",
+      "source": "Learn what application sign-in authorizes",
+      "keys": [
+        "security.apps.learn"
+      ],
+      "purpose": "外部サービスでのGoferサインインが認可する範囲の説明を開くボタンのアクセシブル名"
+    },
+    {
+      "id": "G008",
+      "source": "Not configured",
+      "keys": [
+        "security.apps.not_configured_short"
+      ],
+      "purpose": "サインインプロバイダーがインスタンスで未設定の表示"
+    },
+    {
+      "id": "G009",
+      "source": "Not connected",
+      "keys": [
+        "security.apps.not_connected"
+      ],
+      "purpose": "設定済みサインインプロバイダーにIDを関連付けていない状態"
+    },
+    {
+      "id": "G010",
+      "source": "Sign-in providers",
+      "keys": [
+        "security.apps.providers"
+      ],
+      "purpose": "Goferサインイン用プロバイダー一覧のアクセシブル名"
+    },
+    {
+      "id": "G011",
+      "source": "Application sign-in",
+      "keys": [
+        "security.apps.title"
+      ],
+      "purpose": "外部IDを使うGoferサインインの設定カード見出し"
+    },
+    {
+      "id": "G012",
+      "source": "System",
+      "keys": [
+        "security.event.actor.system"
+      ],
+      "purpose": "管理者のイベント一覧で主体ユーザー名が空のときの代替表示"
+    },
+    {
+      "id": "G013",
+      "source": "Instance",
+      "keys": [
+        "security.event.subject.instance"
+      ],
+      "purpose": "管理者のイベント一覧で対象ユーザー名が空のときの代替表示"
+    },
+    {
+      "id": "G014",
+      "source": "Account disabled",
+      "keys": [
+        "security.event.title.account_disabled"
+      ],
+      "purpose": "管理者がGoferユーザーを無効にしたイベント名"
+    },
+    {
+      "id": "G015",
+      "source": "Account enabled",
+      "keys": [
+        "security.event.title.account_enabled"
+      ],
+      "purpose": "管理者がGoferユーザーを有効にしたイベント名"
+    },
+    {
+      "id": "G016",
+      "source": "Security credential changed",
+      "keys": [
+        "security.event.title.credential_changed"
+      ],
+      "purpose": "認証情報の変更成功イベント名。パスワード、TOTP、パスキー等を含みうる"
+    },
+    {
+      "id": "G017",
+      "source": "User deletion started",
+      "keys": [
+        "security.event.title.deletion_started"
+      ],
+      "purpose": "管理者によるユーザー削除の開始イベント名。削除完了ではない"
+    },
+    {
+      "id": "G018",
+      "source": "Sign-in identity connected",
+      "keys": [
+        "security.event.title.identity_linked"
+      ],
+      "purpose": "Goferサインイン用外部IDの関連付け成功イベント名"
+    },
+    {
+      "id": "G019",
+      "source": "Sign-in identity disconnected",
+      "keys": [
+        "security.event.title.identity_unlinked"
+      ],
+      "purpose": "Goferサインイン用外部IDの関連付け解除成功イベント名"
+    },
+    {
+      "id": "G020",
+      "source": "Enrollment invitation issued",
+      "keys": [
+        "security.event.title.invitation_issued"
+      ],
+      "purpose": "Goferユーザー登録用の招待発行イベント名。再発行も含む"
+    },
+    {
+      "id": "G021",
+      "source": "Enrollment invitation revoked",
+      "keys": [
+        "security.event.title.invitation_revoked"
+      ],
+      "purpose": "ユーザー登録用招待の失効イベント名"
+    },
+    {
+      "id": "G022",
+      "source": "Local account recovery started",
+      "keys": [
+        "security.event.title.local_recovery"
+      ],
+      "purpose": "ローカル操作によるアカウント復旧の開始イベント名。復旧完了ではない"
+    },
+    {
+      "id": "G023",
+      "source": "Password change required",
+      "keys": [
+        "security.event.title.password_change_required"
+      ],
+      "purpose": "管理者が対象ユーザーにパスワード変更を必須に設定したイベント名"
+    },
+    {
+      "id": "G024",
+      "source": "Security policy changed",
+      "keys": [
+        "security.event.title.policy_changed"
+      ],
+      "purpose": "セキュリティポリシー変更イベント名"
+    },
+    {
+      "id": "G025",
+      "source": "Recovery code used",
+      "keys": [
+        "security.event.title.recovery_code_used"
+      ],
+      "purpose": "リカバリーコード使用イベント名"
+    },
+    {
+      "id": "G026",
+      "source": "Password reset requested",
+      "keys": [
+        "security.event.title.reset_requested"
+      ],
+      "purpose": "ユーザーがパスワードリセットを要求したイベント名。リセット完了ではない"
+    },
+    {
+      "id": "G027",
+      "source": "Setup access issued",
+      "keys": [
+        "security.event.title.setup_issued"
+      ],
+      "purpose": "インスタンス初期化時のセットアップアクセストークン発行イベント名"
+    },
+    {
+      "id": "G028",
+      "source": "Setup access rotated",
+      "keys": [
+        "security.event.title.setup_rotated"
+      ],
+      "purpose": "ローカル操作によるセットアップアクセストークンの更新イベント名"
+    },
+    {
+      "id": "G029",
+      "source": "Setup access verified",
+      "keys": [
+        "security.event.title.setup_verified"
+      ],
+      "purpose": "セットアップアクセストークンの検証成功イベント名。セットアップ完了ではない"
+    },
+    {
+      "id": "G030",
+      "source": "Signed in",
+      "keys": [
+        "security.event.title.signed_in"
+      ],
+      "purpose": "Goferへのサインイン成功イベント名"
+    },
+    {
+      "id": "G031",
+      "source": "Session signed out",
+      "keys": [
+        "security.event.title.signed_out"
+      ],
+      "purpose": "セッション失効成功のイベント名。履歴の日時欄と区別"
+    },
+    {
+      "id": "G032",
+      "source": "User deleted",
+      "keys": [
+        "security.event.title.user_deleted"
+      ],
+      "purpose": "管理者によるユーザー削除完了イベント名。開始とは別"
+    },
+    {
+      "id": "G033",
+      "source": "Local sign-in identifier",
+      "keys": [
+        "security.local.identifier"
+      ],
+      "purpose": "ローカルサインイン識別子の定義リストにつくアクセシブル名"
+    },
+    {
+      "id": "G034",
+      "source": "Local sign-in",
+      "keys": [
+        "security.local.title"
+      ],
+      "purpose": "Goferのローカル認証方式のカード見出し"
+    },
+    {
+      "id": "G035",
+      "source": "Mail security",
+      "keys": [
+        "security.mail.title"
+      ],
+      "purpose": "メールセキュリティ設定カードの見出し"
+    },
+    {
+      "id": "G036",
+      "source": "Security settings",
+      "keys": [
+        "security.page_title"
+      ],
+      "purpose": "設定ページのブラウザタイトル用のセキュリティ設定名。page.titleで包む"
+    },
+    {
+      "id": "G037",
+      "source": "Passkey",
+      "keys": [
+        "security.passkey"
+      ],
+      "purpose": "追加本人確認画面のパスキー方式の名称"
+    },
+    {
+      "id": "G038",
+      "source": "Add passkey",
+      "keys": [
+        "security.passkeys.add"
+      ],
+      "purpose": "パスキー登録ダイアログの起動・見出し・登録送信。直近の本人確認が必要"
+    },
+    {
+      "id": "G039",
+      "source": "Confirm change",
+      "keys": [
+        "security.passkeys.extra_totp_confirm"
+      ],
+      "purpose": "パスキー使用時の追加TOTP要件の変更を確認するボタン。設定変更自体の確認でありコード入力ではない"
+    },
+    {
+      "id": "G040",
+      "source": "Passkey name",
+      "keys": [
+        "security.passkeys.name"
+      ],
+      "purpose": "新しく登録するパスキーの名称入力欄"
+    },
+    {
+      "id": "G041",
+      "source": "Registered passkeys",
+      "keys": [
+        "security.passkeys.registered"
+      ],
+      "purpose": "登録済みパスキーの一覧のアクセシブル名"
+    },
+    {
+      "id": "G042",
+      "source": "Remove passkey",
+      "keys": [
+        "security.passkeys.remove"
+      ],
+      "purpose": "個別パスキーの削除ボタン・確認見出し。削除可否と本人確認に依存"
+    },
+    {
+      "id": "G043",
+      "source": "Passkeys",
+      "keys": [
+        "security.passkeys.title"
+      ],
+      "purpose": "パスキー管理カードの見出し"
+    },
+    {
+      "id": "G044",
+      "source": "Change password",
+      "keys": [
+        "security.password.change"
+      ],
+      "purpose": "既存パスワードの変更ダイアログの起動・見出し・送信。MFA必須なら直近本人確認が必要"
+    },
+    {
+      "id": "G045",
+      "source": "Confirm new password",
+      "keys": [
+        "security.password.confirm"
+      ],
+      "purpose": "変更フォームの新しいパスワード再入力欄"
+    },
+    {
+      "id": "G046",
+      "source": "Current password",
+      "keys": [
+        "security.password.current"
+      ],
+      "purpose": "変更フォームの現在のパスワード入力欄"
+    },
+    {
+      "id": "G047",
+      "source": "New password",
+      "keys": [
+        "security.password.new"
+      ],
+      "purpose": "変更フォームの新しいパスワード入力欄"
+    },
+    {
+      "id": "G048",
+      "source": "Not set",
+      "keys": [
+        "security.password.not_set"
+      ],
+      "purpose": "パスワード未設定の状態。ローカルID未設定とは別"
+    },
+    {
+      "id": "G049",
+      "source": "Set",
+      "keys": [
+        "security.password.set"
+      ],
+      "purpose": "パスワード設定済み状態。設定する操作ではない"
+    },
+    {
+      "id": "G050",
+      "source": "Generate a different batch",
+      "keys": [
+        "security.recovery.different_batch"
+      ],
+      "purpose": "保存確認前の仮コードを破棄し、別の仮バッチ生成を開始する操作"
+    },
+    {
+      "id": "G051",
+      "source": "Generate new recovery codes",
+      "keys": [
+        "security.recovery.generate"
+      ],
+      "purpose": "有効なTOTPと直近本人確認がある場合に新しい仮リカバリーコードを生成する操作"
+    },
+    {
+      "id": "G052",
+      "source": "New recovery codes",
+      "keys": [
+        "security.recovery.new_codes"
+      ],
+      "purpose": "新規コード一覧のアクセシブル名。設定画面のほかログイン復旧画面でも使用"
+    },
+    {
+      "id": "G053",
+      "source": "Replace old recovery codes",
+      "keys": [
+        "security.recovery.replace"
+      ],
+      "purpose": "保存確認後、仮コードを有効化し、旧未使用コードを失効させる確定操作"
+    },
+    {
+      "id": "G054",
+      "source": "Revoke recovery codes",
+      "keys": [
+        "security.recovery.revoke"
+      ],
+      "purpose": "未使用で有効なリカバリーコードを失効させる操作"
+    },
+    {
+      "id": "G055",
+      "source": "Revoke codes",
+      "keys": [
+        "security.recovery.revoke_action"
+      ],
+      "purpose": "リカバリーコード失効の確認ダイアログに渡す操作名"
+    },
+    {
+      "id": "G056",
+      "source": "Save the new recovery codes",
+      "keys": [
+        "security.recovery.save_title"
+      ],
+      "purpose": "仮生成した新コードの保存と保存確認を促すパネル見出し"
+    },
+    {
+      "id": "G057",
+      "source": "Recovery codes",
+      "keys": [
+        "security.recovery.title"
+      ],
+      "purpose": "リカバリーコード管理カードの見出し"
+    },
+    {
+      "id": "G058",
+      "source": "Active",
+      "keys": [
+        "security.sessions.active"
+      ],
+      "purpose": "現在以外で有効なセッションの状態バッジ"
+    },
+    {
+      "id": "G059",
+      "source": "Last active",
+      "keys": [
+        "security.sessions.last_active"
+      ],
+      "purpose": "セッションの最終利用日時を示す読み上げ用項目名"
+    },
+    {
+      "id": "G060",
+      "source": "Current and recent sessions",
+      "keys": [
+        "security.sessions.list"
+      ],
+      "purpose": "現在と最近のセッション一覧のアクセシブル名。履歴一覧でも同じ行部品を使用"
+    },
+    {
+      "id": "G061",
+      "source": "Older sessions",
+      "keys": [
+        "security.sessions.older"
+      ],
+      "purpose": "過去のセッション履歴ダイアログ見出し"
+    },
+    {
+      "id": "G062",
+      "source": "Sign out all other sessions",
+      "keys": [
+        "security.sessions.revoke_others"
+      ],
+      "purpose": "現在以外の全有効セッションを失効させる確認操作"
+    },
+    {
+      "id": "G063",
+      "source": "Show older",
+      "keys": [
+        "security.sessions.show_older"
+      ],
+      "purpose": "省略された過去のセッションをダイアログで開く操作"
+    },
+    {
+      "id": "G064",
+      "source": "Sign out",
+      "keys": [
+        "security.sessions.sign_out"
+      ],
+      "purpose": "現在以外の有効セッションを個別に失効させる確認操作"
+    },
+    {
+      "id": "G065",
+      "source": "Signed in",
+      "keys": [
+        "security.sessions.signed_in"
+      ],
+      "purpose": "セッションのサインイン日時についての読み上げ用項目名。イベント名ではない"
+    },
+    {
+      "id": "G066",
+      "source": "Signed out",
+      "keys": [
+        "security.sessions.signed_out"
+      ],
+      "purpose": "無効になったセッションの状態バッジと終了日時の読み上げ用項目名。終了理由は手動サインアウトに限らない"
+    },
+    {
+      "id": "G067",
+      "source": "Sessions",
+      "keys": [
+        "security.sessions.title"
+      ],
+      "purpose": "セッション管理カードの見出し"
+    },
+    {
+      "id": "G068",
+      "source": "Sign in again",
+      "keys": [
+        "security.sign_in_again"
+      ],
+      "purpose": "追加認証手段がないときログアウトして再サインインするボタン"
+    },
+    {
+      "id": "G069",
+      "source": "Start over",
+      "keys": [
+        "security.start_over"
+      ],
+      "purpose": "TOTP設定途中のチャレンジを作り直す操作"
+    },
+    {
+      "id": "G070",
+      "source": "Code from the new authenticator",
+      "keys": [
+        "security.totp.code_label.replace"
+      ],
+      "purpose": "再設定用の新しい認証アプリから得るコードの入力欄"
+    },
+    {
+      "id": "G071",
+      "source": "Manual setup key",
+      "keys": [
+        "security.totp.manual_key"
+      ],
+      "purpose": "TOTP新規設定・再設定の手動設定用秘密キーの表示ラベル"
+    },
+    {
+      "id": "G072",
+      "source": "New authenticator manual setup key",
+      "keys": [
+        "security.totp.manual_key_label.new"
+      ],
+      "purpose": "新規登録の手動セットアップキーにつくアクセシブル名"
+    },
+    {
+      "id": "G073",
+      "source": "Replacement authenticator manual setup key",
+      "keys": [
+        "security.totp.manual_key_label.replace"
+      ],
+      "purpose": "再設定用の手動セットアップキーにつくアクセシブル名"
+    },
+    {
+      "id": "G074",
+      "source": "Set up an authenticator app",
+      "keys": [
+        "security.totp.set_up"
+      ],
+      "purpose": "TOTP認証情報がないときの認証アプリ新規設定開始ボタン"
+    },
+    {
+      "id": "G075",
+      "source": "Authenticator app (TOTP)",
+      "keys": [
+        "security.totp.title"
+      ],
+      "purpose": "TOTP認証アプリ設定カードの見出し"
+    },
+    {
+      "id": "G076",
+      "source": "Turn off",
+      "keys": [
+        "security.totp.turn_off"
+      ],
+      "purpose": "TOTPを無効にする確認操作。代替認証手段やポリシーによって制限"
+    },
+    {
+      "id": "G077",
+      "source": "Verify the new authenticator",
+      "keys": [
+        "security.totp.verify_title.new"
+      ],
+      "purpose": "新しい認証アプリからのコード入力を求める新規設定パネル見出し"
+    },
+    {
+      "id": "G078",
+      "source": "Verify the replacement authenticator",
+      "keys": [
+        "security.totp.verify_title.replace"
+      ],
+      "purpose": "再設定用の認証アプリからのコード入力を求めるパネル見出し"
+    },
+    {
+      "id": "G079",
+      "source": "Not set",
+      "keys": [
+        "security.username.not_set"
+      ],
+      "purpose": "Goferローカルサインインのユーザー名が空の状態。パスワードの設定状態とは別"
+    },
+    {
+      "id": "G080",
+      "source": "Authenticator app code",
+      "keys": [
+        "security.verify.code"
+      ],
+      "purpose": "重要操作前の追加本人確認画面で認証アプリコードを入力する欄"
+    },
+    {
+      "id": "G081",
+      "source": "Verify code",
+      "keys": [
+        "security.verify.code_button"
+      ],
+      "purpose": "追加本人確認画面で入力済みTOTPコードを検証する送信ボタン"
+    },
+    {
+      "id": "G082",
+      "source": "Verify with a passkey",
+      "keys": [
+        "security.verify.passkey_button"
+      ],
+      "purpose": "追加本人確認を登録済みパスキーで行うボタン"
+    },
+    {
+      "id": "G083",
+      "source": "Copy code",
+      "keys": [
+        "signin.device.copy"
+      ],
+      "purpose": "Outlookメール接続に使うMicrosoftデバイスコードのコピーアイコンのアクセシブル名"
+    },
+    {
+      "id": "G084",
+      "source": "Copy code and open Microsoft",
+      "keys": [
+        "signin.device.open"
+      ],
+      "purpose": "デバイスコードのコピーを試みMicrosoft認証画面を開くリンク。コピー成功は保証されない"
+    },
+    {
+      "id": "G085",
+      "source": "Connect Outlook",
+      "keys": [
+        "signin.device.title"
+      ],
+      "purpose": "Outlookメールアカウント接続のデバイス認証画面見出し"
+    },
+    {
+      "id": "G086",
+      "source": "Gofer - Connect Outlook",
+      "keys": [
+        "signin.title.device"
+      ],
+      "purpose": "Outlookメール接続デバイス認証画面のブラウザタイトル。既存Gofer - 形式と照合"
+    }
+  ],
+  "different_use_same_source": [
+    {
+      "source": "Signed in",
+      "keys": [
+        "security.event.title.signed_in",
+        "security.sessions.signed_in"
+      ],
+      "comparison": [
+        "security.event.title.signed_in：Goferへのサインイン成功イベント名",
+        "security.sessions.signed_in：セッションのサインイン日時についての読み上げ用項目名。イベント名ではない"
+      ]
+    },
+    {
+      "source": "Not set",
+      "keys": [
+        "security.password.not_set",
+        "security.username.not_set"
+      ],
+      "comparison": [
+        "security.password.not_set：パスワード未設定の状態。ローカルID未設定とは別",
+        "security.username.not_set：Goferローカルサインインのユーザー名が空の状態。パスワードの設定状態とは別"
+      ]
+    }
+  ],
+  "related_keys": [
+    "security.apps.description",
+    "security.apps.scope",
+    "security.apps.disconnect_confirm",
+    "security.apps.verify_note",
+    "security.recovery.shown_once",
+    "security.recovery.saved_check",
+    "security.recovery.generate_note",
+    "security.recovery.revoke_confirm",
+    "security.sessions.current",
+    "security.sessions.signed_in_at",
+    "security.sessions.last_active_at",
+    "security.sessions.signed_out_at",
+    "security.sessions.revoke_others_confirm",
+    "security.totp.verify_description.new",
+    "security.totp.verify_description.replace",
+    "security.totp.turn_off_confirm",
+    "security.totp.submit.new",
+    "signin.device.step_copy",
+    "signin.device.or_go"
+  ],
+  "intentional_english_candidates": [],
+  "stale_reviewed_exact_matches": [],
+  "proposed_batches": [
+    {
+      "id": "P7-A8-1",
+      "keys": [
+        "security.activity.events",
+        "security.activity.view",
+        "security.apps.connect",
+        "security.apps.connected",
+        "security.apps.connected_identities",
+        "security.apps.disconnect",
+        "security.apps.learn",
+        "security.apps.not_configured_short",
+        "security.apps.not_connected",
+        "security.apps.providers",
+        "security.apps.title",
+        "security.event.actor.system",
+        "security.event.subject.instance",
+        "security.event.title.account_disabled",
+        "security.event.title.account_enabled",
+        "security.event.title.credential_changed",
+        "security.event.title.deletion_started",
+        "security.event.title.identity_linked",
+        "security.event.title.identity_unlinked",
+        "security.event.title.invitation_issued",
+        "security.event.title.invitation_revoked",
+        "security.event.title.local_recovery",
+        "security.event.title.password_change_required",
+        "security.event.title.policy_changed",
+        "security.event.title.recovery_code_used",
+        "security.event.title.reset_requested",
+        "security.event.title.setup_issued",
+        "security.event.title.setup_rotated",
+        "security.event.title.setup_verified",
+        "security.event.title.signed_in",
+        "security.event.title.signed_out",
+        "security.event.title.user_deleted",
+        "security.local.identifier",
+        "security.local.title",
+        "security.mail.title",
+        "security.page_title",
+        "security.passkey",
+        "security.passkeys.add",
+        "security.passkeys.extra_totp_confirm",
+        "security.passkeys.name",
+        "security.passkeys.registered",
+        "security.passkeys.remove",
+        "security.passkeys.title",
+        "security.password.change",
+        "security.password.confirm",
+        "security.password.current",
+        "security.password.new",
+        "security.password.not_set",
+        "security.password.set",
+        "security.recovery.different_batch",
+        "security.recovery.generate",
+        "security.recovery.new_codes",
+        "security.recovery.replace",
+        "security.recovery.revoke",
+        "security.recovery.revoke_action",
+        "security.recovery.save_title",
+        "security.recovery.title",
+        "security.sessions.active",
+        "security.sessions.last_active",
+        "security.sessions.list",
+        "security.sessions.older",
+        "security.sessions.revoke_others",
+        "security.sessions.show_older",
+        "security.sessions.sign_out",
+        "security.sessions.signed_in",
+        "security.sessions.signed_out",
+        "security.sessions.title",
+        "security.sign_in_again",
+        "security.start_over",
+        "security.totp.code_label.replace",
+        "security.totp.manual_key",
+        "security.totp.manual_key_label.new",
+        "security.totp.manual_key_label.replace",
+        "security.totp.set_up",
+        "security.totp.title",
+        "security.totp.turn_off",
+        "security.totp.verify_title.new",
+        "security.totp.verify_title.replace",
+        "security.username.not_set",
+        "security.verify.code",
+        "security.verify.code_button",
+        "security.verify.passkey_button",
+        "signin.device.copy",
+        "signin.device.open",
+        "signin.device.title",
+        "signin.title.device"
+      ],
+      "groups": [
+        "G001",
+        "G002",
+        "G003",
+        "G004",
+        "G005",
+        "G006",
+        "G007",
+        "G008",
+        "G009",
+        "G010",
+        "G011",
+        "G012",
+        "G013",
+        "G014",
+        "G015",
+        "G016",
+        "G017",
+        "G018",
+        "G019",
+        "G020",
+        "G021",
+        "G022",
+        "G023",
+        "G024",
+        "G025",
+        "G026",
+        "G027",
+        "G028",
+        "G029",
+        "G030",
+        "G031",
+        "G032",
+        "G033",
+        "G034",
+        "G035",
+        "G036",
+        "G037",
+        "G038",
+        "G039",
+        "G040",
+        "G041",
+        "G042",
+        "G043",
+        "G044",
+        "G045",
+        "G046",
+        "G047",
+        "G048",
+        "G049",
+        "G050",
+        "G051",
+        "G052",
+        "G053",
+        "G054",
+        "G055",
+        "G056",
+        "G057",
+        "G058",
+        "G059",
+        "G060",
+        "G061",
+        "G062",
+        "G063",
+        "G064",
+        "G065",
+        "G066",
+        "G067",
+        "G068",
+        "G069",
+        "G070",
+        "G071",
+        "G072",
+        "G073",
+        "G074",
+        "G075",
+        "G076",
+        "G077",
+        "G078",
+        "G079",
+        "G080",
+        "G081",
+        "G082",
+        "G083",
+        "G084",
+        "G085",
+        "G086"
+      ],
+      "reason": "セキュリティ関連の操作・認証・履歴を一括でレビューする。"
+    }
+  ]
+}
