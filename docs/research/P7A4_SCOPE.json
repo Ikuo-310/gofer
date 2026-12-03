@@ -1,0 +1,4613 @@
+{
+  "version": 1,
+  "release": "v0.26.0",
+  "translation_head": "849d53bb728442befb6ac180fd5b712fb455f1e5",
+  "research_head": "74ba055298017a1957eb2ed0ca004149301253e4",
+  "status": "provisional_for_independent_review",
+  "counts": {
+    "initial": 155,
+    "A": 129,
+    "B": 21,
+    "C": 5,
+    "D": 0,
+    "groups": 125,
+    "unique_english_A": 109,
+    "reviewed_reference_keys": 35,
+    "reviewed_reference_groups": 34,
+    "different_use_same_source": 12
+  },
+  "entries": [
+    {
+      "key": "account.local_folders",
+      "source": "Local folders",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント一覧",
+      "context_note": "外部サーバーではなくローカルフォルダーのアカウント種別。",
+      "group_id": "P7A4-G001"
+    },
+    {
+      "key": "account_proxy.default_direct",
+      "source": "Default (direct connection)",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロキシ",
+      "context_note": "アカウントのプロキシ選択で、既定の接続が直接接続であることを示す選択肢。",
+      "group_id": "P7A4-G002"
+    },
+    {
+      "key": "account_proxy.direct",
+      "source": "Direct connection",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロキシ",
+      "context_note": "アカウントのプロキシを使わない直接接続の選択肢・状態。",
+      "group_id": "P7A4-G003"
+    },
+    {
+      "key": "account_proxy.label",
+      "source": "Connect through proxy",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロキシ",
+      "context_note": "アカウントの通信経路に使うプロキシを選択する入力ラベル。",
+      "group_id": "P7A4-G004"
+    },
+    {
+      "key": "account_proxy.manage",
+      "source": "Manage proxies",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロキシ",
+      "context_note": "利用可能なプロキシの管理画面へ移動するリンク。",
+      "group_id": "P7A4-G005"
+    },
+    {
+      "key": "account_proxy.save",
+      "source": "Save",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロキシ",
+      "context_note": "当該アカウントのプロキシ選択を保存するボタン。",
+      "group_id": "P7A4-G006",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.common.save",
+          "translation": "保存",
+          "source_sha256": "1509f561f2416598629b886ad7d3c05a7e221e4e0675c84bbff4ee6d9e03913d",
+          "translation_sha256": "a3030bf8f16dc63c6b277564c68f78a3be5abe5f2907c51826dee7184ff793fd"
+        },
+        {
+          "key": "common.save",
+          "translation": "保存",
+          "source_sha256": "1509f561f2416598629b886ad7d3c05a7e221e4e0675c84bbff4ee6d9e03913d",
+          "translation_sha256": "a3030bf8f16dc63c6b277564c68f78a3be5abe5f2907c51826dee7184ff793fd"
+        },
+        {
+          "key": "js.compose.link.save",
+          "translation": "保存",
+          "source_sha256": "1509f561f2416598629b886ad7d3c05a7e221e4e0675c84bbff4ee6d9e03913d",
+          "translation_sha256": "a3030bf8f16dc63c6b277564c68f78a3be5abe5f2907c51826dee7184ff793fd"
+        }
+      ]
+    },
+    {
+      "key": "account_proxy.settings",
+      "source": "Proxy settings",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロキシ",
+      "context_note": "当該アカウントのプロキシ設定を開く操作。",
+      "group_id": "P7A4-G007"
+    },
+    {
+      "key": "account_proxy.switch",
+      "source": "Connect through a proxy",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロキシ",
+      "context_note": "当該アカウントでプロキシ接続を有効にするスイッチのアクセシビリティ名。",
+      "group_id": "P7A4-G008"
+    },
+    {
+      "key": "account_proxy.title",
+      "source": "Proxy",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロキシ",
+      "context_note": "アカウント単位のプロキシ欄の見出し。",
+      "group_id": "P7A4-G009"
+    },
+    {
+      "key": "identities.add",
+      "source": "Add identity",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "当該メールアカウントの差出人情報を追加する操作。",
+      "group_id": "P7A4-G010"
+    },
+    {
+      "key": "identities.add_title",
+      "source": "Add an identity",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "差出人情報を追加するフォーム見出し。",
+      "group_id": "P7A4-G011"
+    },
+    {
+      "key": "identities.back",
+      "source": "Back to the identities",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "差出人情報一覧へ戻る操作のアクセシビリティ名。",
+      "group_id": "P7A4-G012"
+    },
+    {
+      "key": "identities.edit",
+      "source": "Edit identity",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "当該差出人情報の編集操作。",
+      "group_id": "P7A4-G013"
+    },
+    {
+      "key": "identities.email",
+      "source": "Email address",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "差出人情報のメールアドレス入力欄。",
+      "group_id": "P7A4-G014",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.from.email",
+          "translation": "メールアドレス",
+          "source_sha256": "f2488fd4ef4adbc6ac61300083f2c33980e48bb4bbf3c540ad760d61fc36f420",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        }
+      ]
+    },
+    {
+      "key": "identities.encryption",
+      "source": "Encryption",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "差出人情報に独立したSMTPの暗号化方式。",
+      "group_id": "P7A4-G015"
+    },
+    {
+      "key": "identities.is_default",
+      "source": "Used for new messages",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "差出人情報",
+      "context_note": "差出人情報：対象機能の項目・操作（is_default）。",
+      "defer_reason": "新規メールに使われている差出人情報の現在状態を示す。"
+    },
+    {
+      "key": "identities.make_default",
+      "source": "Use for new messages",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "新規メールに使用する差出人情報に設定する操作。現在状態のis_defaultとは別。",
+      "group_id": "P7A4-G016"
+    },
+    {
+      "key": "identities.optional",
+      "source": "(optional)",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "任意入力を示す共通の補助ラベル。連絡先・カレンダーなどでも使用される。",
+      "group_id": "P7A4-G017",
+      "reviewed_exact_candidates": [
+        {
+          "key": "calendar.forward.optional",
+          "translation": "（任意）",
+          "source_sha256": "0059798b7f7023e4d9e5c4595f7b9ba7ee64f69993ee524824d57e5a48b1228c",
+          "translation_sha256": "0446a198e168607700c6f65b2abec6a792f7f13416eadb23f0e0953c0118eb01"
+        }
+      ]
+    },
+    {
+      "key": "identities.other_smtp",
+      "source": "Another SMTP server",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "アカウント既定の送信経路ではなく別のSMTPサーバーを使う選択肢。",
+      "group_id": "P7A4-G018"
+    },
+    {
+      "key": "identities.password",
+      "source": "Password",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "SMTP設定のパスワード欄。Gofer管理者サインイン等にも共用される。",
+      "group_id": "P7A4-G019",
+      "reviewed_exact_candidates": [
+        {
+          "key": "signin.password",
+          "translation": "パスワード",
+          "source_sha256": "e7cf3ef4f17c3999a94f2c6f612e8a888e5b1026878e4e19398b23bd38ec221a",
+          "translation_sha256": "d8b076148c939d9d2d6eb60458969c486794a4c0fcf0632be58fa5bf6d15aafa"
+        }
+      ]
+    },
+    {
+      "key": "identities.port",
+      "source": "Port",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "差出人情報の外部SMTPサーバーのポート。",
+      "group_id": "P7A4-G020"
+    },
+    {
+      "key": "identities.reply_to",
+      "source": "Reply-To",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "差出人情報のReply-Toヘッダー入力欄。RFCヘッダー名として区別する。",
+      "group_id": "P7A4-G021"
+    },
+    {
+      "key": "identities.send_through",
+      "source": "Send through",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "差出人情報で利用する送信経路の選択欄。",
+      "group_id": "P7A4-G022"
+    },
+    {
+      "key": "identities.sender_name_edit",
+      "source": "Change the sender name",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "メールアカウントの差出人名を変更するフォーム見出し。",
+      "group_id": "P7A4-G023"
+    },
+    {
+      "key": "identities.sender_name_label",
+      "source": "Sender name",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "差出人名を変更する画面の入力欄。",
+      "group_id": "P7A4-G024"
+    },
+    {
+      "key": "identities.signature",
+      "source": "Signature",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "差出人情報に使用する署名の選択欄。",
+      "group_id": "P7A4-G025",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.compose.signature.untitled",
+          "translation": "署名",
+          "source_sha256": "f1a73e2204a114077f988c9da98d7f8b604ab250496f25aeb3cbd153f5369c83",
+          "translation_sha256": "5bdb7e3aacfed5235d38603842da86b595d1b30fd132b6a451f162b0e5667f40"
+        }
+      ]
+    },
+    {
+      "key": "identities.smtp_server",
+      "source": "SMTP server",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "差出人情報用の別SMTPサーバーの入力欄。",
+      "group_id": "P7A4-G026"
+    },
+    {
+      "key": "identities.test",
+      "source": "Test",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "別SMTPサーバーの接続テスト操作。",
+      "group_id": "P7A4-G027"
+    },
+    {
+      "key": "identities.title",
+      "source": "Identities",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "メールアカウントに属する差出人情報の管理画面見出し。",
+      "group_id": "P7A4-G028"
+    },
+    {
+      "key": "identities.unencrypted",
+      "source": "Unencrypted (admin exception)",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "差出人情報の外部SMTP暗号化方式。平文は管理者の例外承認が必要。",
+      "group_id": "P7A4-G029"
+    },
+    {
+      "key": "identities.use_account_signature",
+      "source": "Use the account's signature",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "差出人情報の署名にアカウントの署名を使う選択肢。現在状態とは別。",
+      "group_id": "P7A4-G030"
+    },
+    {
+      "key": "identities.username",
+      "source": "Username",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "差出人情報",
+      "context_note": "SMTPのユーザー名入力欄。Gofer初期設定や管理者サインインでも共用される。",
+      "group_id": "P7A4-G031",
+      "reviewed_exact_candidates": [
+        {
+          "key": "signin.username",
+          "translation": "ユーザー名",
+          "source_sha256": "e3b89e9d33f88e523083d8b4436adcc3726c89e97fd3179a2e102d765d1b16ed",
+          "translation_sha256": "a7ba12bc530780250f1db8f351276c1e067f0724d268d48216fe6ab5f4756873"
+        }
+      ]
+    },
+    {
+      "key": "identities.uses_account_signature",
+      "source": "Uses the account's signature",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "差出人情報",
+      "context_note": "差出人情報：対象機能の項目・操作（uses_account_signature）。",
+      "defer_reason": "アカウントの署名を継承している現在状態を示す。"
+    },
+    {
+      "key": "js.accounts.added_title",
+      "source": "Account added",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "アカウント通知",
+      "context_note": "アカウント通知：対象機能の項目・操作（added_title）。",
+      "defer_reason": "アカウント追加完了の通知見出し。"
+    },
+    {
+      "key": "js.accounts.connect_failed_title",
+      "source": "Could not connect account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "アカウント通知",
+      "context_note": "アカウント通知：対象機能の項目・操作（connect_failed_title）。",
+      "defer_reason": "接続失敗の通知見出し。"
+    },
+    {
+      "key": "js.accounts.delete_failed_title",
+      "source": "Could not delete account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "アカウント通知",
+      "context_note": "アカウント通知：対象機能の項目・操作（delete_failed_title）。",
+      "defer_reason": "アカウント削除失敗の通知見出し。"
+    },
+    {
+      "key": "js.accounts.delete_started_title",
+      "source": "Deleting account…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "アカウント通知",
+      "context_note": "アカウント通知：対象機能の項目・操作（delete_started_title）。",
+      "defer_reason": "アカウント削除開始後の処理中通知。"
+    },
+    {
+      "key": "js.accounts.delete_starting",
+      "source": "Starting…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "アカウント通知",
+      "context_note": "アカウント通知：対象機能の項目・操作（delete_starting）。",
+      "defer_reason": "削除開始中の状態表示。"
+    },
+    {
+      "key": "js.accounts.deleted_title",
+      "source": "Account deleted",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "アカウント通知",
+      "context_note": "アカウント通知：対象機能の項目・操作（deleted_title）。",
+      "defer_reason": "アカウント削除完了の通知見出し。"
+    },
+    {
+      "key": "js.accounts.deleting",
+      "source": "Deleting…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "アカウント通知",
+      "context_note": "アカウント通知：対象機能の項目・操作（deleting）。",
+      "defer_reason": "削除中の状態表示。"
+    },
+    {
+      "key": "js.accounts.reconnected_title",
+      "source": "Account reconnected",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "アカウント通知",
+      "context_note": "アカウント通知：対象機能の項目・操作（reconnected_title）。",
+      "defer_reason": "アカウント再接続完了の通知見出し。"
+    },
+    {
+      "key": "js.settings.account.add_anyway",
+      "source": "Add anyway",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続テスト・保存",
+      "context_note": "接続テスト結果にかかわらず追加を続ける操作。",
+      "group_id": "P7A4-G032"
+    },
+    {
+      "key": "js.settings.account.adding_email",
+      "source": "Adding email…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "接続テスト・保存",
+      "context_note": "接続テスト・保存：対象機能の項目・操作（adding_email）。",
+      "defer_reason": "メール追加中の状態表示。"
+    },
+    {
+      "key": "js.settings.account.create_anyway",
+      "source": "Create anyway",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続テスト・保存",
+      "context_note": "接続テスト結果にかかわらず作成を続ける操作。",
+      "group_id": "P7A4-G033"
+    },
+    {
+      "key": "js.settings.account.creating",
+      "source": "Creating account…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "接続テスト・保存",
+      "context_note": "接続テスト・保存：対象機能の項目・操作（creating）。",
+      "defer_reason": "アカウント作成中の状態表示。"
+    },
+    {
+      "key": "js.settings.account.email_save_failed_title",
+      "source": "Could not save email settings",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "接続テスト・保存",
+      "context_note": "接続テスト・保存：対象機能の項目・操作（email_save_failed_title）。",
+      "defer_reason": "メール設定の保存失敗を示す通知見出し。"
+    },
+    {
+      "key": "js.settings.account.save_anyway",
+      "source": "Save anyway",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続テスト・保存",
+      "context_note": "接続テスト結果にかかわらず保存を続ける操作。",
+      "group_id": "P7A4-G034"
+    },
+    {
+      "key": "js.settings.account.save_changes",
+      "source": "Save changes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続テスト・保存",
+      "context_note": "既存アカウント編集画面で変更を保存するボタン。サーバー描画とJS更新で同じラベル。",
+      "group_id": "P7A4-G035",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.edit.save",
+          "translation": "変更を保存",
+          "source_sha256": "dd0ae7a5cbcf233968657563dce34639e681861e2df6d3f845c08d49981c0999",
+          "translation_sha256": "0488c153e8e099d24c7a91e9d4992fac6f4b6fb51f5baeb4baebab0857772add"
+        },
+        {
+          "key": "calendar.create.submit_edit",
+          "translation": "変更を保存",
+          "source_sha256": "dd0ae7a5cbcf233968657563dce34639e681861e2df6d3f845c08d49981c0999",
+          "translation_sha256": "0488c153e8e099d24c7a91e9d4992fac6f4b6fb51f5baeb4baebab0857772add"
+        },
+        {
+          "key": "js.calendar.create.save_changes",
+          "translation": "変更を保存",
+          "source_sha256": "dd0ae7a5cbcf233968657563dce34639e681861e2df6d3f845c08d49981c0999",
+          "translation_sha256": "0488c153e8e099d24c7a91e9d4992fac6f4b6fb51f5baeb4baebab0857772add"
+        }
+      ]
+    },
+    {
+      "key": "js.settings.account.skip_add_email",
+      "source": "Skip test and add email",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続テスト・保存",
+      "context_note": "接続テストを省略し既存アカウントにメールを追加する操作。",
+      "group_id": "P7A4-G036"
+    },
+    {
+      "key": "js.settings.account.skip_create",
+      "source": "Skip test and create",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続テスト・保存",
+      "context_note": "追加画面で接続確認を省略してアカウントを作成するボタン。",
+      "group_id": "P7A4-G037"
+    },
+    {
+      "key": "js.settings.account.skip_save",
+      "source": "Skip test and save",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続テスト・保存",
+      "context_note": "編集画面で接続確認を省略して設定を保存するボタン。",
+      "group_id": "P7A4-G038"
+    },
+    {
+      "key": "js.settings.account.test_no_result",
+      "source": "No result returned",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "接続テスト・保存",
+      "context_note": "接続テスト・保存：対象機能の項目・操作（test_no_result）。",
+      "defer_reason": "接続テストで結果が返らなかった状態。"
+    },
+    {
+      "key": "js.settings.account.test_ok",
+      "source": "Connection successful",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "接続テスト・保存",
+      "context_note": "接続テスト・保存：対象機能の項目・操作（test_ok）。",
+      "defer_reason": "接続テスト成功の結果表示。"
+    },
+    {
+      "key": "js.settings.account.testing",
+      "source": "Testing connection…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "接続テスト・保存",
+      "context_note": "接続テスト・保存：対象機能の項目・操作（testing）。",
+      "defer_reason": "接続テスト中の状態表示。"
+    },
+    {
+      "key": "js.settings.account.username_same",
+      "source": "Same as the email address",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続テスト・保存",
+      "context_note": "iCloud／JMAP設定のユーザー名入力例で、メールアドレスと同じことを示す。",
+      "group_id": "P7A4-G039"
+    },
+    {
+      "key": "js.settings.reconnect.item.calendar",
+      "source": "Calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "再接続",
+      "context_note": "再接続：再接続の未完了項目を列挙する表示（calendar）。",
+      "group_id": "P7A4-G040",
+      "reviewed_exact_candidates": [
+        {
+          "key": "app.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "js.app.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "calendar.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "settings.panes.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        }
+      ]
+    },
+    {
+      "key": "js.settings.reconnect.item.contacts",
+      "source": "Contacts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "再接続",
+      "context_note": "再接続：再接続の未完了項目を列挙する表示（contacts）。",
+      "group_id": "P7A4-G041",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "js.app.contacts",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "js.contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.contacts.provider_default",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.panes.contacts",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.section.contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        }
+      ]
+    },
+    {
+      "key": "js.settings.reconnect.item.mail",
+      "source": "Mail",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "再接続",
+      "context_note": "再接続：再接続の未完了項目を列挙する表示（mail）。",
+      "group_id": "P7A4-G042",
+      "reviewed_exact_candidates": [
+        {
+          "key": "app.mail",
+          "translation": "メール",
+          "source_sha256": "07ed6ccf6bf6393d18684d1d4f774639d44c7d2d2895fd30491ccc50614ed4ea",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        },
+        {
+          "key": "js.app.mail",
+          "translation": "メール",
+          "source_sha256": "07ed6ccf6bf6393d18684d1d4f774639d44c7d2d2895fd30491ccc50614ed4ea",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        }
+      ]
+    },
+    {
+      "key": "settings.account.actions",
+      "source": "Account actions",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "各アカウントの操作メニューのアクセシビリティ名。",
+      "group_id": "P7A4-G043"
+    },
+    {
+      "key": "settings.account.color_custom",
+      "source": "Custom",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "アカウントのマーカー色をカスタム指定する選択肢。",
+      "group_id": "P7A4-G044",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.appearance.custom",
+          "translation": "カスタム",
+          "source_sha256": "494ca78f7374e46fb2de9ad9f2dbd4aaae89b50b2ca044177a1566a59e06627e",
+          "translation_sha256": "517f5a984feaaf2eec7a37e4eba01f06a91a3e32f8b1fef08a759e52e0d77150"
+        }
+      ]
+    },
+    {
+      "key": "settings.account.delete",
+      "source": "Delete",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "アカウント操作メニューの削除操作。アドレス帳削除のtitleにも共用される。確認ダイアログの説明と対象を照合する。",
+      "group_id": "P7A4-G045",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        },
+        {
+          "key": "js.mail.card_field.deleteAction",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        },
+        {
+          "key": "js.mail.action.delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        },
+        {
+          "key": "mail.card_action.delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        },
+        {
+          "key": "calendar.delete",
+          "translation": "予定の削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "a14cee81840539828e5fdaa684234202412a3b5172a3cbd5aaf6d7937b66d341"
+        },
+        {
+          "key": "js.settings.address_book.delete_short",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        }
+      ]
+    },
+    {
+      "key": "settings.account.delete_title",
+      "source": "Delete Account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "アカウント削除の確認ダイアログ見出しと実行ボタン。ローカルデータへの影響は別の説明文に記載。",
+      "group_id": "P7A4-G046"
+    },
+    {
+      "key": "settings.account.deleting",
+      "source": "Deleting",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "アカウント管理",
+      "context_note": "アカウント管理：接続アカウントの設定・操作（deleting）。",
+      "defer_reason": "アカウント削除中の状態表示。"
+    },
+    {
+      "key": "settings.account.drag",
+      "source": "Drag to reorder",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "アカウントの表示順をドラッグで変更する操作。",
+      "group_id": "P7A4-G047"
+    },
+    {
+      "key": "settings.account.edit",
+      "source": "Edit",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "当該接続アカウントの編集操作。",
+      "group_id": "P7A4-G048",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.compose.link.edit",
+          "translation": "編集",
+          "source_sha256": "464c4ffd019e1e9691dcf0537c797353ef2b1c1d4833d3d463e5b74ae4547344",
+          "translation_sha256": "11f9049ddab593adbbeccbad6d070f959cb4d60f41351acce2a9ead4281028b8"
+        },
+        {
+          "key": "contacts.action.edit",
+          "translation": "編集",
+          "source_sha256": "464c4ffd019e1e9691dcf0537c797353ef2b1c1d4833d3d463e5b74ae4547344",
+          "translation_sha256": "11f9049ddab593adbbeccbad6d070f959cb4d60f41351acce2a9ead4281028b8"
+        },
+        {
+          "key": "calendar.edit",
+          "translation": "予定の編集",
+          "source_sha256": "464c4ffd019e1e9691dcf0537c797353ef2b1c1d4833d3d463e5b74ae4547344",
+          "translation_sha256": "9350de2017cb4b6328b8173d4600ebafcdbd07ad29f753ddc1de60edb5a145d4"
+        }
+      ]
+    },
+    {
+      "key": "settings.account.identities",
+      "source": "Identities",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "当該アカウントの差出人情報管理を開くメニュー項目。",
+      "group_id": "P7A4-G049"
+    },
+    {
+      "key": "settings.account.marker_color",
+      "source": "Marker color",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "アカウントを識別するマーカーの色設定。",
+      "group_id": "P7A4-G050"
+    },
+    {
+      "key": "settings.account.move_down",
+      "source": "Move down",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "アカウントの一覧順を下へ移すメニュー操作。",
+      "group_id": "P7A4-G051"
+    },
+    {
+      "key": "settings.account.move_up",
+      "source": "Move up",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "アカウントの一覧順を上へ移すメニュー操作。",
+      "group_id": "P7A4-G052"
+    },
+    {
+      "key": "settings.account.password.enter",
+      "source": "Enter the password",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "接続先アカウントのパスワード入力を促す。",
+      "group_id": "P7A4-G053"
+    },
+    {
+      "key": "settings.account.password.keep",
+      "source": "Leave blank to keep current",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "アカウント管理",
+      "context_note": "アカウント管理：接続アカウントの設定・操作（keep）。",
+      "defer_reason": "既存パスワードを保持する条件付きの入力案内であり、保存時の扱いと併せて訳す。"
+    },
+    {
+      "key": "settings.account.reconnect",
+      "source": "Reconnect",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "未設定の認証情報を補い再接続する。Gmail／OutlookはOAuth再サインイン、他は編集画面へ。",
+      "group_id": "P7A4-G054"
+    },
+    {
+      "key": "settings.account.repair",
+      "source": "Repair",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "Gmailの修復・全再同期を開く操作。",
+      "group_id": "P7A4-G055"
+    },
+    {
+      "key": "settings.account.repair_start",
+      "source": "Start Repair",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "Gmailの修復・全再同期を確認後に開始するボタン。",
+      "group_id": "P7A4-G056"
+    },
+    {
+      "key": "settings.account.repair_title",
+      "source": "Repair and Full Resync",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "Gmailの修復・全再同期の確認ダイアログ見出し。",
+      "group_id": "P7A4-G057"
+    },
+    {
+      "key": "settings.account.retry",
+      "source": "Retry",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "当該アカウント操作の再試行。",
+      "group_id": "P7A4-G058",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.outgoing.retry",
+          "translation": "再試行",
+          "source_sha256": "942087cc2d41e01304b7195558d093d10c72af8e838c7556d6a02d471ee71852",
+          "translation_sha256": "fb6cc190949da044499f8bcfc763929640af9ae3a3e929b2d230f4e423b6482b"
+        },
+        {
+          "key": "calendar.retry",
+          "translation": "再試行",
+          "source_sha256": "942087cc2d41e01304b7195558d093d10c72af8e838c7556d6a02d471ee71852",
+          "translation_sha256": "fb6cc190949da044499f8bcfc763929640af9ae3a3e929b2d230f4e423b6482b"
+        }
+      ]
+    },
+    {
+      "key": "settings.account.service.calendar",
+      "source": "Calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "アカウント管理：アカウントで有効なサービスの表示（calendar）。",
+      "group_id": "P7A4-G059",
+      "reviewed_exact_candidates": [
+        {
+          "key": "app.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "js.app.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "calendar.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "settings.panes.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        }
+      ]
+    },
+    {
+      "key": "settings.account.service.contacts",
+      "source": "Contacts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "アカウント管理：アカウントで有効なサービスの表示（contacts）。",
+      "group_id": "P7A4-G060",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "js.app.contacts",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "js.contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.contacts.provider_default",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.panes.contacts",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.section.contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        }
+      ]
+    },
+    {
+      "key": "settings.account.service.email",
+      "source": "Email",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "アカウント管理：アカウントで有効なサービスの表示（email）。",
+      "group_id": "P7A4-G061",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.column.email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "contacts.field.email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "js.contacts.card_field.email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "js.contacts.column.email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "contacts.setup.match_email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "settings.panes.mail",
+          "translation": "メール",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        }
+      ]
+    },
+    {
+      "key": "settings.account.service_heading",
+      "source": "Service",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "サービスの単数見出し。",
+      "group_id": "P7A4-G062"
+    },
+    {
+      "key": "settings.account.services_heading",
+      "source": "Enabled services",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "当該アカウントで有効なサービスの一覧見出し。",
+      "group_id": "P7A4-G063"
+    },
+    {
+      "key": "settings.account.test",
+      "source": "Test",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "既存アカウントの接続確認ダイアログを開く操作。",
+      "group_id": "P7A4-G064"
+    },
+    {
+      "key": "settings.account.test.checking_incoming",
+      "source": "Checking incoming mail access…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "アカウント管理",
+      "context_note": "アカウント管理：接続アカウントの設定・操作（checking_incoming）。",
+      "defer_reason": "IMAP受信アクセスの確認中を示す状態。"
+    },
+    {
+      "key": "settings.account.test.checking_outgoing",
+      "source": "Checking outgoing mail delivery…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "アカウント管理",
+      "context_note": "アカウント管理：接続アカウントの設定・操作（checking_outgoing）。",
+      "defer_reason": "SMTP送信の確認中を示す状態。"
+    },
+    {
+      "key": "settings.account.test_again",
+      "source": "Test Again",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "既存アカウントの接続確認ダイアログで再テスト。",
+      "group_id": "P7A4-G065"
+    },
+    {
+      "key": "settings.account.test_title",
+      "source": "Test Account Connection",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "既存アカウントの接続確認ダイアログ見出し。",
+      "group_id": "P7A4-G066"
+    },
+    {
+      "key": "settings.account.try_again",
+      "source": "Try Again",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント管理",
+      "context_note": "アカウント関連操作の再試行。使用箇所を翻訳時に再確認する。",
+      "group_id": "P7A4-G067"
+    },
+    {
+      "key": "settings.accounts.none_title",
+      "source": "No accounts yet",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "アカウント一覧",
+      "context_note": "アカウント一覧：対象機能の項目・操作（none_title）。",
+      "defer_reason": "アカウントがまだ存在しない状態を示す見出し。"
+    },
+    {
+      "key": "settings.accounts.title",
+      "source": "Accounts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント一覧",
+      "context_note": "接続済みアカウント一覧の見出し。",
+      "group_id": "P7A4-G068",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.section.accounts.title",
+          "translation": "アカウント",
+          "source_sha256": "8a7c8b67fe8bde8bb31f62db5896a1cd8c7bfa29ff7b86554a1ad2958c166e92",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce"
+        }
+      ]
+    },
+    {
+      "key": "settings.add_account.display_name",
+      "source": "Display Name",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント追加",
+      "context_note": "接続アカウントの表示名入力欄。",
+      "group_id": "P7A4-G069"
+    },
+    {
+      "key": "settings.add_account.email",
+      "source": "Email Address",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント追加",
+      "context_note": "接続アカウントのメールアドレス入力欄。",
+      "group_id": "P7A4-G070"
+    },
+    {
+      "key": "settings.add_account.gmail_continue",
+      "source": "Continue with Google",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント追加",
+      "context_note": "Googleの認可フローへ進みGmailを接続する操作。",
+      "group_id": "P7A4-G071",
+      "reviewed_exact_candidates": [
+        {
+          "key": "signin.continue_google",
+          "translation": "Googleで続行",
+          "source_sha256": "cce937e891444a7417c696cdd80c0eed11deb383f3c42bdb8b591d5dfcaa398e",
+          "translation_sha256": "58f607fc4f1aec69899c8d8c35626e3c55a6962b955d8a21945a5da49d9cc490"
+        }
+      ]
+    },
+    {
+      "key": "settings.add_account.gmail_title",
+      "source": "Connect Gmail",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント追加",
+      "context_note": "Gmailを接続する画面の見出し。",
+      "group_id": "P7A4-G072"
+    },
+    {
+      "key": "settings.add_account.outlook_continue",
+      "source": "Continue with Microsoft",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント追加",
+      "context_note": "Microsoftの認可フローへ進みOutlookを接続する操作。",
+      "group_id": "P7A4-G073",
+      "reviewed_exact_candidates": [
+        {
+          "key": "signin.continue_microsoft",
+          "translation": "Microsoftで続行",
+          "source_sha256": "8bb63cb3017dcce07999bf8c791bcef517979a3823370cee53a235cf6f8ea7c8",
+          "translation_sha256": "0d99f04458d71ddd1c8ddbf7aebba03f1f30fc44bea487e48dbf95d02adbcef2"
+        }
+      ]
+    },
+    {
+      "key": "settings.add_account.outlook_title",
+      "source": "Connect Outlook",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント追加",
+      "context_note": "Outlookを接続する画面の見出し。",
+      "group_id": "P7A4-G074"
+    },
+    {
+      "key": "settings.add_account.title",
+      "source": "Add Account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アカウント追加",
+      "context_note": "接続アカウントの追加画面の見出し。",
+      "group_id": "P7A4-G075",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.add_account",
+          "translation": "アカウントを追加",
+          "source_sha256": "3d0d3f78acca7d0def0c881e924ececb285c1791711ab008ae5a0297e09a717a",
+          "translation_sha256": "5d121e5d4a3e7e7625ac07ce784c74d6312cd1809cac2dda07c3293310e102d9"
+        }
+      ]
+    },
+    {
+      "key": "settings.edit_account.save",
+      "source": "Save changes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続テスト・保存",
+      "context_note": "既存アカウント編集画面で変更を保存するボタン。サーバー描画とJS更新で同じラベル。",
+      "group_id": "P7A4-G035",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.edit.save",
+          "translation": "変更を保存",
+          "source_sha256": "dd0ae7a5cbcf233968657563dce34639e681861e2df6d3f845c08d49981c0999",
+          "translation_sha256": "0488c153e8e099d24c7a91e9d4992fac6f4b6fb51f5baeb4baebab0857772add"
+        },
+        {
+          "key": "calendar.create.submit_edit",
+          "translation": "変更を保存",
+          "source_sha256": "dd0ae7a5cbcf233968657563dce34639e681861e2df6d3f845c08d49981c0999",
+          "translation_sha256": "0488c153e8e099d24c7a91e9d4992fac6f4b6fb51f5baeb4baebab0857772add"
+        },
+        {
+          "key": "js.calendar.create.save_changes",
+          "translation": "変更を保存",
+          "source_sha256": "dd0ae7a5cbcf233968657563dce34639e681861e2df6d3f845c08d49981c0999",
+          "translation_sha256": "0488c153e8e099d24c7a91e9d4992fac6f4b6fb51f5baeb4baebab0857772add"
+        }
+      ]
+    },
+    {
+      "key": "settings.edit_account.skip_test",
+      "source": "Skip test and save",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続テスト・保存",
+      "context_note": "編集画面で接続確認を省略して設定を保存するボタン。",
+      "group_id": "P7A4-G038"
+    },
+    {
+      "key": "settings.edit_account.title",
+      "source": "Edit Account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続テスト・保存",
+      "context_note": "接続アカウントの編集画面の見出し。",
+      "group_id": "P7A4-G076"
+    },
+    {
+      "key": "settings.reconnect.calendar",
+      "source": "Calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "再接続",
+      "context_note": "再接続：再接続の対象サービスを示す表示（calendar）。",
+      "group_id": "P7A4-G077",
+      "reviewed_exact_candidates": [
+        {
+          "key": "app.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "js.app.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "calendar.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "settings.panes.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        }
+      ]
+    },
+    {
+      "key": "settings.reconnect.contacts",
+      "source": "Contacts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "再接続",
+      "context_note": "再接続：再接続の対象サービスを示す表示（contacts）。",
+      "group_id": "P7A4-G078",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "js.app.contacts",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "js.contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.contacts.provider_default",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.panes.contacts",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.section.contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        }
+      ]
+    },
+    {
+      "key": "settings.reconnect.enter_password",
+      "source": "Enter password",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "再接続",
+      "context_note": "再接続に必要なパスワードが単数の場合の入力案内。",
+      "group_id": "P7A4-G079"
+    },
+    {
+      "key": "settings.reconnect.enter_passwords",
+      "source": "Enter passwords",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "再接続",
+      "context_note": "再接続に必要なパスワードが複数の場合の入力案内。",
+      "group_id": "P7A4-G080"
+    },
+    {
+      "key": "settings.reconnect.mail",
+      "source": "Mail",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "再接続",
+      "context_note": "再接続：再接続の対象サービスを示す表示（mail）。",
+      "group_id": "P7A4-G081",
+      "reviewed_exact_candidates": [
+        {
+          "key": "app.mail",
+          "translation": "メール",
+          "source_sha256": "07ed6ccf6bf6393d18684d1d4f774639d44c7d2d2895fd30491ccc50614ed4ea",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        },
+        {
+          "key": "js.app.mail",
+          "translation": "メール",
+          "source_sha256": "07ed6ccf6bf6393d18684d1d4f774639d44c7d2d2895fd30491ccc50614ed4ea",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        }
+      ]
+    },
+    {
+      "key": "settings.wizard.account_details",
+      "source": "Account details",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続アカウントの詳細を入力する手順見出し。",
+      "group_id": "P7A4-G082"
+    },
+    {
+      "key": "settings.wizard.add_email",
+      "source": "Add Email",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "既存アカウントにメールを追加する画面の見出し。",
+      "group_id": "P7A4-G083"
+    },
+    {
+      "key": "settings.wizard.add_email_button",
+      "source": "Add email",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "既存アカウントにメールを追加するボタン。",
+      "group_id": "P7A4-G084",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.add_email",
+          "translation": "メールアカウントを追加",
+          "source_sha256": "bfe6b5725f300b5b310b2248bf229999347c10b5fb03f9ca636b0ade2d097542",
+          "translation_sha256": "dbaba8830538c68672e9142420bf367d3852937a82d52ce5f9c3c7848e7ac51e"
+        }
+      ]
+    },
+    {
+      "key": "settings.wizard.add_icloud",
+      "source": "Add iCloud Account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "iCloudアカウントを追加する画面見出し。",
+      "group_id": "P7A4-G085"
+    },
+    {
+      "key": "settings.wizard.add_jmap",
+      "source": "Add JMAP Account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "JMAPアカウントを追加する画面見出し。",
+      "group_id": "P7A4-G086"
+    },
+    {
+      "key": "settings.wizard.app_password",
+      "source": "App-specific password",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続先サービスが発行するアプリ固有パスワード。",
+      "group_id": "P7A4-G087"
+    },
+    {
+      "key": "settings.wizard.apple_email",
+      "source": "Apple Account email",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "Apple Accountのメールアドレス入力欄。",
+      "group_id": "P7A4-G088"
+    },
+    {
+      "key": "settings.wizard.automatic",
+      "source": "Automatic settings",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "メール接続設定の自動検出カードの見出し。認証成功の保証ではない。",
+      "group_id": "P7A4-G089"
+    },
+    {
+      "key": "settings.wizard.back",
+      "source": "Back",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続ウィザードで前の手順へ戻る操作。",
+      "group_id": "P7A4-G090"
+    },
+    {
+      "key": "settings.wizard.calendar",
+      "source": "Calendar",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続ウィザードのカレンダーサービス手順。",
+      "group_id": "P7A4-G091",
+      "reviewed_exact_candidates": [
+        {
+          "key": "app.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "js.app.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "calendar.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "settings.panes.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        }
+      ]
+    },
+    {
+      "key": "settings.wizard.calendar_description",
+      "source": "Meetings and events",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "接続ウィザード",
+      "context_note": "接続ウィザード：接続ウィザードの項目・操作（calendar_description）。",
+      "defer_reason": "サービス選択欄でカレンダーの内容を補足する説明句。"
+    },
+    {
+      "key": "settings.wizard.check_connection",
+      "source": "Check the connection",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続設定を確認するウィザードの手順名。",
+      "group_id": "P7A4-G092"
+    },
+    {
+      "key": "settings.wizard.contacts",
+      "source": "Contacts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続ウィザードの連絡先サービス手順。",
+      "group_id": "P7A4-G093",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "js.app.contacts",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "js.contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.contacts.provider_default",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.panes.contacts",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.section.contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        }
+      ]
+    },
+    {
+      "key": "settings.wizard.continue_contacts",
+      "source": "Continue to Contacts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "メール設定から連絡先設定に進む操作。",
+      "group_id": "P7A4-G094"
+    },
+    {
+      "key": "settings.wizard.create",
+      "source": "Create account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続アカウントを作成する操作。",
+      "group_id": "P7A4-G095",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.create_account",
+          "translation": "アカウントを作成",
+          "source_sha256": "798ca2ce18bf2038bc13aaa33ebfe6db7020df5b4bba40f68e21462a9207db3d",
+          "translation_sha256": "cf9255ffd54d3e2310d1fd34f954c7979db8c6ea9daa7fd07f3f01cfb4f8b149"
+        }
+      ]
+    },
+    {
+      "key": "settings.wizard.discover",
+      "source": "Discover settings",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "メールアドレス等から接続設定候補を検出する操作。",
+      "group_id": "P7A4-G096",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.settings.discovery.discover",
+          "translation": "設定を検出",
+          "source_sha256": "8e37b33891e2278e7e1daac542cdb9a9c658501605ea1f5c801c850950297ec4",
+          "translation_sha256": "4e1d889d4b697c1bbd688362112269db528ec67eaf53c53dbf001d0cee56ae27"
+        }
+      ]
+    },
+    {
+      "key": "settings.wizard.email",
+      "source": "Email",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続ウィザードのメールサービス手順。",
+      "group_id": "P7A4-G097",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.column.email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "contacts.field.email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "js.contacts.card_field.email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "js.contacts.column.email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "contacts.setup.match_email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "settings.panes.mail",
+          "translation": "メール",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        }
+      ]
+    },
+    {
+      "key": "settings.wizard.email_description",
+      "source": "Send and receive",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "接続ウィザード",
+      "context_note": "接続ウィザード：接続ウィザードの項目・操作（email_description）。",
+      "defer_reason": "サービス選択欄でメールの送受信を補足する説明句。"
+    },
+    {
+      "key": "settings.wizard.encryption",
+      "source": "Encryption",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "受信／送信サーバーの暗号化方式の入力欄。",
+      "group_id": "P7A4-G098"
+    },
+    {
+      "key": "settings.wizard.imap_host",
+      "source": "IMAP Host",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "受信IMAPサーバーのホスト入力欄。",
+      "group_id": "P7A4-G099"
+    },
+    {
+      "key": "settings.wizard.imap_settings",
+      "source": "IMAP settings",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "受信サーバーのIMAP設定手順。",
+      "group_id": "P7A4-G100"
+    },
+    {
+      "key": "settings.wizard.incoming",
+      "source": "Incoming",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "接続ウィザード",
+      "context_note": "接続ウィザード：接続ウィザードの項目・操作（incoming）。",
+      "defer_reason": "受信用の手順見出しとしても、再接続の案内文に組み込まれる語としても使われ、文の組み立てに依存する。"
+    },
+    {
+      "key": "settings.wizard.incoming_mail",
+      "source": "Incoming Mail",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "メールの受信設定セクション見出し。",
+      "group_id": "P7A4-G101"
+    },
+    {
+      "key": "settings.wizard.login",
+      "source": "Login",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続先のログイン情報を入力する欄または見出し。",
+      "group_id": "P7A4-G102"
+    },
+    {
+      "key": "settings.wizard.mail_sync",
+      "source": "Mail sync",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "メール同期の設定手順。",
+      "group_id": "P7A4-G103"
+    },
+    {
+      "key": "settings.wizard.method",
+      "source": "Method",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続ウィザードでの方式選択欄。",
+      "group_id": "P7A4-G104"
+    },
+    {
+      "key": "settings.wizard.name_email",
+      "source": "Name and email",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "アカウント詳細手順の名前・メールアドレス入力の補足。",
+      "group_id": "P7A4-G105",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.list.sender.both",
+          "translation": "名前とメールアドレス",
+          "source_sha256": "9024f54b7c454f43e7ba84671410ad204f93bd7e59a64faf66350f5192247fd6",
+          "translation_sha256": "2a228a47794048ece4d5562891ced58307751034bd8f806c1791bc1b30c0326e"
+        }
+      ]
+    },
+    {
+      "key": "settings.wizard.optional",
+      "source": "(optional)",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続設定の任意入力を示す補助ラベル。",
+      "group_id": "P7A4-G106",
+      "reviewed_exact_candidates": [
+        {
+          "key": "calendar.forward.optional",
+          "translation": "（任意）",
+          "source_sha256": "0059798b7f7023e4d9e5c4595f7b9ba7ee64f69993ee524824d57e5a48b1228c",
+          "translation_sha256": "0446a198e168607700c6f65b2abec6a792f7f13416eadb23f0e0953c0118eb01"
+        }
+      ]
+    },
+    {
+      "key": "settings.wizard.outgoing",
+      "source": "Outgoing",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "接続ウィザード",
+      "context_note": "接続ウィザード：接続ウィザードの項目・操作（outgoing）。",
+      "defer_reason": "送信用の手順見出しとしても、再接続の案内文に組み込まれる語としても使われ、文の組み立てに依存する。"
+    },
+    {
+      "key": "settings.wizard.password",
+      "source": "Password",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続先アカウントのパスワード入力欄。",
+      "group_id": "P7A4-G107",
+      "reviewed_exact_candidates": [
+        {
+          "key": "signin.password",
+          "translation": "パスワード",
+          "source_sha256": "e7cf3ef4f17c3999a94f2c6f612e8a888e5b1026878e4e19398b23bd38ec221a",
+          "translation_sha256": "d8b076148c939d9d2d6eb60458969c486794a4c0fcf0632be58fa5bf6d15aafa"
+        }
+      ]
+    },
+    {
+      "key": "settings.wizard.password_needed",
+      "source": "Password needed",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "接続ウィザード",
+      "context_note": "接続ウィザード：接続ウィザードの項目・操作（password_needed）。",
+      "defer_reason": "再接続にパスワードが必要な状態を示すマークの説明。"
+    },
+    {
+      "key": "settings.wizard.password_or_token",
+      "source": "Password or API token",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続先のパスワードまたはAPIトークンの入力欄。",
+      "group_id": "P7A4-G108"
+    },
+    {
+      "key": "settings.wizard.port",
+      "source": "Port",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続先サーバーのポート入力欄。",
+      "group_id": "P7A4-G109"
+    },
+    {
+      "key": "settings.wizard.same_as_email",
+      "source": "Same as the email address",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続設定のユーザー名入力例で、メールアドレスと同じことを示す。",
+      "group_id": "P7A4-G039"
+    },
+    {
+      "key": "settings.wizard.sending_mail",
+      "source": "Sending Mail",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "メールの送信設定セクション見出し。",
+      "group_id": "P7A4-G110"
+    },
+    {
+      "key": "settings.wizard.server",
+      "source": "Server",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続先サーバーの入力欄。",
+      "group_id": "P7A4-G111"
+    },
+    {
+      "key": "settings.wizard.server_address",
+      "source": "Server address",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続先サーバーアドレスの入力欄。",
+      "group_id": "P7A4-G112"
+    },
+    {
+      "key": "settings.wizard.server_login",
+      "source": "Server and login",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "JMAPなどのサーバーとログイン設定の手順見出し。",
+      "group_id": "P7A4-G113"
+    },
+    {
+      "key": "settings.wizard.server_or_session",
+      "source": "Server address or session URL",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "JMAP接続のサーバーアドレスまたはセッションURL入力欄。",
+      "group_id": "P7A4-G114"
+    },
+    {
+      "key": "settings.wizard.services",
+      "source": "Services",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "メール・連絡先・カレンダーのサービス一覧見出し。",
+      "group_id": "P7A4-G115"
+    },
+    {
+      "key": "settings.wizard.skip_test",
+      "source": "Skip test and create",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "追加画面で接続確認を省略してアカウントを作成するボタン。",
+      "group_id": "P7A4-G037"
+    },
+    {
+      "key": "settings.wizard.smtp_host",
+      "source": "SMTP Host",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "送信SMTPサーバーのホスト入力欄。",
+      "group_id": "P7A4-G116"
+    },
+    {
+      "key": "settings.wizard.smtp_password",
+      "source": "SMTP Password",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "送信SMTP用のパスワード入力欄。",
+      "group_id": "P7A4-G117"
+    },
+    {
+      "key": "settings.wizard.smtp_settings",
+      "source": "SMTP settings",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "送信サーバーのSMTP設定手順。",
+      "group_id": "P7A4-G118"
+    },
+    {
+      "key": "settings.wizard.smtp_username",
+      "source": "SMTP Username",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "送信SMTP用のユーザー名入力欄。",
+      "group_id": "P7A4-G119"
+    },
+    {
+      "key": "settings.wizard.test_again",
+      "source": "Test again",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "アカウント設定ウィザードの接続確認を再実行。",
+      "group_id": "P7A4-G120"
+    },
+    {
+      "key": "settings.wizard.test_create",
+      "source": "Test and create",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続確認後にアカウント作成する操作。",
+      "group_id": "P7A4-G121"
+    },
+    {
+      "key": "settings.wizard.test_save",
+      "source": "Test and save",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続確認後に設定を保存する操作。",
+      "group_id": "P7A4-G122"
+    },
+    {
+      "key": "settings.wizard.unencrypted",
+      "source": "Unencrypted (admin exception)",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "受信または送信の暗号化方式選択肢。平文は管理者による例外承認が必要。",
+      "group_id": "P7A4-G123"
+    },
+    {
+      "key": "settings.wizard.unencrypted_warning_label",
+      "source": "Show unencrypted connection warning",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "無暗号接続の警告ポップオーバーを表示する操作のアクセシビリティ名。",
+      "group_id": "P7A4-G124"
+    },
+    {
+      "key": "settings.wizard.username",
+      "source": "Username",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "接続ウィザード",
+      "context_note": "接続先サービスのユーザー名入力欄。",
+      "group_id": "P7A4-G125",
+      "reviewed_exact_candidates": [
+        {
+          "key": "signin.username",
+          "translation": "ユーザー名",
+          "source_sha256": "e3b89e9d33f88e523083d8b4436adcc3726c89e97fd3179a2e102d765d1b16ed",
+          "translation_sha256": "a7ba12bc530780250f1db8f351276c1e067f0724d268d48216fe6ab5f4756873"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "P7A4-G001",
+      "sources": [
+        "Local folders"
+      ],
+      "keys": [
+        "account.local_folders"
+      ],
+      "category": "アカウント一覧",
+      "context": "外部サーバーではなくローカルフォルダーのアカウント種別。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G002",
+      "sources": [
+        "Default (direct connection)"
+      ],
+      "keys": [
+        "account_proxy.default_direct"
+      ],
+      "category": "プロキシ",
+      "context": "アカウントのプロキシ選択で、既定の接続が直接接続であることを示す選択肢。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G003",
+      "sources": [
+        "Direct connection"
+      ],
+      "keys": [
+        "account_proxy.direct"
+      ],
+      "category": "プロキシ",
+      "context": "アカウントのプロキシを使わない直接接続の選択肢・状態。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G004",
+      "sources": [
+        "Connect through proxy"
+      ],
+      "keys": [
+        "account_proxy.label"
+      ],
+      "category": "プロキシ",
+      "context": "アカウントの通信経路に使うプロキシを選択する入力ラベル。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G005",
+      "sources": [
+        "Manage proxies"
+      ],
+      "keys": [
+        "account_proxy.manage"
+      ],
+      "category": "プロキシ",
+      "context": "利用可能なプロキシの管理画面へ移動するリンク。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G006",
+      "sources": [
+        "Save"
+      ],
+      "keys": [
+        "account_proxy.save"
+      ],
+      "category": "プロキシ",
+      "context": "当該アカウントのプロキシ選択を保存するボタン。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.common.save",
+          "translation": "保存",
+          "source_sha256": "1509f561f2416598629b886ad7d3c05a7e221e4e0675c84bbff4ee6d9e03913d",
+          "translation_sha256": "a3030bf8f16dc63c6b277564c68f78a3be5abe5f2907c51826dee7184ff793fd"
+        },
+        {
+          "key": "common.save",
+          "translation": "保存",
+          "source_sha256": "1509f561f2416598629b886ad7d3c05a7e221e4e0675c84bbff4ee6d9e03913d",
+          "translation_sha256": "a3030bf8f16dc63c6b277564c68f78a3be5abe5f2907c51826dee7184ff793fd"
+        },
+        {
+          "key": "js.compose.link.save",
+          "translation": "保存",
+          "source_sha256": "1509f561f2416598629b886ad7d3c05a7e221e4e0675c84bbff4ee6d9e03913d",
+          "translation_sha256": "a3030bf8f16dc63c6b277564c68f78a3be5abe5f2907c51826dee7184ff793fd"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G007",
+      "sources": [
+        "Proxy settings"
+      ],
+      "keys": [
+        "account_proxy.settings"
+      ],
+      "category": "プロキシ",
+      "context": "当該アカウントのプロキシ設定を開く操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G008",
+      "sources": [
+        "Connect through a proxy"
+      ],
+      "keys": [
+        "account_proxy.switch"
+      ],
+      "category": "プロキシ",
+      "context": "当該アカウントでプロキシ接続を有効にするスイッチのアクセシビリティ名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G009",
+      "sources": [
+        "Proxy"
+      ],
+      "keys": [
+        "account_proxy.title"
+      ],
+      "category": "プロキシ",
+      "context": "アカウント単位のプロキシ欄の見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G010",
+      "sources": [
+        "Add identity"
+      ],
+      "keys": [
+        "identities.add"
+      ],
+      "category": "差出人情報",
+      "context": "当該メールアカウントの差出人情報を追加する操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G011",
+      "sources": [
+        "Add an identity"
+      ],
+      "keys": [
+        "identities.add_title"
+      ],
+      "category": "差出人情報",
+      "context": "差出人情報を追加するフォーム見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G012",
+      "sources": [
+        "Back to the identities"
+      ],
+      "keys": [
+        "identities.back"
+      ],
+      "category": "差出人情報",
+      "context": "差出人情報一覧へ戻る操作のアクセシビリティ名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G013",
+      "sources": [
+        "Edit identity"
+      ],
+      "keys": [
+        "identities.edit"
+      ],
+      "category": "差出人情報",
+      "context": "当該差出人情報の編集操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G014",
+      "sources": [
+        "Email address"
+      ],
+      "keys": [
+        "identities.email"
+      ],
+      "category": "差出人情報",
+      "context": "差出人情報のメールアドレス入力欄。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "compose.from.email",
+          "translation": "メールアドレス",
+          "source_sha256": "f2488fd4ef4adbc6ac61300083f2c33980e48bb4bbf3c540ad760d61fc36f420",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G015",
+      "sources": [
+        "Encryption"
+      ],
+      "keys": [
+        "identities.encryption"
+      ],
+      "category": "差出人情報",
+      "context": "差出人情報に独立したSMTPの暗号化方式。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G016",
+      "sources": [
+        "Use for new messages"
+      ],
+      "keys": [
+        "identities.make_default"
+      ],
+      "category": "差出人情報",
+      "context": "新規メールに使用する差出人情報に設定する操作。現在状態のis_defaultとは別。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G017",
+      "sources": [
+        "(optional)"
+      ],
+      "keys": [
+        "identities.optional"
+      ],
+      "category": "差出人情報",
+      "context": "任意入力を示す共通の補助ラベル。連絡先・カレンダーなどでも使用される。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "calendar.forward.optional",
+          "translation": "（任意）",
+          "source_sha256": "0059798b7f7023e4d9e5c4595f7b9ba7ee64f69993ee524824d57e5a48b1228c",
+          "translation_sha256": "0446a198e168607700c6f65b2abec6a792f7f13416eadb23f0e0953c0118eb01"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G018",
+      "sources": [
+        "Another SMTP server"
+      ],
+      "keys": [
+        "identities.other_smtp"
+      ],
+      "category": "差出人情報",
+      "context": "アカウント既定の送信経路ではなく別のSMTPサーバーを使う選択肢。",
+      "reviewed_exact_candidates": [],
+      "technical_or_proper_names": "原文中の製品名・プロトコル名・技術識別子は用語集に従い保持し、周辺文言は別途判断。"
+    },
+    {
+      "id": "P7A4-G019",
+      "sources": [
+        "Password"
+      ],
+      "keys": [
+        "identities.password"
+      ],
+      "category": "差出人情報",
+      "context": "SMTP設定のパスワード欄。Gofer管理者サインイン等にも共用される。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "signin.password",
+          "translation": "パスワード",
+          "source_sha256": "e7cf3ef4f17c3999a94f2c6f612e8a888e5b1026878e4e19398b23bd38ec221a",
+          "translation_sha256": "d8b076148c939d9d2d6eb60458969c486794a4c0fcf0632be58fa5bf6d15aafa"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G020",
+      "sources": [
+        "Port"
+      ],
+      "keys": [
+        "identities.port"
+      ],
+      "category": "差出人情報",
+      "context": "差出人情報の外部SMTPサーバーのポート。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G021",
+      "sources": [
+        "Reply-To"
+      ],
+      "keys": [
+        "identities.reply_to"
+      ],
+      "category": "差出人情報",
+      "context": "差出人情報のReply-Toヘッダー入力欄。RFCヘッダー名として区別する。",
+      "reviewed_exact_candidates": [],
+      "english_maintenance_candidate": "Reply-ToはRFCヘッダー名として英字維持を検討。判断は翻訳レビューで行う。"
+    },
+    {
+      "id": "P7A4-G022",
+      "sources": [
+        "Send through"
+      ],
+      "keys": [
+        "identities.send_through"
+      ],
+      "category": "差出人情報",
+      "context": "差出人情報で利用する送信経路の選択欄。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G023",
+      "sources": [
+        "Change the sender name"
+      ],
+      "keys": [
+        "identities.sender_name_edit"
+      ],
+      "category": "差出人情報",
+      "context": "メールアカウントの差出人名を変更するフォーム見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G024",
+      "sources": [
+        "Sender name"
+      ],
+      "keys": [
+        "identities.sender_name_label"
+      ],
+      "category": "差出人情報",
+      "context": "差出人名を変更する画面の入力欄。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G025",
+      "sources": [
+        "Signature"
+      ],
+      "keys": [
+        "identities.signature"
+      ],
+      "category": "差出人情報",
+      "context": "差出人情報に使用する署名の選択欄。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.compose.signature.untitled",
+          "translation": "署名",
+          "source_sha256": "f1a73e2204a114077f988c9da98d7f8b604ab250496f25aeb3cbd153f5369c83",
+          "translation_sha256": "5bdb7e3aacfed5235d38603842da86b595d1b30fd132b6a451f162b0e5667f40"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G026",
+      "sources": [
+        "SMTP server"
+      ],
+      "keys": [
+        "identities.smtp_server"
+      ],
+      "category": "差出人情報",
+      "context": "差出人情報用の別SMTPサーバーの入力欄。",
+      "reviewed_exact_candidates": [],
+      "technical_or_proper_names": "原文中の製品名・プロトコル名・技術識別子は用語集に従い保持し、周辺文言は別途判断。"
+    },
+    {
+      "id": "P7A4-G027",
+      "sources": [
+        "Test"
+      ],
+      "keys": [
+        "identities.test"
+      ],
+      "category": "差出人情報",
+      "context": "別SMTPサーバーの接続テスト操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G028",
+      "sources": [
+        "Identities"
+      ],
+      "keys": [
+        "identities.title"
+      ],
+      "category": "差出人情報",
+      "context": "メールアカウントに属する差出人情報の管理画面見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G029",
+      "sources": [
+        "Unencrypted (admin exception)"
+      ],
+      "keys": [
+        "identities.unencrypted"
+      ],
+      "category": "差出人情報",
+      "context": "差出人情報の外部SMTP暗号化方式。平文は管理者の例外承認が必要。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G030",
+      "sources": [
+        "Use the account's signature"
+      ],
+      "keys": [
+        "identities.use_account_signature"
+      ],
+      "category": "差出人情報",
+      "context": "差出人情報の署名にアカウントの署名を使う選択肢。現在状態とは別。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G031",
+      "sources": [
+        "Username"
+      ],
+      "keys": [
+        "identities.username"
+      ],
+      "category": "差出人情報",
+      "context": "SMTPのユーザー名入力欄。Gofer初期設定や管理者サインインでも共用される。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "signin.username",
+          "translation": "ユーザー名",
+          "source_sha256": "e3b89e9d33f88e523083d8b4436adcc3726c89e97fd3179a2e102d765d1b16ed",
+          "translation_sha256": "a7ba12bc530780250f1db8f351276c1e067f0724d268d48216fe6ab5f4756873"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G032",
+      "sources": [
+        "Add anyway"
+      ],
+      "keys": [
+        "js.settings.account.add_anyway"
+      ],
+      "category": "接続テスト・保存",
+      "context": "接続テスト結果にかかわらず追加を続ける操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G033",
+      "sources": [
+        "Create anyway"
+      ],
+      "keys": [
+        "js.settings.account.create_anyway"
+      ],
+      "category": "接続テスト・保存",
+      "context": "接続テスト結果にかかわらず作成を続ける操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G034",
+      "sources": [
+        "Save anyway"
+      ],
+      "keys": [
+        "js.settings.account.save_anyway"
+      ],
+      "category": "接続テスト・保存",
+      "context": "接続テスト結果にかかわらず保存を続ける操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G035",
+      "sources": [
+        "Save changes"
+      ],
+      "keys": [
+        "js.settings.account.save_changes",
+        "settings.edit_account.save"
+      ],
+      "category": "接続テスト・保存",
+      "context": "既存アカウント編集画面で変更を保存するボタン。サーバー描画とJS更新で同じラベル。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.edit.save",
+          "translation": "変更を保存",
+          "source_sha256": "dd0ae7a5cbcf233968657563dce34639e681861e2df6d3f845c08d49981c0999",
+          "translation_sha256": "0488c153e8e099d24c7a91e9d4992fac6f4b6fb51f5baeb4baebab0857772add"
+        },
+        {
+          "key": "calendar.create.submit_edit",
+          "translation": "変更を保存",
+          "source_sha256": "dd0ae7a5cbcf233968657563dce34639e681861e2df6d3f845c08d49981c0999",
+          "translation_sha256": "0488c153e8e099d24c7a91e9d4992fac6f4b6fb51f5baeb4baebab0857772add"
+        },
+        {
+          "key": "js.calendar.create.save_changes",
+          "translation": "変更を保存",
+          "source_sha256": "dd0ae7a5cbcf233968657563dce34639e681861e2df6d3f845c08d49981c0999",
+          "translation_sha256": "0488c153e8e099d24c7a91e9d4992fac6f4b6fb51f5baeb4baebab0857772add"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G036",
+      "sources": [
+        "Skip test and add email"
+      ],
+      "keys": [
+        "js.settings.account.skip_add_email"
+      ],
+      "category": "接続テスト・保存",
+      "context": "接続テストを省略し既存アカウントにメールを追加する操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G037",
+      "sources": [
+        "Skip test and create"
+      ],
+      "keys": [
+        "js.settings.account.skip_create",
+        "settings.wizard.skip_test"
+      ],
+      "category": "接続テスト・保存",
+      "context": "追加画面で接続確認を省略してアカウントを作成するボタン。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G038",
+      "sources": [
+        "Skip test and save"
+      ],
+      "keys": [
+        "js.settings.account.skip_save",
+        "settings.edit_account.skip_test"
+      ],
+      "category": "接続テスト・保存",
+      "context": "編集画面で接続確認を省略して設定を保存するボタン。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G039",
+      "sources": [
+        "Same as the email address"
+      ],
+      "keys": [
+        "js.settings.account.username_same",
+        "settings.wizard.same_as_email"
+      ],
+      "category": "接続テスト・保存",
+      "context": "iCloud／JMAP設定のユーザー名入力例で、メールアドレスと同じことを示す。 接続設定のユーザー名入力例で、メールアドレスと同じことを示す。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G040",
+      "sources": [
+        "Calendar"
+      ],
+      "keys": [
+        "js.settings.reconnect.item.calendar"
+      ],
+      "category": "再接続",
+      "context": "再接続：再接続の未完了項目を列挙する表示（calendar）。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "app.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "js.app.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "calendar.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "settings.panes.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G041",
+      "sources": [
+        "Contacts"
+      ],
+      "keys": [
+        "js.settings.reconnect.item.contacts"
+      ],
+      "category": "再接続",
+      "context": "再接続：再接続の未完了項目を列挙する表示（contacts）。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "js.app.contacts",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "js.contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.contacts.provider_default",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.panes.contacts",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.section.contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G042",
+      "sources": [
+        "Mail"
+      ],
+      "keys": [
+        "js.settings.reconnect.item.mail"
+      ],
+      "category": "再接続",
+      "context": "再接続：再接続の未完了項目を列挙する表示（mail）。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "app.mail",
+          "translation": "メール",
+          "source_sha256": "07ed6ccf6bf6393d18684d1d4f774639d44c7d2d2895fd30491ccc50614ed4ea",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        },
+        {
+          "key": "js.app.mail",
+          "translation": "メール",
+          "source_sha256": "07ed6ccf6bf6393d18684d1d4f774639d44c7d2d2895fd30491ccc50614ed4ea",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G043",
+      "sources": [
+        "Account actions"
+      ],
+      "keys": [
+        "settings.account.actions"
+      ],
+      "category": "アカウント管理",
+      "context": "各アカウントの操作メニューのアクセシビリティ名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G044",
+      "sources": [
+        "Custom"
+      ],
+      "keys": [
+        "settings.account.color_custom"
+      ],
+      "category": "アカウント管理",
+      "context": "アカウントのマーカー色をカスタム指定する選択肢。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.appearance.custom",
+          "translation": "カスタム",
+          "source_sha256": "494ca78f7374e46fb2de9ad9f2dbd4aaae89b50b2ca044177a1566a59e06627e",
+          "translation_sha256": "517f5a984feaaf2eec7a37e4eba01f06a91a3e32f8b1fef08a759e52e0d77150"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G045",
+      "sources": [
+        "Delete"
+      ],
+      "keys": [
+        "settings.account.delete"
+      ],
+      "category": "アカウント管理",
+      "context": "アカウント操作メニューの削除操作。アドレス帳削除のtitleにも共用される。確認ダイアログの説明と対象を照合する。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        },
+        {
+          "key": "js.mail.card_field.deleteAction",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        },
+        {
+          "key": "js.mail.action.delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        },
+        {
+          "key": "mail.card_action.delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        },
+        {
+          "key": "calendar.delete",
+          "translation": "予定の削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "a14cee81840539828e5fdaa684234202412a3b5172a3cbd5aaf6d7937b66d341"
+        },
+        {
+          "key": "js.settings.address_book.delete_short",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G046",
+      "sources": [
+        "Delete Account"
+      ],
+      "keys": [
+        "settings.account.delete_title"
+      ],
+      "category": "アカウント管理",
+      "context": "アカウント削除の確認ダイアログ見出しと実行ボタン。ローカルデータへの影響は別の説明文に記載。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G047",
+      "sources": [
+        "Drag to reorder"
+      ],
+      "keys": [
+        "settings.account.drag"
+      ],
+      "category": "アカウント管理",
+      "context": "アカウントの表示順をドラッグで変更する操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G048",
+      "sources": [
+        "Edit"
+      ],
+      "keys": [
+        "settings.account.edit"
+      ],
+      "category": "アカウント管理",
+      "context": "当該接続アカウントの編集操作。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.compose.link.edit",
+          "translation": "編集",
+          "source_sha256": "464c4ffd019e1e9691dcf0537c797353ef2b1c1d4833d3d463e5b74ae4547344",
+          "translation_sha256": "11f9049ddab593adbbeccbad6d070f959cb4d60f41351acce2a9ead4281028b8"
+        },
+        {
+          "key": "contacts.action.edit",
+          "translation": "編集",
+          "source_sha256": "464c4ffd019e1e9691dcf0537c797353ef2b1c1d4833d3d463e5b74ae4547344",
+          "translation_sha256": "11f9049ddab593adbbeccbad6d070f959cb4d60f41351acce2a9ead4281028b8"
+        },
+        {
+          "key": "calendar.edit",
+          "translation": "予定の編集",
+          "source_sha256": "464c4ffd019e1e9691dcf0537c797353ef2b1c1d4833d3d463e5b74ae4547344",
+          "translation_sha256": "9350de2017cb4b6328b8173d4600ebafcdbd07ad29f753ddc1de60edb5a145d4"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G049",
+      "sources": [
+        "Identities"
+      ],
+      "keys": [
+        "settings.account.identities"
+      ],
+      "category": "アカウント管理",
+      "context": "当該アカウントの差出人情報管理を開くメニュー項目。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G050",
+      "sources": [
+        "Marker color"
+      ],
+      "keys": [
+        "settings.account.marker_color"
+      ],
+      "category": "アカウント管理",
+      "context": "アカウントを識別するマーカーの色設定。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G051",
+      "sources": [
+        "Move down"
+      ],
+      "keys": [
+        "settings.account.move_down"
+      ],
+      "category": "アカウント管理",
+      "context": "アカウントの一覧順を下へ移すメニュー操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G052",
+      "sources": [
+        "Move up"
+      ],
+      "keys": [
+        "settings.account.move_up"
+      ],
+      "category": "アカウント管理",
+      "context": "アカウントの一覧順を上へ移すメニュー操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G053",
+      "sources": [
+        "Enter the password"
+      ],
+      "keys": [
+        "settings.account.password.enter"
+      ],
+      "category": "アカウント管理",
+      "context": "接続先アカウントのパスワード入力を促す。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G054",
+      "sources": [
+        "Reconnect"
+      ],
+      "keys": [
+        "settings.account.reconnect"
+      ],
+      "category": "アカウント管理",
+      "context": "未設定の認証情報を補い再接続する。Gmail／OutlookはOAuth再サインイン、他は編集画面へ。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G055",
+      "sources": [
+        "Repair"
+      ],
+      "keys": [
+        "settings.account.repair"
+      ],
+      "category": "アカウント管理",
+      "context": "Gmailの修復・全再同期を開く操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G056",
+      "sources": [
+        "Start Repair"
+      ],
+      "keys": [
+        "settings.account.repair_start"
+      ],
+      "category": "アカウント管理",
+      "context": "Gmailの修復・全再同期を確認後に開始するボタン。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G057",
+      "sources": [
+        "Repair and Full Resync"
+      ],
+      "keys": [
+        "settings.account.repair_title"
+      ],
+      "category": "アカウント管理",
+      "context": "Gmailの修復・全再同期の確認ダイアログ見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G058",
+      "sources": [
+        "Retry"
+      ],
+      "keys": [
+        "settings.account.retry"
+      ],
+      "category": "アカウント管理",
+      "context": "当該アカウント操作の再試行。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.outgoing.retry",
+          "translation": "再試行",
+          "source_sha256": "942087cc2d41e01304b7195558d093d10c72af8e838c7556d6a02d471ee71852",
+          "translation_sha256": "fb6cc190949da044499f8bcfc763929640af9ae3a3e929b2d230f4e423b6482b"
+        },
+        {
+          "key": "calendar.retry",
+          "translation": "再試行",
+          "source_sha256": "942087cc2d41e01304b7195558d093d10c72af8e838c7556d6a02d471ee71852",
+          "translation_sha256": "fb6cc190949da044499f8bcfc763929640af9ae3a3e929b2d230f4e423b6482b"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G059",
+      "sources": [
+        "Calendar"
+      ],
+      "keys": [
+        "settings.account.service.calendar"
+      ],
+      "category": "アカウント管理",
+      "context": "アカウント管理：アカウントで有効なサービスの表示（calendar）。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "app.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "js.app.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "calendar.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "settings.panes.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G060",
+      "sources": [
+        "Contacts"
+      ],
+      "keys": [
+        "settings.account.service.contacts"
+      ],
+      "category": "アカウント管理",
+      "context": "アカウント管理：アカウントで有効なサービスの表示（contacts）。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "js.app.contacts",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "js.contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.contacts.provider_default",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.panes.contacts",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.section.contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G061",
+      "sources": [
+        "Email"
+      ],
+      "keys": [
+        "settings.account.service.email"
+      ],
+      "category": "アカウント管理",
+      "context": "アカウント管理：アカウントで有効なサービスの表示（email）。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.column.email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "contacts.field.email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "js.contacts.card_field.email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "js.contacts.column.email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "contacts.setup.match_email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "settings.panes.mail",
+          "translation": "メール",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G062",
+      "sources": [
+        "Service"
+      ],
+      "keys": [
+        "settings.account.service_heading"
+      ],
+      "category": "アカウント管理",
+      "context": "サービスの単数見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G063",
+      "sources": [
+        "Enabled services"
+      ],
+      "keys": [
+        "settings.account.services_heading"
+      ],
+      "category": "アカウント管理",
+      "context": "当該アカウントで有効なサービスの一覧見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G064",
+      "sources": [
+        "Test"
+      ],
+      "keys": [
+        "settings.account.test"
+      ],
+      "category": "アカウント管理",
+      "context": "既存アカウントの接続確認ダイアログを開く操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G065",
+      "sources": [
+        "Test Again"
+      ],
+      "keys": [
+        "settings.account.test_again"
+      ],
+      "category": "アカウント管理",
+      "context": "既存アカウントの接続確認ダイアログで再テスト。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G066",
+      "sources": [
+        "Test Account Connection"
+      ],
+      "keys": [
+        "settings.account.test_title"
+      ],
+      "category": "アカウント管理",
+      "context": "既存アカウントの接続確認ダイアログ見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G067",
+      "sources": [
+        "Try Again"
+      ],
+      "keys": [
+        "settings.account.try_again"
+      ],
+      "category": "アカウント管理",
+      "context": "アカウント関連操作の再試行。使用箇所を翻訳時に再確認する。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G068",
+      "sources": [
+        "Accounts"
+      ],
+      "keys": [
+        "settings.accounts.title"
+      ],
+      "category": "アカウント一覧",
+      "context": "接続済みアカウント一覧の見出し。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.section.accounts.title",
+          "translation": "アカウント",
+          "source_sha256": "8a7c8b67fe8bde8bb31f62db5896a1cd8c7bfa29ff7b86554a1ad2958c166e92",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G069",
+      "sources": [
+        "Display Name"
+      ],
+      "keys": [
+        "settings.add_account.display_name"
+      ],
+      "category": "アカウント追加",
+      "context": "接続アカウントの表示名入力欄。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G070",
+      "sources": [
+        "Email Address"
+      ],
+      "keys": [
+        "settings.add_account.email"
+      ],
+      "category": "アカウント追加",
+      "context": "接続アカウントのメールアドレス入力欄。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G071",
+      "sources": [
+        "Continue with Google"
+      ],
+      "keys": [
+        "settings.add_account.gmail_continue"
+      ],
+      "category": "アカウント追加",
+      "context": "Googleの認可フローへ進みGmailを接続する操作。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "signin.continue_google",
+          "translation": "Googleで続行",
+          "source_sha256": "cce937e891444a7417c696cdd80c0eed11deb383f3c42bdb8b591d5dfcaa398e",
+          "translation_sha256": "58f607fc4f1aec69899c8d8c35626e3c55a6962b955d8a21945a5da49d9cc490"
+        }
+      ],
+      "technical_or_proper_names": "原文中の製品名・プロトコル名・技術識別子は用語集に従い保持し、周辺文言は別途判断。"
+    },
+    {
+      "id": "P7A4-G072",
+      "sources": [
+        "Connect Gmail"
+      ],
+      "keys": [
+        "settings.add_account.gmail_title"
+      ],
+      "category": "アカウント追加",
+      "context": "Gmailを接続する画面の見出し。",
+      "reviewed_exact_candidates": [],
+      "technical_or_proper_names": "原文中の製品名・プロトコル名・技術識別子は用語集に従い保持し、周辺文言は別途判断。"
+    },
+    {
+      "id": "P7A4-G073",
+      "sources": [
+        "Continue with Microsoft"
+      ],
+      "keys": [
+        "settings.add_account.outlook_continue"
+      ],
+      "category": "アカウント追加",
+      "context": "Microsoftの認可フローへ進みOutlookを接続する操作。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "signin.continue_microsoft",
+          "translation": "Microsoftで続行",
+          "source_sha256": "8bb63cb3017dcce07999bf8c791bcef517979a3823370cee53a235cf6f8ea7c8",
+          "translation_sha256": "0d99f04458d71ddd1c8ddbf7aebba03f1f30fc44bea487e48dbf95d02adbcef2"
+        }
+      ],
+      "technical_or_proper_names": "原文中の製品名・プロトコル名・技術識別子は用語集に従い保持し、周辺文言は別途判断。"
+    },
+    {
+      "id": "P7A4-G074",
+      "sources": [
+        "Connect Outlook"
+      ],
+      "keys": [
+        "settings.add_account.outlook_title"
+      ],
+      "category": "アカウント追加",
+      "context": "Outlookを接続する画面の見出し。",
+      "reviewed_exact_candidates": [],
+      "technical_or_proper_names": "原文中の製品名・プロトコル名・技術識別子は用語集に従い保持し、周辺文言は別途判断。"
+    },
+    {
+      "id": "P7A4-G075",
+      "sources": [
+        "Add Account"
+      ],
+      "keys": [
+        "settings.add_account.title"
+      ],
+      "category": "アカウント追加",
+      "context": "接続アカウントの追加画面の見出し。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.add_account",
+          "translation": "アカウントを追加",
+          "source_sha256": "3d0d3f78acca7d0def0c881e924ececb285c1791711ab008ae5a0297e09a717a",
+          "translation_sha256": "5d121e5d4a3e7e7625ac07ce784c74d6312cd1809cac2dda07c3293310e102d9"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G076",
+      "sources": [
+        "Edit Account"
+      ],
+      "keys": [
+        "settings.edit_account.title"
+      ],
+      "category": "接続テスト・保存",
+      "context": "接続アカウントの編集画面の見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G077",
+      "sources": [
+        "Calendar"
+      ],
+      "keys": [
+        "settings.reconnect.calendar"
+      ],
+      "category": "再接続",
+      "context": "再接続：再接続の対象サービスを示す表示（calendar）。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "app.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "js.app.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "calendar.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "settings.panes.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G078",
+      "sources": [
+        "Contacts"
+      ],
+      "keys": [
+        "settings.reconnect.contacts"
+      ],
+      "category": "再接続",
+      "context": "再接続：再接続の対象サービスを示す表示（contacts）。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "js.app.contacts",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "js.contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.contacts.provider_default",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.panes.contacts",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.section.contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G079",
+      "sources": [
+        "Enter password"
+      ],
+      "keys": [
+        "settings.reconnect.enter_password"
+      ],
+      "category": "再接続",
+      "context": "再接続に必要なパスワードが単数の場合の入力案内。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G080",
+      "sources": [
+        "Enter passwords"
+      ],
+      "keys": [
+        "settings.reconnect.enter_passwords"
+      ],
+      "category": "再接続",
+      "context": "再接続に必要なパスワードが複数の場合の入力案内。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G081",
+      "sources": [
+        "Mail"
+      ],
+      "keys": [
+        "settings.reconnect.mail"
+      ],
+      "category": "再接続",
+      "context": "再接続：再接続の対象サービスを示す表示（mail）。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "app.mail",
+          "translation": "メール",
+          "source_sha256": "07ed6ccf6bf6393d18684d1d4f774639d44c7d2d2895fd30491ccc50614ed4ea",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        },
+        {
+          "key": "js.app.mail",
+          "translation": "メール",
+          "source_sha256": "07ed6ccf6bf6393d18684d1d4f774639d44c7d2d2895fd30491ccc50614ed4ea",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G082",
+      "sources": [
+        "Account details"
+      ],
+      "keys": [
+        "settings.wizard.account_details"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続アカウントの詳細を入力する手順見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G083",
+      "sources": [
+        "Add Email"
+      ],
+      "keys": [
+        "settings.wizard.add_email"
+      ],
+      "category": "接続ウィザード",
+      "context": "既存アカウントにメールを追加する画面の見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G084",
+      "sources": [
+        "Add email"
+      ],
+      "keys": [
+        "settings.wizard.add_email_button"
+      ],
+      "category": "接続ウィザード",
+      "context": "既存アカウントにメールを追加するボタン。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.add_email",
+          "translation": "メールアカウントを追加",
+          "source_sha256": "bfe6b5725f300b5b310b2248bf229999347c10b5fb03f9ca636b0ade2d097542",
+          "translation_sha256": "dbaba8830538c68672e9142420bf367d3852937a82d52ce5f9c3c7848e7ac51e"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G085",
+      "sources": [
+        "Add iCloud Account"
+      ],
+      "keys": [
+        "settings.wizard.add_icloud"
+      ],
+      "category": "接続ウィザード",
+      "context": "iCloudアカウントを追加する画面見出し。",
+      "reviewed_exact_candidates": [],
+      "technical_or_proper_names": "原文中の製品名・プロトコル名・技術識別子は用語集に従い保持し、周辺文言は別途判断。"
+    },
+    {
+      "id": "P7A4-G086",
+      "sources": [
+        "Add JMAP Account"
+      ],
+      "keys": [
+        "settings.wizard.add_jmap"
+      ],
+      "category": "接続ウィザード",
+      "context": "JMAPアカウントを追加する画面見出し。",
+      "reviewed_exact_candidates": [],
+      "technical_or_proper_names": "原文中の製品名・プロトコル名・技術識別子は用語集に従い保持し、周辺文言は別途判断。"
+    },
+    {
+      "id": "P7A4-G087",
+      "sources": [
+        "App-specific password"
+      ],
+      "keys": [
+        "settings.wizard.app_password"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続先サービスが発行するアプリ固有パスワード。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G088",
+      "sources": [
+        "Apple Account email"
+      ],
+      "keys": [
+        "settings.wizard.apple_email"
+      ],
+      "category": "接続ウィザード",
+      "context": "Apple Accountのメールアドレス入力欄。",
+      "reviewed_exact_candidates": [],
+      "technical_or_proper_names": "原文中の製品名・プロトコル名・技術識別子は用語集に従い保持し、周辺文言は別途判断。"
+    },
+    {
+      "id": "P7A4-G089",
+      "sources": [
+        "Automatic settings"
+      ],
+      "keys": [
+        "settings.wizard.automatic"
+      ],
+      "category": "接続ウィザード",
+      "context": "メール接続設定の自動検出カードの見出し。認証成功の保証ではない。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G090",
+      "sources": [
+        "Back"
+      ],
+      "keys": [
+        "settings.wizard.back"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続ウィザードで前の手順へ戻る操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G091",
+      "sources": [
+        "Calendar"
+      ],
+      "keys": [
+        "settings.wizard.calendar"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続ウィザードのカレンダーサービス手順。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "app.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "js.app.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "calendar.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        },
+        {
+          "key": "settings.panes.calendar",
+          "translation": "カレンダー",
+          "source_sha256": "d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474",
+          "translation_sha256": "e6f6d06c444531e329f2862930b7f343dcabb882ff47d6617a27006bb03f3e10"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G092",
+      "sources": [
+        "Check the connection"
+      ],
+      "keys": [
+        "settings.wizard.check_connection"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続設定を確認するウィザードの手順名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G093",
+      "sources": [
+        "Contacts"
+      ],
+      "keys": [
+        "settings.wizard.contacts"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続ウィザードの連絡先サービス手順。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "js.app.contacts",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "js.contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.contacts.provider_default",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.panes.contacts",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        },
+        {
+          "key": "settings.section.contacts.title",
+          "translation": "連絡先",
+          "source_sha256": "b450645debe2cf0a590edd7f78d36eccd465027d389652dc30d6350542587c04",
+          "translation_sha256": "fd30cff313eb044388f98a4130b3d26cd9efa07541f46886e8c78321a1203e3a"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G094",
+      "sources": [
+        "Continue to Contacts"
+      ],
+      "keys": [
+        "settings.wizard.continue_contacts"
+      ],
+      "category": "接続ウィザード",
+      "context": "メール設定から連絡先設定に進む操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G095",
+      "sources": [
+        "Create account"
+      ],
+      "keys": [
+        "settings.wizard.create"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続アカウントを作成する操作。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "dav.create_account",
+          "translation": "アカウントを作成",
+          "source_sha256": "798ca2ce18bf2038bc13aaa33ebfe6db7020df5b4bba40f68e21462a9207db3d",
+          "translation_sha256": "cf9255ffd54d3e2310d1fd34f954c7979db8c6ea9daa7fd07f3f01cfb4f8b149"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G096",
+      "sources": [
+        "Discover settings"
+      ],
+      "keys": [
+        "settings.wizard.discover"
+      ],
+      "category": "接続ウィザード",
+      "context": "メールアドレス等から接続設定候補を検出する操作。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.settings.discovery.discover",
+          "translation": "設定を検出",
+          "source_sha256": "8e37b33891e2278e7e1daac542cdb9a9c658501605ea1f5c801c850950297ec4",
+          "translation_sha256": "4e1d889d4b697c1bbd688362112269db528ec67eaf53c53dbf001d0cee56ae27"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G097",
+      "sources": [
+        "Email"
+      ],
+      "keys": [
+        "settings.wizard.email"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続ウィザードのメールサービス手順。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.column.email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "contacts.field.email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "js.contacts.card_field.email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "js.contacts.column.email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "contacts.setup.match_email",
+          "translation": "メールアドレス",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "dd4433300c45394f81187ad61126b91c56d9a72fc4a207dc0db72c371048f48a"
+        },
+        {
+          "key": "settings.panes.mail",
+          "translation": "メール",
+          "source_sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G098",
+      "sources": [
+        "Encryption"
+      ],
+      "keys": [
+        "settings.wizard.encryption"
+      ],
+      "category": "接続ウィザード",
+      "context": "受信／送信サーバーの暗号化方式の入力欄。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G099",
+      "sources": [
+        "IMAP Host"
+      ],
+      "keys": [
+        "settings.wizard.imap_host"
+      ],
+      "category": "接続ウィザード",
+      "context": "受信IMAPサーバーのホスト入力欄。",
+      "reviewed_exact_candidates": [],
+      "technical_or_proper_names": "原文中の製品名・プロトコル名・技術識別子は用語集に従い保持し、周辺文言は別途判断。"
+    },
+    {
+      "id": "P7A4-G100",
+      "sources": [
+        "IMAP settings"
+      ],
+      "keys": [
+        "settings.wizard.imap_settings"
+      ],
+      "category": "接続ウィザード",
+      "context": "受信サーバーのIMAP設定手順。",
+      "reviewed_exact_candidates": [],
+      "technical_or_proper_names": "原文中の製品名・プロトコル名・技術識別子は用語集に従い保持し、周辺文言は別途判断。"
+    },
+    {
+      "id": "P7A4-G101",
+      "sources": [
+        "Incoming Mail"
+      ],
+      "keys": [
+        "settings.wizard.incoming_mail"
+      ],
+      "category": "接続ウィザード",
+      "context": "メールの受信設定セクション見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G102",
+      "sources": [
+        "Login"
+      ],
+      "keys": [
+        "settings.wizard.login"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続先のログイン情報を入力する欄または見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G103",
+      "sources": [
+        "Mail sync"
+      ],
+      "keys": [
+        "settings.wizard.mail_sync"
+      ],
+      "category": "接続ウィザード",
+      "context": "メール同期の設定手順。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G104",
+      "sources": [
+        "Method"
+      ],
+      "keys": [
+        "settings.wizard.method"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続ウィザードでの方式選択欄。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G105",
+      "sources": [
+        "Name and email"
+      ],
+      "keys": [
+        "settings.wizard.name_email"
+      ],
+      "category": "接続ウィザード",
+      "context": "アカウント詳細手順の名前・メールアドレス入力の補足。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.list.sender.both",
+          "translation": "名前とメールアドレス",
+          "source_sha256": "9024f54b7c454f43e7ba84671410ad204f93bd7e59a64faf66350f5192247fd6",
+          "translation_sha256": "2a228a47794048ece4d5562891ced58307751034bd8f806c1791bc1b30c0326e"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G106",
+      "sources": [
+        "(optional)"
+      ],
+      "keys": [
+        "settings.wizard.optional"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続設定の任意入力を示す補助ラベル。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "calendar.forward.optional",
+          "translation": "（任意）",
+          "source_sha256": "0059798b7f7023e4d9e5c4595f7b9ba7ee64f69993ee524824d57e5a48b1228c",
+          "translation_sha256": "0446a198e168607700c6f65b2abec6a792f7f13416eadb23f0e0953c0118eb01"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G107",
+      "sources": [
+        "Password"
+      ],
+      "keys": [
+        "settings.wizard.password"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続先アカウントのパスワード入力欄。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "signin.password",
+          "translation": "パスワード",
+          "source_sha256": "e7cf3ef4f17c3999a94f2c6f612e8a888e5b1026878e4e19398b23bd38ec221a",
+          "translation_sha256": "d8b076148c939d9d2d6eb60458969c486794a4c0fcf0632be58fa5bf6d15aafa"
+        }
+      ]
+    },
+    {
+      "id": "P7A4-G108",
+      "sources": [
+        "Password or API token"
+      ],
+      "keys": [
+        "settings.wizard.password_or_token"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続先のパスワードまたはAPIトークンの入力欄。",
+      "reviewed_exact_candidates": [],
+      "technical_or_proper_names": "原文中の製品名・プロトコル名・技術識別子は用語集に従い保持し、周辺文言は別途判断。"
+    },
+    {
+      "id": "P7A4-G109",
+      "sources": [
+        "Port"
+      ],
+      "keys": [
+        "settings.wizard.port"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続先サーバーのポート入力欄。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G110",
+      "sources": [
+        "Sending Mail"
+      ],
+      "keys": [
+        "settings.wizard.sending_mail"
+      ],
+      "category": "接続ウィザード",
+      "context": "メールの送信設定セクション見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G111",
+      "sources": [
+        "Server"
+      ],
+      "keys": [
+        "settings.wizard.server"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続先サーバーの入力欄。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G112",
+      "sources": [
+        "Server address"
+      ],
+      "keys": [
+        "settings.wizard.server_address"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続先サーバーアドレスの入力欄。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G113",
+      "sources": [
+        "Server and login"
+      ],
+      "keys": [
+        "settings.wizard.server_login"
+      ],
+      "category": "接続ウィザード",
+      "context": "JMAPなどのサーバーとログイン設定の手順見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G114",
+      "sources": [
+        "Server address or session URL"
+      ],
+      "keys": [
+        "settings.wizard.server_or_session"
+      ],
+      "category": "接続ウィザード",
+      "context": "JMAP接続のサーバーアドレスまたはセッションURL入力欄。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G115",
+      "sources": [
+        "Services"
+      ],
+      "keys": [
+        "settings.wizard.services"
+      ],
+      "category": "接続ウィザード",
+      "context": "メール・連絡先・カレンダーのサービス一覧見出し。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G116",
+      "sources": [
+        "SMTP Host"
+      ],
+      "keys": [
+        "settings.wizard.smtp_host"
+      ],
+      "category": "接続ウィザード",
+      "context": "送信SMTPサーバーのホスト入力欄。",
+      "reviewed_exact_candidates": [],
+      "technical_or_proper_names": "原文中の製品名・プロトコル名・技術識別子は用語集に従い保持し、周辺文言は別途判断。"
+    },
+    {
+      "id": "P7A4-G117",
+      "sources": [
+        "SMTP Password"
+      ],
+      "keys": [
+        "settings.wizard.smtp_password"
+      ],
+      "category": "接続ウィザード",
+      "context": "送信SMTP用のパスワード入力欄。",
+      "reviewed_exact_candidates": [],
+      "technical_or_proper_names": "原文中の製品名・プロトコル名・技術識別子は用語集に従い保持し、周辺文言は別途判断。"
+    },
+    {
+      "id": "P7A4-G118",
+      "sources": [
+        "SMTP settings"
+      ],
+      "keys": [
+        "settings.wizard.smtp_settings"
+      ],
+      "category": "接続ウィザード",
+      "context": "送信サーバーのSMTP設定手順。",
+      "reviewed_exact_candidates": [],
+      "technical_or_proper_names": "原文中の製品名・プロトコル名・技術識別子は用語集に従い保持し、周辺文言は別途判断。"
+    },
+    {
+      "id": "P7A4-G119",
+      "sources": [
+        "SMTP Username"
+      ],
+      "keys": [
+        "settings.wizard.smtp_username"
+      ],
+      "category": "接続ウィザード",
+      "context": "送信SMTP用のユーザー名入力欄。",
+      "reviewed_exact_candidates": [],
+      "technical_or_proper_names": "原文中の製品名・プロトコル名・技術識別子は用語集に従い保持し、周辺文言は別途判断。"
+    },
+    {
+      "id": "P7A4-G120",
+      "sources": [
+        "Test again"
+      ],
+      "keys": [
+        "settings.wizard.test_again"
+      ],
+      "category": "接続ウィザード",
+      "context": "アカウント設定ウィザードの接続確認を再実行。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G121",
+      "sources": [
+        "Test and create"
+      ],
+      "keys": [
+        "settings.wizard.test_create"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続確認後にアカウント作成する操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G122",
+      "sources": [
+        "Test and save"
+      ],
+      "keys": [
+        "settings.wizard.test_save"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続確認後に設定を保存する操作。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G123",
+      "sources": [
+        "Unencrypted (admin exception)"
+      ],
+      "keys": [
+        "settings.wizard.unencrypted"
+      ],
+      "category": "接続ウィザード",
+      "context": "受信または送信の暗号化方式選択肢。平文は管理者による例外承認が必要。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G124",
+      "sources": [
+        "Show unencrypted connection warning"
+      ],
+      "keys": [
+        "settings.wizard.unencrypted_warning_label"
+      ],
+      "category": "接続ウィザード",
+      "context": "無暗号接続の警告ポップオーバーを表示する操作のアクセシビリティ名。",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A4-G125",
+      "sources": [
+        "Username"
+      ],
+      "keys": [
+        "settings.wizard.username"
+      ],
+      "category": "接続ウィザード",
+      "context": "接続先サービスのユーザー名入力欄。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "signin.username",
+          "translation": "ユーザー名",
+          "source_sha256": "e3b89e9d33f88e523083d8b4436adcc3726c89e97fd3179a2e102d765d1b16ed",
+          "translation_sha256": "a7ba12bc530780250f1db8f351276c1e067f0724d268d48216fe6ab5f4756873"
+        }
+      ]
+    }
+  ],
+  "same_source_different_uses": [
+    {
+      "source": "Encryption",
+      "groups": [
+        "P7A4-G015",
+        "P7A4-G098"
+      ],
+      "note": "機能・操作対象・表示箇所が異なるため分離。各グループのcontextを参照し訳の共通化は後で判断。"
+    },
+    {
+      "source": "(optional)",
+      "groups": [
+        "P7A4-G017",
+        "P7A4-G106"
+      ],
+      "note": "機能・操作対象・表示箇所が異なるため分離。各グループのcontextを参照し訳の共通化は後で判断。"
+    },
+    {
+      "source": "Password",
+      "groups": [
+        "P7A4-G019",
+        "P7A4-G107"
+      ],
+      "note": "機能・操作対象・表示箇所が異なるため分離。各グループのcontextを参照し訳の共通化は後で判断。"
+    },
+    {
+      "source": "Port",
+      "groups": [
+        "P7A4-G020",
+        "P7A4-G109"
+      ],
+      "note": "機能・操作対象・表示箇所が異なるため分離。各グループのcontextを参照し訳の共通化は後で判断。"
+    },
+    {
+      "source": "Test",
+      "groups": [
+        "P7A4-G027",
+        "P7A4-G064"
+      ],
+      "note": "機能・操作対象・表示箇所が異なるため分離。各グループのcontextを参照し訳の共通化は後で判断。"
+    },
+    {
+      "source": "Identities",
+      "groups": [
+        "P7A4-G028",
+        "P7A4-G049"
+      ],
+      "note": "機能・操作対象・表示箇所が異なるため分離。各グループのcontextを参照し訳の共通化は後で判断。"
+    },
+    {
+      "source": "Unencrypted (admin exception)",
+      "groups": [
+        "P7A4-G029",
+        "P7A4-G123"
+      ],
+      "note": "機能・操作対象・表示箇所が異なるため分離。各グループのcontextを参照し訳の共通化は後で判断。"
+    },
+    {
+      "source": "Username",
+      "groups": [
+        "P7A4-G031",
+        "P7A4-G125"
+      ],
+      "note": "機能・操作対象・表示箇所が異なるため分離。各グループのcontextを参照し訳の共通化は後で判断。"
+    },
+    {
+      "source": "Calendar",
+      "groups": [
+        "P7A4-G040",
+        "P7A4-G059",
+        "P7A4-G077",
+        "P7A4-G091"
+      ],
+      "note": "機能・操作対象・表示箇所が異なるため分離。各グループのcontextを参照し訳の共通化は後で判断。"
+    },
+    {
+      "source": "Contacts",
+      "groups": [
+        "P7A4-G041",
+        "P7A4-G060",
+        "P7A4-G078",
+        "P7A4-G093"
+      ],
+      "note": "機能・操作対象・表示箇所が異なるため分離。各グループのcontextを参照し訳の共通化は後で判断。"
+    },
+    {
+      "source": "Mail",
+      "groups": [
+        "P7A4-G042",
+        "P7A4-G081"
+      ],
+      "note": "機能・操作対象・表示箇所が異なるため分離。各グループのcontextを参照し訳の共通化は後で判断。"
+    },
+    {
+      "source": "Email",
+      "groups": [
+        "P7A4-G061",
+        "P7A4-G097"
+      ],
+      "note": "機能・操作対象・表示箇所が異なるため分離。各グループのcontextを参照し訳の共通化は後で判断。"
+    }
+  ],
+  "related_keys": [
+    {
+      "kind": "sentence_assembly",
+      "keys": [
+        "settings.wizard.incoming",
+        "settings.wizard.outgoing",
+        "settings.reconnect.edit_note_one",
+        "settings.reconnect.edit_note_many"
+      ],
+      "note": "前2キーは手順名と再接続案内の部品に共用。後2キーは対象外。"
+    },
+    {
+      "kind": "state_action",
+      "keys": [
+        "identities.is_default",
+        "identities.make_default",
+        "identities.default"
+      ],
+      "note": "新規メールに使われる状態と設定操作を区別。defaultは対象外。"
+    },
+    {
+      "kind": "signature_state_action",
+      "keys": [
+        "identities.use_account_signature",
+        "identities.uses_account_signature"
+      ],
+      "note": "署名の選択と現在状態を区別。"
+    },
+    {
+      "kind": "connection_test",
+      "keys": [
+        "settings.account.test.checking_incoming",
+        "settings.account.test.checking_outgoing",
+        "settings.account.test.checking_service"
+      ],
+      "note": "IMAP受信とSMTP送信、プロバイダーAPIの確認表示を区別。checking_serviceは対象外。"
+    },
+    {
+      "kind": "deletion",
+      "keys": [
+        "settings.account.delete",
+        "settings.account.delete_title",
+        "settings.account.delete_before",
+        "settings.account.delete_after",
+        "settings.account.delete_dav_before",
+        "settings.account.delete_dav_after"
+      ],
+      "note": "削除操作と対象外の影響説明を併せて確認。"
+    },
+    {
+      "kind": "plural_related",
+      "keys": [
+        "settings.reconnect.enter_password",
+        "settings.reconnect.enter_passwords",
+        "settings.reconnect.pending_passwords"
+      ],
+      "note": "単数・複数の入力案内。pending_passwordsは対象外。155キー自体に.one／.otherはない。"
+    },
+    {
+      "kind": "security",
+      "keys": [
+        "identities.unencrypted",
+        "settings.wizard.unencrypted",
+        "settings.wizard.unencrypted_warning_label",
+        "settings.wizard.unencrypted_warning"
+      ],
+      "note": "無暗号の選択肢と警告表示操作、対象外の警告説明を区別。"
+    }
+  ],
+  "proposed_batches": [
+    {
+      "id": "P7-A4-1",
+      "description": "差出人情報、プロキシ、アカウント管理・再接続",
+      "dependency": "先行バッチなし。正本用語集およびP7-A1〜A3確定訳を参照。",
+      "groups": [
+        "P7A4-G001",
+        "P7A4-G002",
+        "P7A4-G003",
+        "P7A4-G004",
+        "P7A4-G005",
+        "P7A4-G006",
+        "P7A4-G007",
+        "P7A4-G008",
+        "P7A4-G009",
+        "P7A4-G010",
+        "P7A4-G011",
+        "P7A4-G012",
+        "P7A4-G013",
+        "P7A4-G014",
+        "P7A4-G015",
+        "P7A4-G016",
+        "P7A4-G017",
+        "P7A4-G018",
+        "P7A4-G019",
+        "P7A4-G020",
+        "P7A4-G021",
+        "P7A4-G022",
+        "P7A4-G023",
+        "P7A4-G024",
+        "P7A4-G025",
+        "P7A4-G026",
+        "P7A4-G027",
+        "P7A4-G028",
+        "P7A4-G029",
+        "P7A4-G030",
+        "P7A4-G031",
+        "P7A4-G040",
+        "P7A4-G041",
+        "P7A4-G042",
+        "P7A4-G043",
+        "P7A4-G044",
+        "P7A4-G045",
+        "P7A4-G046",
+        "P7A4-G047",
+        "P7A4-G048",
+        "P7A4-G049",
+        "P7A4-G050",
+        "P7A4-G051",
+        "P7A4-G052",
+        "P7A4-G053",
+        "P7A4-G054",
+        "P7A4-G055",
+        "P7A4-G056",
+        "P7A4-G057",
+        "P7A4-G058",
+        "P7A4-G059",
+        "P7A4-G060",
+        "P7A4-G061",
+        "P7A4-G062",
+        "P7A4-G063",
+        "P7A4-G064",
+        "P7A4-G065",
+        "P7A4-G066",
+        "P7A4-G067",
+        "P7A4-G068",
+        "P7A4-G077",
+        "P7A4-G078",
+        "P7A4-G079",
+        "P7A4-G080",
+        "P7A4-G081"
+      ],
+      "group_count": 65,
+      "key_count": 65
+    },
+    {
+      "id": "P7-A4-2",
+      "description": "アカウント追加、接続ウィザード、接続確認・保存",
+      "dependency": "P7-A4-1のアカウント、差出人、プロキシ、接続・再接続の用語を参照。",
+      "groups": [
+        "P7A4-G032",
+        "P7A4-G033",
+        "P7A4-G034",
+        "P7A4-G035",
+        "P7A4-G036",
+        "P7A4-G037",
+        "P7A4-G038",
+        "P7A4-G039",
+        "P7A4-G069",
+        "P7A4-G070",
+        "P7A4-G071",
+        "P7A4-G072",
+        "P7A4-G073",
+        "P7A4-G074",
+        "P7A4-G075",
+        "P7A4-G076",
+        "P7A4-G082",
+        "P7A4-G083",
+        "P7A4-G084",
+        "P7A4-G085",
+        "P7A4-G086",
+        "P7A4-G087",
+        "P7A4-G088",
+        "P7A4-G089",
+        "P7A4-G090",
+        "P7A4-G091",
+        "P7A4-G092",
+        "P7A4-G093",
+        "P7A4-G094",
+        "P7A4-G095",
+        "P7A4-G096",
+        "P7A4-G097",
+        "P7A4-G098",
+        "P7A4-G099",
+        "P7A4-G100",
+        "P7A4-G101",
+        "P7A4-G102",
+        "P7A4-G103",
+        "P7A4-G104",
+        "P7A4-G105",
+        "P7A4-G106",
+        "P7A4-G107",
+        "P7A4-G108",
+        "P7A4-G109",
+        "P7A4-G110",
+        "P7A4-G111",
+        "P7A4-G112",
+        "P7A4-G113",
+        "P7A4-G114",
+        "P7A4-G115",
+        "P7A4-G116",
+        "P7A4-G117",
+        "P7A4-G118",
+        "P7A4-G119",
+        "P7A4-G120",
+        "P7A4-G121",
+        "P7A4-G122",
+        "P7A4-G123",
+        "P7A4-G124",
+        "P7A4-G125"
+      ],
+      "group_count": 60,
+      "key_count": 64
+    }
+  ],
+  "stale_reviewed_exact_matches": []
+}
