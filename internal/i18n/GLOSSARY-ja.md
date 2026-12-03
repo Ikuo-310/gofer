@@ -54,6 +54,31 @@ These are the standard Japanese terms for Gofer's interface. Keep new messages c
 | Use for new messages | 新規メールに使用 | Action that selects the sender identity for new messages; distinguish from its current state and sender selection for replies. |
 | Reply-To | Reply-To | Preserve the RFC mail header name in English. |
 
+## Mail rules
+
+These terms apply to Gofer's mail rules in the indicated contexts, not to every use of the English word.
+
+| English | 日本語 | Usage |
+|---|---|---|
+| Active | ルールを有効にする | Enables automatic application to new mail; an inactive rule can still be run by hand. |
+| Activity / Clear activity / Rule activity | 実行履歴 / 実行履歴を消去 / ルールの実行履歴 | Only mail rule execution history. General activity remains「アクティビティ」; mail history associated with contacts is「メール履歴」. The existing js.settings.rules.clear wording remains a follow-up consistency item. |
+| Action / Actions | 操作 | A rule action on mail or its action filter; not every use of Action. |
+| Change | 一括操作 | Selection menu for enabling, ordering, categories, export and deletion of rules. |
+| Add categories / Remove categories | カテゴリを追加 / カテゴリを外す | Categories organize rules, unlike labels on mail. Removing categories removes their association with selected rules, not the categories themselves. |
+| Text to compare with / What to test / How to compare | 比較する文字列 / 比較する項目 / 比較方法 | Accessible labels for the comparison value, message field and operator. |
+| contains / doesn't contain | 含む / 含まない | Standalone choices for text comparison. |
+| starts with / ends with | 先頭が一致する / 末尾が一致する | Standalone choices for prefix and suffix comparison. |
+| is / isn't | 一致する / 一致しない | Complete match or non-match of text, and membership or non-membership of a folder. |
+| matches pattern | 正規表現に一致する | Go regular-expression matching, not a simple wildcard. |
+| In the message's account | メールと同じアカウント | Resolve a role folder in the account containing the message. |
+| New rule | ルールの新規作成 | Heading for creating a rule. |
+| Progress | 進捗状況 | Accessible label for the manual rule run's progress bar. |
+| Stop here | 一致時に後続ルールを適用しない | After the current rule's actions, stop later rules for the matched message; distinct from stopping a manual run. |
+
+Comparison field, operator and value are separate controls in that order. Operator choices stand alone rather than depending on a Japanese sentence fragment. Text comparisons ignore case; a positive comparison holds if any value matches and a negative one holds if none matches. Keep later explanations consistent with this behavior.
+
+In rule management, Turn on / Turn off are「有効にする／無効にする」and the status filter's Turned on / Turned off are「有効／無効」. All accounts sets rule scope; Any account / Any action / Any category leave the corresponding list filter unrestricted. Export applies either to all rules or the selection, with the same「エクスポート」label where context makes the scope clear. Import adds rules after existing ones after preview and confirmation; it does not replace them.
+
 ## Accounts, contacts, calendar
 
 | English | 日本語 | Usage |
