@@ -449,7 +449,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Avatar checks | プロフィール画像のチェック | Administration's avatar diagnostics. |
 | Require password change | パスワードの変更を要求 | An administrator requires another Gofer user to change their password. |
 | Instance policy / Management policy | システム全体のポリシー / 管理者向けポリシー | Authentication requirements by scope; distinguish from a user's individual requirement. |
-| Pending (user) | 招待承認待ち | A Gofer user whose enrollment is pending. An invitation may also be unissued, expired or revoked; distinguish the invitation's own state. |
+| Pending (user; 移行中 / migration in progress) | 登録待ち / 招待承認待ち | The approved G507 `admin.users.stat.pending` is「登録待ち」. G516 `admin.value.pending` still has the previously reviewed「招待承認待ち」; its change to「登録待ち」and translation-hash update are approved but deferred to a separate follow-up. Enrollment status is independent of invitation-token validity, which can be unissued, active, expired or revoked. Do not claim the two labels are unified yet. Pending for queued work remains「実行待ち」. |
 | Idle / Waiting / Pending (processing) | 停止中 / 待機中 / 実行待ち | A diagnostic run that is not running, a process waiting, and queued work respectively. Keep the server and JS Idle labels consistent. |
 | Verifying… | 本人確認中… | Additional administrator identity verification in progress. |
 | Latest administrative changes | 最新の管理操作履歴 | The management overview's recent administrative history. For recorded administrative changes,「管理操作履歴」is a reference term, not approval of other untranslated keys. |
@@ -457,3 +457,18 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Security activity settings | セキュリティの履歴設定 | Security-history retention settings. |
 | Domain brand fallback / Website icon fallback | ドメインブランドによる代替 / Webサイトのアイコンによる代替 | Avatar provider roles for BIMI and the website icon. |
 | Primary hash lookup / Open hash fallback | 優先ハッシュ検索 / オープンなハッシュ検索による代替 | Avatar provider roles for Gravatar and Libravatar respectively. |
+
+## Administration: users, groups and sessions
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Sign out / Sign out everywhere (admin action) | セッションを無効化 / すべてのセッションを無効化 | An administrator ends another user's individual session or all their sessions. A person's voluntary sign-out remains「サインアウト」. |
+| Remove from group / Remove selected | グループから外す / 選択したメンバーを外す | Remove group membership, not the user's account. |
+| Remove two-factor requirement / Require two-factor | 2段階認証の必須設定を解除 / 2段階認証を必須にする | Change an administrator-imposed requirement; removing the requirement does not delete enrolled credentials. Distinguish two-step verification, two-factor authentication and multi-factor authentication by actual policy and usage. |
+| Still to set up two-factor | 2段階認証の設定待ち | A user has not finished required two-factor setup. |
+| Allowed servers / Mail sync off | サーバー許可リスト / メール同期無効 | The mail account's allowlist application status and its mail-sync setting respectively. |
+| Linked sign-in accounts | 関連付け済みのサインインID | External identities linked for sign-in, distinct from Gofer users and connected mail accounts. |
+| Application identity and invitation state | サインインIDと招待の状態 | The user-list description distinguishes the Gofer sign-in identity and the invitation state. |
+| Never used / Signed in (session count) | 未使用 / 有効なセッション数 | A missing last-used time and a count of currently valid sessions. Signed in as a time field remains「サインイン日時」. |
+| Changed / Will change / Left out | 変更済みのユーザー / 変更対象のユーザー / 対象外のユーザー | The bulk-action result, preview target and excluded people respectively. |
+| Change (user bulk actions) | 一括操作 | Opens the menu of actions on selected users. |
