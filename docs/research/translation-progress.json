@@ -8528,7 +8528,7 @@
     "contacts.activity.recent": {
       "status": "reviewed",
       "source_sha256": "6cb44b56336af70b050861cb4617a0d729c872fe8206e1104c26edad0b79cb7a",
-      "translation_sha256": "8a75b6925a7c44e2fe0ac38ecdd12b0e107393fba3075be6e0fb74cc89a0ce81"
+      "translation_sha256": "79c4b9d853908e65c101d6e31416b5d911650b9528b053fabd64211c343e750f"
     },
     "contacts.activity.top": {
       "status": "reviewed",
@@ -8653,27 +8653,27 @@
     "contacts.column.date": {
       "status": "reviewed",
       "source_sha256": "b7d2863247e0230fc402347740098d2e3f799aae27be97da0936e97aca77e16c",
-      "translation_sha256": "7e6d5885a6902aa99866ba56db01b172d8d449d2976dfdd045ccff55a2b1c5b4"
+      "translation_sha256": "79c4b9d853908e65c101d6e31416b5d911650b9528b053fabd64211c343e750f"
     },
     "contacts.sort.last_interaction": {
       "status": "reviewed",
       "source_sha256": "b7d2863247e0230fc402347740098d2e3f799aae27be97da0936e97aca77e16c",
-      "translation_sha256": "7e6d5885a6902aa99866ba56db01b172d8d449d2976dfdd045ccff55a2b1c5b4"
+      "translation_sha256": "79c4b9d853908e65c101d6e31416b5d911650b9528b053fabd64211c343e750f"
     },
     "js.contacts.card_field.date": {
       "status": "reviewed",
       "source_sha256": "b7d2863247e0230fc402347740098d2e3f799aae27be97da0936e97aca77e16c",
-      "translation_sha256": "7e6d5885a6902aa99866ba56db01b172d8d449d2976dfdd045ccff55a2b1c5b4"
+      "translation_sha256": "79c4b9d853908e65c101d6e31416b5d911650b9528b053fabd64211c343e750f"
     },
     "js.contacts.column.date": {
       "status": "reviewed",
       "source_sha256": "b7d2863247e0230fc402347740098d2e3f799aae27be97da0936e97aca77e16c",
-      "translation_sha256": "7e6d5885a6902aa99866ba56db01b172d8d449d2976dfdd045ccff55a2b1c5b4"
+      "translation_sha256": "79c4b9d853908e65c101d6e31416b5d911650b9528b053fabd64211c343e750f"
     },
     "js.contacts.sort.last_interaction": {
       "status": "reviewed",
       "source_sha256": "b7d2863247e0230fc402347740098d2e3f799aae27be97da0936e97aca77e16c",
-      "translation_sha256": "7e6d5885a6902aa99866ba56db01b172d8d449d2976dfdd045ccff55a2b1c5b4"
+      "translation_sha256": "79c4b9d853908e65c101d6e31416b5d911650b9528b053fabd64211c343e750f"
     },
     "contacts.column.email": {
       "status": "reviewed",
@@ -11556,7 +11556,7 @@
     "js.settings.rules.clear": {
       "status": "reviewed",
       "source_sha256": "e6721b1030be323abb9312cc7080cf08d310b3b32fa238d1654477239eddb7f2",
-      "translation_sha256": "a5c5593fddf8018c556573e1f2163ceb220beaa41c0439068f6150ad24c9efb2"
+      "translation_sha256": "3c2e09a113c3b891e51d1392ee1c94c3e17e9c56e4933bc8564de63540edbb41"
     },
     "js.settings.rules.delete": {
       "status": "reviewed",
