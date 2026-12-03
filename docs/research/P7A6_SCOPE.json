@@ -12,9 +12,9 @@
     "D": 0,
     "groups": 74,
     "unique_english_A": 73,
-    "reviewed_reference_keys": 24,
-    "reviewed_reference_groups": 24,
-    "reviewed_reference_all_keys": 25,
+    "reviewed_reference_keys": 23,
+    "reviewed_reference_groups": 23,
+    "reviewed_reference_all_keys": 24,
     "different_use_same_source": 1
   },
   "entries": [
@@ -822,15 +822,17 @@
       "stage": "A",
       "category": "比較条件",
       "context_note": "メールのCcを比較する対象として選ぶ項目",
-      "reviewed_exact_candidates": [
+      "group_id": "P7A6-G040",
+      "planned_translation": "Cc",
+      "intentional_english_references": [
         {
           "key": "mail.field.cc",
-          "translation": "CC",
+          "translation": "Cc",
           "source_sha256": "b28037e918b609ca7202c47f39ef3a8796d2878057efcf6a7e464e0e2d299b74",
-          "translation_sha256": "a56362a10c816abf206d72cb914e2d5ca454eb9c7e744f88b1a1422c379e9942"
+          "translation_sha256": "b28037e918b609ca7202c47f39ef3a8796d2878057efcf6a7e464e0e2d299b74",
+          "reason": "利用者向けメールヘッダーの名称として英字表記を維持する。"
         }
-      ],
-      "group_id": "P7A6-G040"
+      ]
     },
     {
       "key": "rules.field.folder",
@@ -2095,12 +2097,15 @@
       ],
       "category": "比較条件",
       "context": "メールのCcを比較する対象として選ぶ項目",
-      "reviewed_exact_candidates": [
+      "reviewed_exact_candidates": [],
+      "planned_translation": "Cc",
+      "intentional_english_references": [
         {
           "key": "mail.field.cc",
-          "translation": "CC",
+          "translation": "Cc",
           "source_sha256": "b28037e918b609ca7202c47f39ef3a8796d2878057efcf6a7e464e0e2d299b74",
-          "translation_sha256": "a56362a10c816abf206d72cb914e2d5ca454eb9c7e744f88b1a1422c379e9942"
+          "translation_sha256": "b28037e918b609ca7202c47f39ef3a8796d2878057efcf6a7e464e0e2d299b74",
+          "reason": "利用者向けメールヘッダーの名称として英字表記を維持する。"
         }
       ]
     },
@@ -2709,7 +2714,9 @@
   "intentional_english_candidates": [
     {
       "key": "rules.field.cc",
-      "reason": "Ccはメールヘッダー名。正本用語集のCC表記も含め翻訳時に判断し、原文維持を確定しない。"
+      "group_id": "P7A6-G040",
+      "planned_translation": "Cc",
+      "reason": "利用者向けメールヘッダー名の確定表記。原文と同一のため最終翻訳承認後にintentional_englishとして確定予定。"
     }
   ],
   "proposed_batches": [
@@ -2797,5 +2804,7 @@
       "key_count": 74
     }
   ],
-  "stale_reviewed_exact_matches": []
+  "stale_reviewed_exact_matches": [],
+  "translation_start_head": "2a894412a65afd29bfd5a21da2ba556f00ed6abb",
+  "reference_reconciled_after": "Cc/Bcc表記統一"
 }

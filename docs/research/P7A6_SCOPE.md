@@ -2,7 +2,7 @@
 
 ## 基準と対象
 
-基準はv0.26.0、翻訳HEAD `1c51b9baf2c4baeb7e83ee40e0c60a28b2bda323`、調査開始時HEAD `890d3ec581dffddbcc28c1989f7ad8997b724cf2`。両ブランチはローカルとリモートのHEADが一致し、作業ツリーはクリーン。`P6_REMAINING_CLASSIFICATION.json` のメールルール・元難易度A・元／現行untranslatedから102キーを抽出し、全件が`rules.*`、日本語辞書値が原文と一致、P7-A1〜A5元対象との重複が各0であることを確認した。
+基準はv0.26.0、翻訳HEAD `1c51b9baf2c4baeb7e83ee40e0c60a28b2bda323`、調査開始時HEAD `890d3ec581dffddbcc28c1989f7ad8997b724cf2`。両ブランチは調査開始時にローカルとリモートのHEADが一致し、作業ツリーはクリーン。Cc／Bcc表記統一後の翻訳開始基準HEADは `2a894412a65afd29bfd5a21da2ba556f00ed6abb`。`P6_REMAINING_CLASSIFICATION.json` のメールルール・元難易度A・元／現行untranslatedから102キーを抽出し、全件が`rules.*`、日本語辞書値が原文と一致、P7-A1〜A5元対象との重複が各0であることを確認した。
 
 分類・グループ・バッチは**ChatGPT独立レビュー前の暫定案**。グループはレビュー単位であり辞書キーを統合しない。JSONの`entries`に全102キーの原文・分類・用途・延期理由、`groups`にA候補と既存訳参照、`proposed_batches`に作業単位を記録する。初回翻訳には着手しない。
 
@@ -18,7 +18,7 @@
 | Aの用途別グループ | 74 |
 | Aの異なる英語原文 | 73 |
 | 同一原文・異用途で分離 | 1種類 |
-| reviewed参照候補のあるA | 24キー／24グループ |
+| reviewed参照候補のあるA | 23キー／23グループ |
 
 Bは適用済み状態や不足・無効など、Cは履歴詳細の連結部品・件数と結合する進捗・文脈依存の入力例。Dが0でも削除にリスクがないという意味ではない。対象のDeleteはルールを削除する操作ラベルであり、確認や影響の説明は別キーにある。延期理由は各キーに記録する。
 
@@ -77,7 +77,7 @@ Turned on／offの選択肢はA、適用中フィルターピルは状態とし�
 
 A 74キーを74グループに分ける。同一原文Exportは全ルールと選択ルールで対象が違うため別グループ。後続翻訳で自然な同一訳を妨げない。その他、原文は類似してもAdd／Add categories、Action／Actionsは操作対象や表示箇所が異なる。選択肢とピルの描画上の共用関係は前節とJSONに記録する。
 
-全領域のreviewed同一原文を検索し、現行英語・日本語値のSHA-256を進捗の両ハッシュと照合した。A 24キー／24グループに候補があり、ハッシュ不一致の同一原文候補は0。以下とJSONは参考であり自動採用しない。特にActivityの連絡先「メール履歴」やArchiveの圧縮ファイルなど、対象外の異用途候補を機械的に流用しない。
+Cc／Bcc表記統一後に全74グループについて全領域のreviewed同一原文を再検索し、現行英語・日本語値のSHA-256を進捗の両ハッシュと照合した。A 23キー／23グループに候補があり、ハッシュ不一致の同一原文候補は0。以下とJSONは参考であり自動採用しない。特にActivityの連絡先「メール履歴」やArchiveの圧縮ファイルなど、対象外の異用途候補を機械的に流用しない。
 
 | グループ | 原文 | reviewed参照候補 |
 | --- | --- | --- |
@@ -98,7 +98,6 @@ A 74キーを74グループに分ける。同一原文Exportは全ルールと�
 | P7A6-G032 | Add | `contacts.edit.add`「追加」 |
 | P7A6-G037 | Drag to reorder | `settings.account.drag`「ドラッグして順序を変更」 |
 | P7A6-G039 | Export | `calendar.export.submit`「エクスポート」 |
-| P7A6-G040 | Cc | `mail.field.cc`「CC」 |
 | P7A6-G043 | Subject | `js.mail.card_field.subject`「件名」、`js.mail.column.subject`「件名」、`js.mail.sort.subject`「件名」、`mail.column.subject`「件名」、`mail.sort.subject`「件名」、`js.mail.filters.subject`「件名」、`settings.notifications.content.subject`「件名」 |
 | P7A6-G044 | Accounts | `settings.section.accounts.title`「アカウント」、`settings.accounts.title`「アカウント」、`settings.signatures.tab_accounts`「アカウント」 |
 | P7A6-G046 | Any account | `mail.filters.any_account`「すべてのアカウント」 |
@@ -106,7 +105,7 @@ A 74キーを74グループに分ける。同一原文Exportは全ルールと�
 | P7A6-G051 | Any | `mail.filters.any`「指定なし」 |
 | P7A6-G073 | Rules | `settings.section.rules.title`「ルール」 |
 
-`rules.field.cc`はヘッダー名として英字の候補だが、正本用語集および既存`mail.field.cc`は大文字CC。原文`Cc`のまま維持するか、CC表記をreviewedとして扱うかは翻訳・レビュー時に決める。現時点で意図的英語維持は確定しない。関連キー・文章組み立て・複数形はJSONの`related_keys`に記録し、対象外を固定集合へ加えない。
+ユーザー承認の表記統一後、G040 `rules.field.cc` の採用予定表記は原文と同じ `Cc`。意図的英語維持候補として、最終翻訳承認後にintentional_englishへ確定予定。既存 `mail.field.cc` は「Cc」のintentional_english参照であり、reviewed候補には含めない。両ハッシュと理由はJSONの `intentional_english_references` に記録する。関連キー・文章組み立て・複数形はJSONの`related_keys`に記録し、対象外を固定集合へ加えない。
 
 ## 提案バッチ
 

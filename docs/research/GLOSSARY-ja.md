@@ -1,5 +1,7 @@
 # Japanese glossary
 
+> この文書は翻訳開始前の調査時点の記録です。現行の表記方針と正本用語集は翻訳ブランチの `internal/i18n/GLOSSARY-ja.md` を参照してください。
+
 These are the standard Japanese terms for Gofer's interface. Keep new messages consistent with them. Check the source key and its use when a term has more than one meaning.
 
 ## Mail

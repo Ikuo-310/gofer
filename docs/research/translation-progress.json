@@ -3076,10 +3076,9 @@
       "translation_sha256": "db9000002eef638675a28717cf23e114bafe7acf21a9f391c0ff417a4c3201a1"
     },
     "js.mail.card_field.cc": {
-      "status": "intentional_english",
+      "status": "reviewed",
       "source_sha256": "a56362a10c816abf206d72cb914e2d5ca454eb9c7e744f88b1a1422c379e9942",
-      "translation_sha256": "a56362a10c816abf206d72cb914e2d5ca454eb9c7e744f88b1a1422c379e9942",
-      "reason": "正本用語集に従い、メールの宛先項目名として標準的な表記である CC を維持する。"
+      "translation_sha256": "b28037e918b609ca7202c47f39ef3a8796d2878057efcf6a7e464e0e2d299b74"
     },
     "js.mail.action.archive": {
       "status": "reviewed",
@@ -4619,7 +4618,7 @@
     "mail.search.cmd.bcc": {
       "status": "reviewed",
       "source_sha256": "ef56ed039e16c60294e36389ba5ea7122b9f08003e4c83352de8e412e2565199",
-      "translation_sha256": "ae15a42e174e887b1086453b417d305ac2eaa7453b6b029fe0e564849ecee7bd"
+      "translation_sha256": "f3a1bfe84668814926d492c00347efa38171040c72e05ac7f9c350c1f7735628"
     },
     "mail.search.cmd.before": {
       "status": "reviewed",
@@ -4634,7 +4633,7 @@
     "mail.search.cmd.cc": {
       "status": "reviewed",
       "source_sha256": "2ae354e6dabc8f4f92e604d26cb6018c6aec1957a151b804d1a4e84c4d0ca9cb",
-      "translation_sha256": "5df8e53618ad00c0073bcb62017c60d3f42c03061d08f29609bf3d6ba2801a0f"
+      "translation_sha256": "7c2b246f3410cc1e954d00f766776656a8906b69a37b7998967b96adfe919960"
     },
     "mail.search.cmd.contact": {
       "status": "reviewed",
@@ -5324,7 +5323,7 @@
     "mail.thread.cc": {
       "status": "reviewed",
       "source_sha256": "3c25d6a10fc1346628984cd8f2148a47a6507b88d095747897e4a7c03af6e73d",
-      "translation_sha256": "89822e49227014f811f110699eb7482ae6f0f64d6eebc171875d30f19524f8bf"
+      "translation_sha256": "19a559006e924a695e899c31a9cb7026443bfc893b0186fe2b5ca0a5a4ed2a2d"
     },
     "mail.thread.count.one": {
       "status": "reviewed",
@@ -5542,14 +5541,16 @@
       "translation_sha256": "5e781939d9db64fbb06a9795248089a5ccfdced577a6a707e6aedabd48db6876"
     },
     "mail.field.cc": {
-      "status": "reviewed",
+      "status": "intentional_english",
       "source_sha256": "b28037e918b609ca7202c47f39ef3a8796d2878057efcf6a7e464e0e2d299b74",
-      "translation_sha256": "a56362a10c816abf206d72cb914e2d5ca454eb9c7e744f88b1a1422c379e9942"
+      "translation_sha256": "b28037e918b609ca7202c47f39ef3a8796d2878057efcf6a7e464e0e2d299b74",
+      "reason": "利用者向けメールヘッダーの名称として英字表記を維持する。"
     },
     "mail.field.bcc": {
-      "status": "reviewed",
+      "status": "intentional_english",
       "source_sha256": "8f38aab1bbb676624b0491d0105956c385fa372111b53bdff5103f176ea8b8d0",
-      "translation_sha256": "6f911a667d634c1980706028175c80623b38a233845f93237c489b5b7d56b603"
+      "translation_sha256": "8f38aab1bbb676624b0491d0105956c385fa372111b53bdff5103f176ea8b8d0",
+      "reason": "利用者向けメールヘッダーの名称として英字表記を維持する。"
     },
     "folder.archive": {
       "status": "reviewed",

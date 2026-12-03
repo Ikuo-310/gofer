@@ -872,3 +872,22 @@ P7-A開始時の元候補2,433キーのうち、固定A確定済み886、再分�
 アカウント間コピー・通常移動・完全削除を伴う移動、コピー先への保存と移動元の削除対象、キャンセル・中断・再開と処理詳細への遷移を確認する。下書き自動保存の有効化と宛先・添付・文字数の各条件、条件全解除時の表示と実際の判定も確認する。新規メール・返信・転送ごとのダイアログ、一覧を隠す表示、一覧と並べる表示、小画面でのフォールバック、HTML／プレーンテキストのメール形式、本文の配色とテーマ連動、フォルダー役割の自動設定を確認する。mailtoリンクの登録要求・ブラウザー承認・テスト、保存済み署名の管理とアカウント別割り当て、新規・返信・転送別設定、引用の前後への署名配置、ビジュアル編集とHTMLソース編集の切り替え、署名管理タブと保存済み署名一覧のARIAラベル、長い日本語ラベルの表示幅・折り返し・読み上げを確認する。
 
 潜在的な製品不具合として、条件を全解除すると画面はNo conditionsを示す一方、空文字列の設定値が既定の `chars,attachment` にフォールバックする可能性を静的調査で確認した。実機再現は未確認。今回の翻訳工程では製品コードを変更せず、実機で再現した場合は日本語化とは別の上流Issue候補として扱う。ブラウザー・実機確認は未実施。
+
+## Cc／Bcc表記統一・既存確定訳の更新
+
+ユーザー承認により、利用者向けメールヘッダー名称をFrom＝差出人、To＝宛先、Cc＝Cc、Bcc＝Bccに統一する方針へ変更した。英語UIがCC／BCCの場合も日本語UIではCc／Bccとし、実際のRFCヘッダー名、検索構文、内部識別子、アドレス値は変更しない。原文と訳文が同じCc／Bccはintentional_englishとして管理する。P6-B3当時のCC／BCC採用・進捗・維持率の記録は履歴として保持する。
+
+| キー | 修正前 | 修正後 | 進捗の変更 |
+| --- | --- | --- | --- |
+| `js.mail.card_field.cc` | CC | Cc | intentional_english → reviewed |
+| `mail.field.bcc` | BCC | Bcc | reviewed → intentional_english |
+| `mail.field.cc` | CC | Cc | reviewed → intentional_english |
+| `mail.search.cmd.bcc` | BCCの宛先 | Bccの宛先 | reviewedを維持 |
+| `mail.search.cmd.cc` | CCの宛先 | Ccの宛先 | reviewedを維持 |
+| `mail.thread.cc` | 全角空白＋CC：{name} | 全角空白＋Cc：{name} | reviewedを維持 |
+
+翻訳開始前 `1c51b9baf2c4baeb7e83ee40e0c60a28b2bda323`、調査開始前 `56d1fd52e02f28eba3b6af9f4562571ac88b8303`、辞書・正本用語集の表記統一コミット `2a894412a65afd29bfd5a21da2ba556f00ed6abb`。この研究記録と進捗・P7-A6追随は別の調査ブランチコミットとする。正規進捗スクリプトで6キーを更新し、原文ハッシュを維持して訳文ハッシュを更新した。全体進捗はuntranslated 5,095、translated 116、reviewed 2,424、intentional_english 25、context_needed 0、計7,660。レビュー確定2,449、翻訳着手2,565は不変。
+
+P7-A6の固定対象・分類・ID・バッチは維持し、全74グループのreviewed参照と両ハッシュを再照合した。G040 `rules.field.cc` は採用予定Cc、最終承認後にintentional_englishとして確定予定。既存 `mail.field.cc` はintentional_english参照へ移し、reviewed参照候補から除外。A候補のreviewed参照は23キー／23グループ、49参照。調査時基準HEADと表記統一後の翻訳開始基準HEADを区別した。
+
+辞書差分6キー、進捗対象外とメタデータの不変、英日キー集合・JSON・重複・空値・プレースホルダー・空白、正規validate・report、進捗スクリプトテスト、P7-A6参照・固定集合・ハッシュ、`git diff --check` を確認した。Goテスト、JS統合テスト、CI、Dockerビルド、ブラウザー・実機確認は未実施。`internal/views/maillist.templ` の詳細検索の宛先種別選択肢には利用者向けの固定文字列CC／BCCが残る。製品コードは今回変更せず、後続で対応判断が必要。研究ブランチの旧用語集は過去の調査記録と明示し、現行の正本は翻訳ブランチとする。
