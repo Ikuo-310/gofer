@@ -1183,7 +1183,7 @@
   "admin.value.management_policy": "管理者向けポリシー",
   "admin.value.management_user": "管理用ユーザー",
   "admin.value.optional": "任意",
-  "admin.value.pending": "招待承認待ち",
+  "admin.value.pending": "登録待ち",
   "admin.value.required": "必須",
   "admin.value.user_choice": "ユーザーが選択",
   "admin.value.webmail_user": "一般ユーザー",

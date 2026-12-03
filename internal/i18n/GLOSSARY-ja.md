@@ -449,7 +449,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Avatar checks | プロフィール画像のチェック | Administration's avatar diagnostics. |
 | Require password change | パスワードの変更を要求 | An administrator requires another Gofer user to change their password. |
 | Instance policy / Management policy | システム全体のポリシー / 管理者向けポリシー | Authentication requirements by scope; distinguish from a user's individual requirement. |
-| Pending (user; 移行中 / migration in progress) | 登録待ち / 招待承認待ち | The approved G507 `admin.users.stat.pending` is「登録待ち」. G516 `admin.value.pending` still has the previously reviewed「招待承認待ち」; its change to「登録待ち」and translation-hash update are approved but deferred to a separate follow-up. Enrollment status is independent of invitation-token validity, which can be unissued, active, expired or revoked. Do not claim the two labels are unified yet. Pending for queued work remains「実行待ち」. |
+| Pending (user enrollment) | 登録待ち | User enrollment status for both G507 `admin.users.stat.pending` and G516 `admin.value.pending`. It is independent of invitation-token status, which can be unissued, active, expired or revoked. Pending for queued work remains「実行待ち」. |
 | Idle / Waiting / Pending (processing) | 停止中 / 待機中 / 実行待ち | A diagnostic run that is not running, a process waiting, and queued work respectively. Keep the server and JS Idle labels consistent. |
 | Verifying… | 本人確認中… | Additional administrator identity verification in progress. |
 | Latest administrative changes | 最新の管理操作履歴 | The management overview's recent administrative history. For recorded administrative changes,「管理操作履歴」is a reference term, not approval of other untranslated keys. |
