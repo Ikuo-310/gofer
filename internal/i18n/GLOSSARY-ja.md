@@ -273,7 +273,7 @@ creating, or saving, do not imply that the operation happens automatically.
 Apply these terms by function and UI role, not mechanically to every key with
 the same English text.
 | Local sign-in | ローカルサインイン | Authentication to a Gofer account with its local identifier and credentials. Source keys `security.local.title`, `security.local.identifier`, `security.local.description`. |
-| Application sign-in | 外部サービスでのサインイン | Source `security.apps.title` and related `security.apps.*` keys describe external federated identities used to sign in to Gofer. Candidate wording pending review against the full screen context. |
+| Application sign-in | 外部サービスでのサインイン | External identities used to sign in to Gofer, distinct from connecting a mailbox. |
 
 “Local sign-in” and “Application sign-in” name different authentication paths. The former uses Gofer's local account identifier and password/passkey. The latter uses an external identity provider. Keep the distinction explicit in headings and descriptions.
 
@@ -304,6 +304,31 @@ the same English text.
 | Generate and save recovery codes | リカバリーコードを生成・保存 | Use when the instruction covers both operations. |
 
 In setup and recovery flows, translate the user-visible result rather than internal implementation terminology when that preserves the same condition. Name session invalidation and one-time code limits explicitly when they affect the user.
+
+## Security history and authentication management
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Security activity events / View activity | セキュリティの履歴 / セキュリティの履歴を開く | Security history; other activity contexts may use「アクティビティ」「メール履歴」or「実行履歴」. |
+| Learn what application sign-in authorizes | 外部サービスでのサインインに伴うアクセス権限を確認 | Accessible name for the authorization scope explanation, not sign-in instructions. |
+| Sign-in identity connected / disconnected | サインインIDを関連付け / サインインIDの関連付けを解除 | Events for external Gofer sign-in identities. Provider controls and states may use「接続」「接続済み」「接続を解除」. |
+| Enrollment invitation revoked | 登録用の招待を無効化 | Intentional invitation revocation, distinct from expiration. |
+| Setup access issued / rotated / verified | セットアップトークンを発行 / セットアップトークンを再発行 / セットアップトークンを検証 | These events identify the token; distinguish issuance, replacement, verification and completion of setup. Do not apply mechanically to every use of setup access. |
+| Generate a different batch | リカバリーコードを再生成 | Generate a different pending batch, not additional active codes. |
+| Generate new recovery codes | 新しいリカバリーコードを生成 | Generate a pending batch; existing codes remain valid at this stage. |
+| Replace old recovery codes | リカバリーコードを置き換える | After the user confirms saving, activate the new batch and revoke unused old codes. |
+| Revoke recovery codes / Revoke codes | リカバリーコードを無効にする / コードを無効にする | User-facing actions that revoke unused codes; do not generalize this wording to every use of revoke. |
+| Save the new recovery codes | 新しいリカバリーコードを保存 | Save the displayed pending codes before confirming replacement. |
+| Active / Last active (session) | 有効 / 最終利用日時 | An active session state and its last-used time, not necessarily the current session. |
+| Signed in (event / time) | サインイン / サインイン日時 | Distinguish the event from the session time field. |
+| Signed out / Session signed out | 終了 / セッションを無効化 | The shared status and time label covers session endings beyond manual sign-out; the latter is an event. |
+| Sign out all other sessions | このセッション以外はすべてサインアウト | Other active sessions end; the current session remains. |
+| Show older (session history) | 過去のセッションを表示 | Open older session history. |
+| Verify with a passkey | パスキーで本人確認 | Additional verification for sensitive actions, distinct from signing in again. |
+| Manual setup key | 手動設定用キー | Authenticator setup key, distinct from the Gofer setup token. The existing general term「セットアップキー」remains valid. |
+| New authenticator manual setup key | 新しい2段階認証アプリの手動設定用キー | Accessible name for the new authenticator's key. |
+| Replacement authenticator manual setup key | 再設定用の2段階認証アプリの手動設定用キー | Accessible name for the replacement authenticator's key. |
+| Verify the new / replacement authenticator | 新しい2段階認証アプリを確認 | The same wording can describe verifying either new or replacement setup. Enrollment, replacement and disabling have different effects on credentials, sessions and recovery codes. |
 
 
 ## Mail synchronization and background work
