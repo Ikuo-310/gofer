@@ -164,7 +164,7 @@ In the contacts activity filter, use「メール履歴」for Activity,「すべ�
 | Focus ring | フォーカス枠 | Visual focus indicator around interactive controls. |
 | Reading pane | メール閲覧領域 | Area used to display and read email messages. |
 | Sync / synchronization | 同期 / 同期処理 | Action or process. |
-| Sync interval | 同期間隔 | Repeat interval, e.g.「5分ごと」. |
+| Sync interval / Sync Frequency | 同期間隔 | Repeat interval and scheduled check frequency, e.g.「5分ごと」. |
 | Polling | ポーリング / 定期確認 | Use「ポーリング」in technical diagnostics; use「定期確認」for a user-facing interval label. |
 | Sign in / sign out | サインイン / サインアウト | Application authentication. For mail provider flows, use「ログイン」if the actual provider screen says so. |
 | Password / app password | パスワード / アプリ用パスワード | Keep provider-specific names verbatim if they differ. |
@@ -304,3 +304,42 @@ the same English text.
 | Generate and save recovery codes | リカバリーコードを生成・保存 | Use when the instruction covers both operations. |
 
 In setup and recovery flows, translate the user-visible result rather than internal implementation terminology when that preserves the same condition. Name session invalidation and one-time code limits explicitly when they affect the user.
+
+
+## Mail synchronization and background work
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Regular sync | 通常の同期 | Ordinary mail synchronization, distinct from Gmail repair and full resync. |
+| Background mail work | バックグラウンドメール処理 | Heading for retained background mail work. |
+| Mail operations / Mail operation | メールの処理 | Settings heading / fallback operation type. |
+| Mark folder as read / Mark a folder as read | フォルダー内をすべて既読にする | Bulk action on the messages in a folder. |
+| Next try | 次回再試行日時 | Next retry time in operation details. |
+| Retry now | 今すぐ再試行 | Schedule a failed operation to retry. |
+| Reconcile now | 処理結果を確認 | Check an uncertain operation's existing result on the remote server; continue with required work such as saving if needed. Not read-only, ordinary synchronization, a simple retry, resending mail, or Gmail repair. |
+| Sent copy | 送信済みメールの保存 | Filing a copy in Sent after sending, distinct from sending the message. |
+| Undo in Gofer | Gofer内で取り消す | Undo a parked local change in Gofer, not an action already performed on the remote server. |
+| Queued (sync target) | 順番待ち | A sync target awaiting its turn. |
+| Queued (background operation) | 実行待ち | Background mail work awaiting execution. |
+| Queued (operation details) | 登録日時 | Time the operation was queued; a timestamp field, not its state. |
+| Queued (outgoing mail) | 送信待ち | Existing outgoing-message status. |
+| Already running (sync progress) | 別の処理が実行中 | The current attempt skipped the target because another operation is already running. |
+| Waiting | 待機中 | A waiting status; retain the specific operation context. |
+| Account Sync Mode | アカウントの同期方式 | Account-level synchronization methods and targets; distinct from Sync interval「同期間隔」. |
+| Real-time | リアルタイム | IMAP IDLE folder synchronization area. |
+| Unified tags | 統合タグ | Aggregate and manage the display of same-named labels across accounts; does not merge or modify the account-specific labels themselves. |
+| Choose a Sent folder | 送信済み用のフォルダーを選択 | Link to choose the account's Sent folder; preserve Folder「フォルダー」. |
+
+## Outlook webhook notification status
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Not working | 動作異常 | Webhook subscription failure, including initial subscription failure, not only a previously working service stopping. |
+| Working | 正常に動作中 | Required webhook subscriptions are working. |
+| Starting | 準備中 | Webhook subscription setup is pending. |
+| Why webhook notifications aren't working | Webhook通知が動作していない理由 | Accessible name for the failure-reason control. |
+| Why webhook notifications are unavailable | Webhook通知を利用できない理由 | Accessible name for the unavailable-configuration reason control. |
+| Scheduled checks | 定期確認 | Outlook account's alternative to webhook notifications. |
+| Webhook notifications | Webhook通知 | Outlook account notification option. |
+
+Apply Working / Not working wording to webhook or similar system operating states, not indiscriminately to other contexts. Test connection remains「接続テスト」; in Outlook webhook settings it tests Microsoft's reachability to Gofer's notification URL by creating subscriptions.
