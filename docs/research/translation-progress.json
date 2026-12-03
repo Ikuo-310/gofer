@@ -14257,6 +14257,137 @@
       "status": "reviewed",
       "source_sha256": "aff0766a5290e117b8433c351bae7b7b23bed682b2369bd822d88a647cc58512",
       "translation_sha256": "dce52f3e11196e3d4d7c5364486148b9801492d2db666de610cf036ecb5ca076"
+    },
+    "about.field.branch": {
+      "status": "reviewed",
+      "source_sha256": "52656e8104eef3fddd3d4546903fa0de93c0625abf47b3dd8130f7705d6a513e",
+      "translation_sha256": "ccf328c3b88970d5c76a4781732599fc6ea626841bfb1fb3e808a50595c79af6"
+    },
+    "about.field.built_with": {
+      "status": "reviewed",
+      "source_sha256": "39e511f482a87dfa9471683001f2f30e83a8841cc242d6a4d33f8b4213816084",
+      "translation_sha256": "947edfc4cef9f350ab189bc5b9abf01f4af82b824ce9249164b7bef8c9a8bc84"
+    },
+    "about.field.commit": {
+      "status": "reviewed",
+      "source_sha256": "82a9c46ffa4789945d9f2359d75891558ef6faa8dee09e4b25e4e0597704f5bd",
+      "translation_sha256": "3ae21a641adb0b9192553ab83475948922ffcd8523dc563480e90271d7f18efc"
+    },
+    "about.field.commit_date": {
+      "status": "reviewed",
+      "source_sha256": "765d4abf3b7008a49274c44bdd026e054d1fb91cbd0b38e6e69b34d3c52a9981",
+      "translation_sha256": "56841361863a2362aa2eb8f136b4697c39603225f4b5331182e70c315d987eff"
+    },
+    "about.field.release": {
+      "status": "reviewed",
+      "source_sha256": "e020e3c67bd0c31227720bd8eb2c3a777d162e0987e8fd8438b007c170266476",
+      "translation_sha256": "52ef8f719054873023b5a41f08015dd8e99e088ef7e1b9fa44c5b37d90e100ba"
+    },
+    "about.github": {
+      "status": "reviewed",
+      "source_sha256": "779f9050373c6211acec5f863cb2b4f5ecf3d9c8601167fa0793b29803cba339",
+      "translation_sha256": "ec62c099f875135c4583ee131d0eea0bc97a1b9fb14071a63ec540a3aed003e7"
+    },
+    "about.libraries.title": {
+      "status": "reviewed",
+      "source_sha256": "834da01311741287da22e86fc30f2501134d0b872f22f410b29b99e6fae66a9b",
+      "translation_sha256": "0f96890b3b995c76ac08858b6b544904d37dd7e87f600d4a9dc17c52327502e7"
+    },
+    "about.updates.check": {
+      "status": "reviewed",
+      "source_sha256": "f26f3275e735bdf6268532ca7cbea3887c9adad21d8df74e84b2bc7791475c0d",
+      "translation_sha256": "d0e7d03d328e3ff81f2f6591f931f95e22ff6097170b7a50115a001c2e0bd8b2"
+    },
+    "about.updates.check_again": {
+      "status": "reviewed",
+      "source_sha256": "fb7099ad8e818d42eceefe0d97c824fd54ddb0eeef54c263ec72c77d39198ac9",
+      "translation_sha256": "fff83a1f8c0c9f03ca9cae35ee7f4e8018acc788b7a65000dac835b5d02210a4"
+    },
+    "about.updates.notes": {
+      "status": "reviewed",
+      "source_sha256": "1254829bd9996472de64de2e8c130a27d2a3841c0209bfeefcad382cd3609ace",
+      "translation_sha256": "8d8b3ff1d311463a65994ad9729a602e158010f9e0e51fbbe08cc13c94e8758f"
+    },
+    "about.updates.see_all": {
+      "status": "reviewed",
+      "source_sha256": "570bb2a22ade1aaf17b4e411c77a8f47fd6355d748903f048f442d0274867ef2",
+      "translation_sha256": "88b3e0403e29b63c825008f7a6828b6bf08fe137d6d6ef175c46af82074200b8"
+    },
+    "about.updates.title": {
+      "status": "reviewed",
+      "source_sha256": "22e2bada8f1c65cd83f4ba976f0027c5dd7cb81d5d2199cd1b0130792841eef4",
+      "translation_sha256": "6cd241f065d945b4dbbf85b25c6dae69d2090f4731c3c8807a7a8800e5b05d20"
+    },
+    "about.version.development": {
+      "status": "reviewed",
+      "source_sha256": "63d499e28cc580c198f63d4feb38a5ad486cf4edfc14c2928b60b32d7f71e90e",
+      "translation_sha256": "efcafb87531a148df1de09080e9f6df4f784ec7ef2d1c2b4086c63624858183c"
+    },
+    "about.version.title": {
+      "status": "reviewed",
+      "source_sha256": "dd167905de0defcaf72de673ee44c07431770d129ccffab286bd2edfdaf62396",
+      "translation_sha256": "0a772e8a01e404b72fc4d9d29b74bc453ca9faa95789ef7c9b82c26f3a3d8364"
+    },
+    "components.choose_month": {
+      "status": "reviewed",
+      "source_sha256": "070f5bc7420fece14f5616bdf804532d2d5a88b0f999aca01ae1f5d73b3ee5bd",
+      "translation_sha256": "b9a4a6beb96bd7d8344fc575549e78606ffda048d48c78b971206847440f655c"
+    },
+    "components.choose_year": {
+      "status": "reviewed",
+      "source_sha256": "920dc5e686cd75db17b12a15fbcad26c18383e6df8a3bd81df8f08d09bea88cc",
+      "translation_sha256": "314e75b323aae52153ef9d3a9242505a77d63cbb0dbe893773f354e6bcb2e14c"
+    },
+    "components.clear_selection": {
+      "status": "reviewed",
+      "source_sha256": "cea4d2e010b8fd52bc28a66eca24ff0d616b2c7d982545757780c196c5cc04c7",
+      "translation_sha256": "618a09c130d312bf0ff5d8548bdcecb9610f30f4052f142602a3c779cabf164f"
+    },
+    "components.hour": {
+      "status": "reviewed",
+      "source_sha256": "f0063b808736318d3f5038c3a6c3b6349183cc678ed93d2e7963248ae7ed7318",
+      "translation_sha256": "7a661802fe6165405b61bc5c71836344c2c04ad379320b5e9fe2be8fbb8cb3d4"
+    },
+    "components.minute": {
+      "status": "reviewed",
+      "source_sha256": "4b78665bec78390a0feb7a1ec09c92f21b0322772778cc5ad025be97d9554ce8",
+      "translation_sha256": "b6a993c256ef577abb04b0c353affde222af27a0e4254d66bb697a154cfec553"
+    },
+    "components.select_date": {
+      "status": "reviewed",
+      "source_sha256": "43def83c3447de5e20b368bff9638b295ad0eb49e58d201851579ee4fa7cc85e",
+      "translation_sha256": "281389dc06701d2214329c5e898c66f5fcd63147dc34b75a843f79a7356a0409"
+    },
+    "components.select_time": {
+      "status": "reviewed",
+      "source_sha256": "e5293385514b8939f6ea8b7839037bd60284f9b8b00983e182e32cddfe86f28a",
+      "translation_sha256": "08dbf3d9e89bfd9798c6801d498e5fda4ff80ba5a98e36b193ccd89fe786ba81"
+    },
+    "js.notify.example_subject": {
+      "status": "reviewed",
+      "source_sha256": "914c4bd517b8c9af22adfca25293d1e4d15eaa395831b0215560f85d6aeee0bc",
+      "translation_sha256": "eca634edad398918b9bfa6d3eb7b266199c77f4a08b63d429eb46bf78238ccd1"
+    },
+    "js.notify.method.browser_tab": {
+      "status": "reviewed",
+      "source_sha256": "515ee487431e71c85983ebdc6413be9fd3559f2d3d04d53715e49f26afdd9035",
+      "translation_sha256": "86420cf5b41a85667bffb1ba239730289d94de6330e4b859b4a9f5918c9cf67b"
+    },
+    "js.notify.new_mail": {
+      "status": "reviewed",
+      "source_sha256": "6c41ad64e8432c7a11d345de37fcf761db64a59a5038d9fd47fd3c78c9d843fd",
+      "translation_sha256": "20bb7c7f7aaaaa5d9984dd9420890dfc5f9fce5764e47e5ce655a214be47c943"
+    },
+    "js.operations.attention.open": {
+      "status": "reviewed",
+      "source_sha256": "61d23b2a89485016dc3e99b3f1f1ea13a65444b99f4feb07a9e1ff621d3d9931",
+      "translation_sha256": "e648c8d9af02b1eea37820e08ab3be1a3ef060106fca11c139a6a740496caff6"
+    },
+    "js.notify.method.web_push": {
+      "status": "intentional_english",
+      "source_sha256": "4ba2056e9ba62960ff84e9efa421d5bb37b1d11c2f1a05ec471bb24071540a28",
+      "translation_sha256": "4ba2056e9ba62960ff84e9efa421d5bb37b1d11c2f1a05ec471bb24071540a28",
+      "reason": "Web Push is the established technical name and matches the reviewed notification mode terminology."
     }
   }
 }
