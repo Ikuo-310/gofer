@@ -92,14 +92,43 @@ Comparison field, operator and value are separate controls in that order. Operat
 
 In rule management, Turn on / Turn off are「有効にする／無効にする」and the status filter's Turned on / Turned off are「有効／無効」. All accounts sets rule scope; Any account / Any action / Any category leave the corresponding list filter unrestricted. Export applies either to all rules or the selection, with the same「エクスポート」label where context makes the scope clear. Import adds rules after existing ones after preview and confirmation; it does not replace them.
 
+## Data import, export and migration
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Import / Export | インポート / エクスポート | Actions for mail, rules or environment migration data. |
+| Imports / Exports | インポート一覧 / エクスポート一覧 | Mail import and export job list headings. |
+| Start import / Start export | インポートを開始 / エクスポートを開始 | Begin the selected operation. |
+| Upload and review / Review import | アップロードして内容を確認 / インポート内容を確認 | Distinguish upload, review, start and completion. |
+| Into account / Where the messages go | インポート先のアカウント / インポート先フォルダー | Distinguish destination account and folder. |
+| Don't import | インポートしない | Exclude a selected mail import source. |
+| Copy or move | コピーまたは移動 | Cross-account mail operation or mode. |
+| Folders and where they go | 移行元と移行先 | Folder mapping heading for both copy and move. |
+| Transfers (job list) | コピー・移動一覧 | Cross-account mail job list. |
+| Transfer (between accounts) | コピー・移動 / 移行 | Choose according to the operation; distinguish mail Forward「転送」. |
+| Keep both / Replace / Replace settings | 両方を残す / 置き換える / 設定を置き換える | Distinguish contact replacement from account settings replacement. |
+| Skip (import) | スキップ | Exclude an item during import; do not apply mechanically to skipping connection tests. |
+| In Gofer, same email / In Gofer, same name | Gofer内の同一メールアドレス / Gofer内の同じ名前 | Existing contact matched by email or name. |
+| In the profile (contact conflict) | インポート元のデータ | The import side of a contact comparison only. |
+| Already connected / Needs reconnecting | 接続済み / 再接続が必要 | Account connection states. |
+| Not available here | この環境では利用不可 | Provider sign-in unavailable in this Gofer environment; not a general translation. |
+| Go to Accounts | アカウント設定を開く | Open account settings after import. |
+
+Environment migration data includes preferences, accounts, signatures, mail rules and contacts. It excludes passwords and sign-in information and is distinct from mail content import and export. Explain the included data when「ユーザー設定」alone is insufficient. Profile means personal information「プロフィール」, the Gofer sign-in account「ユーザーアカウント」or environment migration data「ユーザー設定」according to context.
+
+Copy retains source messages. Distinguish ordinary move from moving with permanent source deletion, as specified in the mail terms. Keep both and Skip are shared conflict choices and must not be restricted to one item type. Contacts sharing an email address cannot both be kept. Align account settings replacement descriptions with the conditions for retaining credentials and existing mail. Importing settings does not complete account authentication or connection. Distinguish list headings from action buttons. Mail rule import and export follow the rules section above.
+
 ## Accounts, contacts, calendar
 
 | English | 日本語 | Usage |
 |---|---|---|
 | Account (mail provider connection) | アカウント | Connected service and credentials. |
 | Gofer user account | ユーザーアカウント | Application sign-in account; add「ユーザー」where ambiguous. |
-| Profile (Gofer user account) | ユーザーアカウント / プロフィール | Use「ユーザーアカウント」for the Gofer user account and「プロフィール」for profile information or settings. |
-| Profile (export/import file) | プロファイル | Candidate「設定ファイル」may be clearer; verify exact format and UI. |
+| Profile (personal information) | プロフィール | Personal information. |
+| Profile (Gofer user account) | ユーザーアカウント | Gofer application sign-in account. |
+| Profile / Profile file (environment migration) | ユーザー設定 / ユーザー設定ファイル | Environment migration data, distinct from personal information and the Gofer user account. |
+| Profile picture | プロフィール画像 | A person's profile image. |
+| Preferences | 設定 | Preferences within the environment migration data. |
 | Contacts | 連絡先 | People/contact records and navigation section. |
 | Address book | アドレス帳 | Source/provider or a named address book. Keep distinct from a person record. |
 | Main location (contacts) | 保存先 | The contact's primary location. Keep distinct from sync targets. |
