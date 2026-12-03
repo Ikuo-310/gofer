@@ -38,7 +38,7 @@ These are the standard Japanese terms for Gofer's interface. Keep new messages c
 | Use Gofer | Goferで開く | In the email-link setting, request browser registration; do not imply registration has succeeded. |
 | Has recipient / Min characters | 宛先（To）あり / 最低文字数 | Draft autosave conditions: recipient checks To; the count includes addresses, subject and body with whitespace removed, not just the body. |
 | Schedule send | 送信予約 | Delay delivery until selected time. |
-| From / To / Cc / Bcc | 差出人 / 宛先 / CC / BCC | UI headers. Preserve actual RFC header names and address values. |
+| From / To / Cc / Bcc | 差出人 / 宛先 / Cc / Bcc | Use Cc and Bcc for user-facing mail header names even when the English UI says CC or BCC. Do not change actual RFC header names, search syntax, internal identifiers or address values. When the source and translation are both Cc or Bcc, track the key as intentional_english. |
 | Subject | 件名 | Mail field. |
 | Search | 検索 | Search action and UI. |
 | Filter | フィルター | Search condition or active filter; distinguish from a mail rule. |
