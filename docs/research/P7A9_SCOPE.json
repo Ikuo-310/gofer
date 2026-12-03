@@ -1,0 +1,2148 @@
+{
+  "version": 1,
+  "release": "v0.26.0",
+  "translation_head": "73529f54fc6775de85920b2bef1b2f7dd1edc1a8",
+  "research_head": "c0bc4cfdce997c8860c343a7403a0ad6e773d12c",
+  "status": "provisional_for_independent_review",
+  "counts": {
+    "initial": 51,
+    "A": 47,
+    "B": 3,
+    "C": 0,
+    "D": 1,
+    "groups": 47,
+    "unique_english_A": 47,
+    "by_category": {
+      "メール取込": {
+        "A": 8,
+        "B": 1,
+        "C": 0,
+        "D": 0,
+        "total": 9
+      },
+      "共用・状態": {
+        "A": 6,
+        "B": 2,
+        "C": 0,
+        "D": 1,
+        "total": 9
+      },
+      "エクスポート・共用": {
+        "A": 3,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "total": 3
+      },
+      "メール共通": {
+        "A": 4,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "total": 4
+      },
+      "メールのコピー・移動": {
+        "A": 4,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "total": 4
+      },
+      "プロファイル": {
+        "A": 22,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "total": 22
+      }
+    }
+  },
+  "entries": [
+    {
+      "key": "js.settings.import.reading",
+      "source": "Reading the messages…",
+      "current_translation": "Reading the messages…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "メール取込",
+      "usage": [
+        "assets/js/settings.js:349"
+      ],
+      "context_note": "メールファイルのアップロード進捗が100%になった後、応答待ち中のJS表示。完了通知ではない",
+      "classification_reason": "アップロード進捗に連動する一時状態文であり、進捗表示全体と扱う。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "defer_reason": "アップロード進捗に連動する一時状態文であり、進捗表示全体と扱う。"
+    },
+    {
+      "key": "transfer.all_folders",
+      "source": "All folders",
+      "current_translation": "All folders",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "共用・状態",
+      "usage": [
+        "internal/views/mail_transfer.templ:188",
+        "internal/views/mail_export.templ:133"
+      ],
+      "context_note": "メール書き出しとアカウント間転送の全フォルダー選択チェックボックスのARIA名",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G001",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.title_unread.all",
+          "source": "All folders",
+          "translation": "すべてのフォルダー",
+          "status": "reviewed",
+          "source_sha256": "226fd0e51f770b0b800c376ebd4674824f8ec2ffa665a7c0d163ce2002764fed",
+          "translation_sha256": "d5abe68adf2d0e628aff8082b272c0bc2f24f9044b1702d41154a6c450f7fe2b",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "internal/views\\settings.templ:1156",
+            "internal/views\\settings_labels.go:122"
+          ]
+        }
+      ],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.back",
+      "source": "Back",
+      "current_translation": "Back",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "共用・状態",
+      "usage": [
+        "internal/views/mail_export.templ:160"
+      ],
+      "context_note": "メール書き出しのフォルダー選択画面から一覧に戻る操作",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G002",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.wizard.back",
+          "source": "Back",
+          "translation": "戻る",
+          "status": "reviewed",
+          "source_sha256": "76900f1bfd16c8d4dd3d25e6f46638d7165aee23883ccea6bfe071c514421769",
+          "translation_sha256": "8fc7f899161b2076651a211a123ccbad0f7ad032c023f59aa3ffd06983e887b8",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "internal/views\\settings.templ:4253",
+            "internal/views\\settings.templ:4345",
+            "internal/views\\settings.templ:4627",
+            "internal/views\\settings.templ:4637",
+            "internal/views\\settings.templ:4647",
+            "internal/views\\settings.templ:4995",
+            "internal/views\\settings.templ:5087",
+            "internal/views\\settings.templ:5123",
+            "internal/views\\settings.templ:5146",
+            "internal/views\\settings.templ:5184",
+            "internal/views\\settings.templ:5194",
+            "internal/views\\settings.templ:5204",
+            "internal/views\\settings.templ:5229",
+            "internal/views\\settings.templ:5247",
+            "internal/views\\settings.templ:6002",
+            "internal/views\\settings.templ:6108"
+          ]
+        }
+      ],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.choose_account",
+      "source": "Choose an account",
+      "current_translation": "Choose an account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "共用・状態",
+      "usage": [
+        "internal/views/mail_transfer.templ:97"
+      ],
+      "context_note": "メールのコピー・移動で移行元と移行先の両アカウント選択欄に使うプレースホルダー",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G003",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.choose_folder",
+      "source": "Choose a folder",
+      "current_translation": "Choose a folder",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "共用・状態",
+      "usage": [
+        "internal/views/mail_rule_folders.go:151",
+        "internal/views/folder_picker.templ:220"
+      ],
+      "context_note": "共通フォルダー選択欄とメールルール用フォルダー選択ダイアログの案内",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G004",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.delete",
+      "source": "Delete",
+      "current_translation": "Delete",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "D",
+      "category": "共用・状態",
+      "usage": [
+        "internal/views/mail_import.templ:238",
+        "internal/views/mail_import.templ:243",
+        "internal/views/mail_export.templ:221",
+        "internal/views/mail_export.templ:227",
+        "internal/views/mail_export.templ:229"
+      ],
+      "context_note": "メール入出力ジョブの削除操作。未確認アップロードや書き出し成果物も対象になり得る",
+      "classification_reason": "アップロードやエクスポート成果物の削除に関わる操作で影響範囲を関連警告と合わせて確認する。",
+      "group": null,
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.delete",
+          "source": "Delete",
+          "translation": "削除",
+          "status": "reviewed",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "internal/views\\app_dialogs.templ:43",
+            "internal/views\\helpers.go:309",
+            "internal/views\\maillist.templ:109",
+            "internal/views\\mailview.templ:530",
+            "internal/views\\mailview.templ:761",
+            "internal/views\\sidebar.templ:1323"
+          ]
+        },
+        {
+          "key": "js.mail.card_field.deleteAction",
+          "source": "Delete",
+          "translation": "削除",
+          "status": "reviewed",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "assets/js\\mail-card-layout.js:1188"
+          ]
+        },
+        {
+          "key": "js.mail.action.delete",
+          "source": "Delete",
+          "translation": "削除",
+          "status": "reviewed",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "assets/js\\actions.js:313",
+            "assets/js\\app.js:2780",
+            "assets/js\\app.js:3090",
+            "assets/js\\app.js:3209",
+            "assets/js\\app.js:5202",
+            "assets/js\\app.js:25480"
+          ]
+        },
+        {
+          "key": "mail.card_action.delete",
+          "source": "Delete",
+          "translation": "削除",
+          "status": "reviewed",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "internal/views\\maillist.templ:1426"
+          ]
+        },
+        {
+          "key": "calendar.delete",
+          "source": "Delete",
+          "translation": "予定の削除",
+          "status": "reviewed",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "a14cee81840539828e5fdaa684234202412a3b5172a3cbd5aaf6d7937b66d341",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "internal/views\\calendar.templ:1120",
+            "internal/views\\calendar.templ:1123",
+            "internal/views\\mail_rules.templ:573"
+          ]
+        },
+        {
+          "key": "js.settings.address_book.delete_short",
+          "source": "Delete",
+          "translation": "削除",
+          "status": "reviewed",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "assets/js\\settings-page.js:2908"
+          ]
+        },
+        {
+          "key": "settings.account.delete",
+          "source": "Delete",
+          "translation": "削除",
+          "status": "reviewed",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "internal/views\\settings.templ:2616",
+            "internal/views\\settings.templ:3707",
+            "internal/views\\settings.templ:5439"
+          ]
+        },
+        {
+          "key": "rules.bulk.delete",
+          "source": "Delete",
+          "translation": "削除",
+          "status": "reviewed",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "internal/views\\mail_rules.templ:454"
+          ]
+        },
+        {
+          "key": "settings.operations.action.delete",
+          "source": "Delete",
+          "translation": "削除",
+          "status": "reviewed",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": []
+        }
+      ],
+      "defer_reason": "アップロードやエクスポート成果物の削除に関わる操作で影響範囲を関連警告と合わせて確認する。"
+    },
+    {
+      "key": "transfer.export.jobs",
+      "source": "Exports",
+      "current_translation": "Exports",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "エクスポート・共用",
+      "usage": [
+        "internal/views/mail_export.templ:199"
+      ],
+      "context_note": "メール書き出しジョブ一覧の見出し",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G005",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.export.start",
+      "source": "Start export",
+      "current_translation": "Start export",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "エクスポート・共用",
+      "usage": [
+        "internal/views/mail_export.templ:164"
+      ],
+      "context_note": "選んだメールフォルダーのエクスポート処理を開始する送信ボタン",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G006",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.export_button",
+      "source": "Export…",
+      "current_translation": "Export…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "エクスポート・共用",
+      "usage": [
+        "internal/views/mail_export.templ:78",
+        "internal/views/export_import_tab.templ:20",
+        "internal/views/export_import_tab.templ:28"
+      ],
+      "context_note": "プロファイルおよびメールのエクスポート画面を開くボタン。メール画面内にも使用",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G007",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.folder_name",
+      "source": "Folder name",
+      "current_translation": "Folder name",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "共用・状態",
+      "usage": [
+        "internal/views/mail_transfer.templ:229",
+        "internal/views/mail_import.templ:179"
+      ],
+      "context_note": "メール取り込みおよびアカウント間転送で新規作成するフォルダー名の入力欄",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G008",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.folders.name",
+          "source": "Folder name",
+          "translation": "フォルダー名",
+          "status": "reviewed",
+          "source_sha256": "14d34edf50ef6c8738db97eb3fc56d0d5c8521b4555404b3ad456cedbb0c815d",
+          "translation_sha256": "5cd1e2fe91621a14ec67f66fc793753a50de847decf13f893b3b6027408e8182",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "assets/js\\app.js:4635",
+            "assets/js\\app.js:4654",
+            "assets/js\\folder-picker.js:63"
+          ]
+        }
+      ],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.import.files",
+      "source": "Files",
+      "current_translation": "Files",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メール取込",
+      "usage": [
+        "internal/views/mail_import.templ:82"
+      ],
+      "context_note": "メール取り込みファイル選択欄のラベル",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G009",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.filters.cat.files",
+          "source": "Files",
+          "translation": "ファイル",
+          "status": "reviewed",
+          "source_sha256": "abc7e9892806b047b4d4786b3685285543f76ca314c4c76246d5f6544c7856c9",
+          "translation_sha256": "2b39ec3da17eef3982b84bc544c1ee0010438b9f7480914d7382fad80c8504d1",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "internal/views\\maillist.templ:633"
+          ]
+        }
+      ],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.import.into_account",
+      "source": "Into account",
+      "current_translation": "Into account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メール取込",
+      "usage": [
+        "internal/views/mail_import.templ:120"
+      ],
+      "context_note": "メール取込先アカウント選択の見出し",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G010",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.import.jobs",
+      "source": "Imports",
+      "current_translation": "Imports",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メール取込",
+      "usage": [
+        "internal/views/mail_import.templ:208"
+      ],
+      "context_note": "メール取り込みジョブ一覧の見出し",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G011",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.import.skip",
+      "source": "Don't import",
+      "current_translation": "Don't import",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メール取込",
+      "usage": [
+        "internal/views/folder_field.go:161"
+      ],
+      "context_note": "メール取込元ごとのフォルダー選択で、その取込元を取り込まない選択肢",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G012",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.import.start",
+      "source": "Start import",
+      "current_translation": "Start import",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メール取込",
+      "usage": [
+        "internal/views/mail_import.templ:160"
+      ],
+      "context_note": "メール取り込み先を確認した後に処理を開始するボタン",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G013",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.import.upload",
+      "source": "Upload and review",
+      "current_translation": "Upload and review",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メール取込",
+      "usage": [
+        "internal/views/mail_import.templ:87"
+      ],
+      "context_note": "メールファイルをアップロードして取込先確認へ進むボタン",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G014",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.import.where",
+      "source": "Where the messages go",
+      "current_translation": "Where the messages go",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メール取込",
+      "usage": [
+        "internal/views/mail_import.templ:145"
+      ],
+      "context_note": "メールの取込先フォルダーを選ぶ領域の見出し",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G015",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.import_button",
+      "source": "Import…",
+      "current_translation": "Import…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メール取込",
+      "usage": [
+        "internal/views/export_import_tab.templ:21",
+        "internal/views/export_import_tab.templ:31"
+      ],
+      "context_note": "プロファイルまたはメールの取り込み画面を開くボタン",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G016",
+      "reviewed_exact_candidates": [
+        {
+          "key": "rules.import",
+          "source": "Import…",
+          "translation": "インポート…",
+          "status": "reviewed",
+          "source_sha256": "ea94509e38cf6d6427db3a1b5a3b5816cba1e8f89b08f9739f6077ade188163c",
+          "translation_sha256": "ec18c056ad9cdf534e00992d0c4ac0784708c5f75811f7f1ad2a3fd2cedccf28",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "internal/views\\mail_rules.templ:61"
+          ]
+        }
+      ],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.mail.export",
+      "source": "Export mail",
+      "current_translation": "Export mail",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メール共通",
+      "usage": [
+        "internal/views/export_import_tab.templ:28",
+        "internal/views/export_import_tab.templ:44"
+      ],
+      "context_note": "メールのエクスポート設定行とダイアログの見出し",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G017",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.mail.heading",
+      "source": "Mail",
+      "current_translation": "Mail",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メール共通",
+      "usage": [
+        "internal/views/export_import_tab.templ:25"
+      ],
+      "context_note": "設定画面のメールデータ移行セクション見出し",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G018",
+      "reviewed_exact_candidates": [
+        {
+          "key": "app.mail",
+          "source": "Mail",
+          "translation": "メール",
+          "status": "reviewed",
+          "source_sha256": "07ed6ccf6bf6393d18684d1d4f774639d44c7d2d2895fd30491ccc50614ed4ea",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "internal/views\\layout.templ:44",
+            "internal/views\\settings.templ:3232",
+            "internal/views\\sidebar.templ:668",
+            "internal/views\\sidebar.templ:676"
+          ]
+        },
+        {
+          "key": "js.app.mail",
+          "source": "Mail",
+          "translation": "メール",
+          "status": "reviewed",
+          "source_sha256": "07ed6ccf6bf6393d18684d1d4f774639d44c7d2d2895fd30491ccc50614ed4ea",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "assets/js\\app.js:10336",
+            "assets/js\\app.js:10466"
+          ]
+        },
+        {
+          "key": "js.settings.reconnect.item.mail",
+          "source": "Mail",
+          "translation": "メール",
+          "status": "reviewed",
+          "source_sha256": "07ed6ccf6bf6393d18684d1d4f774639d44c7d2d2895fd30491ccc50614ed4ea",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": []
+        },
+        {
+          "key": "settings.reconnect.mail",
+          "source": "Mail",
+          "translation": "メール",
+          "status": "reviewed",
+          "source_sha256": "07ed6ccf6bf6393d18684d1d4f774639d44c7d2d2895fd30491ccc50614ed4ea",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "internal/views\\account_reconnect.go:65",
+            "internal/views\\settings.templ:6249",
+            "internal/views\\settings.templ:6491"
+          ]
+        }
+      ],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.mail.import",
+      "source": "Import mail",
+      "current_translation": "Import mail",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メール共通",
+      "usage": [
+        "internal/views/export_import_tab.templ:31",
+        "internal/views/export_import_tab.templ:47"
+      ],
+      "context_note": "メールのインポート設定行とダイアログの見出し",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G019",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.mail.transfer_button",
+      "source": "Copy or move…",
+      "current_translation": "Copy or move…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メール共通",
+      "usage": [
+        "internal/views/export_import_tab.templ:34"
+      ],
+      "context_note": "アカウント間のメールコピー・移動画面を開くボタン",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G020",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.move.folders",
+      "source": "Folders and where they go",
+      "current_translation": "Folders and where they go",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メールのコピー・移動",
+      "usage": [
+        "internal/views/mail_transfer.templ:189"
+      ],
+      "context_note": "コピー・移動するフォルダーと移行先の設定欄の見出し",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G021",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.move.jobs",
+      "source": "Transfers",
+      "current_translation": "Transfers",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メールのコピー・移動",
+      "usage": [
+        "internal/views/mail_transfer.templ:250"
+      ],
+      "context_note": "アカウント間のメール転送ジョブ一覧見出し",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G022",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.move.mode_label",
+      "source": "Copy or move",
+      "current_translation": "Copy or move",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メールのコピー・移動",
+      "usage": [
+        "internal/views/mail_transfer.templ:142"
+      ],
+      "context_note": "コピーまたは移動の方式を選ぶラジオグループのARIA名",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G023",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.move.start",
+      "source": "Start",
+      "current_translation": "Start",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メールのコピー・移動",
+      "usage": [
+        "internal/views/mail_transfer.templ:204"
+      ],
+      "context_note": "選択したメールのコピーまたは移動を開始するボタン",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G024",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.accounts",
+      "source": "Accounts",
+      "current_translation": "Accounts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:185"
+      ],
+      "context_note": "プロファイル内のメール等のアカウント取込プレビュー一覧見出し",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G025",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.section.accounts.title",
+          "source": "Accounts",
+          "translation": "アカウント",
+          "status": "reviewed",
+          "source_sha256": "8a7c8b67fe8bde8bb31f62db5896a1cd8c7bfa29ff7b86554a1ad2958c166e92",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "internal/views\\mail_search.templ:48",
+            "internal/views\\sidebar.templ:543"
+          ]
+        },
+        {
+          "key": "settings.accounts.title",
+          "source": "Accounts",
+          "translation": "アカウント",
+          "status": "reviewed",
+          "source_sha256": "8a7c8b67fe8bde8bb31f62db5896a1cd8c7bfa29ff7b86554a1ad2958c166e92",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "internal/views\\settings.templ:1501",
+            "internal/views\\settings.templ:1843"
+          ]
+        },
+        {
+          "key": "settings.signatures.tab_accounts",
+          "source": "Accounts",
+          "translation": "アカウント",
+          "status": "reviewed",
+          "source_sha256": "8a7c8b67fe8bde8bb31f62db5896a1cd8c7bfa29ff7b86554a1ad2958c166e92",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "internal/views\\settings.templ:3638"
+          ]
+        },
+        {
+          "key": "rules.filters.accounts",
+          "source": "Accounts",
+          "translation": "アカウント",
+          "status": "reviewed",
+          "source_sha256": "8a7c8b67fe8bde8bb31f62db5896a1cd8c7bfa29ff7b86554a1ad2958c166e92",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "internal/views\\mail_rules.templ:299"
+          ]
+        }
+      ],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.export",
+      "source": "Export profile",
+      "current_translation": "Export profile",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/export_import_tab.templ:20",
+        "internal/views/export_import_tab.templ:38",
+        "internal/views/export_import_tab.templ:153"
+      ],
+      "context_note": "プロファイルのエクスポート設定行・ダイアログ・送信ボタン",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G026",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.file",
+      "source": "Profile file",
+      "current_translation": "Profile file",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:80"
+      ],
+      "context_note": "プロファイルインポート用ファイル入力欄のラベル",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G027",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.go_accounts",
+      "source": "Go to Accounts",
+      "current_translation": "Go to Accounts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:400"
+      ],
+      "context_note": "プロファイル取込結果からアカウント設定へ移動するボタン",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G028",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.heading",
+      "source": "Profile",
+      "current_translation": "Profile",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/export_import_tab.templ:17"
+      ],
+      "context_note": "設定画面のプロファイル移行セクション見出し",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G029",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.import",
+      "source": "Import profile",
+      "current_translation": "Import profile",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/export_import_tab.templ:21",
+        "internal/views/export_import_tab.templ:41"
+      ],
+      "context_note": "プロファイルインポート設定行とダイアログ見出し",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G030",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.import_another",
+      "source": "Import another",
+      "current_translation": "Import another",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:396"
+      ],
+      "context_note": "プロファイル取込結果から別のファイルの取込を開始するボタン",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G031",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.import_button",
+      "source": "Import",
+      "current_translation": "Import",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:208"
+      ],
+      "context_note": "プロファイルの選択内容を確定してインポートする送信ボタン",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G032",
+      "reviewed_exact_candidates": [
+        {
+          "key": "rules.import.submit",
+          "source": "Import",
+          "translation": "インポート",
+          "status": "reviewed",
+          "source_sha256": "2cff9baabf56ca002610e113bc94deb6ededddfc3c130365b6e88ed5195bf774",
+          "translation_sha256": "ad2c5e6338e68444fc28c1057737e9973ede1ad810d66c1754a022f003be1959",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "internal/views\\mail_rules_import.templ:69"
+          ]
+        }
+      ],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.in_profile",
+      "source": "In the profile",
+      "current_translation": "In the profile",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:279"
+      ],
+      "context_note": "連絡先の競合比較で、取込ファイル側の項目につく見出し",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G033",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.keep_both",
+      "source": "Keep both",
+      "current_translation": "Keep both",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:228",
+        "internal/views/mail_rules_import.templ:107"
+      ],
+      "context_note": "連絡先の名前による競合とメールルール名の競合で、既存と新規の両方を残す選択肢。メールアドレスが同じ連絡先では不可",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G034",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.preferences",
+      "source": "Preferences",
+      "current_translation": "Preferences",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:165"
+      ],
+      "context_note": "プロファイル内の外観・通知・同期等の設定を取り込む選択肢。現在の設定を置き換える",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G035",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.reload",
+      "source": "Reload",
+      "current_translation": "Reload",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:404"
+      ],
+      "context_note": "設定反映のためGoferを再読み込みする結果画面のボタン",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G036",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.replace",
+      "source": "Replace",
+      "current_translation": "Replace",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:271",
+        "internal/views/profile_transfer.templ:293"
+      ],
+      "context_note": "連絡先競合で既存項目を置き換える選択肢と一括選択。アカウント設定置換とは別",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G037",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.contacts.avatar.replace",
+          "source": "Replace",
+          "translation": "プロフィール画像を変更",
+          "status": "reviewed",
+          "source_sha256": "95e154398a4bc0091aa4d6b607472ac5a89e41fbc84a3a49f823314d6de9eebc",
+          "translation_sha256": "3b4162c07e3c6013694055f50af01c35a8cc7f54f55ba19e6aac6833ae424c44",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "assets/js\\app.js:1380"
+          ]
+        }
+      ],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.replace_settings",
+      "source": "Replace settings",
+      "current_translation": "Replace settings",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:190"
+      ],
+      "context_note": "既存アカウントの設定置換を選ぶ項目。既存の認証情報等の維持条件は関連説明参照",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G038",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.review",
+      "source": "Review import",
+      "current_translation": "Review import",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:108"
+      ],
+      "context_note": "プロファイルファイル送信後に内容を確認する画面へ進むボタン",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G039",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.rules_heading",
+      "source": "Mail rules",
+      "current_translation": "Mail rules",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:252"
+      ],
+      "context_note": "プロファイル内メールルールの一覧見出し。ルールの取込プレビューも共用",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G040",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.same_email",
+      "source": "In Gofer, same email",
+      "current_translation": "In Gofer, same email",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:302"
+      ],
+      "context_note": "連絡先競合比較で、Gofer内の同一メールアドレスの既存連絡先につく見出し",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G041",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.same_name",
+      "source": "In Gofer, same name",
+      "current_translation": "In Gofer, same name",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:304"
+      ],
+      "context_note": "連絡先競合比較で、Gofer内の同名の既存連絡先につく見出し",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G042",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.skip",
+      "source": "Skip",
+      "current_translation": "Skip",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:225",
+        "internal/views/profile_transfer.templ:270",
+        "internal/views/mail_rules_import.templ:106"
+      ],
+      "context_note": "連絡先・アカウント競合、およびメールルールインポートで該当項目を取り込まない選択肢。一括選択にも使用",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G043",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.status.exists",
+      "source": "Already connected",
+      "current_translation": "Already connected",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:120"
+      ],
+      "context_note": "プロファイルにあるアカウントが既に接続済みである状態表示",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G044",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.status.new",
+      "source": "Needs reconnecting",
+      "current_translation": "Needs reconnecting",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:124"
+      ],
+      "context_note": "取り込む新規アカウントが同期開始前に再接続を要する状態表示",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G045",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.profile.status.unsupported",
+      "source": "Not available here",
+      "current_translation": "Not available here",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "プロファイル",
+      "usage": [
+        "internal/views/profile_transfer.templ:122"
+      ],
+      "context_note": "プロバイダーのサインインが現インストールで未設定のため利用できない状態表示",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G046",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.review",
+      "source": "Review",
+      "current_translation": "Review",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "共用・状態",
+      "usage": [
+        "internal/views/mail_import.templ:236"
+      ],
+      "context_note": "取込済みアップロードについて取込先確認画面を開く操作",
+      "classification_reason": "用途と操作対象を確認できる独立した短い名称・操作または状態。",
+      "group": "G047",
+      "reviewed_exact_candidates": [],
+      "defer_reason": null
+    },
+    {
+      "key": "transfer.status.canceled",
+      "source": "Canceled",
+      "current_translation": "Canceled",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "共用・状態",
+      "usage": [
+        "internal/views/mail_export.templ:276"
+      ],
+      "context_note": "メール書き出しジョブの中断済み状態。開始日時等の断片と連結",
+      "classification_reason": "ジョブ状態・日時等と連結される状態断片。",
+      "group": null,
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.outgoing.status.canceled",
+          "source": "Canceled",
+          "translation": "キャンセル済み",
+          "status": "reviewed",
+          "source_sha256": "13ca2ee2499310d97a5515fb5fd80b75da66f4cf2775273658eb2b3fdcd3bd3d",
+          "translation_sha256": "454e29ea8507c8447550b6aa482f5fac6513be33776abc13497719a5e104e57a",
+          "context_comparison": "原文完全一致。対象・用途を比較し機械的に流用しない。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。",
+          "usage": [
+            "assets/js\\app.js:11979"
+          ]
+        }
+      ],
+      "defer_reason": "ジョブ状態・日時等と連結される状態断片。"
+    },
+    {
+      "key": "transfer.status.starting",
+      "source": "Starting…",
+      "current_translation": "Starting…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "共用・状態",
+      "usage": [
+        "internal/views/mail_transfer.templ:333",
+        "internal/views/mail_import.templ:290",
+        "internal/views/mail_export.templ:271"
+      ],
+      "context_note": "メール入出力・アカウント間コピー移動の開始直後の状態。日時等と連結",
+      "classification_reason": "複数のジョブ状態・日時等と連結される状態断片。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "defer_reason": "複数のジョブ状態・日時等と連結される状態断片。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "G001",
+      "source": "All folders",
+      "keys": [
+        "transfer.all_folders"
+      ],
+      "usage": "メール書き出しとアカウント間転送の全フォルダー選択チェックボックスのARIA名"
+    },
+    {
+      "id": "G002",
+      "source": "Back",
+      "keys": [
+        "transfer.back"
+      ],
+      "usage": "メール書き出しのフォルダー選択画面から一覧に戻る操作"
+    },
+    {
+      "id": "G003",
+      "source": "Choose an account",
+      "keys": [
+        "transfer.choose_account"
+      ],
+      "usage": "メールのコピー・移動で移行元と移行先の両アカウント選択欄に使うプレースホルダー"
+    },
+    {
+      "id": "G004",
+      "source": "Choose a folder",
+      "keys": [
+        "transfer.choose_folder"
+      ],
+      "usage": "共通フォルダー選択欄とメールルール用フォルダー選択ダイアログの案内"
+    },
+    {
+      "id": "G005",
+      "source": "Exports",
+      "keys": [
+        "transfer.export.jobs"
+      ],
+      "usage": "メール書き出しジョブ一覧の見出し"
+    },
+    {
+      "id": "G006",
+      "source": "Start export",
+      "keys": [
+        "transfer.export.start"
+      ],
+      "usage": "選んだメールフォルダーのエクスポート処理を開始する送信ボタン"
+    },
+    {
+      "id": "G007",
+      "source": "Export…",
+      "keys": [
+        "transfer.export_button"
+      ],
+      "usage": "プロファイルおよびメールのエクスポート画面を開くボタン。メール画面内にも使用"
+    },
+    {
+      "id": "G008",
+      "source": "Folder name",
+      "keys": [
+        "transfer.folder_name"
+      ],
+      "usage": "メール取り込みおよびアカウント間転送で新規作成するフォルダー名の入力欄"
+    },
+    {
+      "id": "G009",
+      "source": "Files",
+      "keys": [
+        "transfer.import.files"
+      ],
+      "usage": "メール取り込みファイル選択欄のラベル"
+    },
+    {
+      "id": "G010",
+      "source": "Into account",
+      "keys": [
+        "transfer.import.into_account"
+      ],
+      "usage": "メール取込先アカウント選択の見出し"
+    },
+    {
+      "id": "G011",
+      "source": "Imports",
+      "keys": [
+        "transfer.import.jobs"
+      ],
+      "usage": "メール取り込みジョブ一覧の見出し"
+    },
+    {
+      "id": "G012",
+      "source": "Don't import",
+      "keys": [
+        "transfer.import.skip"
+      ],
+      "usage": "メール取込元ごとのフォルダー選択で、その取込元を取り込まない選択肢"
+    },
+    {
+      "id": "G013",
+      "source": "Start import",
+      "keys": [
+        "transfer.import.start"
+      ],
+      "usage": "メール取り込み先を確認した後に処理を開始するボタン"
+    },
+    {
+      "id": "G014",
+      "source": "Upload and review",
+      "keys": [
+        "transfer.import.upload"
+      ],
+      "usage": "メールファイルをアップロードして取込先確認へ進むボタン"
+    },
+    {
+      "id": "G015",
+      "source": "Where the messages go",
+      "keys": [
+        "transfer.import.where"
+      ],
+      "usage": "メールの取込先フォルダーを選ぶ領域の見出し"
+    },
+    {
+      "id": "G016",
+      "source": "Import…",
+      "keys": [
+        "transfer.import_button"
+      ],
+      "usage": "プロファイルまたはメールの取り込み画面を開くボタン"
+    },
+    {
+      "id": "G017",
+      "source": "Export mail",
+      "keys": [
+        "transfer.mail.export"
+      ],
+      "usage": "メールのエクスポート設定行とダイアログの見出し"
+    },
+    {
+      "id": "G018",
+      "source": "Mail",
+      "keys": [
+        "transfer.mail.heading"
+      ],
+      "usage": "設定画面のメールデータ移行セクション見出し"
+    },
+    {
+      "id": "G019",
+      "source": "Import mail",
+      "keys": [
+        "transfer.mail.import"
+      ],
+      "usage": "メールのインポート設定行とダイアログの見出し"
+    },
+    {
+      "id": "G020",
+      "source": "Copy or move…",
+      "keys": [
+        "transfer.mail.transfer_button"
+      ],
+      "usage": "アカウント間のメールコピー・移動画面を開くボタン"
+    },
+    {
+      "id": "G021",
+      "source": "Folders and where they go",
+      "keys": [
+        "transfer.move.folders"
+      ],
+      "usage": "コピー・移動するフォルダーと移行先の設定欄の見出し"
+    },
+    {
+      "id": "G022",
+      "source": "Transfers",
+      "keys": [
+        "transfer.move.jobs"
+      ],
+      "usage": "アカウント間のメール転送ジョブ一覧見出し"
+    },
+    {
+      "id": "G023",
+      "source": "Copy or move",
+      "keys": [
+        "transfer.move.mode_label"
+      ],
+      "usage": "コピーまたは移動の方式を選ぶラジオグループのARIA名"
+    },
+    {
+      "id": "G024",
+      "source": "Start",
+      "keys": [
+        "transfer.move.start"
+      ],
+      "usage": "選択したメールのコピーまたは移動を開始するボタン"
+    },
+    {
+      "id": "G025",
+      "source": "Accounts",
+      "keys": [
+        "transfer.profile.accounts"
+      ],
+      "usage": "プロファイル内のメール等のアカウント取込プレビュー一覧見出し"
+    },
+    {
+      "id": "G026",
+      "source": "Export profile",
+      "keys": [
+        "transfer.profile.export"
+      ],
+      "usage": "プロファイルのエクスポート設定行・ダイアログ・送信ボタン"
+    },
+    {
+      "id": "G027",
+      "source": "Profile file",
+      "keys": [
+        "transfer.profile.file"
+      ],
+      "usage": "プロファイルインポート用ファイル入力欄のラベル"
+    },
+    {
+      "id": "G028",
+      "source": "Go to Accounts",
+      "keys": [
+        "transfer.profile.go_accounts"
+      ],
+      "usage": "プロファイル取込結果からアカウント設定へ移動するボタン"
+    },
+    {
+      "id": "G029",
+      "source": "Profile",
+      "keys": [
+        "transfer.profile.heading"
+      ],
+      "usage": "設定画面のプロファイル移行セクション見出し"
+    },
+    {
+      "id": "G030",
+      "source": "Import profile",
+      "keys": [
+        "transfer.profile.import"
+      ],
+      "usage": "プロファイルインポート設定行とダイアログ見出し"
+    },
+    {
+      "id": "G031",
+      "source": "Import another",
+      "keys": [
+        "transfer.profile.import_another"
+      ],
+      "usage": "プロファイル取込結果から別のファイルの取込を開始するボタン"
+    },
+    {
+      "id": "G032",
+      "source": "Import",
+      "keys": [
+        "transfer.profile.import_button"
+      ],
+      "usage": "プロファイルの選択内容を確定してインポートする送信ボタン"
+    },
+    {
+      "id": "G033",
+      "source": "In the profile",
+      "keys": [
+        "transfer.profile.in_profile"
+      ],
+      "usage": "連絡先の競合比較で、取込ファイル側の項目につく見出し"
+    },
+    {
+      "id": "G034",
+      "source": "Keep both",
+      "keys": [
+        "transfer.profile.keep_both"
+      ],
+      "usage": "連絡先の名前による競合とメールルール名の競合で、既存と新規の両方を残す選択肢。メールアドレスが同じ連絡先では不可"
+    },
+    {
+      "id": "G035",
+      "source": "Preferences",
+      "keys": [
+        "transfer.profile.preferences"
+      ],
+      "usage": "プロファイル内の外観・通知・同期等の設定を取り込む選択肢。現在の設定を置き換える"
+    },
+    {
+      "id": "G036",
+      "source": "Reload",
+      "keys": [
+        "transfer.profile.reload"
+      ],
+      "usage": "設定反映のためGoferを再読み込みする結果画面のボタン"
+    },
+    {
+      "id": "G037",
+      "source": "Replace",
+      "keys": [
+        "transfer.profile.replace"
+      ],
+      "usage": "連絡先競合で既存項目を置き換える選択肢と一括選択。アカウント設定置換とは別"
+    },
+    {
+      "id": "G038",
+      "source": "Replace settings",
+      "keys": [
+        "transfer.profile.replace_settings"
+      ],
+      "usage": "既存アカウントの設定置換を選ぶ項目。既存の認証情報等の維持条件は関連説明参照"
+    },
+    {
+      "id": "G039",
+      "source": "Review import",
+      "keys": [
+        "transfer.profile.review"
+      ],
+      "usage": "プロファイルファイル送信後に内容を確認する画面へ進むボタン"
+    },
+    {
+      "id": "G040",
+      "source": "Mail rules",
+      "keys": [
+        "transfer.profile.rules_heading"
+      ],
+      "usage": "プロファイル内メールルールの一覧見出し。ルールの取込プレビューも共用"
+    },
+    {
+      "id": "G041",
+      "source": "In Gofer, same email",
+      "keys": [
+        "transfer.profile.same_email"
+      ],
+      "usage": "連絡先競合比較で、Gofer内の同一メールアドレスの既存連絡先につく見出し"
+    },
+    {
+      "id": "G042",
+      "source": "In Gofer, same name",
+      "keys": [
+        "transfer.profile.same_name"
+      ],
+      "usage": "連絡先競合比較で、Gofer内の同名の既存連絡先につく見出し"
+    },
+    {
+      "id": "G043",
+      "source": "Skip",
+      "keys": [
+        "transfer.profile.skip"
+      ],
+      "usage": "連絡先・アカウント競合、およびメールルールインポートで該当項目を取り込まない選択肢。一括選択にも使用"
+    },
+    {
+      "id": "G044",
+      "source": "Already connected",
+      "keys": [
+        "transfer.profile.status.exists"
+      ],
+      "usage": "プロファイルにあるアカウントが既に接続済みである状態表示"
+    },
+    {
+      "id": "G045",
+      "source": "Needs reconnecting",
+      "keys": [
+        "transfer.profile.status.new"
+      ],
+      "usage": "取り込む新規アカウントが同期開始前に再接続を要する状態表示"
+    },
+    {
+      "id": "G046",
+      "source": "Not available here",
+      "keys": [
+        "transfer.profile.status.unsupported"
+      ],
+      "usage": "プロバイダーのサインインが現インストールで未設定のため利用できない状態表示"
+    },
+    {
+      "id": "G047",
+      "source": "Review",
+      "keys": [
+        "transfer.review"
+      ],
+      "usage": "取込済みアップロードについて取込先確認画面を開く操作"
+    }
+  ],
+  "different_use_same_source": [],
+  "shared_keys": [
+    {
+      "key": "transfer.all_folders",
+      "usage": [
+        "internal/views/mail_transfer.templ:188",
+        "internal/views/mail_export.templ:133"
+      ],
+      "context": "メール書き出しとアカウント間転送の全フォルダー選択チェックボックスのARIA名"
+    },
+    {
+      "key": "transfer.choose_folder",
+      "usage": [
+        "internal/views/mail_rule_folders.go:151",
+        "internal/views/folder_picker.templ:220"
+      ],
+      "context": "共通フォルダー選択欄とメールルール用フォルダー選択ダイアログの案内"
+    },
+    {
+      "key": "transfer.delete",
+      "usage": [
+        "internal/views/mail_import.templ:238",
+        "internal/views/mail_import.templ:243",
+        "internal/views/mail_export.templ:221",
+        "internal/views/mail_export.templ:227",
+        "internal/views/mail_export.templ:229"
+      ],
+      "context": "メール入出力ジョブの削除操作。未確認アップロードや書き出し成果物も対象になり得る"
+    },
+    {
+      "key": "transfer.export_button",
+      "usage": [
+        "internal/views/mail_export.templ:78",
+        "internal/views/export_import_tab.templ:20",
+        "internal/views/export_import_tab.templ:28"
+      ],
+      "context": "プロファイルおよびメールのエクスポート画面を開くボタン。メール画面内にも使用"
+    },
+    {
+      "key": "transfer.folder_name",
+      "usage": [
+        "internal/views/mail_transfer.templ:229",
+        "internal/views/mail_import.templ:179"
+      ],
+      "context": "メール取り込みおよびアカウント間転送で新規作成するフォルダー名の入力欄"
+    },
+    {
+      "key": "transfer.import_button",
+      "usage": [
+        "internal/views/export_import_tab.templ:21",
+        "internal/views/export_import_tab.templ:31"
+      ],
+      "context": "プロファイルまたはメールの取り込み画面を開くボタン"
+    },
+    {
+      "key": "transfer.mail.export",
+      "usage": [
+        "internal/views/export_import_tab.templ:28",
+        "internal/views/export_import_tab.templ:44"
+      ],
+      "context": "メールのエクスポート設定行とダイアログの見出し"
+    },
+    {
+      "key": "transfer.mail.import",
+      "usage": [
+        "internal/views/export_import_tab.templ:31",
+        "internal/views/export_import_tab.templ:47"
+      ],
+      "context": "メールのインポート設定行とダイアログの見出し"
+    },
+    {
+      "key": "transfer.profile.export",
+      "usage": [
+        "internal/views/export_import_tab.templ:20",
+        "internal/views/export_import_tab.templ:38",
+        "internal/views/export_import_tab.templ:153"
+      ],
+      "context": "プロファイルのエクスポート設定行・ダイアログ・送信ボタン"
+    },
+    {
+      "key": "transfer.profile.import",
+      "usage": [
+        "internal/views/export_import_tab.templ:21",
+        "internal/views/export_import_tab.templ:41"
+      ],
+      "context": "プロファイルインポート設定行とダイアログ見出し"
+    },
+    {
+      "key": "transfer.profile.keep_both",
+      "usage": [
+        "internal/views/profile_transfer.templ:228",
+        "internal/views/mail_rules_import.templ:107"
+      ],
+      "context": "連絡先の名前による競合とメールルール名の競合で、既存と新規の両方を残す選択肢。メールアドレスが同じ連絡先では不可"
+    },
+    {
+      "key": "transfer.profile.replace",
+      "usage": [
+        "internal/views/profile_transfer.templ:271",
+        "internal/views/profile_transfer.templ:293"
+      ],
+      "context": "連絡先競合で既存項目を置き換える選択肢と一括選択。アカウント設定置換とは別"
+    },
+    {
+      "key": "transfer.profile.skip",
+      "usage": [
+        "internal/views/profile_transfer.templ:225",
+        "internal/views/profile_transfer.templ:270",
+        "internal/views/mail_rules_import.templ:106"
+      ],
+      "context": "連絡先・アカウント競合、およびメールルールインポートで該当項目を取り込まない選択肢。一括選択にも使用"
+    },
+    {
+      "key": "transfer.status.starting",
+      "usage": [
+        "internal/views/mail_transfer.templ:333",
+        "internal/views/mail_import.templ:290",
+        "internal/views/mail_export.templ:271"
+      ],
+      "context": "メール入出力・アカウント間コピー移動の開始直後の状態。日時等と連結"
+    }
+  ],
+  "semantic_reviewed_candidates": [
+    {
+      "key": "common.cancel",
+      "source": "Cancel",
+      "translation": "キャンセル",
+      "status": "reviewed",
+      "source_sha256": "19766ed6ccb2f4a32778eed80d1928d2c87a18d7c275ccb163ec6709d3eb2e27",
+      "translation_sha256": "bca84ea5c65fee0eccd1f23a972b95cce908f83977c65b4e8b32ca72a772a9a5",
+      "comparison": "関連する共通操作・メールルール用語。対象と文脈を比較して参照する。",
+      "usage": [
+        "internal/views\\admin_activity.templ:256",
+        "internal/views\\admin_groups.templ:246",
+        "internal/views\\admin_groups.templ:453",
+        "internal/views\\admin_groups.templ:537",
+        "internal/views\\admin_sign_in_policy.templ:175",
+        "internal/views\\admin_users.templ:719",
+        "internal/views\\admin_users.templ:759",
+        "internal/views\\admin_users.templ:800",
+        "internal/views\\admin_users.templ:852",
+        "internal/views\\admin_users.templ:893",
+        "internal/views\\admin_users.templ:958",
+        "internal/views\\admin_users.templ:1001",
+        "internal/views\\admin_users.templ:1032",
+        "internal/views\\admin_users.templ:1118",
+        "internal/views\\admin_users_bulk.templ:283",
+        "internal/views\\admin_user_page.templ:496",
+        "internal/views\\app_dialogs.templ:36",
+        "internal/views\\app_dialogs.templ:69",
+        "internal/views\\app_dialogs.templ:108",
+        "internal/views\\app_dialogs.templ:129",
+        "internal/views\\calendar_create.templ:261",
+        "internal/views\\calendar.templ:382",
+        "internal/views\\calendar.templ:434",
+        "internal/views\\calendar.templ:572",
+        "internal/views\\calendar_event.templ:274",
+        "internal/views\\calendar_event.templ:367",
+        "internal/views\\compose.templ:148",
+        "internal/views\\compose.templ:705",
+        "internal/views\\compose.templ:910",
+        "internal/views\\dav_account.templ:213",
+        "internal/views\\contacts.templ:2835",
+        "internal/views\\contacts.templ:3034",
+        "internal/views\\contacts.templ:3691",
+        "internal/views\\contacts.templ:3750",
+        "internal/views\\contacts.templ:3823",
+        "internal/views\\contacts.templ:3867",
+        "internal/views\\folder_appearance.templ:103",
+        "internal/views\\folder_picker.templ:275",
+        "internal/views\\folder_move.templ:65",
+        "internal/views\\layout.templ:116",
+        "internal/views\\maillist.templ:839",
+        "internal/views\\mailview.templ:1431",
+        "internal/views\\mailview.templ:1498",
+        "internal/views\\mail_calendar.templ:101",
+        "internal/views\\mail_export.templ:218",
+        "internal/views\\mail_import.templ:156",
+        "internal/views\\mail_import.templ:240",
+        "internal/views\\mail_rules.templ:706",
+        "internal/views\\mail_rules.templ:758",
+        "internal/views\\mail_rules.templ:1060",
+        "internal/views\\mail_rules_import.templ:65",
+        "internal/views\\mail_transfer.templ:281",
+        "internal/views\\mail_search.templ:280",
+        "internal/views\\mail_to_account.templ:64",
+        "internal/views\\microsoft_device_signin.templ:79",
+        "internal/views\\outbound_proxies.templ:139",
+        "internal/views\\profile_transfer.templ:204",
+        "internal/views\\password_security.templ:448",
+        "internal/views\\password_security.templ:493",
+        "internal/views\\password_security.templ:578",
+        "internal/views\\password_security.templ:968",
+        "internal/views\\password_security.templ:1062",
+        "internal/views\\settings.templ:1286",
+        "internal/views\\settings.templ:2142",
+        "internal/views\\settings.templ:2190",
+        "internal/views\\settings.templ:2867",
+        "internal/views\\settings.templ:3090",
+        "internal/views\\settings.templ:3515",
+        "internal/views\\settings.templ:3539",
+        "internal/views\\settings.templ:7041",
+        "internal/views\\sidebar.templ:1585"
+      ],
+      "context_comparison": "関連する共通操作・メールルール用語。対象と文脈を比較して参照する。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。"
+    },
+    {
+      "key": "common.close",
+      "source": "Close",
+      "translation": "閉じる",
+      "status": "reviewed",
+      "source_sha256": "7d9eb7acb13e24625c404401d8e88b2350e32162455885f18276cf802f7701ed",
+      "translation_sha256": "f6c244f98893cd951392f88864ef16a239999b2e95a6cebf5f6aa8d670460637",
+      "comparison": "関連する共通操作・メールルール用語。対象と文脈を比較して参照する。",
+      "usage": [
+        "internal/views\\admin_users_bulk.templ:260",
+        "internal/views\\admin_users_bulk.templ:305",
+        "internal/views\\calendar.templ:338",
+        "internal/views\\calendar.templ:412",
+        "internal/views\\calendar_event.templ:92",
+        "internal/views\\calendar_event.templ:403",
+        "internal/views\\mail_rules.templ:1085",
+        "internal/views\\mail_rules.templ:1089",
+        "internal/views\\mail_rules.templ:1165",
+        "internal/views\\mail_source.templ:76",
+        "internal/views\\outbound_proxies.templ:414",
+        "internal/views\\settings.templ:2437",
+        "internal/views\\settings.templ:3656"
+      ],
+      "context_comparison": "関連する共通操作・メールルール用語。対象と文脈を比較して参照する。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。"
+    },
+    {
+      "key": "rules.import",
+      "source": "Import…",
+      "translation": "インポート…",
+      "status": "reviewed",
+      "source_sha256": "ea94509e38cf6d6427db3a1b5a3b5816cba1e8f89b08f9739f6077ade188163c",
+      "translation_sha256": "ec18c056ad9cdf534e00992d0c4ac0784708c5f75811f7f1ad2a3fd2cedccf28",
+      "comparison": "関連する共通操作・メールルール用語。対象と文脈を比較して参照する。",
+      "usage": [
+        "internal/views\\mail_rules.templ:61"
+      ],
+      "context_comparison": "関連する共通操作・メールルール用語。対象と文脈を比較して参照する。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。"
+    },
+    {
+      "key": "rules.export",
+      "source": "Export",
+      "translation": "エクスポート",
+      "status": "reviewed",
+      "source_sha256": "3664895579f0a7e68c4aa09c91316e20239bc74499010e6423ece40cad7c28f7",
+      "translation_sha256": "a66fb7a848ae2e24c218bdfa8580e4e5519e51a6032109d5416013011e0670ae",
+      "comparison": "関連する共通操作・メールルール用語。対象と文脈を比較して参照する。",
+      "usage": [
+        "internal/views\\mail_rules.templ:50"
+      ],
+      "context_comparison": "関連する共通操作・メールルール用語。対象と文脈を比較して参照する。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。"
+    },
+    {
+      "key": "rules.title",
+      "source": "Rules",
+      "translation": "ルール",
+      "status": "reviewed",
+      "source_sha256": "4228aeb07c410ffc9d15b458bf7c2bf8d9dfa7af632f2c339e69f8cb54654da3",
+      "translation_sha256": "69dbb3e571b6b6c60abd50e5d92d94109ba31a7dc57f9d0828a02c329cacd395",
+      "comparison": "関連する共通操作・メールルール用語。対象と文脈を比較して参照する。",
+      "usage": [
+        "internal/views\\mail_rules.templ:37"
+      ],
+      "context_comparison": "関連する共通操作・メールルール用語。対象と文脈を比較して参照する。 参照側の使用箇所を確認し、対象側と操作対象・表示役割を比較する。"
+    }
+  ],
+  "proposed_batches": [
+    {
+      "id": "P7-A9-1",
+      "keys": [
+        "transfer.all_folders",
+        "transfer.back",
+        "transfer.choose_account",
+        "transfer.choose_folder",
+        "transfer.export.jobs",
+        "transfer.export.start",
+        "transfer.export_button",
+        "transfer.folder_name",
+        "transfer.import.files",
+        "transfer.import.into_account",
+        "transfer.import.jobs",
+        "transfer.import.skip",
+        "transfer.import.start",
+        "transfer.import.upload",
+        "transfer.import.where",
+        "transfer.import_button",
+        "transfer.mail.export",
+        "transfer.mail.heading",
+        "transfer.mail.import",
+        "transfer.mail.transfer_button",
+        "transfer.move.folders",
+        "transfer.move.jobs",
+        "transfer.move.mode_label",
+        "transfer.move.start",
+        "transfer.profile.accounts",
+        "transfer.profile.export",
+        "transfer.profile.file",
+        "transfer.profile.go_accounts",
+        "transfer.profile.heading",
+        "transfer.profile.import",
+        "transfer.profile.import_another",
+        "transfer.profile.import_button",
+        "transfer.profile.in_profile",
+        "transfer.profile.keep_both",
+        "transfer.profile.preferences",
+        "transfer.profile.reload",
+        "transfer.profile.replace",
+        "transfer.profile.replace_settings",
+        "transfer.profile.review",
+        "transfer.profile.rules_heading",
+        "transfer.profile.same_email",
+        "transfer.profile.same_name",
+        "transfer.profile.skip",
+        "transfer.profile.status.exists",
+        "transfer.profile.status.new",
+        "transfer.profile.status.unsupported",
+        "transfer.review"
+      ],
+      "groups": [
+        "G001",
+        "G002",
+        "G003",
+        "G004",
+        "G005",
+        "G006",
+        "G007",
+        "G008",
+        "G009",
+        "G010",
+        "G011",
+        "G012",
+        "G013",
+        "G014",
+        "G015",
+        "G016",
+        "G017",
+        "G018",
+        "G019",
+        "G020",
+        "G021",
+        "G022",
+        "G023",
+        "G024",
+        "G025",
+        "G026",
+        "G027",
+        "G028",
+        "G029",
+        "G030",
+        "G031",
+        "G032",
+        "G033",
+        "G034",
+        "G035",
+        "G036",
+        "G037",
+        "G038",
+        "G039",
+        "G040",
+        "G041",
+        "G042",
+        "G043",
+        "G044",
+        "G045",
+        "G046",
+        "G047"
+      ],
+      "reason": "小規模なデータ移行関連の用語と画面間の整合性を一括レビューする。"
+    }
+  ],
+  "related_keys": [
+    {
+      "key": "transfer.profile.intro",
+      "source": "Your preferences, signatures, accounts, mail rules and contacts, to move Gofer to another installation.",
+      "status": "untranslated"
+    },
+    {
+      "key": "transfer.profile.no_secrets",
+      "source": "The file has no passwords or sign-ins. Imported accounts ask you to reconnect them before they sync.",
+      "status": "untranslated"
+    },
+    {
+      "key": "transfer.profile.preferences_detail",
+      "source": "Appearance, layout, compose, notification, sync and regional settings. They replace your current ones.",
+      "status": "untranslated"
+    },
+    {
+      "key": "transfer.profile.exists_dav",
+      "source": "This account is already in Gofer. Replacing its settings keeps its password.",
+      "status": "untranslated"
+    },
+    {
+      "key": "transfer.profile.exists_other",
+      "source": "This mailbox is already in Gofer, connected another way, so it is skipped.",
+      "status": "untranslated"
+    },
+    {
+      "key": "transfer.profile.exists_replace",
+      "source": "This mailbox is already in Gofer. Replacing its settings keeps its password, sign-in and mail.",
+      "status": "untranslated"
+    },
+    {
+      "key": "transfer.profile.conflicts_note",
+      "source": "Replacing a contact keeps where it syncs. Contacts that share an email address can't both be kept.",
+      "status": "untranslated"
+    },
+    {
+      "key": "transfer.profile.rules_detail",
+      "source": "Added after your rules. Rules for accounts that need reconnecting come in turned off; those that were on turn on again once the account's folders sync.",
+      "status": "untranslated"
+    },
+    {
+      "key": "transfer.mail.export_detail",
+      "source": "Download an account's folders as mbox files in a ZIP. Most mail apps can open them.",
+      "status": "untranslated"
+    },
+    {
+      "key": "transfer.mail.import_detail",
+      "source": "Add messages from mbox or eml files, or a ZIP of them such as a Gofer export, to one of your accounts.",
+      "status": "untranslated"
+    },
+    {
+      "key": "transfer.mail.transfer_detail",
+      "source": "Copy folders from one account into another. Moving also deletes them from the first account once their copies are saved.",
+      "status": "untranslated"
+    },
+    {
+      "key": "transfer.import.duplicates_note",
+      "source": "Messages already in the folder are skipped, so importing the same file twice adds nothing.",
+      "status": "untranslated"
+    },
+    {
+      "key": "transfer.move.spam_trash",
+      "source": "Spam and Trash are left out unless you choose them. Messages already in the destination folder aren't copied again.",
+      "status": "untranslated"
+    },
+    {
+      "key": "transfer.move.copy_detail",
+      "source": "The messages stay in both accounts.",
+      "status": "untranslated"
+    },
+    {
+      "key": "transfer.move.move_detail",
+      "source": "Each message is deleted from {account} once its copy is saved. Deleted messages go to its Trash, so you can get them back until it's emptied; messages moved from Trash are deleted for good.",
+      "status": "untranslated"
+    },
+    {
+      "key": "transfer.move.move_delete_detail",
+      "source": "Each message is deleted for good from {account} once its copy is saved, with no copy left in its Trash.",
+      "status": "untranslated"
+    },
+    {
+      "key": "transfer.status.canceled_after",
+      "source": "Canceled after {total}",
+      "status": "untranslated"
+    },
+    {
+      "key": "transfer.status.started",
+      "source": "started {date}",
+      "status": "untranslated"
+    },
+    {
+      "key": "js.settings.import.uploading",
+      "source": "Uploading… {percent}%",
+      "status": "untranslated"
+    }
+  ],
+  "stale_reviewed_exact_matches": 0
+}
