@@ -1,0 +1,1558 @@
+{
+  "version": 1,
+  "release": "v0.26.0",
+  "translation_head": "4db7f2f56ea801f991247b6a7af9947f2f6eb640",
+  "research_head": "fe974e0dcb6976dce0b066da3275af81bacf49a1",
+  "status": "provisional_for_independent_review",
+  "extraction": "P6 entries: area=その他・共有, difficulty=A, status=untranslated。P7-A11は管理機能、P7-A12は診断・共有サーバー文言の元領域。",
+  "counts": {
+    "initial": 41,
+    "A": 26,
+    "B": 13,
+    "C": 2,
+    "D": 0,
+    "groups": 26,
+    "unique_english_A": 26,
+    "reviewed_reference_pairs": 4,
+    "semantic_reference_pairs": 6,
+    "by_category": {
+      "About・更新情報": {
+        "A": 14,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "total": 15
+      },
+      "共用選択部品": {
+        "A": 7,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "total": 7
+      },
+      "会話再編成": {
+        "A": 0,
+        "B": 3,
+        "C": 0,
+        "D": 0,
+        "total": 3
+      },
+      "モバイル同期": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0,
+        "total": 1
+      },
+      "通知設定・表示": {
+        "A": 4,
+        "B": 2,
+        "C": 0,
+        "D": 0,
+        "total": 6
+      },
+      "メール処理": {
+        "A": 1,
+        "B": 6,
+        "C": 0,
+        "D": 0,
+        "total": 7
+      },
+      "共通要求エラー": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0,
+        "total": 1
+      },
+      "予定リマインダー": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "total": 1
+      }
+    }
+  },
+  "entries": [
+    {
+      "key": "about.field.branch",
+      "source": "Branch",
+      "current_translation": "Branch",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "About・更新情報",
+      "usage": [
+        "internal/views/about_tab.templ:43"
+      ],
+      "context_note": "Aboutのビルド情報欄。存在する場合にソースのブランチ名を表示",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G001",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "about.field.built_with",
+      "source": "Built with",
+      "current_translation": "Built with",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "About・更新情報",
+      "usage": [
+        "internal/views/about_tab.templ:61"
+      ],
+      "context_note": "Aboutのビルド情報欄。Goのバージョンを表示",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G002",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "about.field.commit",
+      "source": "Commit",
+      "current_translation": "Commit",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "About・更新情報",
+      "usage": [
+        "internal/views/about_tab.templ:48"
+      ],
+      "context_note": "Aboutのビルド情報欄。短縮したコミットIDと完全IDへのリンク",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G003",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "about.field.commit_date",
+      "source": "Commit date",
+      "current_translation": "Commit date",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "About・更新情報",
+      "usage": [
+        "internal/views/about_tab.templ:56"
+      ],
+      "context_note": "Aboutのビルド情報欄。コミット日時をUTCの日付として表示",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G004",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "about.field.release",
+      "source": "Release",
+      "current_translation": "Release",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "About・更新情報",
+      "usage": [
+        "internal/views/about_tab.templ:34"
+      ],
+      "context_note": "Aboutのリリースビルド欄。リリースタグとリンク",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G005",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "about.github",
+      "source": "Gofer on GitHub",
+      "current_translation": "Gofer on GitHub",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "About・更新情報",
+      "usage": [
+        "internal/views/about_tab.templ:69"
+      ],
+      "context_note": "About画面のGoferリポジトリへの外部リンク",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G006",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "about.libraries.licenses",
+      "source": "Read the full license texts",
+      "current_translation": "Read the full license texts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "About・更新情報",
+      "usage": [
+        "internal/views/about_tab.templ:97"
+      ],
+      "context_note": "AboutのOSS説明文に続くライセンス全文リンク。前の説明と句点をテンプレートで連結",
+      "classification_reason": "説明文直後のリンクと句点が連結されるため、前後の文全体とリンクの役割を確認する。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": "説明文直後のリンクと句点が連結されるため、前後の文全体とリンクの役割を確認する。",
+      "follow_up": "関連文言・処理結果・表示文脈を後続工程で確認する。"
+    },
+    {
+      "key": "about.libraries.title",
+      "source": "Open-source software",
+      "current_translation": "Open-source software",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "About・更新情報",
+      "usage": [
+        "internal/views/about_tab.templ:94"
+      ],
+      "context_note": "Aboutの利用ライブラリー一覧のセクション見出し",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G007",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "about.updates.check",
+      "source": "Check for updates",
+      "current_translation": "Check for updates",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "About・更新情報",
+      "usage": [
+        "internal/views/about_tab.templ:164"
+      ],
+      "context_note": "Aboutで更新確認を初めて実行するボタン",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G008",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "about.updates.check_again",
+      "source": "Check again",
+      "current_translation": "Check again",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "About・更新情報",
+      "usage": [
+        "internal/views/about_tab.templ:166"
+      ],
+      "context_note": "Aboutで結果またはエラーの後、更新を再確認するボタン",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G009",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "about.updates.notes",
+      "source": "Release notes",
+      "current_translation": "Release notes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "About・更新情報",
+      "usage": [
+        "internal/views/about_tab.templ:172"
+      ],
+      "context_note": "取得できたリリースノートの見出し",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G010",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "about.updates.see_all",
+      "source": "See all changes",
+      "current_translation": "See all changes",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "About・更新情報",
+      "usage": [
+        "internal/views/about_tab.templ:225"
+      ],
+      "context_note": "ソースビルドの更新比較で差分の全変更を開くリンク。件数表示の直後",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G011",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "about.updates.title",
+      "source": "Updates",
+      "current_translation": "Updates",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "About・更新情報",
+      "usage": [
+        "internal/views/about_tab.templ:76"
+      ],
+      "context_note": "Aboutの更新確認セクションの見出し",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G012",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "about.version.development",
+      "source": "Development build",
+      "current_translation": "Development build",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "About・更新情報",
+      "usage": [
+        "internal/views/about_tab.templ:39"
+      ],
+      "context_note": "リリースではないビルドのバージョン値",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G013",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "about.version.title",
+      "source": "Version",
+      "current_translation": "Version",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "About・更新情報",
+      "usage": [
+        "internal/views/about_tab.templ:23",
+        "internal/views/about_tab.templ:38"
+      ],
+      "context_note": "Aboutのバージョン欄ラベルと同カード見出しに共用",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G014",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "components.choose_month",
+      "source": "Choose the month",
+      "current_translation": "Choose the month",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "共用選択部品",
+      "usage": [
+        "components/calendar/calendar.templ:148"
+      ],
+      "context_note": "共用カレンダーの月選択リストに付くARIA名",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G015",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "components.choose_year",
+      "source": "Choose the year",
+      "current_translation": "Choose the year",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "共用選択部品",
+      "usage": [
+        "components/calendar/calendar.templ:158"
+      ],
+      "context_note": "共用カレンダーの年選択リストに付くARIA名",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G016",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "components.clear_selection",
+      "source": "Clear selection",
+      "current_translation": "Clear selection",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "共用選択部品",
+      "usage": [
+        "components/selectbox/selectbox.templ:246"
+      ],
+      "context_note": "任意選択の共用selectboxで選択解除ボタンのARIA名。単一・複数選択に共用",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G017",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.clear_selection",
+          "source": "Clear selection",
+          "translation": "選択を解除",
+          "status": "reviewed",
+          "source_sha256": "cea4d2e010b8fd52bc28a66eca24ff0d616b2c7d982545757780c196c5cc04c7",
+          "translation_sha256": "618a09c130d312bf0ff5d8548bdcecb9610f30f4052f142602a3c779cabf164f",
+          "usage": [
+            {
+              "location": "internal/views/sidebar.templ:1327",
+              "code": "@SidebarShortcutHint(i18n.T(ctx, \"shortcuts.clear_selection\"), \"Esc\")"
+            },
+            {
+              "location": "internal/views/maillist.templ:1734",
+              "code": "Attributes: mergeTemplAttrs(templ.Attributes{\"aria-label\": i18n.T(ctx, \"shortcuts.clear_selection\")}, attrs),"
+            },
+            {
+              "location": "internal/views/contacts.templ:2177",
+              "code": "{ i18n.T(ctx, \"shortcuts.clear_selection\") }"
+            }
+          ],
+          "comparison": "メール・連絡先での選択解除ショートカット。対象は共用selectboxの選択解除ARIA名で対象が異なる。"
+        },
+        {
+          "key": "rules.bulk.clear",
+          "source": "Clear selection",
+          "translation": "選択を解除",
+          "status": "reviewed",
+          "source_sha256": "cea4d2e010b8fd52bc28a66eca24ff0d616b2c7d982545757780c196c5cc04c7",
+          "translation_sha256": "618a09c130d312bf0ff5d8548bdcecb9610f30f4052f142602a3c779cabf164f",
+          "usage": [
+            {
+              "location": "internal/views/mail_rules.templ:412",
+              "code": "<button type=\"button\" class=\"text-sm text-muted-foreground hover:text-foreground hover:underline\" data-mail-rules-selection-clear>{ i18n.T(ctx, \"rules.bulk.clear\") }</button>"
+            }
+          ],
+          "comparison": "メールルール一覧の選択解除操作。対象は共用selectboxの選択解除ARIA名で対象が異なる。"
+        }
+      ],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "components.hour",
+      "source": "Hour",
+      "current_translation": "Hour",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "共用選択部品",
+      "usage": [
+        "components/timepicker/timepicker.templ:144"
+      ],
+      "context_note": "共用時刻ピッカーの時の選択ラベル",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G018",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "components.minute",
+      "source": "Minute",
+      "current_translation": "Minute",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "共用選択部品",
+      "usage": [
+        "components/timepicker/timepicker.templ:185"
+      ],
+      "context_note": "共用時刻ピッカーの分の選択ラベル",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G019",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "components.select_date",
+      "source": "Select a date",
+      "current_translation": "Select a date",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "共用選択部品",
+      "usage": [
+        "components/datepicker/datepicker.templ:66"
+      ],
+      "context_note": "日付ピッカーの未指定時の既定プレースホルダー。呼び出し側の上書きも可能",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G020",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "js.compose.schedule.need_date",
+          "source": "Choose a send date",
+          "translation": "送信日を選択してください",
+          "status": "reviewed",
+          "source_sha256": "e74f7f3b7b488ded126583dffb422ab67a38c66b1a656dbd8b5a1e25aeccd673",
+          "translation_sha256": "0369cad68691b16afef808576afec3ac0a8c4b660a259e24d19ee0838e9195f3",
+          "usage": [
+            {
+              "location": "assets/js/app.js:24002",
+              "code": "showSendStatus(\"failed\", goferT(\"js.compose.schedule.need_date\"))"
+            }
+          ],
+          "comparison": "送信予約では送信日を選ぶ指示。共用日付ピッカーは目的を限定しない。"
+        }
+      ],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "components.select_time",
+      "source": "Select time",
+      "current_translation": "Select time",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "共用選択部品",
+      "usage": [
+        "components/timepicker/timepicker.templ:48"
+      ],
+      "context_note": "時刻ピッカーの未指定時の既定プレースホルダー。呼び出し側の上書きも可能",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G021",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "js.compose.schedule.need_time",
+          "source": "Choose a send time",
+          "translation": "送信時刻を選択してください",
+          "status": "reviewed",
+          "source_sha256": "9ac8b8772a69ef875f704aef264277084e807fefac54b1dec4b58fdad7c3827e",
+          "translation_sha256": "89c11a56dc414fdfa6d8bc767cfe8fc7ebbd25c4037bb8389f52ffbb2f8dba3e",
+          "usage": [
+            {
+              "location": "assets/js/app.js:24006",
+              "code": "showSendStatus(\"failed\", goferT(\"js.compose.schedule.need_time\"))"
+            }
+          ],
+          "comparison": "送信予約時刻の選択指示。共用時刻ピッカーは予定の時刻にも使用。"
+        }
+      ],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "js.conversation_regroup.done",
+      "source": "Conversations regrouped",
+      "current_translation": "Conversations regrouped",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "会話再編成",
+      "usage": [
+        "assets/js/app.js:8681"
+      ],
+      "context_note": "件名による会話の再グループ化が完了したSSE通知のタイトル。件数は別の複数形説明",
+      "classification_reason": "実行中・完了・停止の通知タイトルで、進捗・件数・失敗詳細と一体で整合を確認する。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": "実行中・完了・停止の通知タイトルで、進捗・件数・失敗詳細と一体で整合を確認する。",
+      "follow_up": "関連文言・処理結果・表示文脈を後続工程で確認する。"
+    },
+    {
+      "key": "js.conversation_regroup.failed",
+      "source": "Regrouping stopped",
+      "current_translation": "Regrouping stopped",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "会話再編成",
+      "usage": [
+        "assets/js/app.js:8687"
+      ],
+      "context_note": "会話の再グループ化が失敗等で停止したSSE通知のタイトル。詳細を別表示",
+      "classification_reason": "実行中・完了・停止の通知タイトルで、進捗・件数・失敗詳細と一体で整合を確認する。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": "実行中・完了・停止の通知タイトルで、進捗・件数・失敗詳細と一体で整合を確認する。",
+      "follow_up": "関連文言・処理結果・表示文脈を後続工程で確認する。"
+    },
+    {
+      "key": "js.conversation_regroup.running",
+      "source": "Regrouping conversations…",
+      "current_translation": "Regrouping conversations…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "会話再編成",
+      "usage": [
+        "assets/js/app.js:8675"
+      ],
+      "context_note": "会話の再グループ化の実行中SSE通知タイトル。進捗を別表示",
+      "classification_reason": "実行中・完了・停止の通知タイトルで、進捗・件数・失敗詳細と一体で整合を確認する。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": "実行中・完了・停止の通知タイトルで、進捗・件数・失敗詳細と一体で整合を確認する。",
+      "follow_up": "関連文言・処理結果・表示文脈を後続工程で確認する。"
+    },
+    {
+      "key": "js.mobile.sync_problem",
+      "source": "Sync problem",
+      "current_translation": "Sync problem",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "モバイル同期",
+      "usage": [
+        "assets/js/mobile-nav.js:230"
+      ],
+      "context_note": "モバイルのメール同期バーでエラー・警告にタイトルがない場合の代替表示。ARIA名にも挿入",
+      "classification_reason": "同期の警告・失敗時の代替状態表示で、同期タイトルとARIA文全体に依存する。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "js.sync.issues",
+          "source": "Mail sync issues",
+          "translation": "メール同期の問題",
+          "status": "reviewed",
+          "source_sha256": "f12439a8839d26f5cd8167b04bc465525fb21434b05d6a09ce369a8f6e42e019",
+          "translation_sha256": "315668e7e18166564c5da51d61772745cf60b6c1deefbadd07047159dc770e2f",
+          "usage": [
+            {
+              "location": "assets/js/app.js:13637",
+              "code": "var html = '<div class=\"font-semibold\">' + goferT(\"js.sync.issues\") + '</div><div class=\"space-y-2\">'"
+            },
+            {
+              "location": "assets/js/app.js:13670",
+              "code": "indicator.setAttribute(\"aria-label\", goferTn(\"js.sync.issues\", count))"
+            }
+          ],
+          "comparison": "メール同期の問題に関する既存表現。前者はモバイルの代替状態表示。"
+        }
+      ],
+      "defer_reason": "同期の警告・失敗時の代替状態表示で、同期タイトルとARIA文全体に依存する。",
+      "follow_up": "関連文言・処理結果・表示文脈を後続工程で確認する。"
+    },
+    {
+      "key": "js.notify.example_subject",
+      "source": "Tomorrow's meeting",
+      "current_translation": "Tomorrow's meeting",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "通知設定・表示",
+      "usage": [
+        "assets/js/app.js:9414",
+        "internal/views/settings.templ:1136",
+        "internal/notifications/appearance.go:69"
+      ],
+      "context_note": "通知の表示例に使う架空の件名。サーバー初期描画・外観データとJSプレビューで共用",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G022",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "js.notify.method.browser_tab",
+      "source": "Browser tab",
+      "current_translation": "Browser tab",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "通知設定・表示",
+      "usage": [
+        "assets/js/app.js:9158"
+      ],
+      "context_note": "通知設定で現在利用しているブラウザータブ通知方式の表示",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G023",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.notifications.mode.browser_tab",
+          "source": "Browser tab",
+          "translation": "ブラウザーのタブ",
+          "status": "reviewed",
+          "source_sha256": "515ee487431e71c85983ebdc6413be9fd3559f2d3d04d53715e49f26afdd9035",
+          "translation_sha256": "86420cf5b41a85667bffb1ba239730289d94de6330e4b859b4a9f5918c9cf67b",
+          "usage": [
+            {
+              "location": "internal/views/settings_labels.go:135",
+              "code": "return i18n.T(ctx, \"settings.notifications.mode.browser_tab\")"
+            },
+            {
+              "location": "internal/views/settings.templ:1062",
+              "code": "@selectbox.Item(selectbox.ItemProps{Value: \"browser_tab\", Selected: uiSettingGet(uiSettings, \"notification_mode\", \"auto\") == \"browser_tab\"}) { { i18n.T(ctx, \"settings.notifications.mode.browser_tab\") } }"
+            }
+          ],
+          "comparison": "同じ通知方式の設定選択肢。対象は現在使う通知方式のJS表示で、画面間の一貫性を確認する。"
+        }
+      ],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "js.notify.method.web_push",
+      "source": "Web Push",
+      "current_translation": "Web Push",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "通知設定・表示",
+      "usage": [
+        "assets/js/app.js:9157"
+      ],
+      "context_note": "通知設定で現在利用しているWeb Push方式の表示",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G024",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.notifications.mode.web_push",
+          "source": "Web Push",
+          "translation": "Web Push",
+          "status": "intentional_english",
+          "source_sha256": "4ba2056e9ba62960ff84e9efa421d5bb37b1d11c2f1a05ec471bb24071540a28",
+          "translation_sha256": "4ba2056e9ba62960ff84e9efa421d5bb37b1d11c2f1a05ec471bb24071540a28",
+          "usage": [
+            {
+              "location": "internal/views/settings_labels.go:133",
+              "code": "return i18n.T(ctx, \"settings.notifications.mode.web_push\")"
+            },
+            {
+              "location": "internal/views/settings.templ:1061",
+              "code": "@selectbox.Item(selectbox.ItemProps{Value: \"web_push\", Selected: uiSettingGet(uiSettings, \"notification_mode\", \"auto\") == \"web_push\"}) { { i18n.T(ctx, \"settings.notifications.mode.web_push\") } }"
+            }
+          ],
+          "comparison": "同じ通知方式の設定選択肢。対象は現在使う通知方式のJS表示で、画面間の一貫性を確認する。"
+        }
+      ],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "js.notify.new_mail",
+      "source": "New mail",
+      "current_translation": "New mail",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "通知設定・表示",
+      "usage": [
+        "assets/js/app.js:9390",
+        "internal/notifications/service.go:341"
+      ],
+      "context_note": "新着メール通知の差出人名・アドレスがない場合の代替表示。サーバー通知とJS通知に共用",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G025",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "js.notify.test_sent_title",
+      "source": "Test notification sent",
+      "current_translation": "Test notification sent",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "通知設定・表示",
+      "usage": [
+        "assets/js/app.js:9102"
+      ],
+      "context_note": "テスト通知の送信要求が成功した後の通知タイトル。受信を保証しない",
+      "classification_reason": "送信要求成功の通知タイトルで、別の本文と到達結果の区別を確認する。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": "送信要求成功の通知タイトルで、別の本文と到達結果の区別を確認する。",
+      "follow_up": "関連文言・処理結果・表示文脈を後続工程で確認する。"
+    },
+    {
+      "key": "js.notify.unavailable_title",
+      "source": "Notifications unavailable",
+      "current_translation": "Notifications unavailable",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "通知設定・表示",
+      "usage": [
+        "assets/js/app.js:9079"
+      ],
+      "context_note": "デスクトップ通知を有効化できない場合の警告タイトル。原因は別の説明",
+      "classification_reason": "通知有効化の失敗タイトルで、原因・対処の別文と一緒に確認する。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": "通知有効化の失敗タイトルで、原因・対処の別文と一緒に確認する。",
+      "follow_up": "関連文言・処理結果・表示文脈を後続工程で確認する。"
+    },
+    {
+      "key": "js.operations.attention.open",
+      "source": "Open Mail operations",
+      "current_translation": "Open Mail operations",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メール処理",
+      "usage": [
+        "assets/js/app.js:12588"
+      ],
+      "context_note": "背景メール処理に注意が必要な場合の通知から設定内のメール処理画面を開く操作",
+      "classification_reason": "実装上の対象と表示役割が特定できる独立した短い名称・操作。",
+      "group": "G026",
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "settings.operations.title",
+          "source": "Mail operations",
+          "translation": "メールの処理",
+          "status": "reviewed",
+          "source_sha256": "8214a78cae5e8569336cad88df624d67ce91e69a092a4991c8978410bf03f4d1",
+          "translation_sha256": "dcdb9db0d5ce9d51ac2ebc54628454136d08249991c5b390062f87bfd678f41b",
+          "usage": [
+            {
+              "location": "internal/views/settings.templ:6985",
+              "code": "<h3 class=\"text-sm font-semibold uppercase tracking-wider text-muted-foreground\">{ i18n.T(ctx, \"settings.operations.title\") }</h3>"
+            }
+          ],
+          "comparison": "同じメール処理画面の見出し。対象キーは画面を開く操作。"
+        }
+      ],
+      "defer_reason": null,
+      "follow_up": null
+    },
+    {
+      "key": "js.operations.queued",
+      "source": "Mail operation queued",
+      "current_translation": "Mail operation queued",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "メール処理",
+      "usage": [
+        "assets/js/app.js:12392"
+      ],
+      "context_note": "個別のメール処理再試行要求が受理された後の通知タイトル。処理の完了を意味しない",
+      "classification_reason": "再試行の受付状態で処理完了ではなく、補足文と一体で確認する。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "settings.operations.state.queued",
+          "source": "Queued",
+          "translation": "実行待ち",
+          "status": "reviewed",
+          "source_sha256": "661ff40a07e037bbd5f7d4ec97a4df1503096ca910e7c9e2d7a4e9abd4e4e1a0",
+          "translation_sha256": "e74820111e963cf6ab5d77370837a1d8829035a7bb312c64d7445d00d49e8331",
+          "usage": [
+            {
+              "location": "internal/views/settings.templ:6599",
+              "code": "return i18n.T(ctx, \"settings.operations.state.queued\")"
+            },
+            {
+              "location": "internal/views/settings.templ:6888",
+              "code": "return i18n.T(ctx, \"settings.operations.state.queued\")"
+            }
+          ],
+          "comparison": "メール処理の実行待ち状態。対象は再試行要求受付の通知で完了ではない。"
+        }
+      ],
+      "defer_reason": "再試行の受付状態で処理完了ではなく、補足文と一体で確認する。",
+      "follow_up": "関連文言・処理結果・表示文脈を後続工程で確認する。"
+    },
+    {
+      "key": "js.operations.retry_all.none",
+      "source": "Nothing needed retrying",
+      "current_translation": "Nothing needed retrying",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "メール処理",
+      "usage": [
+        "assets/js/app.js:12425"
+      ],
+      "context_note": "一括再試行の結果、再試行対象がなかった場合の通知タイトル",
+      "classification_reason": "一括再試行の件数条件に依存する結果通知で、他の複数形通知と併せて確認する。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": "一括再試行の件数条件に依存する結果通知で、他の複数形通知と併せて確認する。",
+      "follow_up": "関連文言・処理結果・表示文脈を後続工程で確認する。"
+    },
+    {
+      "key": "js.operations.retry_failed",
+      "source": "Could not retry mail operation",
+      "current_translation": "Could not retry mail operation",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "メール処理",
+      "usage": [
+        "assets/js/app.js:12381",
+        "assets/js/app.js:12413"
+      ],
+      "context_note": "個別・一括のメール処理再試行でAPI失敗時に使うエラー代替文",
+      "classification_reason": "単独・一括再試行エラーの代替説明で、サーバーエラーと通知本文を合わせて確認する。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [
+        {
+          "key": "server.msg.failed_to_retry_mail_operation",
+          "source": "failed to retry mail operation",
+          "translation": "メールの処理を再試行できませんでした",
+          "status": "reviewed",
+          "source_sha256": "28e1fdeaafec5fd5c4a94468db3f63581af385fdf1a6dadb21908f088de70b1e",
+          "translation_sha256": "89c32e2dc940aa018bc32b7c9beb8f95bd00dff749c6671436ebffae5f677540",
+          "usage": [
+            {
+              "location": "internal/handler/server_text.go:1338",
+              "code": "\"failed to retry mail operation\":                                  \"server.msg.failed_to_retry_mail_operation\","
+            },
+            {
+              "location": "internal/handler/mail_operations.go:275",
+              "code": "writeMailOperationsJSON(w, http.StatusInternalServerError, map[string]string{\"error\": i18n.T(r.Context(), \"server.msg.failed_to_retry_mail_operation\")})"
+            },
+            {
+              "location": "internal/handler/mail_operations.go:307",
+              "code": "writeMailOperationsJSON(w, http.StatusInternalServerError, map[string]string{\"error\": i18n.T(r.Context(), \"server.msg.failed_to_retry_mail_operation\")})"
+            },
+            {
+              "location": "internal/handler/mail_operations.go:316",
+              "code": "writeMailOperationsJSON(w, http.StatusInternalServerError, map[string]string{\"error\": i18n.T(r.Context(), \"server.msg.failed_to_retry_mail_operation\")})"
+            },
+            {
+              "location": "internal/handler/mail_operations.go:399",
+              "code": "key = \"server.msg.failed_to_retry_mail_operation\""
+            }
+          ],
+          "comparison": "同じ再試行失敗のサーバー文言。対象はJSの代替エラー。"
+        }
+      ],
+      "defer_reason": "単独・一括再試行エラーの代替説明で、サーバーエラーと通知本文を合わせて確認する。",
+      "follow_up": "関連文言・処理結果・表示文脈を後続工程で確認する。"
+    },
+    {
+      "key": "js.operations.retry_failed_title",
+      "source": "Could not retry operation",
+      "current_translation": "Could not retry operation",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "メール処理",
+      "usage": [
+        "assets/js/app.js:12396",
+        "assets/js/app.js:12433"
+      ],
+      "context_note": "個別・一括再試行要求が失敗した通知のタイトル",
+      "classification_reason": "再試行要求失敗の通知タイトルで、別のエラー詳細と合わせて確認する。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": "再試行要求失敗の通知タイトルで、別のエラー詳細と合わせて確認する。",
+      "follow_up": "関連文言・処理結果・表示文脈を後続工程で確認する。"
+    },
+    {
+      "key": "js.operations.undo_failed_title",
+      "source": "Could not undo the change",
+      "current_translation": "Could not undo the change",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "メール処理",
+      "usage": [
+        "assets/js/app.js:12483"
+      ],
+      "context_note": "メール処理を元に戻す要求が失敗した通知のタイトル",
+      "classification_reason": "元に戻す要求失敗の通知タイトルで、詳細・操作結果と合わせて確認する。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": "元に戻す要求失敗の通知タイトルで、詳細・操作結果と合わせて確認する。",
+      "follow_up": "関連文言・処理結果・表示文脈を後続工程で確認する。"
+    },
+    {
+      "key": "js.operations.undone",
+      "source": "Change undone",
+      "current_translation": "Change undone",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "メール処理",
+      "usage": [
+        "assets/js/app.js:12479"
+      ],
+      "context_note": "元に戻す要求の成功後に表示される通知タイトル。詳細は別文",
+      "classification_reason": "元に戻す要求の成功通知で、別の補足文と実際の結果を合わせて確認する。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": "元に戻す要求の成功通知で、別の補足文と実際の結果を合わせて確認する。",
+      "follow_up": "関連文言・処理結果・表示文脈を後続工程で確認する。"
+    },
+    {
+      "key": "js.request_blocked",
+      "source": "Request blocked",
+      "current_translation": "Request blocked",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "共通要求エラー",
+      "usage": [
+        "assets/js/app.js:56"
+      ],
+      "context_note": "リクエストガードが要求を拒否したイベントのエラー通知タイトル。詳細はイベント値",
+      "classification_reason": "要求拒否の通知タイトルで、イベントから渡る拒否理由の説明と一体で確認する。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": "要求拒否の通知タイトルで、イベントから渡る拒否理由の説明と一体で確認する。",
+      "follow_up": "関連文言・処理結果・表示文脈を後続工程で確認する。"
+    },
+    {
+      "key": "push.reminder.starts_now",
+      "source": "Starts now",
+      "current_translation": "Starts now",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "予定リマインダー",
+      "usage": [
+        "internal/handler/calendar_reminders.go:72"
+      ],
+      "context_note": "予定リマインダーの開始時刻時点の文言。通知本文の{when}に挿入され、時刻と区切りで連結",
+      "classification_reason": "通知本文の{when}として時刻・区切りと組み立てられる断片で、他のリマインダー文と併せて確認する。",
+      "group": null,
+      "reviewed_exact_candidates": [],
+      "semantic_reviewed_candidates": [],
+      "defer_reason": "通知本文の{when}として時刻・区切りと組み立てられる断片で、他のリマインダー文と併せて確認する。",
+      "follow_up": "関連文言・処理結果・表示文脈を後続工程で確認する。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "G001",
+      "source": "Branch",
+      "keys": [
+        "about.field.branch"
+      ],
+      "context": "Aboutのビルド情報欄。存在する場合にソースのブランチ名を表示"
+    },
+    {
+      "id": "G002",
+      "source": "Built with",
+      "keys": [
+        "about.field.built_with"
+      ],
+      "context": "Aboutのビルド情報欄。Goのバージョンを表示"
+    },
+    {
+      "id": "G003",
+      "source": "Commit",
+      "keys": [
+        "about.field.commit"
+      ],
+      "context": "Aboutのビルド情報欄。短縮したコミットIDと完全IDへのリンク"
+    },
+    {
+      "id": "G004",
+      "source": "Commit date",
+      "keys": [
+        "about.field.commit_date"
+      ],
+      "context": "Aboutのビルド情報欄。コミット日時をUTCの日付として表示"
+    },
+    {
+      "id": "G005",
+      "source": "Release",
+      "keys": [
+        "about.field.release"
+      ],
+      "context": "Aboutのリリースビルド欄。リリースタグとリンク"
+    },
+    {
+      "id": "G006",
+      "source": "Gofer on GitHub",
+      "keys": [
+        "about.github"
+      ],
+      "context": "About画面のGoferリポジトリへの外部リンク"
+    },
+    {
+      "id": "G007",
+      "source": "Open-source software",
+      "keys": [
+        "about.libraries.title"
+      ],
+      "context": "Aboutの利用ライブラリー一覧のセクション見出し"
+    },
+    {
+      "id": "G008",
+      "source": "Check for updates",
+      "keys": [
+        "about.updates.check"
+      ],
+      "context": "Aboutで更新確認を初めて実行するボタン"
+    },
+    {
+      "id": "G009",
+      "source": "Check again",
+      "keys": [
+        "about.updates.check_again"
+      ],
+      "context": "Aboutで結果またはエラーの後、更新を再確認するボタン"
+    },
+    {
+      "id": "G010",
+      "source": "Release notes",
+      "keys": [
+        "about.updates.notes"
+      ],
+      "context": "取得できたリリースノートの見出し"
+    },
+    {
+      "id": "G011",
+      "source": "See all changes",
+      "keys": [
+        "about.updates.see_all"
+      ],
+      "context": "ソースビルドの更新比較で差分の全変更を開くリンク。件数表示の直後"
+    },
+    {
+      "id": "G012",
+      "source": "Updates",
+      "keys": [
+        "about.updates.title"
+      ],
+      "context": "Aboutの更新確認セクションの見出し"
+    },
+    {
+      "id": "G013",
+      "source": "Development build",
+      "keys": [
+        "about.version.development"
+      ],
+      "context": "リリースではないビルドのバージョン値"
+    },
+    {
+      "id": "G014",
+      "source": "Version",
+      "keys": [
+        "about.version.title"
+      ],
+      "context": "Aboutのバージョン欄ラベルと同カード見出しに共用"
+    },
+    {
+      "id": "G015",
+      "source": "Choose the month",
+      "keys": [
+        "components.choose_month"
+      ],
+      "context": "共用カレンダーの月選択リストに付くARIA名"
+    },
+    {
+      "id": "G016",
+      "source": "Choose the year",
+      "keys": [
+        "components.choose_year"
+      ],
+      "context": "共用カレンダーの年選択リストに付くARIA名"
+    },
+    {
+      "id": "G017",
+      "source": "Clear selection",
+      "keys": [
+        "components.clear_selection"
+      ],
+      "context": "任意選択の共用selectboxで選択解除ボタンのARIA名。単一・複数選択に共用"
+    },
+    {
+      "id": "G018",
+      "source": "Hour",
+      "keys": [
+        "components.hour"
+      ],
+      "context": "共用時刻ピッカーの時の選択ラベル"
+    },
+    {
+      "id": "G019",
+      "source": "Minute",
+      "keys": [
+        "components.minute"
+      ],
+      "context": "共用時刻ピッカーの分の選択ラベル"
+    },
+    {
+      "id": "G020",
+      "source": "Select a date",
+      "keys": [
+        "components.select_date"
+      ],
+      "context": "日付ピッカーの未指定時の既定プレースホルダー。呼び出し側の上書きも可能"
+    },
+    {
+      "id": "G021",
+      "source": "Select time",
+      "keys": [
+        "components.select_time"
+      ],
+      "context": "時刻ピッカーの未指定時の既定プレースホルダー。呼び出し側の上書きも可能"
+    },
+    {
+      "id": "G022",
+      "source": "Tomorrow's meeting",
+      "keys": [
+        "js.notify.example_subject"
+      ],
+      "context": "通知の表示例に使う架空の件名。サーバー初期描画・外観データとJSプレビューで共用"
+    },
+    {
+      "id": "G023",
+      "source": "Browser tab",
+      "keys": [
+        "js.notify.method.browser_tab"
+      ],
+      "context": "通知設定で現在利用しているブラウザータブ通知方式の表示"
+    },
+    {
+      "id": "G024",
+      "source": "Web Push",
+      "keys": [
+        "js.notify.method.web_push"
+      ],
+      "context": "通知設定で現在利用しているWeb Push方式の表示"
+    },
+    {
+      "id": "G025",
+      "source": "New mail",
+      "keys": [
+        "js.notify.new_mail"
+      ],
+      "context": "新着メール通知の差出人名・アドレスがない場合の代替表示。サーバー通知とJS通知に共用"
+    },
+    {
+      "id": "G026",
+      "source": "Open Mail operations",
+      "keys": [
+        "js.operations.attention.open"
+      ],
+      "context": "背景メール処理に注意が必要な場合の通知から設定内のメール処理画面を開く操作"
+    }
+  ],
+  "different_use_same_source": [],
+  "multi_key_groups": [],
+  "shared_keys": [
+    {
+      "key": "components.choose_month",
+      "scope": "共用カレンダー：予定作成・繰り返し日付、送信予約、メール日付検索",
+      "references": [
+        "components/calendar/calendar.templ:148",
+        "components/datepicker/datepicker.templ:144",
+        "internal/views/calendar_create.templ:282",
+        "internal/views/calendar_recurrence.templ:75",
+        "internal/views/compose.templ:669",
+        "internal/views/maillist.templ:882"
+      ]
+    },
+    {
+      "key": "components.choose_year",
+      "scope": "月選択と同じ共用カレンダー用途",
+      "references": [
+        "components/calendar/calendar.templ:158",
+        "components/datepicker/datepicker.templ:144",
+        "internal/views/compose.templ:669",
+        "internal/views/maillist.templ:882"
+      ]
+    },
+    {
+      "key": "components.clear_selection",
+      "scope": "任意の共用selectbox。一般設定・連絡先・ルール・管理診断等の単一／複数選択",
+      "references": [
+        "components/selectbox/selectbox.templ:246",
+        "internal/views/contacts.templ:1714",
+        "internal/views/mail_rules.templ:283",
+        "internal/views/admin_diagnostics.templ:37",
+        "internal/views/settings.templ:112"
+      ]
+    },
+    {
+      "key": "components.select_date",
+      "scope": "予定開始・終了と繰り返し終了の共用日付選択。既定値は上書き可",
+      "references": [
+        "components/datepicker/datepicker.templ:66",
+        "internal/views/calendar_create.templ:282",
+        "internal/views/calendar_recurrence.templ:75"
+      ]
+    },
+    {
+      "key": "components.select_time",
+      "scope": "予定の開始・終了時刻に使う共用ピッカー。既定値は上書き可",
+      "references": [
+        "components/timepicker/timepicker.templ:48",
+        "internal/views/calendar_create.templ:285"
+      ]
+    },
+    {
+      "key": "about.version.title",
+      "scope": "Aboutのバージョン欄ラベルと同カード見出しに共用",
+      "references": [
+        "internal/views/about_tab.templ:23",
+        "internal/views/about_tab.templ:38"
+      ]
+    },
+    {
+      "key": "js.notify.example_subject",
+      "scope": "通知の表示例に使う架空の件名。サーバー初期描画・外観データとJSプレビューで共用",
+      "references": [
+        "assets/js/app.js:9414",
+        "internal/views/settings.templ:1136",
+        "internal/notifications/appearance.go:69"
+      ]
+    },
+    {
+      "key": "js.notify.new_mail",
+      "scope": "新着メール通知の差出人名・アドレスがない場合の代替表示。サーバー通知とJS通知に共用",
+      "references": [
+        "assets/js/app.js:9390",
+        "internal/notifications/service.go:341"
+      ]
+    },
+    {
+      "key": "js.operations.retry_failed",
+      "scope": "個別・一括のメール処理再試行でAPI失敗時に使うエラー代替文",
+      "references": [
+        "assets/js/app.js:12381",
+        "assets/js/app.js:12413"
+      ]
+    },
+    {
+      "key": "js.operations.retry_failed_title",
+      "scope": "個別・一括再試行要求が失敗した通知のタイトル",
+      "references": [
+        "assets/js/app.js:12396",
+        "assets/js/app.js:12433"
+      ]
+    },
+    {
+      "key": "components.hour",
+      "scope": "予定作成・編集の開始時刻と終了時刻の共用timepicker内の選択ラベル。部品自体は12時間／24時間の選択肢に対応する。",
+      "references": [
+        "components/timepicker/timepicker.templ:144",
+        "internal/views/calendar_create.templ:285"
+      ]
+    },
+    {
+      "key": "components.minute",
+      "scope": "予定作成・編集の開始時刻と終了時刻の共用timepicker内の選択ラベル。部品自体は12時間／24時間の選択肢に対応する。",
+      "references": [
+        "components/timepicker/timepicker.templ:185",
+        "internal/views/calendar_create.templ:285"
+      ]
+    }
+  ],
+  "related_keys": [
+    {
+      "key": "about.libraries.description",
+      "source": "Gofer is built on the work of these projects.",
+      "status": "untranslated"
+    },
+    {
+      "key": "about.updates.not_checked",
+      "source": "Not checked yet.",
+      "status": "untranslated"
+    },
+    {
+      "key": "about.updates.release",
+      "source": "Gofer never checks on its own. Checking asks GitHub for the latest release.",
+      "status": "untranslated"
+    },
+    {
+      "key": "about.updates.source",
+      "source": "Gofer never checks on its own. Checking asks GitHub for commits on {base} that this build does not have, whichever branch it was built from.",
+      "status": "untranslated"
+    },
+    {
+      "key": "about.updates.newer.one",
+      "source": "{count} newer commit.",
+      "status": "untranslated"
+    },
+    {
+      "key": "about.updates.newer.other",
+      "source": "{count} newer commits.",
+      "status": "untranslated"
+    },
+    {
+      "key": "js.conversation_regroup.progress",
+      "source": "{done} of {total} messages checked.",
+      "status": "untranslated"
+    },
+    {
+      "key": "js.conversation_regroup.done_detail.one",
+      "source": "{count} message checked.",
+      "status": "untranslated"
+    },
+    {
+      "key": "js.conversation_regroup.done_detail.other",
+      "source": "{count} messages checked.",
+      "status": "untranslated"
+    },
+    {
+      "key": "js.conversation_regroup.failed_detail",
+      "source": "Some conversations may not be regrouped yet. Try again from Settings.",
+      "status": "untranslated"
+    },
+    {
+      "key": "js.mobile.sync_label",
+      "source": "{status}, show sync progress",
+      "status": "untranslated"
+    },
+    {
+      "key": "js.mobile.syncing",
+      "source": "Syncing…",
+      "status": "untranslated"
+    },
+    {
+      "key": "js.notify.test_sent",
+      "source": "It should appear in a moment. If it does not, check your system's notification settings.",
+      "status": "untranslated"
+    },
+    {
+      "key": "js.notify.enable_failed",
+      "source": "Could not enable Web Push notifications.",
+      "status": "untranslated"
+    },
+    {
+      "key": "js.notify.example_preview",
+      "source": "Hi! Shall we meet at 10 tomorrow?",
+      "status": "untranslated"
+    },
+    {
+      "key": "js.operations.queued_help",
+      "source": "Gofer will try the provider operation again.",
+      "status": "untranslated"
+    },
+    {
+      "key": "js.operations.retry_all.retrying.one",
+      "source": "Retrying {count} operation",
+      "status": "untranslated"
+    },
+    {
+      "key": "js.operations.retry_all.retrying.other",
+      "source": "Retrying {count} operations",
+      "status": "untranslated"
+    },
+    {
+      "key": "js.operations.undone_help",
+      "source": "Gofer shows the message as it was before the change.",
+      "status": "untranslated"
+    },
+    {
+      "key": "js.operations.unchanged",
+      "source": "The operation was not changed.",
+      "status": "untranslated"
+    },
+    {
+      "key": "push.reminder.body",
+      "source": "{when} · {time}",
+      "status": "untranslated"
+    },
+    {
+      "key": "push.reminder.in",
+      "source": "In {span}",
+      "status": "translated"
+    }
+  ],
+  "proposed_batches": [
+    {
+      "id": "P7-A10-1",
+      "keys": [
+        "about.field.branch",
+        "about.field.built_with",
+        "about.field.commit",
+        "about.field.commit_date",
+        "about.field.release",
+        "about.github",
+        "about.libraries.title",
+        "about.updates.check",
+        "about.updates.check_again",
+        "about.updates.notes",
+        "about.updates.see_all",
+        "about.updates.title",
+        "about.version.development",
+        "about.version.title",
+        "components.choose_month",
+        "components.choose_year",
+        "components.clear_selection",
+        "components.hour",
+        "components.minute",
+        "components.select_date",
+        "components.select_time",
+        "js.notify.example_subject",
+        "js.notify.method.browser_tab",
+        "js.notify.method.web_push",
+        "js.notify.new_mail",
+        "js.operations.attention.open"
+      ],
+      "groups": [
+        "G001",
+        "G002",
+        "G003",
+        "G004",
+        "G005",
+        "G006",
+        "G007",
+        "G008",
+        "G009",
+        "G010",
+        "G011",
+        "G012",
+        "G013",
+        "G014",
+        "G015",
+        "G016",
+        "G017",
+        "G018",
+        "G019",
+        "G020",
+        "G021",
+        "G022",
+        "G023",
+        "G024",
+        "G025",
+        "G026"
+      ],
+      "reason": "固定Aが小規模で共用部品とAboutの整合性を一括レビューする。"
+    }
+  ]
+}
