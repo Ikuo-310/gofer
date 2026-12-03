@@ -1,0 +1,2801 @@
+{
+  "version": 1,
+  "release": "v0.26.0",
+  "translation_head": "1c51b9baf2c4baeb7e83ee40e0c60a28b2bda323",
+  "research_head": "890d3ec581dffddbcc28c1989f7ad8997b724cf2",
+  "status": "provisional_for_independent_review",
+  "counts": {
+    "initial": 102,
+    "A": 74,
+    "B": 8,
+    "C": 20,
+    "D": 0,
+    "groups": 74,
+    "unique_english_A": 73,
+    "reviewed_reference_keys": 24,
+    "reviewed_reference_groups": 24,
+    "reviewed_reference_all_keys": 25,
+    "different_use_same_source": 1
+  },
+  "entries": [
+    {
+      "key": "rules.accounts.all",
+      "source": "All accounts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "適用範囲・状態",
+      "context_note": "ルール作成時の全アカウント選択肢と一覧要約",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.search.scope_all",
+          "translation": "すべてのアカウント",
+          "source_sha256": "f4f6813aa30ffccc05c9e5cb39afb4456331f0a7ffdec6ed8bf14e3176eac3b2",
+          "translation_sha256": "80bd34d3a9b09bf54eb60e4d93970cee6942fe409c602ebe395720d527630863"
+        },
+        {
+          "key": "mail.search.scope.all",
+          "translation": "すべてのアカウント",
+          "source_sha256": "f4f6813aa30ffccc05c9e5cb39afb4456331f0a7ffdec6ed8bf14e3176eac3b2",
+          "translation_sha256": "80bd34d3a9b09bf54eb60e4d93970cee6942fe409c602ebe395720d527630863"
+        }
+      ],
+      "group_id": "P7A6-G001"
+    },
+    {
+      "key": "rules.accounts.none",
+      "source": "No accounts to watch",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "適用範囲・状態",
+      "context_note": "指定アカウントが残っていないルールの一覧要約",
+      "defer_reason": "監視対象が存在しない状態を示す。"
+    },
+    {
+      "key": "rules.action.archive",
+      "source": "Archive",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メールへの操作",
+      "context_note": "一致メールをアカウントのアーカイブフォルダーへ移す操作の選択肢・一覧要約",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2"
+        },
+        {
+          "key": "js.mail.card_field.archiveAction",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2"
+        },
+        {
+          "key": "js.mail.action.archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2"
+        },
+        {
+          "key": "mail.card_action.archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2"
+        },
+        {
+          "key": "folder.archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2"
+        },
+        {
+          "key": "js.compose.kind.archive",
+          "translation": "圧縮ファイル",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "cde84687410b3c261f905b77a4a1de67c86133a72894dc882356739cc8f07238"
+        }
+      ],
+      "group_id": "P7A6-G002"
+    },
+    {
+      "key": "rules.action.label",
+      "source": "Add label",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メールへの操作",
+      "context_note": "一致メールにラベルを追加する操作の選択肢",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.labels.add",
+          "translation": "ラベルを付ける",
+          "source_sha256": "e3488b9096633f44715db32c920d4dca61461ac9030c4ca20da272a6472a46a6",
+          "translation_sha256": "eb3041208be7f4e337319b065dfa0eb7eb675a976e9de9356a3eb31ddab1b331"
+        }
+      ],
+      "group_id": "P7A6-G003"
+    },
+    {
+      "key": "rules.action.mark_read",
+      "source": "Mark as read",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メールへの操作",
+      "context_note": "一致メールを既読にする操作の選択肢・一覧要約",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.action.mark_read",
+          "translation": "既読にする",
+          "source_sha256": "50c8b81faf51e7d1433c62086339c8eed71f7577278b1b797e684b3da3465b73",
+          "translation_sha256": "d482614d52e7ccb69541aa26910f7dd5ca849ce8a76400432d5ebd6769b638b0"
+        },
+        {
+          "key": "mail.actions.mark_read",
+          "translation": "既読にする",
+          "source_sha256": "50c8b81faf51e7d1433c62086339c8eed71f7577278b1b797e684b3da3465b73",
+          "translation_sha256": "d482614d52e7ccb69541aa26910f7dd5ca849ce8a76400432d5ebd6769b638b0"
+        }
+      ],
+      "group_id": "P7A6-G004"
+    },
+    {
+      "key": "rules.action.move",
+      "source": "Move to folder",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メールへの操作",
+      "context_note": "一致メールを指定フォルダーに移動する操作の選択肢",
+      "group_id": "P7A6-G005"
+    },
+    {
+      "key": "rules.action.spam",
+      "source": "Mark as spam",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メールへの操作",
+      "context_note": "一致メールを迷惑メールにする操作の選択肢・一覧要約",
+      "group_id": "P7A6-G006"
+    },
+    {
+      "key": "rules.action.star",
+      "source": "Star",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メールへの操作",
+      "context_note": "一致メールにスターを付ける操作の選択肢・一覧要約",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.star",
+          "translation": "スターを付ける",
+          "source_sha256": "e357d396871d10121ee7921467cae8c0671d97275f7bb97e7ecfcf00970b5d27",
+          "translation_sha256": "212ae22d1b3d55585de379d2cbdcab92e19fc478d75e359dc129129e611224e2"
+        },
+        {
+          "key": "js.mail.card_field.starred",
+          "translation": "スター",
+          "source_sha256": "e357d396871d10121ee7921467cae8c0671d97275f7bb97e7ecfcf00970b5d27",
+          "translation_sha256": "0a0804d45959f75990675c656fb897d678778a7b4dd0ddc15e5eab324c118a80"
+        },
+        {
+          "key": "js.mail.action.star",
+          "translation": "スターを付ける",
+          "source_sha256": "e357d396871d10121ee7921467cae8c0671d97275f7bb97e7ecfcf00970b5d27",
+          "translation_sha256": "212ae22d1b3d55585de379d2cbdcab92e19fc478d75e359dc129129e611224e2"
+        }
+      ],
+      "group_id": "P7A6-G007"
+    },
+    {
+      "key": "rules.action.trash",
+      "source": "Move to Trash",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メールへの操作",
+      "context_note": "一致メールをゴミ箱へ移す操作の選択肢・一覧要約",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.delete_all.spam.confirm",
+          "translation": "ゴミ箱に移動",
+          "source_sha256": "9adcdf33dce13da720c0c92684691d167ed7252cf15dcbfedd35ee5896b2fac1",
+          "translation_sha256": "156cc6c1a10ee9878830d4b803c0bd4eff66a18d8337732f63ad2c4d520d76d6"
+        },
+        {
+          "key": "contacts.action.trash",
+          "translation": "ゴミ箱に移動",
+          "source_sha256": "9adcdf33dce13da720c0c92684691d167ed7252cf15dcbfedd35ee5896b2fac1",
+          "translation_sha256": "156cc6c1a10ee9878830d4b803c0bd4eff66a18d8337732f63ad2c4d520d76d6"
+        }
+      ],
+      "group_id": "P7A6-G008"
+    },
+    {
+      "key": "rules.action_label",
+      "source": "Action",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メールへの操作",
+      "context_note": "ルール編集の操作種類選択欄のARIAラベル",
+      "group_id": "P7A6-G009"
+    },
+    {
+      "key": "rules.active",
+      "source": "Active",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "適用範囲・状態",
+      "context_note": "ルールの自動実行を有効にするチェックボックスのラベル",
+      "group_id": "P7A6-G010"
+    },
+    {
+      "key": "rules.activity",
+      "source": "Activity",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アクティビティ",
+      "context_note": "ルールの実行履歴ダイアログを開く操作",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.filters.activity",
+          "translation": "メール履歴",
+          "source_sha256": "38da1505ca8373288489495101b14f24ac95078f520ad64df18272aa6054f750",
+          "translation_sha256": "5701656fc241f7f4649cc50fec24111fcf43a6a33d8227a75df07d9eac36f02e"
+        }
+      ],
+      "group_id": "P7A6-G011"
+    },
+    {
+      "key": "rules.activity.all",
+      "source": "All rules",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アクティビティ",
+      "context_note": "履歴をルール別に絞る欄で全ルールを選ぶ項目",
+      "group_id": "P7A6-G012"
+    },
+    {
+      "key": "rules.activity.by_hand",
+      "source": "Run by hand",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "アクティビティ",
+      "context_note": "手動実行を示す履歴詳細の中点区切り部品",
+      "defer_reason": "ルール名や差出人、結果と連結する実行由来の断片。"
+    },
+    {
+      "key": "rules.activity.clear",
+      "source": "Clear activity",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アクティビティ",
+      "context_note": "ルールの実行履歴を消去するボタン",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.settings.rules.clear",
+          "translation": "アクティビティを消去",
+          "source_sha256": "e6721b1030be323abb9312cc7080cf08d310b3b32fa238d1654477239eddb7f2",
+          "translation_sha256": "a5c5593fddf8018c556573e1f2163ceb220beaa41c0439068f6150ad24c9efb2"
+        }
+      ],
+      "group_id": "P7A6-G013"
+    },
+    {
+      "key": "rules.activity.more",
+      "source": "Show more",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アクティビティ",
+      "context_note": "履歴の追加項目を読み込む操作",
+      "group_id": "P7A6-G014"
+    },
+    {
+      "key": "rules.activity.no_subject",
+      "source": "(no subject)",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "アクティビティ",
+      "context_note": "履歴対象メールの件名が空の場合の代替表示",
+      "defer_reason": "対象メールに件名がない状態を表示する。",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.no_subject",
+          "translation": "（件名なし）",
+          "source_sha256": "14fee099df33b4d541308da220cb7a3031d88453c12cf96c0265e91eb1b61e2c",
+          "translation_sha256": "afd5b6671104303124ed892c9a289e8d311876a064f83fc7821232de7427e3c5"
+        },
+        {
+          "key": "mail.no_subject",
+          "translation": "（件名なし）",
+          "source_sha256": "14fee099df33b4d541308da220cb7a3031d88453c12cf96c0265e91eb1b61e2c",
+          "translation_sha256": "afd5b6671104303124ed892c9a289e8d311876a064f83fc7821232de7427e3c5"
+        }
+      ]
+    },
+    {
+      "key": "rules.activity.note.already_read",
+      "source": "already read",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "アクティビティ",
+      "context_note": "既読のため処理不要だった履歴詳細",
+      "defer_reason": "他の処理詳細とセミコロンで結合される既存状態の断片。"
+    },
+    {
+      "key": "rules.activity.note.already_starred",
+      "source": "already starred",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "アクティビティ",
+      "context_note": "スター付きで処理不要だった履歴詳細",
+      "defer_reason": "他の処理詳細と結合される既存状態の断片。"
+    },
+    {
+      "key": "rules.activity.note.archive",
+      "source": "archive",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "アクティビティ",
+      "context_note": "アーカイブ失敗時にfailed文へ埋め込む操作名",
+      "defer_reason": "失敗文のaction引数となる文脈依存の断片。"
+    },
+    {
+      "key": "rules.activity.note.archived",
+      "source": "archived",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "アクティビティ",
+      "context_note": "アーカイブ完了の履歴詳細",
+      "defer_reason": "他の処理詳細とセミコロンで結合される結果断片。"
+    },
+    {
+      "key": "rules.activity.note.mark_read",
+      "source": "mark as read",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "アクティビティ",
+      "context_note": "既読化失敗時にfailed文へ埋め込む操作名",
+      "defer_reason": "失敗文のaction引数となる文脈依存の断片。"
+    },
+    {
+      "key": "rules.activity.note.marked_read",
+      "source": "marked as read",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "アクティビティ",
+      "context_note": "既読化完了の履歴詳細",
+      "defer_reason": "他の処理詳細とセミコロンで結合される結果断片。"
+    },
+    {
+      "key": "rules.activity.note.marked_spam",
+      "source": "marked as spam",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "アクティビティ",
+      "context_note": "迷惑メール指定完了の履歴詳細",
+      "defer_reason": "他の処理詳細とセミコロンで結合される結果断片。"
+    },
+    {
+      "key": "rules.activity.note.move",
+      "source": "move",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "アクティビティ",
+      "context_note": "移動失敗時にfailed文へ埋め込む操作名",
+      "defer_reason": "失敗文のaction引数となる文脈依存の断片。"
+    },
+    {
+      "key": "rules.activity.note.moved_trash",
+      "source": "moved to Trash",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "アクティビティ",
+      "context_note": "ゴミ箱への移動完了の履歴詳細",
+      "defer_reason": "他の処理詳細とセミコロンで結合される結果断片。"
+    },
+    {
+      "key": "rules.activity.note.spam",
+      "source": "mark as spam",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "アクティビティ",
+      "context_note": "迷惑メール指定失敗時にfailed文へ埋め込む操作名",
+      "defer_reason": "失敗文のaction引数となる文脈依存の断片。"
+    },
+    {
+      "key": "rules.activity.note.star",
+      "source": "star",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "アクティビティ",
+      "context_note": "スター付与失敗時にfailed文へ埋め込む操作名",
+      "defer_reason": "失敗文のaction引数となる文脈依存の断片。"
+    },
+    {
+      "key": "rules.activity.note.starred",
+      "source": "starred",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "アクティビティ",
+      "context_note": "スター付与完了の履歴詳細",
+      "defer_reason": "他の処理詳細とセミコロンで結合される結果断片。"
+    },
+    {
+      "key": "rules.activity.note.trash",
+      "source": "move to Trash",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "アクティビティ",
+      "context_note": "ゴミ箱移動失敗時にfailed文へ埋め込む操作名",
+      "defer_reason": "失敗文のaction引数となる文脈依存の断片。"
+    },
+    {
+      "key": "rules.activity.rule",
+      "source": "Rule",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アクティビティ",
+      "context_note": "履歴のルール絞り込み選択欄のARIAラベル",
+      "group_id": "P7A6-G015"
+    },
+    {
+      "key": "rules.activity.title",
+      "source": "Rule activity",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "アクティビティ",
+      "context_note": "ルール実行履歴ダイアログのタイトル",
+      "group_id": "P7A6-G016"
+    },
+    {
+      "key": "rules.add",
+      "source": "Add rule",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ルール管理・一括操作",
+      "context_note": "ルール新規追加ダイアログを開く操作",
+      "group_id": "P7A6-G017"
+    },
+    {
+      "key": "rules.add_action",
+      "source": "Add action",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ルール管理・一括操作",
+      "context_note": "編集中のルールにアクション行を追加する操作",
+      "group_id": "P7A6-G018"
+    },
+    {
+      "key": "rules.bulk.change",
+      "source": "Change",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ルール管理・一括操作",
+      "context_note": "選択したルールの有効化・並べ替え・カテゴリー・出力・削除メニュー",
+      "group_id": "P7A6-G019"
+    },
+    {
+      "key": "rules.bulk.clear",
+      "source": "Clear selection",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ルール管理・一括操作",
+      "context_note": "選択中のルールをすべて選択解除する操作",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.clear_selection",
+          "translation": "選択を解除",
+          "source_sha256": "cea4d2e010b8fd52bc28a66eca24ff0d616b2c7d982545757780c196c5cc04c7",
+          "translation_sha256": "618a09c130d312bf0ff5d8548bdcecb9610f30f4052f142602a3c779cabf164f"
+        }
+      ],
+      "group_id": "P7A6-G020"
+    },
+    {
+      "key": "rules.bulk.delete",
+      "source": "Delete",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ルール管理・一括操作",
+      "context_note": "選択したルールを削除する一括操作",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        },
+        {
+          "key": "js.mail.card_field.deleteAction",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        },
+        {
+          "key": "js.mail.action.delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        },
+        {
+          "key": "mail.card_action.delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        },
+        {
+          "key": "calendar.delete",
+          "translation": "予定の削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "a14cee81840539828e5fdaa684234202412a3b5172a3cbd5aaf6d7937b66d341"
+        },
+        {
+          "key": "js.settings.address_book.delete_short",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        },
+        {
+          "key": "settings.account.delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        }
+      ],
+      "group_id": "P7A6-G021"
+    },
+    {
+      "key": "rules.bulk.export",
+      "source": "Export",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "インポート・エクスポート",
+      "context_note": "選択ルールだけをJSONファイルとして書き出す一括操作",
+      "reviewed_exact_candidates": [
+        {
+          "key": "calendar.export.submit",
+          "translation": "エクスポート",
+          "source_sha256": "3664895579f0a7e68c4aa09c91316e20239bc74499010e6423ece40cad7c28f7",
+          "translation_sha256": "a66fb7a848ae2e24c218bdfa8580e4e5519e51a6032109d5416013011e0670ae"
+        }
+      ],
+      "group_id": "P7A6-G022"
+    },
+    {
+      "key": "rules.bulk.move_down",
+      "source": "Move down",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ルール管理・一括操作",
+      "context_note": "選択ルールの実行順序を下へ移す操作",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.account.move_down",
+          "translation": "下に移動",
+          "source_sha256": "40bb50da160cdc21d6029a927b68f92b07fd450688e609826cbc70d202db96da",
+          "translation_sha256": "e618b665482e8c7384a3254aeb423dbcf6318a6bea31d964c8b3cb0a8d8ad709"
+        }
+      ],
+      "group_id": "P7A6-G023"
+    },
+    {
+      "key": "rules.bulk.move_up",
+      "source": "Move up",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ルール管理・一括操作",
+      "context_note": "選択ルールの実行順序を上へ移す操作",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.account.move_up",
+          "translation": "上に移動",
+          "source_sha256": "c66feb5eb8f217c76bfb0f1b41e3ee73ab41cb9959fae8284911bd3ad3816086",
+          "translation_sha256": "04a9894b8864e1f31cdae0764abec32fea5ee46f4bc88b77ffd732d42735c31a"
+        }
+      ],
+      "group_id": "P7A6-G024"
+    },
+    {
+      "key": "rules.bulk.region",
+      "source": "Selected rules",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ルール管理・一括操作",
+      "context_note": "選択ルールの一括操作領域を示すARIAラベル",
+      "group_id": "P7A6-G025"
+    },
+    {
+      "key": "rules.bulk.select_all_label",
+      "source": "Select all rules shown",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ルール管理・一括操作",
+      "context_note": "現在表示されているルールの一括選択チェックボックスのARIAラベル",
+      "group_id": "P7A6-G026"
+    },
+    {
+      "key": "rules.bulk.tags_add",
+      "source": "Add categories…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "カテゴリー",
+      "context_note": "選択ルールへのカテゴリー追加ダイアログを開く操作",
+      "group_id": "P7A6-G027"
+    },
+    {
+      "key": "rules.bulk.tags_remove",
+      "source": "Remove categories…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "カテゴリー",
+      "context_note": "選択ルールからのカテゴリー削除ダイアログを開く操作",
+      "group_id": "P7A6-G028"
+    },
+    {
+      "key": "rules.bulk.turn_off",
+      "source": "Turn off",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ルール管理・一括操作",
+      "context_note": "選択ルールの自動実行を無効にする操作",
+      "group_id": "P7A6-G029"
+    },
+    {
+      "key": "rules.bulk.turn_on",
+      "source": "Turn on",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ルール管理・一括操作",
+      "context_note": "選択ルールの自動実行を有効にする操作",
+      "group_id": "P7A6-G030"
+    },
+    {
+      "key": "rules.categories",
+      "source": "Categories",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "カテゴリー",
+      "context_note": "ルール整理用カテゴリーの入力・フィルター・一覧の見出し",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.categories",
+          "translation": "カテゴリ",
+          "source_sha256": "b8b1d894c683725260dcd78f8ed64f979331a1ab61fc8311e9ccfc300fd5de20",
+          "translation_sha256": "88074d4c5cc66e8f29fd53757f2800e8a78496ba155b049d156ab9784f29caf1"
+        }
+      ],
+      "group_id": "P7A6-G031"
+    },
+    {
+      "key": "rules.categories.add",
+      "source": "Add",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "カテゴリー",
+      "context_note": "選択ルールへのカテゴリー追加ダイアログの確定操作",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.edit.add",
+          "translation": "追加",
+          "source_sha256": "9fd728c66c9a256b121472dabf32a34317aed01d8427d70ec830289cf23a7cc8",
+          "translation_sha256": "d91017c932b5fc756522e43c732b39b893d8061e3045e7f942ae7ebbf5bfb043"
+        }
+      ],
+      "group_id": "P7A6-G032"
+    },
+    {
+      "key": "rules.categories.add_title",
+      "source": "Add categories",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "カテゴリー",
+      "context_note": "選択ルールへのカテゴリー追加ダイアログのタイトル",
+      "group_id": "P7A6-G033"
+    },
+    {
+      "key": "rules.categories.remove_title",
+      "source": "Remove categories",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "カテゴリー",
+      "context_note": "選択ルールからカテゴリーを外すダイアログのタイトル",
+      "group_id": "P7A6-G034"
+    },
+    {
+      "key": "rules.choose_accounts",
+      "source": "Choose accounts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "適用範囲・状態",
+      "context_note": "ルールの対象アカウントを指定する選択欄",
+      "group_id": "P7A6-G035"
+    },
+    {
+      "key": "rules.compare_with",
+      "source": "Text to compare with",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "比較条件",
+      "context_note": "条件の比較文字列入力欄のARIAラベル",
+      "group_id": "P7A6-G036"
+    },
+    {
+      "key": "rules.drag",
+      "source": "Drag to reorder",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ルール管理・一括操作",
+      "context_note": "ルールの実行順序をドラッグして変更するハンドルの説明",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.account.drag",
+          "translation": "ドラッグして順序を変更",
+          "source_sha256": "ef86a0ed928794a4be6a964201fac2fb1d57e1836b14e307e6376ba36ad7a29a",
+          "translation_sha256": "ff62994353cd58d94aeaa5f476b8a09f682ca2c7a83e42df9b4cd983e2674314"
+        }
+      ],
+      "group_id": "P7A6-G037"
+    },
+    {
+      "key": "rules.edit_title",
+      "source": "Edit rule",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ルール管理・一括操作",
+      "context_note": "既存ルールの編集ダイアログ見出し",
+      "group_id": "P7A6-G038"
+    },
+    {
+      "key": "rules.export",
+      "source": "Export",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "インポート・エクスポート",
+      "context_note": "全ルールをJSONファイルに書き出す操作",
+      "reviewed_exact_candidates": [
+        {
+          "key": "calendar.export.submit",
+          "translation": "エクスポート",
+          "source_sha256": "3664895579f0a7e68c4aa09c91316e20239bc74499010e6423ece40cad7c28f7",
+          "translation_sha256": "a66fb7a848ae2e24c218bdfa8580e4e5519e51a6032109d5416013011e0670ae"
+        }
+      ],
+      "group_id": "P7A6-G039"
+    },
+    {
+      "key": "rules.field.cc",
+      "source": "Cc",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "比較条件",
+      "context_note": "メールのCcを比較する対象として選ぶ項目",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.field.cc",
+          "translation": "CC",
+          "source_sha256": "b28037e918b609ca7202c47f39ef3a8796d2878057efcf6a7e464e0e2d299b74",
+          "translation_sha256": "a56362a10c816abf206d72cb914e2d5ca454eb9c7e744f88b1a1422c379e9942"
+        }
+      ],
+      "group_id": "P7A6-G040"
+    },
+    {
+      "key": "rules.field.folder",
+      "source": "Folder",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "比較条件",
+      "context_note": "メールが属するフォルダーを比較対象に選ぶ項目",
+      "group_id": "P7A6-G041"
+    },
+    {
+      "key": "rules.field.list_id",
+      "source": "Mailing list",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "比較条件",
+      "context_note": "メールのList-IDを比較対象として選ぶ項目",
+      "group_id": "P7A6-G042"
+    },
+    {
+      "key": "rules.field.subject",
+      "source": "Subject",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "比較条件",
+      "context_note": "メール件名を比較対象として選ぶ項目",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.card_field.subject",
+          "translation": "件名",
+          "source_sha256": "68971283841aecdf1da48428849b3b33164ec5c41d0f3c4d6cea624db5aff8f2",
+          "translation_sha256": "31823180e7978523485c9f841beee5da0ec6636ac28447fe5b29779b547ec4a1"
+        },
+        {
+          "key": "js.mail.column.subject",
+          "translation": "件名",
+          "source_sha256": "68971283841aecdf1da48428849b3b33164ec5c41d0f3c4d6cea624db5aff8f2",
+          "translation_sha256": "31823180e7978523485c9f841beee5da0ec6636ac28447fe5b29779b547ec4a1"
+        },
+        {
+          "key": "js.mail.sort.subject",
+          "translation": "件名",
+          "source_sha256": "68971283841aecdf1da48428849b3b33164ec5c41d0f3c4d6cea624db5aff8f2",
+          "translation_sha256": "31823180e7978523485c9f841beee5da0ec6636ac28447fe5b29779b547ec4a1"
+        },
+        {
+          "key": "mail.column.subject",
+          "translation": "件名",
+          "source_sha256": "68971283841aecdf1da48428849b3b33164ec5c41d0f3c4d6cea624db5aff8f2",
+          "translation_sha256": "31823180e7978523485c9f841beee5da0ec6636ac28447fe5b29779b547ec4a1"
+        },
+        {
+          "key": "mail.sort.subject",
+          "translation": "件名",
+          "source_sha256": "68971283841aecdf1da48428849b3b33164ec5c41d0f3c4d6cea624db5aff8f2",
+          "translation_sha256": "31823180e7978523485c9f841beee5da0ec6636ac28447fe5b29779b547ec4a1"
+        },
+        {
+          "key": "js.mail.filters.subject",
+          "translation": "件名",
+          "source_sha256": "68971283841aecdf1da48428849b3b33164ec5c41d0f3c4d6cea624db5aff8f2",
+          "translation_sha256": "31823180e7978523485c9f841beee5da0ec6636ac28447fe5b29779b547ec4a1"
+        },
+        {
+          "key": "settings.notifications.content.subject",
+          "translation": "件名",
+          "source_sha256": "68971283841aecdf1da48428849b3b33164ec5c41d0f3c4d6cea624db5aff8f2",
+          "translation_sha256": "31823180e7978523485c9f841beee5da0ec6636ac28447fe5b29779b547ec4a1"
+        }
+      ],
+      "group_id": "P7A6-G043"
+    },
+    {
+      "key": "rules.filters.accounts",
+      "source": "Accounts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "検索・フィルター",
+      "context_note": "ルール一覧を対象アカウントで絞る欄の見出し",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.section.accounts.title",
+          "translation": "アカウント",
+          "source_sha256": "8a7c8b67fe8bde8bb31f62db5896a1cd8c7bfa29ff7b86554a1ad2958c166e92",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce"
+        },
+        {
+          "key": "settings.accounts.title",
+          "translation": "アカウント",
+          "source_sha256": "8a7c8b67fe8bde8bb31f62db5896a1cd8c7bfa29ff7b86554a1ad2958c166e92",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce"
+        },
+        {
+          "key": "settings.signatures.tab_accounts",
+          "translation": "アカウント",
+          "source_sha256": "8a7c8b67fe8bde8bb31f62db5896a1cd8c7bfa29ff7b86554a1ad2958c166e92",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce"
+        }
+      ],
+      "group_id": "P7A6-G044"
+    },
+    {
+      "key": "rules.filters.actions",
+      "source": "Actions",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "検索・フィルター",
+      "context_note": "ルール一覧を含む操作の種類で絞る欄の見出し",
+      "group_id": "P7A6-G045"
+    },
+    {
+      "key": "rules.filters.any_account",
+      "source": "Any account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "検索・フィルター",
+      "context_note": "一覧フィルターで対象アカウントを限定しない選択状態",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.filters.any_account",
+          "translation": "すべてのアカウント",
+          "source_sha256": "c2fde37f27a8881b8ff430fc9d81164851f01c7ba02752433871b964b7bc4aa3",
+          "translation_sha256": "80bd34d3a9b09bf54eb60e4d93970cee6942fe409c602ebe395720d527630863"
+        }
+      ],
+      "group_id": "P7A6-G046"
+    },
+    {
+      "key": "rules.filters.any_action",
+      "source": "Any action",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "検索・フィルター",
+      "context_note": "一覧フィルターで操作の種類を限定しない選択状態",
+      "group_id": "P7A6-G047"
+    },
+    {
+      "key": "rules.filters.any_category",
+      "source": "Any category",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "検索・フィルター",
+      "context_note": "一覧フィルターでルールカテゴリーを限定しない選択状態",
+      "group_id": "P7A6-G048"
+    },
+    {
+      "key": "rules.filters.label",
+      "source": "Filter rules",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "検索・フィルター",
+      "context_note": "ルール一覧のフィルターを開くボタンのARIAラベル",
+      "group_id": "P7A6-G049"
+    },
+    {
+      "key": "rules.filters.off_pill",
+      "source": "Turned off",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "検索・フィルター",
+      "context_note": "無効ルールのフィルターが適用中であることを示すピル",
+      "defer_reason": "選択操作ではなく適用済みフィルターの状態表示。"
+    },
+    {
+      "key": "rules.filters.on_pill",
+      "source": "Turned on",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "検索・フィルター",
+      "context_note": "有効ルールのフィルターが適用中であることを示すピル",
+      "defer_reason": "選択操作ではなく適用済みフィルターの状態表示。"
+    },
+    {
+      "key": "rules.filters.status",
+      "source": "Status",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "検索・フィルター",
+      "context_note": "一覧の有効・無効状態フィルターの見出し",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.filters.status",
+          "translation": "状態",
+          "source_sha256": "920e413c7d411b61ef3e8c63b1cb6ad058d5f95f8b481dbafe60248387d8c355",
+          "translation_sha256": "70e39859279e3de126cb608f04b555c98a7577bee1ef37b08c3293d0cbece907"
+        },
+        {
+          "key": "mail.filters.cat.status",
+          "translation": "状態",
+          "source_sha256": "920e413c7d411b61ef3e8c63b1cb6ad058d5f95f8b481dbafe60248387d8c355",
+          "translation_sha256": "70e39859279e3de126cb608f04b555c98a7577bee1ef37b08c3293d0cbece907"
+        },
+        {
+          "key": "settings.theme.group.status",
+          "translation": "状態",
+          "source_sha256": "920e413c7d411b61ef3e8c63b1cb6ad058d5f95f8b481dbafe60248387d8c355",
+          "translation_sha256": "70e39859279e3de126cb608f04b555c98a7577bee1ef37b08c3293d0cbece907"
+        }
+      ],
+      "group_id": "P7A6-G050"
+    },
+    {
+      "key": "rules.filters.status_any",
+      "source": "Any",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "検索・フィルター",
+      "context_note": "有効・無効を問わず一覧を表示する状態フィルター選択肢",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.filters.any",
+          "translation": "指定なし",
+          "source_sha256": "2b505597daa736f13c2910c260e8deb1af3b20ffe375eb5e01a003e92f541db9",
+          "translation_sha256": "2b491b92218927ed549302055de21e4929ead44295f99c160f41679639254cf7"
+        }
+      ],
+      "group_id": "P7A6-G051"
+    },
+    {
+      "key": "rules.filters.status_off",
+      "source": "Turned off",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "検索・フィルター",
+      "context_note": "無効ルールを一覧に表示する状態フィルター選択肢",
+      "group_id": "P7A6-G052"
+    },
+    {
+      "key": "rules.filters.status_on",
+      "source": "Turned on",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "検索・フィルター",
+      "context_note": "有効ルールを一覧に表示する状態フィルター選択肢",
+      "group_id": "P7A6-G053"
+    },
+    {
+      "key": "rules.how_to_compare",
+      "source": "How to compare",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "比較条件",
+      "context_note": "条件の比較演算子選択欄のARIAラベル",
+      "group_id": "P7A6-G054"
+    },
+    {
+      "key": "rules.import",
+      "source": "Import…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "インポート・エクスポート",
+      "context_note": "ルールファイルのインポート画面を開く操作",
+      "group_id": "P7A6-G055"
+    },
+    {
+      "key": "rules.import.file",
+      "source": "Rules file",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "インポート・エクスポート",
+      "context_note": "インポート用GoferルールJSONファイルの選択欄ラベル",
+      "group_id": "P7A6-G056"
+    },
+    {
+      "key": "rules.import.submit",
+      "source": "Import",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "インポート・エクスポート",
+      "context_note": "プレビュー後に選択したルールを追加する確定操作",
+      "group_id": "P7A6-G057"
+    },
+    {
+      "key": "rules.import.title",
+      "source": "Import rules",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "インポート・エクスポート",
+      "context_note": "ルールインポートのダイアログ見出し",
+      "group_id": "P7A6-G058"
+    },
+    {
+      "key": "rules.in_message_account",
+      "source": "In the message's account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "比較条件",
+      "context_note": "役割フォルダーをメールが属する各アカウント内で解決する選択肢",
+      "group_id": "P7A6-G059"
+    },
+    {
+      "key": "rules.inactive",
+      "source": "Inactive",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "適用範囲・状態",
+      "context_note": "無効なルールの一覧バッジ",
+      "defer_reason": "ルールの現在状態を示し有効化操作ではない。"
+    },
+    {
+      "key": "rules.label",
+      "source": "Label",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メールへの操作",
+      "context_note": "メールに追加するラベル名の入力欄ARIAラベル",
+      "group_id": "P7A6-G060"
+    },
+    {
+      "key": "rules.label_placeholder",
+      "source": "Receipts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "メールへの操作",
+      "context_note": "追加するメールラベル名の入力例Receipts",
+      "defer_reason": "ラベル名の具体例であり汎用ラベルではない。"
+    },
+    {
+      "key": "rules.missing.badge",
+      "source": "Folder not found",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "インポート・エクスポート",
+      "context_note": "参照フォルダーが見つからないルールの一覧バッジ",
+      "defer_reason": "移動先・条件のフォルダー不在を示す状態表示。"
+    },
+    {
+      "key": "rules.missing.not_found",
+      "source": "Not found",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "インポート・エクスポート",
+      "context_note": "不明なフォルダーの選択欄に付ける補足表示",
+      "defer_reason": "フォルダー参照が見つからない状態を示す注記。"
+    },
+    {
+      "key": "rules.name_placeholder",
+      "source": "Newsletters",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "ルール管理・一括操作",
+      "context_note": "ルール名入力欄の例Newsletters",
+      "defer_reason": "ルール名の具体例であり通常の見出しではない。"
+    },
+    {
+      "key": "rules.new_title",
+      "source": "New rule",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ルール管理・一括操作",
+      "context_note": "新規ルールのダイアログ見出し",
+      "group_id": "P7A6-G061"
+    },
+    {
+      "key": "rules.op.contains",
+      "source": "contains",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "比較条件",
+      "context_note": "比較値を含む条件の演算子選択肢と検索語",
+      "group_id": "P7A6-G062"
+    },
+    {
+      "key": "rules.op.ends_with",
+      "source": "ends with",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "比較条件",
+      "context_note": "比較値で終わる条件の演算子選択肢と検索語",
+      "group_id": "P7A6-G063"
+    },
+    {
+      "key": "rules.op.is",
+      "source": "is",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "比較条件",
+      "context_note": "文字列完全一致またはフォルダー所属の演算子選択肢",
+      "group_id": "P7A6-G064"
+    },
+    {
+      "key": "rules.op.is_not",
+      "source": "isn't",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "比較条件",
+      "context_note": "文字列非一致またはフォルダー非所属の演算子選択肢",
+      "group_id": "P7A6-G065"
+    },
+    {
+      "key": "rules.op.matches",
+      "source": "matches pattern",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "比較条件",
+      "context_note": "Go正規表現に一致する条件の演算子選択肢",
+      "group_id": "P7A6-G066"
+    },
+    {
+      "key": "rules.op.not_contains",
+      "source": "doesn't contain",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "比較条件",
+      "context_note": "比較値を含まない条件の演算子選択肢と検索語",
+      "group_id": "P7A6-G067"
+    },
+    {
+      "key": "rules.op.starts_with",
+      "source": "starts with",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "比較条件",
+      "context_note": "比較値で始まる条件の演算子選択肢と検索語",
+      "group_id": "P7A6-G068"
+    },
+    {
+      "key": "rules.run.changing",
+      "source": "Changing messages…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "手動実行",
+      "context_note": "一致したメールへの処理進行表示の前半",
+      "defer_reason": "処理件数と区切り語を後続DOMに連結する進行表示断片。"
+    },
+    {
+      "key": "rules.run.checking",
+      "source": "Checking messages…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "手動実行",
+      "context_note": "指定範囲を確認する進行表示の前半",
+      "defer_reason": "確認済み件数と総数を後続DOMに連結する進行表示断片。"
+    },
+    {
+      "key": "rules.run.on_mail_in",
+      "source": "On the mail in",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "手動実行",
+      "context_note": "手動実行対象のフォルダー選択欄に前置するラベル",
+      "defer_reason": "対象範囲の選択値と合わせて意味をなす前置句であり自動実行のトリガー名ではない。"
+    },
+    {
+      "key": "rules.run.progress",
+      "source": "Progress",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "手動実行",
+      "context_note": "手動実行の進捗バーのARIAラベル",
+      "group_id": "P7A6-G069"
+    },
+    {
+      "key": "rules.run.stop",
+      "source": "Stop",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "手動実行",
+      "context_note": "手動実行ジョブの停止操作",
+      "group_id": "P7A6-G070"
+    },
+    {
+      "key": "rules.search",
+      "source": "Search rules",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "検索・フィルター",
+      "context_note": "ルール名・条件・対象等で一覧を検索する欄",
+      "group_id": "P7A6-G071"
+    },
+    {
+      "key": "rules.stop_here",
+      "source": "Stop here",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "適用範囲・状態",
+      "context_note": "一致したメールへの後続ルールを止める設定チェックボックス",
+      "group_id": "P7A6-G072"
+    },
+    {
+      "key": "rules.stops_later",
+      "source": "Stops later rules",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "適用範囲・状態",
+      "context_note": "後続ルール停止が設定されたルールの一覧バッジ",
+      "defer_reason": "設定済みの振る舞いを示す状態文である。"
+    },
+    {
+      "key": "rules.title",
+      "source": "Rules",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "ルール管理・一括操作",
+      "context_note": "メールルール設定カードの見出し",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.section.rules.title",
+          "translation": "ルール",
+          "source_sha256": "4228aeb07c410ffc9d15b458bf7c2bf8d9dfa7af632f2c339e69f8cb54654da3",
+          "translation_sha256": "69dbb3e571b6b6c60abd50e5d92d94109ba31a7dc57f9d0828a02c329cacd395"
+        }
+      ],
+      "group_id": "P7A6-G073"
+    },
+    {
+      "key": "rules.value_placeholder",
+      "source": "Weekly digest",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "比較条件",
+      "context_note": "件名等の比較文字列入力例Weekly digest",
+      "defer_reason": "比較する文字列の具体例であり操作名ではない。"
+    },
+    {
+      "key": "rules.what_to_test",
+      "source": "What to test",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "比較条件",
+      "context_note": "比較するメール項目を選ぶ入力欄のARIAラベル",
+      "group_id": "P7A6-G074"
+    }
+  ],
+  "groups": [
+    {
+      "id": "P7A6-G001",
+      "sources": [
+        "All accounts"
+      ],
+      "keys": [
+        "rules.accounts.all"
+      ],
+      "category": "適用範囲・状態",
+      "context": "ルール作成時の全アカウント選択肢と一覧要約",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.search.scope_all",
+          "translation": "すべてのアカウント",
+          "source_sha256": "f4f6813aa30ffccc05c9e5cb39afb4456331f0a7ffdec6ed8bf14e3176eac3b2",
+          "translation_sha256": "80bd34d3a9b09bf54eb60e4d93970cee6942fe409c602ebe395720d527630863"
+        },
+        {
+          "key": "mail.search.scope.all",
+          "translation": "すべてのアカウント",
+          "source_sha256": "f4f6813aa30ffccc05c9e5cb39afb4456331f0a7ffdec6ed8bf14e3176eac3b2",
+          "translation_sha256": "80bd34d3a9b09bf54eb60e4d93970cee6942fe409c602ebe395720d527630863"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G002",
+      "sources": [
+        "Archive"
+      ],
+      "keys": [
+        "rules.action.archive"
+      ],
+      "category": "メールへの操作",
+      "context": "一致メールをアカウントのアーカイブフォルダーへ移す操作の選択肢・一覧要約",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2"
+        },
+        {
+          "key": "js.mail.card_field.archiveAction",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2"
+        },
+        {
+          "key": "js.mail.action.archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2"
+        },
+        {
+          "key": "mail.card_action.archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2"
+        },
+        {
+          "key": "folder.archive",
+          "translation": "アーカイブ",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "f0cd2f173cb9288cad922c43a61f0d5dfe8978a7a4e1f82423864cac4de902b2"
+        },
+        {
+          "key": "js.compose.kind.archive",
+          "translation": "圧縮ファイル",
+          "source_sha256": "66f4804ee23ddc092d1bae43cb88186aa541187fff7c1cc8a4aa17e59a9f4123",
+          "translation_sha256": "cde84687410b3c261f905b77a4a1de67c86133a72894dc882356739cc8f07238"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G003",
+      "sources": [
+        "Add label"
+      ],
+      "keys": [
+        "rules.action.label"
+      ],
+      "category": "メールへの操作",
+      "context": "一致メールにラベルを追加する操作の選択肢",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.labels.add",
+          "translation": "ラベルを付ける",
+          "source_sha256": "e3488b9096633f44715db32c920d4dca61461ac9030c4ca20da272a6472a46a6",
+          "translation_sha256": "eb3041208be7f4e337319b065dfa0eb7eb675a976e9de9356a3eb31ddab1b331"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G004",
+      "sources": [
+        "Mark as read"
+      ],
+      "keys": [
+        "rules.action.mark_read"
+      ],
+      "category": "メールへの操作",
+      "context": "一致メールを既読にする操作の選択肢・一覧要約",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.action.mark_read",
+          "translation": "既読にする",
+          "source_sha256": "50c8b81faf51e7d1433c62086339c8eed71f7577278b1b797e684b3da3465b73",
+          "translation_sha256": "d482614d52e7ccb69541aa26910f7dd5ca849ce8a76400432d5ebd6769b638b0"
+        },
+        {
+          "key": "mail.actions.mark_read",
+          "translation": "既読にする",
+          "source_sha256": "50c8b81faf51e7d1433c62086339c8eed71f7577278b1b797e684b3da3465b73",
+          "translation_sha256": "d482614d52e7ccb69541aa26910f7dd5ca849ce8a76400432d5ebd6769b638b0"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G005",
+      "sources": [
+        "Move to folder"
+      ],
+      "keys": [
+        "rules.action.move"
+      ],
+      "category": "メールへの操作",
+      "context": "一致メールを指定フォルダーに移動する操作の選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G006",
+      "sources": [
+        "Mark as spam"
+      ],
+      "keys": [
+        "rules.action.spam"
+      ],
+      "category": "メールへの操作",
+      "context": "一致メールを迷惑メールにする操作の選択肢・一覧要約",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G007",
+      "sources": [
+        "Star"
+      ],
+      "keys": [
+        "rules.action.star"
+      ],
+      "category": "メールへの操作",
+      "context": "一致メールにスターを付ける操作の選択肢・一覧要約",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.star",
+          "translation": "スターを付ける",
+          "source_sha256": "e357d396871d10121ee7921467cae8c0671d97275f7bb97e7ecfcf00970b5d27",
+          "translation_sha256": "212ae22d1b3d55585de379d2cbdcab92e19fc478d75e359dc129129e611224e2"
+        },
+        {
+          "key": "js.mail.card_field.starred",
+          "translation": "スター",
+          "source_sha256": "e357d396871d10121ee7921467cae8c0671d97275f7bb97e7ecfcf00970b5d27",
+          "translation_sha256": "0a0804d45959f75990675c656fb897d678778a7b4dd0ddc15e5eab324c118a80"
+        },
+        {
+          "key": "js.mail.action.star",
+          "translation": "スターを付ける",
+          "source_sha256": "e357d396871d10121ee7921467cae8c0671d97275f7bb97e7ecfcf00970b5d27",
+          "translation_sha256": "212ae22d1b3d55585de379d2cbdcab92e19fc478d75e359dc129129e611224e2"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G008",
+      "sources": [
+        "Move to Trash"
+      ],
+      "keys": [
+        "rules.action.trash"
+      ],
+      "category": "メールへの操作",
+      "context": "一致メールをゴミ箱へ移す操作の選択肢・一覧要約",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.delete_all.spam.confirm",
+          "translation": "ゴミ箱に移動",
+          "source_sha256": "9adcdf33dce13da720c0c92684691d167ed7252cf15dcbfedd35ee5896b2fac1",
+          "translation_sha256": "156cc6c1a10ee9878830d4b803c0bd4eff66a18d8337732f63ad2c4d520d76d6"
+        },
+        {
+          "key": "contacts.action.trash",
+          "translation": "ゴミ箱に移動",
+          "source_sha256": "9adcdf33dce13da720c0c92684691d167ed7252cf15dcbfedd35ee5896b2fac1",
+          "translation_sha256": "156cc6c1a10ee9878830d4b803c0bd4eff66a18d8337732f63ad2c4d520d76d6"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G009",
+      "sources": [
+        "Action"
+      ],
+      "keys": [
+        "rules.action_label"
+      ],
+      "category": "メールへの操作",
+      "context": "ルール編集の操作種類選択欄のARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G010",
+      "sources": [
+        "Active"
+      ],
+      "keys": [
+        "rules.active"
+      ],
+      "category": "適用範囲・状態",
+      "context": "ルールの自動実行を有効にするチェックボックスのラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G011",
+      "sources": [
+        "Activity"
+      ],
+      "keys": [
+        "rules.activity"
+      ],
+      "category": "アクティビティ",
+      "context": "ルールの実行履歴ダイアログを開く操作",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.filters.activity",
+          "translation": "メール履歴",
+          "source_sha256": "38da1505ca8373288489495101b14f24ac95078f520ad64df18272aa6054f750",
+          "translation_sha256": "5701656fc241f7f4649cc50fec24111fcf43a6a33d8227a75df07d9eac36f02e"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G012",
+      "sources": [
+        "All rules"
+      ],
+      "keys": [
+        "rules.activity.all"
+      ],
+      "category": "アクティビティ",
+      "context": "履歴をルール別に絞る欄で全ルールを選ぶ項目",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G013",
+      "sources": [
+        "Clear activity"
+      ],
+      "keys": [
+        "rules.activity.clear"
+      ],
+      "category": "アクティビティ",
+      "context": "ルールの実行履歴を消去するボタン",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.settings.rules.clear",
+          "translation": "アクティビティを消去",
+          "source_sha256": "e6721b1030be323abb9312cc7080cf08d310b3b32fa238d1654477239eddb7f2",
+          "translation_sha256": "a5c5593fddf8018c556573e1f2163ceb220beaa41c0439068f6150ad24c9efb2"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G014",
+      "sources": [
+        "Show more"
+      ],
+      "keys": [
+        "rules.activity.more"
+      ],
+      "category": "アクティビティ",
+      "context": "履歴の追加項目を読み込む操作",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G015",
+      "sources": [
+        "Rule"
+      ],
+      "keys": [
+        "rules.activity.rule"
+      ],
+      "category": "アクティビティ",
+      "context": "履歴のルール絞り込み選択欄のARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G016",
+      "sources": [
+        "Rule activity"
+      ],
+      "keys": [
+        "rules.activity.title"
+      ],
+      "category": "アクティビティ",
+      "context": "ルール実行履歴ダイアログのタイトル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G017",
+      "sources": [
+        "Add rule"
+      ],
+      "keys": [
+        "rules.add"
+      ],
+      "category": "ルール管理・一括操作",
+      "context": "ルール新規追加ダイアログを開く操作",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G018",
+      "sources": [
+        "Add action"
+      ],
+      "keys": [
+        "rules.add_action"
+      ],
+      "category": "ルール管理・一括操作",
+      "context": "編集中のルールにアクション行を追加する操作",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G019",
+      "sources": [
+        "Change"
+      ],
+      "keys": [
+        "rules.bulk.change"
+      ],
+      "category": "ルール管理・一括操作",
+      "context": "選択したルールの有効化・並べ替え・カテゴリー・出力・削除メニュー",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G020",
+      "sources": [
+        "Clear selection"
+      ],
+      "keys": [
+        "rules.bulk.clear"
+      ],
+      "category": "ルール管理・一括操作",
+      "context": "選択中のルールをすべて選択解除する操作",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.clear_selection",
+          "translation": "選択を解除",
+          "source_sha256": "cea4d2e010b8fd52bc28a66eca24ff0d616b2c7d982545757780c196c5cc04c7",
+          "translation_sha256": "618a09c130d312bf0ff5d8548bdcecb9610f30f4052f142602a3c779cabf164f"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G021",
+      "sources": [
+        "Delete"
+      ],
+      "keys": [
+        "rules.bulk.delete"
+      ],
+      "category": "ルール管理・一括操作",
+      "context": "選択したルールを削除する一括操作",
+      "reviewed_exact_candidates": [
+        {
+          "key": "shortcuts.delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        },
+        {
+          "key": "js.mail.card_field.deleteAction",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        },
+        {
+          "key": "js.mail.action.delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        },
+        {
+          "key": "mail.card_action.delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        },
+        {
+          "key": "calendar.delete",
+          "translation": "予定の削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "a14cee81840539828e5fdaa684234202412a3b5172a3cbd5aaf6d7937b66d341"
+        },
+        {
+          "key": "js.settings.address_book.delete_short",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        },
+        {
+          "key": "settings.account.delete",
+          "translation": "削除",
+          "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+          "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G022",
+      "sources": [
+        "Export"
+      ],
+      "keys": [
+        "rules.bulk.export"
+      ],
+      "category": "インポート・エクスポート",
+      "context": "選択ルールだけをJSONファイルとして書き出す一括操作",
+      "reviewed_exact_candidates": [
+        {
+          "key": "calendar.export.submit",
+          "translation": "エクスポート",
+          "source_sha256": "3664895579f0a7e68c4aa09c91316e20239bc74499010e6423ece40cad7c28f7",
+          "translation_sha256": "a66fb7a848ae2e24c218bdfa8580e4e5519e51a6032109d5416013011e0670ae"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G023",
+      "sources": [
+        "Move down"
+      ],
+      "keys": [
+        "rules.bulk.move_down"
+      ],
+      "category": "ルール管理・一括操作",
+      "context": "選択ルールの実行順序を下へ移す操作",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.account.move_down",
+          "translation": "下に移動",
+          "source_sha256": "40bb50da160cdc21d6029a927b68f92b07fd450688e609826cbc70d202db96da",
+          "translation_sha256": "e618b665482e8c7384a3254aeb423dbcf6318a6bea31d964c8b3cb0a8d8ad709"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G024",
+      "sources": [
+        "Move up"
+      ],
+      "keys": [
+        "rules.bulk.move_up"
+      ],
+      "category": "ルール管理・一括操作",
+      "context": "選択ルールの実行順序を上へ移す操作",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.account.move_up",
+          "translation": "上に移動",
+          "source_sha256": "c66feb5eb8f217c76bfb0f1b41e3ee73ab41cb9959fae8284911bd3ad3816086",
+          "translation_sha256": "04a9894b8864e1f31cdae0764abec32fea5ee46f4bc88b77ffd732d42735c31a"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G025",
+      "sources": [
+        "Selected rules"
+      ],
+      "keys": [
+        "rules.bulk.region"
+      ],
+      "category": "ルール管理・一括操作",
+      "context": "選択ルールの一括操作領域を示すARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G026",
+      "sources": [
+        "Select all rules shown"
+      ],
+      "keys": [
+        "rules.bulk.select_all_label"
+      ],
+      "category": "ルール管理・一括操作",
+      "context": "現在表示されているルールの一括選択チェックボックスのARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G027",
+      "sources": [
+        "Add categories…"
+      ],
+      "keys": [
+        "rules.bulk.tags_add"
+      ],
+      "category": "カテゴリー",
+      "context": "選択ルールへのカテゴリー追加ダイアログを開く操作",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G028",
+      "sources": [
+        "Remove categories…"
+      ],
+      "keys": [
+        "rules.bulk.tags_remove"
+      ],
+      "category": "カテゴリー",
+      "context": "選択ルールからのカテゴリー削除ダイアログを開く操作",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G029",
+      "sources": [
+        "Turn off"
+      ],
+      "keys": [
+        "rules.bulk.turn_off"
+      ],
+      "category": "ルール管理・一括操作",
+      "context": "選択ルールの自動実行を無効にする操作",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G030",
+      "sources": [
+        "Turn on"
+      ],
+      "keys": [
+        "rules.bulk.turn_on"
+      ],
+      "category": "ルール管理・一括操作",
+      "context": "選択ルールの自動実行を有効にする操作",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G031",
+      "sources": [
+        "Categories"
+      ],
+      "keys": [
+        "rules.categories"
+      ],
+      "category": "カテゴリー",
+      "context": "ルール整理用カテゴリーの入力・フィルター・一覧の見出し",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.categories",
+          "translation": "カテゴリ",
+          "source_sha256": "b8b1d894c683725260dcd78f8ed64f979331a1ab61fc8311e9ccfc300fd5de20",
+          "translation_sha256": "88074d4c5cc66e8f29fd53757f2800e8a78496ba155b049d156ab9784f29caf1"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G032",
+      "sources": [
+        "Add"
+      ],
+      "keys": [
+        "rules.categories.add"
+      ],
+      "category": "カテゴリー",
+      "context": "選択ルールへのカテゴリー追加ダイアログの確定操作",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.edit.add",
+          "translation": "追加",
+          "source_sha256": "9fd728c66c9a256b121472dabf32a34317aed01d8427d70ec830289cf23a7cc8",
+          "translation_sha256": "d91017c932b5fc756522e43c732b39b893d8061e3045e7f942ae7ebbf5bfb043"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G033",
+      "sources": [
+        "Add categories"
+      ],
+      "keys": [
+        "rules.categories.add_title"
+      ],
+      "category": "カテゴリー",
+      "context": "選択ルールへのカテゴリー追加ダイアログのタイトル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G034",
+      "sources": [
+        "Remove categories"
+      ],
+      "keys": [
+        "rules.categories.remove_title"
+      ],
+      "category": "カテゴリー",
+      "context": "選択ルールからカテゴリーを外すダイアログのタイトル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G035",
+      "sources": [
+        "Choose accounts"
+      ],
+      "keys": [
+        "rules.choose_accounts"
+      ],
+      "category": "適用範囲・状態",
+      "context": "ルールの対象アカウントを指定する選択欄",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G036",
+      "sources": [
+        "Text to compare with"
+      ],
+      "keys": [
+        "rules.compare_with"
+      ],
+      "category": "比較条件",
+      "context": "条件の比較文字列入力欄のARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G037",
+      "sources": [
+        "Drag to reorder"
+      ],
+      "keys": [
+        "rules.drag"
+      ],
+      "category": "ルール管理・一括操作",
+      "context": "ルールの実行順序をドラッグして変更するハンドルの説明",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.account.drag",
+          "translation": "ドラッグして順序を変更",
+          "source_sha256": "ef86a0ed928794a4be6a964201fac2fb1d57e1836b14e307e6376ba36ad7a29a",
+          "translation_sha256": "ff62994353cd58d94aeaa5f476b8a09f682ca2c7a83e42df9b4cd983e2674314"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G038",
+      "sources": [
+        "Edit rule"
+      ],
+      "keys": [
+        "rules.edit_title"
+      ],
+      "category": "ルール管理・一括操作",
+      "context": "既存ルールの編集ダイアログ見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G039",
+      "sources": [
+        "Export"
+      ],
+      "keys": [
+        "rules.export"
+      ],
+      "category": "インポート・エクスポート",
+      "context": "全ルールをJSONファイルに書き出す操作",
+      "reviewed_exact_candidates": [
+        {
+          "key": "calendar.export.submit",
+          "translation": "エクスポート",
+          "source_sha256": "3664895579f0a7e68c4aa09c91316e20239bc74499010e6423ece40cad7c28f7",
+          "translation_sha256": "a66fb7a848ae2e24c218bdfa8580e4e5519e51a6032109d5416013011e0670ae"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G040",
+      "sources": [
+        "Cc"
+      ],
+      "keys": [
+        "rules.field.cc"
+      ],
+      "category": "比較条件",
+      "context": "メールのCcを比較する対象として選ぶ項目",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.field.cc",
+          "translation": "CC",
+          "source_sha256": "b28037e918b609ca7202c47f39ef3a8796d2878057efcf6a7e464e0e2d299b74",
+          "translation_sha256": "a56362a10c816abf206d72cb914e2d5ca454eb9c7e744f88b1a1422c379e9942"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G041",
+      "sources": [
+        "Folder"
+      ],
+      "keys": [
+        "rules.field.folder"
+      ],
+      "category": "比較条件",
+      "context": "メールが属するフォルダーを比較対象に選ぶ項目",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G042",
+      "sources": [
+        "Mailing list"
+      ],
+      "keys": [
+        "rules.field.list_id"
+      ],
+      "category": "比較条件",
+      "context": "メールのList-IDを比較対象として選ぶ項目",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G043",
+      "sources": [
+        "Subject"
+      ],
+      "keys": [
+        "rules.field.subject"
+      ],
+      "category": "比較条件",
+      "context": "メール件名を比較対象として選ぶ項目",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.card_field.subject",
+          "translation": "件名",
+          "source_sha256": "68971283841aecdf1da48428849b3b33164ec5c41d0f3c4d6cea624db5aff8f2",
+          "translation_sha256": "31823180e7978523485c9f841beee5da0ec6636ac28447fe5b29779b547ec4a1"
+        },
+        {
+          "key": "js.mail.column.subject",
+          "translation": "件名",
+          "source_sha256": "68971283841aecdf1da48428849b3b33164ec5c41d0f3c4d6cea624db5aff8f2",
+          "translation_sha256": "31823180e7978523485c9f841beee5da0ec6636ac28447fe5b29779b547ec4a1"
+        },
+        {
+          "key": "js.mail.sort.subject",
+          "translation": "件名",
+          "source_sha256": "68971283841aecdf1da48428849b3b33164ec5c41d0f3c4d6cea624db5aff8f2",
+          "translation_sha256": "31823180e7978523485c9f841beee5da0ec6636ac28447fe5b29779b547ec4a1"
+        },
+        {
+          "key": "mail.column.subject",
+          "translation": "件名",
+          "source_sha256": "68971283841aecdf1da48428849b3b33164ec5c41d0f3c4d6cea624db5aff8f2",
+          "translation_sha256": "31823180e7978523485c9f841beee5da0ec6636ac28447fe5b29779b547ec4a1"
+        },
+        {
+          "key": "mail.sort.subject",
+          "translation": "件名",
+          "source_sha256": "68971283841aecdf1da48428849b3b33164ec5c41d0f3c4d6cea624db5aff8f2",
+          "translation_sha256": "31823180e7978523485c9f841beee5da0ec6636ac28447fe5b29779b547ec4a1"
+        },
+        {
+          "key": "js.mail.filters.subject",
+          "translation": "件名",
+          "source_sha256": "68971283841aecdf1da48428849b3b33164ec5c41d0f3c4d6cea624db5aff8f2",
+          "translation_sha256": "31823180e7978523485c9f841beee5da0ec6636ac28447fe5b29779b547ec4a1"
+        },
+        {
+          "key": "settings.notifications.content.subject",
+          "translation": "件名",
+          "source_sha256": "68971283841aecdf1da48428849b3b33164ec5c41d0f3c4d6cea624db5aff8f2",
+          "translation_sha256": "31823180e7978523485c9f841beee5da0ec6636ac28447fe5b29779b547ec4a1"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G044",
+      "sources": [
+        "Accounts"
+      ],
+      "keys": [
+        "rules.filters.accounts"
+      ],
+      "category": "検索・フィルター",
+      "context": "ルール一覧を対象アカウントで絞る欄の見出し",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.section.accounts.title",
+          "translation": "アカウント",
+          "source_sha256": "8a7c8b67fe8bde8bb31f62db5896a1cd8c7bfa29ff7b86554a1ad2958c166e92",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce"
+        },
+        {
+          "key": "settings.accounts.title",
+          "translation": "アカウント",
+          "source_sha256": "8a7c8b67fe8bde8bb31f62db5896a1cd8c7bfa29ff7b86554a1ad2958c166e92",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce"
+        },
+        {
+          "key": "settings.signatures.tab_accounts",
+          "translation": "アカウント",
+          "source_sha256": "8a7c8b67fe8bde8bb31f62db5896a1cd8c7bfa29ff7b86554a1ad2958c166e92",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G045",
+      "sources": [
+        "Actions"
+      ],
+      "keys": [
+        "rules.filters.actions"
+      ],
+      "category": "検索・フィルター",
+      "context": "ルール一覧を含む操作の種類で絞る欄の見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G046",
+      "sources": [
+        "Any account"
+      ],
+      "keys": [
+        "rules.filters.any_account"
+      ],
+      "category": "検索・フィルター",
+      "context": "一覧フィルターで対象アカウントを限定しない選択状態",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.filters.any_account",
+          "translation": "すべてのアカウント",
+          "source_sha256": "c2fde37f27a8881b8ff430fc9d81164851f01c7ba02752433871b964b7bc4aa3",
+          "translation_sha256": "80bd34d3a9b09bf54eb60e4d93970cee6942fe409c602ebe395720d527630863"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G047",
+      "sources": [
+        "Any action"
+      ],
+      "keys": [
+        "rules.filters.any_action"
+      ],
+      "category": "検索・フィルター",
+      "context": "一覧フィルターで操作の種類を限定しない選択状態",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G048",
+      "sources": [
+        "Any category"
+      ],
+      "keys": [
+        "rules.filters.any_category"
+      ],
+      "category": "検索・フィルター",
+      "context": "一覧フィルターでルールカテゴリーを限定しない選択状態",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G049",
+      "sources": [
+        "Filter rules"
+      ],
+      "keys": [
+        "rules.filters.label"
+      ],
+      "category": "検索・フィルター",
+      "context": "ルール一覧のフィルターを開くボタンのARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G050",
+      "sources": [
+        "Status"
+      ],
+      "keys": [
+        "rules.filters.status"
+      ],
+      "category": "検索・フィルター",
+      "context": "一覧の有効・無効状態フィルターの見出し",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.filters.status",
+          "translation": "状態",
+          "source_sha256": "920e413c7d411b61ef3e8c63b1cb6ad058d5f95f8b481dbafe60248387d8c355",
+          "translation_sha256": "70e39859279e3de126cb608f04b555c98a7577bee1ef37b08c3293d0cbece907"
+        },
+        {
+          "key": "mail.filters.cat.status",
+          "translation": "状態",
+          "source_sha256": "920e413c7d411b61ef3e8c63b1cb6ad058d5f95f8b481dbafe60248387d8c355",
+          "translation_sha256": "70e39859279e3de126cb608f04b555c98a7577bee1ef37b08c3293d0cbece907"
+        },
+        {
+          "key": "settings.theme.group.status",
+          "translation": "状態",
+          "source_sha256": "920e413c7d411b61ef3e8c63b1cb6ad058d5f95f8b481dbafe60248387d8c355",
+          "translation_sha256": "70e39859279e3de126cb608f04b555c98a7577bee1ef37b08c3293d0cbece907"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G051",
+      "sources": [
+        "Any"
+      ],
+      "keys": [
+        "rules.filters.status_any"
+      ],
+      "category": "検索・フィルター",
+      "context": "有効・無効を問わず一覧を表示する状態フィルター選択肢",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.filters.any",
+          "translation": "指定なし",
+          "source_sha256": "2b505597daa736f13c2910c260e8deb1af3b20ffe375eb5e01a003e92f541db9",
+          "translation_sha256": "2b491b92218927ed549302055de21e4929ead44295f99c160f41679639254cf7"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G052",
+      "sources": [
+        "Turned off"
+      ],
+      "keys": [
+        "rules.filters.status_off"
+      ],
+      "category": "検索・フィルター",
+      "context": "無効ルールを一覧に表示する状態フィルター選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G053",
+      "sources": [
+        "Turned on"
+      ],
+      "keys": [
+        "rules.filters.status_on"
+      ],
+      "category": "検索・フィルター",
+      "context": "有効ルールを一覧に表示する状態フィルター選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G054",
+      "sources": [
+        "How to compare"
+      ],
+      "keys": [
+        "rules.how_to_compare"
+      ],
+      "category": "比較条件",
+      "context": "条件の比較演算子選択欄のARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G055",
+      "sources": [
+        "Import…"
+      ],
+      "keys": [
+        "rules.import"
+      ],
+      "category": "インポート・エクスポート",
+      "context": "ルールファイルのインポート画面を開く操作",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G056",
+      "sources": [
+        "Rules file"
+      ],
+      "keys": [
+        "rules.import.file"
+      ],
+      "category": "インポート・エクスポート",
+      "context": "インポート用GoferルールJSONファイルの選択欄ラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G057",
+      "sources": [
+        "Import"
+      ],
+      "keys": [
+        "rules.import.submit"
+      ],
+      "category": "インポート・エクスポート",
+      "context": "プレビュー後に選択したルールを追加する確定操作",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G058",
+      "sources": [
+        "Import rules"
+      ],
+      "keys": [
+        "rules.import.title"
+      ],
+      "category": "インポート・エクスポート",
+      "context": "ルールインポートのダイアログ見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G059",
+      "sources": [
+        "In the message's account"
+      ],
+      "keys": [
+        "rules.in_message_account"
+      ],
+      "category": "比較条件",
+      "context": "役割フォルダーをメールが属する各アカウント内で解決する選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G060",
+      "sources": [
+        "Label"
+      ],
+      "keys": [
+        "rules.label"
+      ],
+      "category": "メールへの操作",
+      "context": "メールに追加するラベル名の入力欄ARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G061",
+      "sources": [
+        "New rule"
+      ],
+      "keys": [
+        "rules.new_title"
+      ],
+      "category": "ルール管理・一括操作",
+      "context": "新規ルールのダイアログ見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G062",
+      "sources": [
+        "contains"
+      ],
+      "keys": [
+        "rules.op.contains"
+      ],
+      "category": "比較条件",
+      "context": "比較値を含む条件の演算子選択肢と検索語",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G063",
+      "sources": [
+        "ends with"
+      ],
+      "keys": [
+        "rules.op.ends_with"
+      ],
+      "category": "比較条件",
+      "context": "比較値で終わる条件の演算子選択肢と検索語",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G064",
+      "sources": [
+        "is"
+      ],
+      "keys": [
+        "rules.op.is"
+      ],
+      "category": "比較条件",
+      "context": "文字列完全一致またはフォルダー所属の演算子選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G065",
+      "sources": [
+        "isn't"
+      ],
+      "keys": [
+        "rules.op.is_not"
+      ],
+      "category": "比較条件",
+      "context": "文字列非一致またはフォルダー非所属の演算子選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G066",
+      "sources": [
+        "matches pattern"
+      ],
+      "keys": [
+        "rules.op.matches"
+      ],
+      "category": "比較条件",
+      "context": "Go正規表現に一致する条件の演算子選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G067",
+      "sources": [
+        "doesn't contain"
+      ],
+      "keys": [
+        "rules.op.not_contains"
+      ],
+      "category": "比較条件",
+      "context": "比較値を含まない条件の演算子選択肢と検索語",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G068",
+      "sources": [
+        "starts with"
+      ],
+      "keys": [
+        "rules.op.starts_with"
+      ],
+      "category": "比較条件",
+      "context": "比較値で始まる条件の演算子選択肢と検索語",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G069",
+      "sources": [
+        "Progress"
+      ],
+      "keys": [
+        "rules.run.progress"
+      ],
+      "category": "手動実行",
+      "context": "手動実行の進捗バーのARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G070",
+      "sources": [
+        "Stop"
+      ],
+      "keys": [
+        "rules.run.stop"
+      ],
+      "category": "手動実行",
+      "context": "手動実行ジョブの停止操作",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G071",
+      "sources": [
+        "Search rules"
+      ],
+      "keys": [
+        "rules.search"
+      ],
+      "category": "検索・フィルター",
+      "context": "ルール名・条件・対象等で一覧を検索する欄",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G072",
+      "sources": [
+        "Stop here"
+      ],
+      "keys": [
+        "rules.stop_here"
+      ],
+      "category": "適用範囲・状態",
+      "context": "一致したメールへの後続ルールを止める設定チェックボックス",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A6-G073",
+      "sources": [
+        "Rules"
+      ],
+      "keys": [
+        "rules.title"
+      ],
+      "category": "ルール管理・一括操作",
+      "context": "メールルール設定カードの見出し",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.section.rules.title",
+          "translation": "ルール",
+          "source_sha256": "4228aeb07c410ffc9d15b458bf7c2bf8d9dfa7af632f2c339e69f8cb54654da3",
+          "translation_sha256": "69dbb3e571b6b6c60abd50e5d92d94109ba31a7dc57f9d0828a02c329cacd395"
+        }
+      ]
+    },
+    {
+      "id": "P7A6-G074",
+      "sources": [
+        "What to test"
+      ],
+      "keys": [
+        "rules.what_to_test"
+      ],
+      "category": "比較条件",
+      "context": "比較するメール項目を選ぶ入力欄のARIAラベル",
+      "reviewed_exact_candidates": []
+    }
+  ],
+  "same_source_different_uses": [
+    {
+      "source": "Export",
+      "groups": [
+        "P7A6-G022",
+        "P7A6-G039"
+      ],
+      "note": "一括メニューは選択ルールだけ、通常ボタンは全ルールを出力するため操作対象が異なる。"
+    }
+  ],
+  "related_keys": [
+    {
+      "kind": "history_assembly",
+      "keys": [
+        "rules.activity.by_hand",
+        "rules.activity.note.failed",
+        "rules.activity.note.archive",
+        "rules.activity.note.mark_read",
+        "rules.activity.note.move",
+        "rules.activity.note.spam",
+        "rules.activity.note.star",
+        "rules.activity.note.trash",
+        "rules.activity.note.moved_to",
+        "rules.activity.note.labeled",
+        "rules.activity.note.already_labeled",
+        "rules.activity.note.run_by_hand"
+      ],
+      "note": "失敗時は操作断片を{action}へ挿入し{error}と表示。詳細は複数noteを ; で連結し、別フィールドは中点区切り。対象外キーを含む。"
+    },
+    {
+      "kind": "manual_progress",
+      "keys": [
+        "rules.run.checking",
+        "rules.run.changing",
+        "rules.run.of",
+        "rules.run.so_far",
+        "rules.run.would_change.one",
+        "rules.run.would_change.other"
+      ],
+      "note": "進行文は件数と別DOM文字列の連結。対象外の単複キーも参照する。"
+    },
+    {
+      "kind": "condition_comparison",
+      "keys": [
+        "rules.what_to_test",
+        "rules.how_to_compare",
+        "rules.compare_with",
+        "rules.op.contains",
+        "rules.op.not_contains",
+        "rules.op.starts_with",
+        "rules.op.ends_with",
+        "rules.op.is",
+        "rules.op.is_not",
+        "rules.op.matches",
+        "rules.if",
+        "rules.and",
+        "rules.or"
+      ],
+      "note": "フィールド・演算子・値は別コントロール。後3キーは対象外。検索インデックスにも演算子を追加する。"
+    },
+    {
+      "kind": "status_rendering",
+      "keys": [
+        "rules.filters.on_pill",
+        "rules.filters.status_on",
+        "rules.filters.off_pill",
+        "rules.filters.status_off",
+        "rules.active",
+        "rules.inactive",
+        "rules.stops_later"
+      ],
+      "note": "サーバーは適用済みピルにon_pill/off_pillを使用し、JS更新はstatus_on/status_offの選択肢の表示名を使う。同じピルの描画があるため、延期したピルとA選択肢の翻訳を整合させる。編集チェック・一覧バッジも別用途。"
+    },
+    {
+      "kind": "import_export",
+      "keys": [
+        "rules.export",
+        "rules.bulk.export",
+        "rules.import",
+        "rules.import.submit",
+        "rules.import.description",
+        "rules.import.same",
+        "rules.import.same_name",
+        "rules.import.missing",
+        "rules.import.missing_turns_on",
+        "rules.missing.badge",
+        "rules.missing.not_found"
+      ],
+      "note": "全件と選択件数の出力、ファイル選択とプレビュー後の確定、未検出・重複文を照合する。"
+    }
+  ],
+  "intentional_english_candidates": [
+    {
+      "key": "rules.field.cc",
+      "reason": "Ccはメールヘッダー名。正本用語集のCC表記も含め翻訳時に判断し、原文維持を確定しない。"
+    }
+  ],
+  "proposed_batches": [
+    {
+      "id": "P7-A6-1",
+      "description": "メールルールの固定A候補すべて",
+      "dependency": "正本用語集、P6-B・P7-A3・P7-A5確定訳を参照。独立レビューとユーザー承認待ち。",
+      "groups": [
+        "P7A6-G001",
+        "P7A6-G002",
+        "P7A6-G003",
+        "P7A6-G004",
+        "P7A6-G005",
+        "P7A6-G006",
+        "P7A6-G007",
+        "P7A6-G008",
+        "P7A6-G009",
+        "P7A6-G010",
+        "P7A6-G011",
+        "P7A6-G012",
+        "P7A6-G013",
+        "P7A6-G014",
+        "P7A6-G015",
+        "P7A6-G016",
+        "P7A6-G017",
+        "P7A6-G018",
+        "P7A6-G019",
+        "P7A6-G020",
+        "P7A6-G021",
+        "P7A6-G022",
+        "P7A6-G023",
+        "P7A6-G024",
+        "P7A6-G025",
+        "P7A6-G026",
+        "P7A6-G027",
+        "P7A6-G028",
+        "P7A6-G029",
+        "P7A6-G030",
+        "P7A6-G031",
+        "P7A6-G032",
+        "P7A6-G033",
+        "P7A6-G034",
+        "P7A6-G035",
+        "P7A6-G036",
+        "P7A6-G037",
+        "P7A6-G038",
+        "P7A6-G039",
+        "P7A6-G040",
+        "P7A6-G041",
+        "P7A6-G042",
+        "P7A6-G043",
+        "P7A6-G044",
+        "P7A6-G045",
+        "P7A6-G046",
+        "P7A6-G047",
+        "P7A6-G048",
+        "P7A6-G049",
+        "P7A6-G050",
+        "P7A6-G051",
+        "P7A6-G052",
+        "P7A6-G053",
+        "P7A6-G054",
+        "P7A6-G055",
+        "P7A6-G056",
+        "P7A6-G057",
+        "P7A6-G058",
+        "P7A6-G059",
+        "P7A6-G060",
+        "P7A6-G061",
+        "P7A6-G062",
+        "P7A6-G063",
+        "P7A6-G064",
+        "P7A6-G065",
+        "P7A6-G066",
+        "P7A6-G067",
+        "P7A6-G068",
+        "P7A6-G069",
+        "P7A6-G070",
+        "P7A6-G071",
+        "P7A6-G072",
+        "P7A6-G073",
+        "P7A6-G074"
+      ],
+      "group_count": 74,
+      "key_count": 74
+    }
+  ],
+  "stale_reviewed_exact_matches": []
+}
