@@ -54,6 +54,19 @@ These are the standard Japanese terms for Gofer's interface. Keep new messages c
 | Use for new messages | 新規メールに使用 | Action that selects the sender identity for new messages; distinguish from its current state and sender selection for replies. |
 | Reply-To | Reply-To | Preserve the RFC mail header name in English. |
 
+## Activity and history
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Activity (recorded history) | 履歴 | Default for a record or history; identify its subject or kind when useful. |
+| Last activity / Recent activity (history) | 最新履歴 | Default when referring to history. Date fields such as Last active must be judged by their displayed value and context. |
+| View activity / Clear activity | 履歴を表示 / 履歴を消去 | General history actions; use the feature-specific wording when the subject is known. |
+| Contact activity | メール履歴 | Mail history associated with a contact. |
+| Rule activity / Clear activity (mail rules) | ルールの実行履歴 / 実行履歴を消去 | Rule execution history and its clear action. |
+| Security activity / View activity (security) | セキュリティの履歴 / セキュリティの履歴を開く | Security event history and the action to open it. |
+
+Distinguish recorded history from activity, work, actions and state: use「処理」or「活動」for ongoing work and「操作」or「編集」for user actions or compose edits when appropriate. The word「アクティビティ」is not prohibited, but is not the default for recorded history. Judge date labels using the displayed value, sorting behavior and screen context. In contacts,「最新履歴」also covers the date moved to Trash when displayed there; the sort uses last-seen mail time.
+
 ## Mail rules
 
 These terms apply to Gofer's mail rules in the indicated contexts, not to every use of the English word.
@@ -61,7 +74,7 @@ These terms apply to Gofer's mail rules in the indicated contexts, not to every 
 | English | 日本語 | Usage |
 |---|---|---|
 | Active | ルールを有効にする | Enables automatic application to new mail; an inactive rule can still be run by hand. |
-| Activity / Clear activity / Rule activity | 実行履歴 / 実行履歴を消去 / ルールの実行履歴 | Only mail rule execution history. General activity remains「アクティビティ」; mail history associated with contacts is「メール履歴」. The existing js.settings.rules.clear wording remains a follow-up consistency item. |
+| Activity / Clear activity / Rule activity | 実行履歴 / 実行履歴を消去 / ルールの実行履歴 | Mail rule execution history. The clear button and its confirmation use the same wording. |
 | Action / Actions | 操作 | A rule action on mail or its action filter; not every use of Action. |
 | Change | 一括操作 | Selection menu for enabling, ordering, categories, export and deletion of rules. |
 | Add categories / Remove categories | カテゴリを追加 / カテゴリを外す | Categories organize rules, unlike labels on mail. Removing categories removes their association with selected rules, not the categories themselves. |
@@ -90,7 +103,7 @@ In rule management, Turn on / Turn off are「有効にする／無効にする�
 | Contacts | 連絡先 | People/contact records and navigation section. |
 | Address book | アドレス帳 | Source/provider or a named address book. Keep distinct from a person record. |
 | Main location (contacts) | 保存先 | The contact's primary location. Keep distinct from sync targets. |
-| Interaction (contacts) | 最新アクティビティ | The last time the contact was seen in mail, or the time it was moved to Trash while there. |
+| Interaction (contacts) | 最新履歴 | The last time the contact was seen in mail, or the time it was moved to Trash while there. Do not apply mechanically to unrelated interactions. |
 | Local card (contacts) | ローカルカード | Contact data stored by Gofer. |
 | Provider card (contacts) | プロバイダーのカード | Contact data in an external account. |
 | Sync target (contacts) | 同期先 | A location where changes to the contact are written. |
@@ -148,7 +161,7 @@ In the contacts activity filter, use「メール履歴」for Activity,「すべ�
 | Regional | 地域設定 | Settings category or section for language, date and time formats, and time zone. |
 | Infinite scroll | スクロールで自動読み込み | Automatically loads additional messages when scrolling to the edge of the list. |
 | Pagination | ページ送り | Navigation through message pages using previous and next controls. |
-| Activity (katakana spelling) | アクティビティ | Use this spelling without a trailing long vowel mark when transliteration is appropriate. Context-specific translations remain valid. |
+| Activity (katakana spelling) | アクティビティ | When transliteration is appropriate, omit the trailing long vowel mark. Recorded history normally uses「履歴」instead. |
 | Theme / style | テーマ / スタイル | Theme colors versus the visual style selector; use the user-facing style names below. |
 | Visual Style | 表示スタイル | Gofer interface style selection. Distinct from color mode and theme colors. |
 | Color Mode | カラーモード | Light or dark appearance mode. |
@@ -309,7 +322,7 @@ In setup and recovery flows, translate the user-visible result rather than inter
 
 | English / context | 日本語 | Usage |
 |---|---|---|
-| Security activity events / View activity | セキュリティの履歴 / セキュリティの履歴を開く | Security history; other activity contexts may use「アクティビティ」「メール履歴」or「実行履歴」. |
+| Security activity events / View activity | セキュリティの履歴 / セキュリティの履歴を開く | Security history; name the kind of recorded history as appropriate in other contexts. |
 | Learn what application sign-in authorizes | 外部サービスでのサインインに伴うアクセス権限を確認 | Accessible name for the authorization scope explanation, not sign-in instructions. |
 | Sign-in identity connected / disconnected | サインインIDを関連付け / サインインIDの関連付けを解除 | Events for external Gofer sign-in identities. Provider controls and states may use「接続」「接続済み」「接続を解除」. |
 | Enrollment invitation revoked | 登録用の招待を無効化 | Intentional invitation revocation, distinct from expiration. |
