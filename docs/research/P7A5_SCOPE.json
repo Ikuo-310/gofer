@@ -1,0 +1,1550 @@
+{
+  "version": 1,
+  "release": "v0.26.0",
+  "translation_head": "6527fec64094ff15f926cfc533f85a34ec8ac069",
+  "research_head": "43b34b16f71591c34328dab59fbd489c38c08860",
+  "status": "provisional_for_independent_review",
+  "counts": {
+    "initial": 60,
+    "A": 46,
+    "B": 11,
+    "C": 3,
+    "D": 0,
+    "groups": 46,
+    "unique_english_A": 44,
+    "reviewed_reference_keys": 7,
+    "reviewed_reference_groups": 7,
+    "different_use_same_source": 2,
+    "reviewed_reference_all_keys": 7
+  },
+  "entries": [
+    {
+      "key": "js.mail.transfer.canceling",
+      "source": "Canceling…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "移動・コピー",
+      "context_note": "キャンセル要求後の進行中トースト説明",
+      "defer_reason": "要求処理中の状態であり操作名ではない。"
+    },
+    {
+      "key": "js.mail.transfer.copy_canceled",
+      "source": "Copying canceled",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "移動・コピー",
+      "context_note": "コピー中止後の結果トースト見出し",
+      "defer_reason": "コピーのキャンセル結果を示す。"
+    },
+    {
+      "key": "js.mail.transfer.copy_paused",
+      "source": "Couldn't finish copying the emails",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "移動・コピー",
+      "context_note": "コピーが完了せず中断した際のエラートースト見出し",
+      "defer_reason": "未完了の処理結果を示し、再開案内と併せて判断する。"
+    },
+    {
+      "key": "js.mail.transfer.details",
+      "source": "Details",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "移動・コピー",
+      "context_note": "進行中・中断・個別失敗時のトーストから設定のエクスポートとインポートを開く操作",
+      "group_id": "P7A5-G001",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.source.details",
+          "translation": "詳細",
+          "source_sha256": "45989de49fb7f66dfe17a8fc26f3a02c7abcd74f7e8e6cf9f39fa0e3775780df",
+          "translation_sha256": "9652e7b5f69922bdce983e3534b7b370bd965dce40e4f7ec2f39a443eed006d6"
+        },
+        {
+          "key": "settings.appearance.weights.details",
+          "translation": "詳細",
+          "source_sha256": "45989de49fb7f66dfe17a8fc26f3a02c7abcd74f7e8e6cf9f39fa0e3775780df",
+          "translation_sha256": "9652e7b5f69922bdce983e3534b7b370bd965dce40e4f7ec2f39a443eed006d6"
+        }
+      ]
+    },
+    {
+      "key": "js.mail.transfer.move_canceled",
+      "source": "Move canceled",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "移動・コピー",
+      "context_note": "移動中止後の結果トースト見出し",
+      "defer_reason": "移動のキャンセル結果を示す。"
+    },
+    {
+      "key": "js.mail.transfer.move_paused",
+      "source": "Couldn't finish moving the emails",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "移動・コピー",
+      "context_note": "移動が完了せず中断した際のエラートースト見出し",
+      "defer_reason": "未完了の処理結果を示し、再開案内と併せて判断する。"
+    },
+    {
+      "key": "js.mail.transfer.starting",
+      "source": "Starting…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "移動・コピー",
+      "context_note": "進捗数を得る前の開始中トースト説明",
+      "defer_reason": "開始中の状態表示である。"
+    },
+    {
+      "key": "js.settings.mailto.failed_title",
+      "source": "Could not register Gofer",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "メールリンク",
+      "context_note": "登録APIの例外時のエラートースト見出し",
+      "defer_reason": "ブラウザーへの登録要求が失敗した結果を表す。"
+    },
+    {
+      "key": "js.settings.mailto.requested_title",
+      "source": "Email-link registration requested",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "メールリンク",
+      "context_note": "登録要求後のトースト見出し",
+      "defer_reason": "登録成功ではなく要求済みの状態を表す。"
+    },
+    {
+      "key": "mail.outgoing.calendar.meeting",
+      "source": "Meeting",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "予定メール",
+      "context_note": "予定名が空のとき招待メール件名などに埋め込む代替名",
+      "defer_reason": "招待・転送の文章や件名に組み込むため周辺文との整合が必要。"
+    },
+    {
+      "key": "mail.to_account.button_move_delete",
+      "source": "Move and delete",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "移動・コピー",
+      "context_note": "永久削除を伴う移動モード選択時の確定ボタン",
+      "group_id": "P7A5-G002"
+    },
+    {
+      "key": "mail.to_account.copy",
+      "source": "Copy",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "移動・コピー",
+      "context_note": "選択メールまたはフォルダーのアカウント間コピーの選択肢・確定ボタン",
+      "group_id": "P7A5-G003"
+    },
+    {
+      "key": "mail.to_account.mode_label",
+      "source": "Move or copy",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "移動・コピー",
+      "context_note": "選択メールの移動かコピーかを選ぶラジオグループのARIAラベル",
+      "group_id": "P7A5-G004"
+    },
+    {
+      "key": "mail.to_account.move",
+      "source": "Move",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "移動・コピー",
+      "context_note": "選択メールまたはフォルダーのアカウント間移動の選択肢・確定ボタン",
+      "group_id": "P7A5-G005",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.move.confirm",
+          "translation": "移動",
+          "source_sha256": "6ecc3df6bffdd06c58cd4f6e276929e119c8f653c53f5a6a5a5e66dfa1c3fc93",
+          "translation_sha256": "de2596ff85520b36a78110aba0914c332db890cdc3bbd27e730b2b2c03408536"
+        },
+        {
+          "key": "mail.move.confirm",
+          "translation": "移動",
+          "source_sha256": "6ecc3df6bffdd06c58cd4f6e276929e119c8f653c53f5a6a5a5e66dfa1c3fc93",
+          "translation_sha256": "de2596ff85520b36a78110aba0914c332db890cdc3bbd27e730b2b2c03408536"
+        },
+        {
+          "key": "js.calendar.move.action",
+          "translation": "予定を移動",
+          "source_sha256": "6ecc3df6bffdd06c58cd4f6e276929e119c8f653c53f5a6a5a5e66dfa1c3fc93",
+          "translation_sha256": "8727de146e6d2bf371458081fe5c564cfb6140d8ddcec35c7d4d788761b2f949"
+        }
+      ]
+    },
+    {
+      "key": "mail.to_account.move_delete",
+      "source": "Move and delete permanently",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "移動・コピー",
+      "context_note": "選択メールまたはフォルダーのコピー後、移動元を完全削除する選択肢",
+      "group_id": "P7A5-G006"
+    },
+    {
+      "key": "settings.compose.autosave.enable",
+      "source": "Enable autosave",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "下書き自動保存",
+      "context_note": "自動保存の有効スイッチのラベル",
+      "group_id": "P7A5-G007"
+    },
+    {
+      "key": "settings.compose.autosave.has_attachment",
+      "source": "Has attachment",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "下書き自動保存",
+      "context_note": "自動保存条件として添付または非引用インライン画像を選ぶ項目",
+      "group_id": "P7A5-G008"
+    },
+    {
+      "key": "settings.compose.autosave.has_recipient",
+      "source": "Has recipient",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "下書き自動保存",
+      "context_note": "自動保存条件としてTo宛先の有無を選ぶ項目",
+      "group_id": "P7A5-G009"
+    },
+    {
+      "key": "settings.compose.autosave.min_chars",
+      "source": "Min characters",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "下書き自動保存",
+      "context_note": "自動保存の文字数条件の項目としきい値入力",
+      "group_id": "P7A5-G010"
+    },
+    {
+      "key": "settings.compose.autosave.no_conditions",
+      "source": "No conditions",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "下書き自動保存",
+      "context_note": "サーバー描画時の条件選択表示の条件なし状態",
+      "defer_reason": "選択条件がない状態の表示であり操作名ではない。空値フォールバックに注意。"
+    },
+    {
+      "key": "settings.compose.autosave.title",
+      "source": "Autosave drafts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "下書き自動保存",
+      "context_note": "下書き自動保存設定行の見出し",
+      "group_id": "P7A5-G011"
+    },
+    {
+      "key": "settings.compose.format.html",
+      "source": "HTML",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "作成・表示設定",
+      "context_note": "新規作成時などの既定メール形式のHTML選択肢",
+      "group_id": "P7A5-G012"
+    },
+    {
+      "key": "settings.compose.format.plain",
+      "source": "Plain text",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "作成・表示設定",
+      "context_note": "新規作成時などの既定メール形式のプレーンテキスト選択肢",
+      "group_id": "P7A5-G013"
+    },
+    {
+      "key": "settings.compose.format_title",
+      "source": "Message format",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "作成・表示設定",
+      "context_note": "作成するメールの既定形式設定の見出し",
+      "group_id": "P7A5-G014"
+    },
+    {
+      "key": "settings.compose.new_title",
+      "source": "New messages",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "作成・表示設定",
+      "context_note": "新規メールの作成画面形式を選ぶ設定の見出し",
+      "group_id": "P7A5-G015"
+    },
+    {
+      "key": "settings.compose.reply_title",
+      "source": "Replies and forwards",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "作成・表示設定",
+      "context_note": "返信と転送の作成画面形式を選ぶ設定の見出し",
+      "group_id": "P7A5-G016"
+    },
+    {
+      "key": "settings.compose.title",
+      "source": "Compose windows",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "作成・表示設定",
+      "context_note": "新規・返信・転送の作成画面設定カードの見出し",
+      "group_id": "P7A5-G017"
+    },
+    {
+      "key": "settings.compose.view.dialog",
+      "source": "Dialog",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "作成・表示設定",
+      "context_note": "作成画面をダイアログで開く既定選択肢",
+      "group_id": "P7A5-G018"
+    },
+    {
+      "key": "settings.compose.view.full",
+      "source": "Inline, expanded",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "作成・表示設定",
+      "context_note": "作成画面をインラインで拡大して開く既定選択肢",
+      "group_id": "P7A5-G019"
+    },
+    {
+      "key": "settings.compose.view.pane",
+      "source": "Inline, one pane",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "作成・表示設定",
+      "context_note": "メール一覧に隣接する領域にインラインで作成画面を開く既定選択肢",
+      "group_id": "P7A5-G020"
+    },
+    {
+      "key": "settings.folder_roles.automatic",
+      "source": "Automatic",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "フォルダー役割",
+      "context_note": "IMAPの役割割り当てを手動指定せずサーバーに従う選択肢",
+      "group_id": "P7A5-G021",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.regional.language.auto",
+          "translation": "自動",
+          "source_sha256": "d461a493a3753877c9486cffa3444265a33370af8a7fff242fb119b71750839c",
+          "translation_sha256": "36147b7e34df7ac863e41028579d03b5476d0a3a891fb787bf49a7594e11dedd"
+        }
+      ]
+    },
+    {
+      "key": "settings.mailto.description_before",
+      "source": "Open ",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "メールリンク",
+      "context_note": "mailto:と後続断片の前に置く説明文の先頭。末尾に空白あり",
+      "defer_reason": "独立文でなく固定のmailto:と後続文を連結する断片である。"
+    },
+    {
+      "key": "settings.mailto.test",
+      "source": "Test email link",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メールリンク",
+      "context_note": "テスト用mailtoリンクを開いてハンドラーを確認するボタン",
+      "group_id": "P7A5-G022"
+    },
+    {
+      "key": "settings.mailto.title",
+      "source": "Email links",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メールリンク",
+      "context_note": "メールリンクの関連付け設定行の見出し",
+      "group_id": "P7A5-G023"
+    },
+    {
+      "key": "settings.mailto.use",
+      "source": "Use Gofer",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "メールリンク",
+      "context_note": "ブラウザーへGoferのmailtoハンドラー登録を要求するボタン",
+      "group_id": "P7A5-G024"
+    },
+    {
+      "key": "settings.messages.style.theme",
+      "source": "Follow theme",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "作成・表示設定",
+      "context_note": "閲覧メール本文の配色をアプリのテーマの明暗に従わせる選択肢",
+      "group_id": "P7A5-G025"
+    },
+    {
+      "key": "settings.messages.style.title",
+      "source": "Message style",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "作成・表示設定",
+      "context_note": "閲覧メール本文の表示色を選ぶ設定の見出し",
+      "group_id": "P7A5-G026"
+    },
+    {
+      "key": "settings.messages.title",
+      "source": "Messages",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "作成・表示設定",
+      "context_note": "メール本文の表示設定カードの見出し",
+      "group_id": "P7A5-G027",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.activity.messages",
+          "translation": "メール",
+          "source_sha256": "04d7b48339271ea67d3c8493e07e90bc68dc565485eebe5e0b67c21c1586e3c0",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        },
+        {
+          "key": "contacts.column.messages",
+          "translation": "メール",
+          "source_sha256": "04d7b48339271ea67d3c8493e07e90bc68dc565485eebe5e0b67c21c1586e3c0",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        },
+        {
+          "key": "js.contacts.card_field.messages",
+          "translation": "メール",
+          "source_sha256": "04d7b48339271ea67d3c8493e07e90bc68dc565485eebe5e0b67c21c1586e3c0",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        },
+        {
+          "key": "js.contacts.column.messages",
+          "translation": "メール",
+          "source_sha256": "04d7b48339271ea67d3c8493e07e90bc68dc565485eebe5e0b67c21c1586e3c0",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        }
+      ]
+    },
+    {
+      "key": "settings.signatures.account",
+      "source": "Account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "署名を割り当てる対象アカウントの見出し兼選択欄ARIAラベル",
+      "group_id": "P7A5-G028",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.card_field.account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce"
+        },
+        {
+          "key": "js.mail.filters.account_id",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce"
+        },
+        {
+          "key": "mail.filters.account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce"
+        }
+      ]
+    },
+    {
+      "key": "settings.signatures.account_title",
+      "source": "Account Signatures",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "個別アカウントから開く署名管理ダイアログのタイトル",
+      "group_id": "P7A5-G029"
+    },
+    {
+      "key": "settings.signatures.after",
+      "source": "After quoted content",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "返信・転送で署名を引用本文の後ろに置く選択肢",
+      "group_id": "P7A5-G030"
+    },
+    {
+      "key": "settings.signatures.autosave",
+      "source": "Changes save automatically",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "署名",
+      "context_note": "署名管理ダイアログの自動保存に関する常時表示通知",
+      "defer_reason": "変更が自動保存されるという説明文であり保存済み署名の一覧名ではない。"
+    },
+    {
+      "key": "settings.signatures.before",
+      "source": "Before quoted content",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "返信・転送で署名を引用本文の前に置く選択肢",
+      "group_id": "P7A5-G031"
+    },
+    {
+      "key": "settings.signatures.choose_account",
+      "source": "Choose account",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "署名の割り当て先アカウント選択欄のプレースホルダー",
+      "group_id": "P7A5-G032"
+    },
+    {
+      "key": "settings.signatures.empty",
+      "source": "No signatures yet",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "B",
+      "category": "署名",
+      "context_note": "保存署名がないときの一覧内の空状態表示",
+      "defer_reason": "署名がまだ存在しない状態を示す文言である。"
+    },
+    {
+      "key": "settings.signatures.forwards",
+      "source": "Forwards",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "アカウントの転送用署名選択行の見出し兼ARIAラベル",
+      "group_id": "P7A5-G033"
+    },
+    {
+      "key": "settings.signatures.manage",
+      "source": "Manage Signatures",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "署名ライブラリーとアカウント別設定を開く操作",
+      "group_id": "P7A5-G034"
+    },
+    {
+      "key": "settings.signatures.name_placeholder",
+      "source": "Work, Personal, Support…",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "C",
+      "category": "署名",
+      "context_note": "署名名入力欄に例示される仕事・個人・サポート",
+      "defer_reason": "入力例の列挙であり通常のラベルではなく例の自然さと省略記号を検討する。"
+    },
+    {
+      "key": "settings.signatures.new",
+      "source": "New messages",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "アカウントの新規メール用署名選択行の見出し兼ARIAラベル",
+      "group_id": "P7A5-G035"
+    },
+    {
+      "key": "settings.signatures.new_signature",
+      "source": "New signature",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "署名ライブラリーで新しい署名の編集を開始する操作",
+      "group_id": "P7A5-G036"
+    },
+    {
+      "key": "settings.signatures.none",
+      "source": "No signature",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "アカウントの署名割り当てを無効にする選択肢",
+      "group_id": "P7A5-G037"
+    },
+    {
+      "key": "settings.signatures.place",
+      "source": "Place signature",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "返信・転送の署名配置選択欄ARIAラベル",
+      "group_id": "P7A5-G038"
+    },
+    {
+      "key": "settings.signatures.rendered",
+      "source": "Rendered",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "HTMLソースと切り替える通常のビジュアル署名編集モード",
+      "group_id": "P7A5-G039"
+    },
+    {
+      "key": "settings.signatures.replies",
+      "source": "Replies",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "アカウントの返信用署名選択行の見出し兼ARIAラベル",
+      "group_id": "P7A5-G040"
+    },
+    {
+      "key": "settings.signatures.saved",
+      "source": "Saved signatures",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "保存された署名の一覧領域のARIAラベル",
+      "group_id": "P7A5-G041"
+    },
+    {
+      "key": "settings.signatures.signature",
+      "source": "Signature",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "署名エディターの本文ラベル",
+      "group_id": "P7A5-G042",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.compose.signature.untitled",
+          "translation": "署名",
+          "source_sha256": "f1a73e2204a114077f988c9da98d7f8b604ab250496f25aeb3cbd153f5369c83",
+          "translation_sha256": "5bdb7e3aacfed5235d38603842da86b595d1b30fd132b6a451f162b0e5667f40"
+        },
+        {
+          "key": "identities.signature",
+          "translation": "署名",
+          "source_sha256": "f1a73e2204a114077f988c9da98d7f8b604ab250496f25aeb3cbd153f5369c83",
+          "translation_sha256": "5bdb7e3aacfed5235d38603842da86b595d1b30fd132b6a451f162b0e5667f40"
+        }
+      ]
+    },
+    {
+      "key": "settings.signatures.tab_accounts",
+      "source": "Accounts",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "署名割り当て対象のアカウントを扱うタブ名",
+      "group_id": "P7A5-G043",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.section.accounts.title",
+          "translation": "アカウント",
+          "source_sha256": "8a7c8b67fe8bde8bb31f62db5896a1cd8c7bfa29ff7b86554a1ad2958c166e92",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce"
+        },
+        {
+          "key": "settings.accounts.title",
+          "translation": "アカウント",
+          "source_sha256": "8a7c8b67fe8bde8bb31f62db5896a1cd8c7bfa29ff7b86554a1ad2958c166e92",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce"
+        }
+      ]
+    },
+    {
+      "key": "settings.signatures.tab_signatures",
+      "source": "Signatures",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "署名ライブラリーのタブ名",
+      "group_id": "P7A5-G044"
+    },
+    {
+      "key": "settings.signatures.tabs_label",
+      "source": "Signature sections",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "署名管理ダイアログのタブ集合のARIAラベル",
+      "group_id": "P7A5-G045"
+    },
+    {
+      "key": "settings.signatures.title",
+      "source": "Signatures",
+      "initial_difficulty": "A",
+      "status": "untranslated",
+      "stage": "A",
+      "category": "署名",
+      "context_note": "署名設定カードの見出しおよび管理ダイアログのタイトル",
+      "group_id": "P7A5-G046"
+    }
+  ],
+  "groups": [
+    {
+      "id": "P7A5-G001",
+      "sources": [
+        "Details"
+      ],
+      "keys": [
+        "js.mail.transfer.details"
+      ],
+      "category": "移動・コピー",
+      "context": "進行中・中断・個別失敗時のトーストから設定のエクスポートとインポートを開く操作",
+      "reviewed_exact_candidates": [
+        {
+          "key": "mail.source.details",
+          "translation": "詳細",
+          "source_sha256": "45989de49fb7f66dfe17a8fc26f3a02c7abcd74f7e8e6cf9f39fa0e3775780df",
+          "translation_sha256": "9652e7b5f69922bdce983e3534b7b370bd965dce40e4f7ec2f39a443eed006d6"
+        },
+        {
+          "key": "settings.appearance.weights.details",
+          "translation": "詳細",
+          "source_sha256": "45989de49fb7f66dfe17a8fc26f3a02c7abcd74f7e8e6cf9f39fa0e3775780df",
+          "translation_sha256": "9652e7b5f69922bdce983e3534b7b370bd965dce40e4f7ec2f39a443eed006d6"
+        }
+      ]
+    },
+    {
+      "id": "P7A5-G002",
+      "sources": [
+        "Move and delete"
+      ],
+      "keys": [
+        "mail.to_account.button_move_delete"
+      ],
+      "category": "移動・コピー",
+      "context": "永久削除を伴う移動モード選択時の確定ボタン",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G003",
+      "sources": [
+        "Copy"
+      ],
+      "keys": [
+        "mail.to_account.copy"
+      ],
+      "category": "移動・コピー",
+      "context": "選択メールまたはフォルダーのアカウント間コピーの選択肢・確定ボタン",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G004",
+      "sources": [
+        "Move or copy"
+      ],
+      "keys": [
+        "mail.to_account.mode_label"
+      ],
+      "category": "移動・コピー",
+      "context": "選択メールの移動かコピーかを選ぶラジオグループのARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G005",
+      "sources": [
+        "Move"
+      ],
+      "keys": [
+        "mail.to_account.move"
+      ],
+      "category": "移動・コピー",
+      "context": "選択メールまたはフォルダーのアカウント間移動の選択肢・確定ボタン",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.move.confirm",
+          "translation": "移動",
+          "source_sha256": "6ecc3df6bffdd06c58cd4f6e276929e119c8f653c53f5a6a5a5e66dfa1c3fc93",
+          "translation_sha256": "de2596ff85520b36a78110aba0914c332db890cdc3bbd27e730b2b2c03408536"
+        },
+        {
+          "key": "mail.move.confirm",
+          "translation": "移動",
+          "source_sha256": "6ecc3df6bffdd06c58cd4f6e276929e119c8f653c53f5a6a5a5e66dfa1c3fc93",
+          "translation_sha256": "de2596ff85520b36a78110aba0914c332db890cdc3bbd27e730b2b2c03408536"
+        },
+        {
+          "key": "js.calendar.move.action",
+          "translation": "予定を移動",
+          "source_sha256": "6ecc3df6bffdd06c58cd4f6e276929e119c8f653c53f5a6a5a5e66dfa1c3fc93",
+          "translation_sha256": "8727de146e6d2bf371458081fe5c564cfb6140d8ddcec35c7d4d788761b2f949"
+        }
+      ]
+    },
+    {
+      "id": "P7A5-G006",
+      "sources": [
+        "Move and delete permanently"
+      ],
+      "keys": [
+        "mail.to_account.move_delete"
+      ],
+      "category": "移動・コピー",
+      "context": "選択メールまたはフォルダーのコピー後、移動元を完全削除する選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G007",
+      "sources": [
+        "Enable autosave"
+      ],
+      "keys": [
+        "settings.compose.autosave.enable"
+      ],
+      "category": "下書き自動保存",
+      "context": "自動保存の有効スイッチのラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G008",
+      "sources": [
+        "Has attachment"
+      ],
+      "keys": [
+        "settings.compose.autosave.has_attachment"
+      ],
+      "category": "下書き自動保存",
+      "context": "自動保存条件として添付または非引用インライン画像を選ぶ項目",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G009",
+      "sources": [
+        "Has recipient"
+      ],
+      "keys": [
+        "settings.compose.autosave.has_recipient"
+      ],
+      "category": "下書き自動保存",
+      "context": "自動保存条件としてTo宛先の有無を選ぶ項目",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G010",
+      "sources": [
+        "Min characters"
+      ],
+      "keys": [
+        "settings.compose.autosave.min_chars"
+      ],
+      "category": "下書き自動保存",
+      "context": "自動保存の文字数条件の項目としきい値入力",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G011",
+      "sources": [
+        "Autosave drafts"
+      ],
+      "keys": [
+        "settings.compose.autosave.title"
+      ],
+      "category": "下書き自動保存",
+      "context": "下書き自動保存設定行の見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G012",
+      "sources": [
+        "HTML"
+      ],
+      "keys": [
+        "settings.compose.format.html"
+      ],
+      "category": "作成・表示設定",
+      "context": "新規作成時などの既定メール形式のHTML選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G013",
+      "sources": [
+        "Plain text"
+      ],
+      "keys": [
+        "settings.compose.format.plain"
+      ],
+      "category": "作成・表示設定",
+      "context": "新規作成時などの既定メール形式のプレーンテキスト選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G014",
+      "sources": [
+        "Message format"
+      ],
+      "keys": [
+        "settings.compose.format_title"
+      ],
+      "category": "作成・表示設定",
+      "context": "作成するメールの既定形式設定の見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G015",
+      "sources": [
+        "New messages"
+      ],
+      "keys": [
+        "settings.compose.new_title"
+      ],
+      "category": "作成・表示設定",
+      "context": "新規メールの作成画面形式を選ぶ設定の見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G016",
+      "sources": [
+        "Replies and forwards"
+      ],
+      "keys": [
+        "settings.compose.reply_title"
+      ],
+      "category": "作成・表示設定",
+      "context": "返信と転送の作成画面形式を選ぶ設定の見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G017",
+      "sources": [
+        "Compose windows"
+      ],
+      "keys": [
+        "settings.compose.title"
+      ],
+      "category": "作成・表示設定",
+      "context": "新規・返信・転送の作成画面設定カードの見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G018",
+      "sources": [
+        "Dialog"
+      ],
+      "keys": [
+        "settings.compose.view.dialog"
+      ],
+      "category": "作成・表示設定",
+      "context": "作成画面をダイアログで開く既定選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G019",
+      "sources": [
+        "Inline, expanded"
+      ],
+      "keys": [
+        "settings.compose.view.full"
+      ],
+      "category": "作成・表示設定",
+      "context": "作成画面をインラインで拡大して開く既定選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G020",
+      "sources": [
+        "Inline, one pane"
+      ],
+      "keys": [
+        "settings.compose.view.pane"
+      ],
+      "category": "作成・表示設定",
+      "context": "メール一覧に隣接する領域にインラインで作成画面を開く既定選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G021",
+      "sources": [
+        "Automatic"
+      ],
+      "keys": [
+        "settings.folder_roles.automatic"
+      ],
+      "category": "フォルダー役割",
+      "context": "IMAPの役割割り当てを手動指定せずサーバーに従う選択肢",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.regional.language.auto",
+          "translation": "自動",
+          "source_sha256": "d461a493a3753877c9486cffa3444265a33370af8a7fff242fb119b71750839c",
+          "translation_sha256": "36147b7e34df7ac863e41028579d03b5476d0a3a891fb787bf49a7594e11dedd"
+        }
+      ]
+    },
+    {
+      "id": "P7A5-G022",
+      "sources": [
+        "Test email link"
+      ],
+      "keys": [
+        "settings.mailto.test"
+      ],
+      "category": "メールリンク",
+      "context": "テスト用mailtoリンクを開いてハンドラーを確認するボタン",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G023",
+      "sources": [
+        "Email links"
+      ],
+      "keys": [
+        "settings.mailto.title"
+      ],
+      "category": "メールリンク",
+      "context": "メールリンクの関連付け設定行の見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G024",
+      "sources": [
+        "Use Gofer"
+      ],
+      "keys": [
+        "settings.mailto.use"
+      ],
+      "category": "メールリンク",
+      "context": "ブラウザーへGoferのmailtoハンドラー登録を要求するボタン",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G025",
+      "sources": [
+        "Follow theme"
+      ],
+      "keys": [
+        "settings.messages.style.theme"
+      ],
+      "category": "作成・表示設定",
+      "context": "閲覧メール本文の配色をアプリのテーマの明暗に従わせる選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G026",
+      "sources": [
+        "Message style"
+      ],
+      "keys": [
+        "settings.messages.style.title"
+      ],
+      "category": "作成・表示設定",
+      "context": "閲覧メール本文の表示色を選ぶ設定の見出し",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G027",
+      "sources": [
+        "Messages"
+      ],
+      "keys": [
+        "settings.messages.title"
+      ],
+      "category": "作成・表示設定",
+      "context": "メール本文の表示設定カードの見出し",
+      "reviewed_exact_candidates": [
+        {
+          "key": "contacts.activity.messages",
+          "translation": "メール",
+          "source_sha256": "04d7b48339271ea67d3c8493e07e90bc68dc565485eebe5e0b67c21c1586e3c0",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        },
+        {
+          "key": "contacts.column.messages",
+          "translation": "メール",
+          "source_sha256": "04d7b48339271ea67d3c8493e07e90bc68dc565485eebe5e0b67c21c1586e3c0",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        },
+        {
+          "key": "js.contacts.card_field.messages",
+          "translation": "メール",
+          "source_sha256": "04d7b48339271ea67d3c8493e07e90bc68dc565485eebe5e0b67c21c1586e3c0",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        },
+        {
+          "key": "js.contacts.column.messages",
+          "translation": "メール",
+          "source_sha256": "04d7b48339271ea67d3c8493e07e90bc68dc565485eebe5e0b67c21c1586e3c0",
+          "translation_sha256": "e547903f387947397b41e08c864e666e407d7db8f1be1e44f0c9680e3cc31933"
+        }
+      ]
+    },
+    {
+      "id": "P7A5-G028",
+      "sources": [
+        "Account"
+      ],
+      "keys": [
+        "settings.signatures.account"
+      ],
+      "category": "署名",
+      "context": "署名を割り当てる対象アカウントの見出し兼選択欄ARIAラベル",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.mail.card_field.account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce"
+        },
+        {
+          "key": "js.mail.filters.account_id",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce"
+        },
+        {
+          "key": "mail.filters.account",
+          "translation": "アカウント",
+          "source_sha256": "7e1b0d5641f2640ce9a953ec231eea2c27a2a7633f7d3c273e5735e2b30c10b7",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce"
+        }
+      ]
+    },
+    {
+      "id": "P7A5-G029",
+      "sources": [
+        "Account Signatures"
+      ],
+      "keys": [
+        "settings.signatures.account_title"
+      ],
+      "category": "署名",
+      "context": "個別アカウントから開く署名管理ダイアログのタイトル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G030",
+      "sources": [
+        "After quoted content"
+      ],
+      "keys": [
+        "settings.signatures.after"
+      ],
+      "category": "署名",
+      "context": "返信・転送で署名を引用本文の後ろに置く選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G031",
+      "sources": [
+        "Before quoted content"
+      ],
+      "keys": [
+        "settings.signatures.before"
+      ],
+      "category": "署名",
+      "context": "返信・転送で署名を引用本文の前に置く選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G032",
+      "sources": [
+        "Choose account"
+      ],
+      "keys": [
+        "settings.signatures.choose_account"
+      ],
+      "category": "署名",
+      "context": "署名の割り当て先アカウント選択欄のプレースホルダー",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G033",
+      "sources": [
+        "Forwards"
+      ],
+      "keys": [
+        "settings.signatures.forwards"
+      ],
+      "category": "署名",
+      "context": "アカウントの転送用署名選択行の見出し兼ARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G034",
+      "sources": [
+        "Manage Signatures"
+      ],
+      "keys": [
+        "settings.signatures.manage"
+      ],
+      "category": "署名",
+      "context": "署名ライブラリーとアカウント別設定を開く操作",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G035",
+      "sources": [
+        "New messages"
+      ],
+      "keys": [
+        "settings.signatures.new"
+      ],
+      "category": "署名",
+      "context": "アカウントの新規メール用署名選択行の見出し兼ARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G036",
+      "sources": [
+        "New signature"
+      ],
+      "keys": [
+        "settings.signatures.new_signature"
+      ],
+      "category": "署名",
+      "context": "署名ライブラリーで新しい署名の編集を開始する操作",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G037",
+      "sources": [
+        "No signature"
+      ],
+      "keys": [
+        "settings.signatures.none"
+      ],
+      "category": "署名",
+      "context": "アカウントの署名割り当てを無効にする選択肢",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G038",
+      "sources": [
+        "Place signature"
+      ],
+      "keys": [
+        "settings.signatures.place"
+      ],
+      "category": "署名",
+      "context": "返信・転送の署名配置選択欄ARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G039",
+      "sources": [
+        "Rendered"
+      ],
+      "keys": [
+        "settings.signatures.rendered"
+      ],
+      "category": "署名",
+      "context": "HTMLソースと切り替える通常のビジュアル署名編集モード",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G040",
+      "sources": [
+        "Replies"
+      ],
+      "keys": [
+        "settings.signatures.replies"
+      ],
+      "category": "署名",
+      "context": "アカウントの返信用署名選択行の見出し兼ARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G041",
+      "sources": [
+        "Saved signatures"
+      ],
+      "keys": [
+        "settings.signatures.saved"
+      ],
+      "category": "署名",
+      "context": "保存された署名の一覧領域のARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G042",
+      "sources": [
+        "Signature"
+      ],
+      "keys": [
+        "settings.signatures.signature"
+      ],
+      "category": "署名",
+      "context": "署名エディターの本文ラベル",
+      "reviewed_exact_candidates": [
+        {
+          "key": "js.compose.signature.untitled",
+          "translation": "署名",
+          "source_sha256": "f1a73e2204a114077f988c9da98d7f8b604ab250496f25aeb3cbd153f5369c83",
+          "translation_sha256": "5bdb7e3aacfed5235d38603842da86b595d1b30fd132b6a451f162b0e5667f40"
+        },
+        {
+          "key": "identities.signature",
+          "translation": "署名",
+          "source_sha256": "f1a73e2204a114077f988c9da98d7f8b604ab250496f25aeb3cbd153f5369c83",
+          "translation_sha256": "5bdb7e3aacfed5235d38603842da86b595d1b30fd132b6a451f162b0e5667f40"
+        }
+      ]
+    },
+    {
+      "id": "P7A5-G043",
+      "sources": [
+        "Accounts"
+      ],
+      "keys": [
+        "settings.signatures.tab_accounts"
+      ],
+      "category": "署名",
+      "context": "署名割り当て対象のアカウントを扱うタブ名",
+      "reviewed_exact_candidates": [
+        {
+          "key": "settings.section.accounts.title",
+          "translation": "アカウント",
+          "source_sha256": "8a7c8b67fe8bde8bb31f62db5896a1cd8c7bfa29ff7b86554a1ad2958c166e92",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce"
+        },
+        {
+          "key": "settings.accounts.title",
+          "translation": "アカウント",
+          "source_sha256": "8a7c8b67fe8bde8bb31f62db5896a1cd8c7bfa29ff7b86554a1ad2958c166e92",
+          "translation_sha256": "f74f2247c76cf7e0ba968717e11650c2b106b02356dac304a22d9d37141cf7ce"
+        }
+      ]
+    },
+    {
+      "id": "P7A5-G044",
+      "sources": [
+        "Signatures"
+      ],
+      "keys": [
+        "settings.signatures.tab_signatures"
+      ],
+      "category": "署名",
+      "context": "署名ライブラリーのタブ名",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G045",
+      "sources": [
+        "Signature sections"
+      ],
+      "keys": [
+        "settings.signatures.tabs_label"
+      ],
+      "category": "署名",
+      "context": "署名管理ダイアログのタブ集合のARIAラベル",
+      "reviewed_exact_candidates": []
+    },
+    {
+      "id": "P7A5-G046",
+      "sources": [
+        "Signatures"
+      ],
+      "keys": [
+        "settings.signatures.title"
+      ],
+      "category": "署名",
+      "context": "署名設定カードの見出しおよび管理ダイアログのタイトル",
+      "reviewed_exact_candidates": []
+    }
+  ],
+  "same_source_different_uses": [
+    {
+      "source": "New messages",
+      "groups": [
+        "P7A5-G015",
+        "P7A5-G035"
+      ],
+      "note": "作成画面の既定表示設定とアカウント別署名割り当ての見出しで、設定対象が異なる。"
+    },
+    {
+      "source": "Signatures",
+      "groups": [
+        "P7A5-G044",
+        "P7A5-G046"
+      ],
+      "note": "署名ライブラリーのタブ名と設定カード・ダイアログの見出しで表示上の役割が異なる。"
+    }
+  ],
+  "related_keys": [
+    {
+      "kind": "sentence_assembly",
+      "keys": [
+        "settings.mailto.description_before",
+        "settings.mailto.description_after"
+      ],
+      "note": "beforeの原文末尾は半角空白。間に固定文字列mailto:を挿入し、afterは先頭半角空白。今回はbeforeのみ対象でC。"
+    },
+    {
+      "kind": "calendar_assembly",
+      "keys": [
+        "mail.outgoing.calendar.meeting",
+        "mail.outgoing.calendar.invitation",
+        "mail.outgoing.calendar.forwarded"
+      ],
+      "note": "無題予定の代替名を件名・本文等に渡す。後2キーは対象外。"
+    },
+    {
+      "kind": "plural",
+      "keys": [
+        "js.mail.transfer.duplicates.one",
+        "js.mail.transfer.duplicates.other",
+        "js.mail.transfer.failed.one",
+        "js.mail.transfer.failed.other",
+        "js.mail.count.emails.one",
+        "js.mail.count.emails.other",
+        "settings.signatures.total.one",
+        "settings.signatures.total.other",
+        "settings.compose.autosave.conditions.one",
+        "settings.compose.autosave.conditions.other"
+      ],
+      "note": "対象外の関連複数形。候補原文に置換引数や複数形キーはない。"
+    },
+    {
+      "kind": "autosave_client",
+      "keys": [
+        "settings.compose.autosave.no_conditions",
+        "js.settings.autosave.no_conditions"
+      ],
+      "note": "同じ条件選択表示のサーバー描画とJS更新だが後者は元候補の対象外。前者は状態としてB。"
+    },
+    {
+      "kind": "transfer_safety",
+      "keys": [
+        "mail.to_account.move_detail",
+        "mail.to_account.copy_detail",
+        "mail.to_account.move_delete_detail",
+        "transfer.move.move_detail",
+        "transfer.move.move_delete_detail",
+        "js.mail.transfer.continue",
+        "js.mail.transfer.reached"
+      ],
+      "note": "対象外の説明・結果文。選択肢と確定ボタンを翻訳する際に照合。"
+    },
+    {
+      "kind": "signatures",
+      "keys": [
+        "settings.signatures.mode_hint",
+        "settings.signatures.source_placeholder",
+        "settings.signatures.new_description",
+        "settings.signatures.replies_description",
+        "settings.signatures.forwards_description"
+      ],
+      "note": "対象外の編集モード説明と新規・返信・転送の割当説明。"
+    }
+  ],
+  "intentional_english_candidates": [
+    {
+      "key": "settings.compose.format.html",
+      "reason": "HTMLは形式名・技術略語。英字維持候補であり確定ではない。"
+    }
+  ],
+  "proposed_batches": [
+    {
+      "id": "P7-A5-1",
+      "description": "移動・コピー、作成・表示、メールリンク、フォルダー役割、署名の固定A候補を一括翻訳・レビュー",
+      "dependency": "正本用語集とP6-B・P6-Cの確定訳を参照。分類・グループは独立レビューとユーザー承認待ち。",
+      "groups": [
+        "P7A5-G001",
+        "P7A5-G002",
+        "P7A5-G003",
+        "P7A5-G004",
+        "P7A5-G005",
+        "P7A5-G006",
+        "P7A5-G007",
+        "P7A5-G008",
+        "P7A5-G009",
+        "P7A5-G010",
+        "P7A5-G011",
+        "P7A5-G012",
+        "P7A5-G013",
+        "P7A5-G014",
+        "P7A5-G015",
+        "P7A5-G016",
+        "P7A5-G017",
+        "P7A5-G018",
+        "P7A5-G019",
+        "P7A5-G020",
+        "P7A5-G021",
+        "P7A5-G022",
+        "P7A5-G023",
+        "P7A5-G024",
+        "P7A5-G025",
+        "P7A5-G026",
+        "P7A5-G027",
+        "P7A5-G028",
+        "P7A5-G029",
+        "P7A5-G030",
+        "P7A5-G031",
+        "P7A5-G032",
+        "P7A5-G033",
+        "P7A5-G034",
+        "P7A5-G035",
+        "P7A5-G036",
+        "P7A5-G037",
+        "P7A5-G038",
+        "P7A5-G039",
+        "P7A5-G040",
+        "P7A5-G041",
+        "P7A5-G042",
+        "P7A5-G043",
+        "P7A5-G044",
+        "P7A5-G045",
+        "P7A5-G046"
+      ],
+      "group_count": 46,
+      "key_count": 46
+    }
+  ],
+  "stale_reviewed_exact_matches": []
+}
