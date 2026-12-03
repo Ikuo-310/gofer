@@ -39,6 +39,8 @@ These are the standard Japanese terms for Gofer's interface. Keep new messages c
 | Remote images | 外部画像 | Images loaded from outside the message; explain privacy implications in context. |
 | Signature | 署名 | Compose signature. |
 | Identity | 差出人情報 | Sender identity used to compose mail; distinguish from authentication identity. Candidate「送信者ID」not preferred without UI context. |
+| Use for new messages | 新規メールに使用 | Action that selects the sender identity for new messages; distinguish from its current state and sender selection for replies. |
+| Reply-To | Reply-To | Preserve the RFC mail header name in English. |
 
 ## Accounts, contacts, calendar
 
@@ -205,6 +207,16 @@ Use these names consistently for folder icon colors, theme presets and compose c
 | Access Token | アクセストークン | Credential granting access to an API. |
 | Refresh Token | リフレッシュトークン | Credential used to renew an access token. |
 | SMTP Host | SMTPホスト | Outgoing mail server host field. |
+| Connect through proxy / Connection route | 接続経路 | Selector for the default route, a direct connection, or a registered proxy. |
+| Connect through a proxy | プロキシを経由して接続 | Accessible name of the switch that enables a proxy connection. |
+| Send through | 送信方法 | Selection of the sending route for a sender identity. |
+| Another SMTP server | 別のSMTPサーバーを使用 | Option to use a sender identity's own SMTP server. |
+| Encryption | 暗号化方式 | Selection of a transport mode such as TLS, STARTTLS, or unencrypted. |
+| Connection test / Test | 接続テスト | Action that checks whether a server or account can connect. |
+| Test again | 再テスト | Runs the connection test again. |
+| Repair and Full Resync | 修復と全再同期 | Gmail repair and full resync; do not imply that every message is fetched again. |
+| Retry | 再試行 | Use for directly rerunning an operation. |
+| Try Again | アカウント設定に戻る | For `settings.account.try_again`, which returns to account settings; describe the destination when an action navigates rather than retries. |
 | STARTTLS | STARTTLS | Protocol command/mode. Preserve capitalization. |
 | Reverse Proxy | リバースプロキシ | Proxy in front of Gofer. |
 | Rate Limit | レート制限 | Limit on request frequency. |
