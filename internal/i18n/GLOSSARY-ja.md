@@ -206,6 +206,7 @@ Use these names consistently for folder icon colors, theme presets and compose c
 | Redirect URI | リダイレクトURI | Exact callback value configured at the external provider. Preserve the URI itself. |
 | Access Token | アクセストークン | Credential granting access to an API. |
 | Refresh Token | リフレッシュトークン | Credential used to renew an access token. |
+| IMAP Host | IMAPホスト | Incoming IMAP server host field. |
 | SMTP Host | SMTPホスト | Outgoing mail server host field. |
 | Connect through proxy / Connection route | 接続経路 | Selector for the default route, a direct connection, or a registered proxy. |
 | Connect through a proxy | プロキシを経由して接続 | Accessible name of the switch that enables a proxy connection. |
@@ -214,6 +215,13 @@ Use these names consistently for folder icon colors, theme presets and compose c
 | Encryption | 暗号化方式 | Selection of a transport mode such as TLS, STARTTLS, or unencrypted. |
 | Connection test / Test | 接続テスト | Action that checks whether a server or account can connect. |
 | Test again | 再テスト | Runs the connection test again. |
+| Add anyway / Create anyway / Save anyway | 追加を続行 / 作成を続行 / 保存を続行 | Continue the respective action after a connection test fails. For an action proceeding despite an error or warning, prefer「続行」when appropriate. |
+| Skip test | 接続テストを省略 | Proceed without waiting for the connection test result; distinguish this from continuing after failure. |
+| Add Email / Add email | メール機能を追加 | Add the mail service to an existing account; distinguish this from adding a message or email address. |
+| Incoming Mail / Sending Mail | 受信設定 / 送信設定 | Section headings for IMAP and SMTP connection settings, respectively; apply by context. |
+| Test and create | 接続テストの後に追加 | Shared step heading for creating an account and adding mail to an existing account. |
+| Test and save | 接続テストの後に保存 | Connection wizard step heading for saving settings. |
+| Check the connection | 接続を確認 | Supporting text for a wizard step, not necessarily the action that runs a connection test. |
 | Repair and Full Resync | 修復と全再同期 | Gmail repair and full resync; do not imply that every message is fetched again. |
 | Retry | 再試行 | Use for directly rerunning an operation. |
 | Try Again | アカウント設定に戻る | For `settings.account.try_again`, which returns to account settings; describe the destination when an action navigates rather than retries. |
@@ -222,6 +230,11 @@ Use these names consistently for folder icon colors, theme presets and compose c
 | Rate Limit | レート制限 | Limit on request frequency. |
 | Endpoint | エンドポイント | Specific protocol/service address. Preserve URI or host value. |
 | Log Level | ログレベル | Logging verbosity setting. |
+
+When a successful connection test still requires the user to confirm adding,
+creating, or saving, do not imply that the operation happens automatically.
+Apply these terms by function and UI role, not mechanically to every key with
+the same English text.
 | Local sign-in | ローカルサインイン | Authentication to a Gofer account with its local identifier and credentials. Source keys `security.local.title`, `security.local.identifier`, `security.local.description`. |
 | Application sign-in | 外部サービスでのサインイン | Source `security.apps.title` and related `security.apps.*` keys describe external federated identities used to sign in to Gofer. Candidate wording pending review against the full screen context. |
 
