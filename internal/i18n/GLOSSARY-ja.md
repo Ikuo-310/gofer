@@ -23,12 +23,20 @@ These are the standard Japanese terms for Gofer's interface. Keep new messages c
 | Message | メール / メッセージ | User-facing mail item:「メール」. Technical MIME/server object:「メッセージ」. |
 | Mailbox | メールボックス | Account/server mailbox, not the Gofer account profile. |
 | Compose | 新規メール作成 | For a new message, distinct from replies and forwards. A button may use「作成」when context is clear. |
-| Compose window | メール作成画面 | Editor shared by new messages, replies and forwards. |
+| Compose window / Compose windows | メール作成画面 | Editor and its display settings shared by new messages, replies and forwards; distinguish Compose as the action for a new message. |
 | Reply / Reply all | 返信 / 全員に返信 | Message actions. |
 | Forward | 転送 | Message action. |
 | Attachment | 添付ファイル | User-facing file. |
 | Mark as read / unread | 既読にする / 未読にする | Use「既読にする」for the action label. |
 | Move to | 移動 | Dialog/action. Name the destination in context. |
+| Move and delete / Move and delete permanently | 移動後に元のメールを完全削除 | Cross-account transfer button and option: after the copy is saved, permanently delete the source email without leaving it in Trash. Distinguish ordinary move, which normally sends the source to Trash. |
+| Inline, expanded / Inline, one pane | 一覧を隠して表示 / 一覧と並べて表示 | Compose-view options: describe whether the mail list is hidden or remains alongside the editor. Small screens fall back to a dialog. |
+| Message format | メール形式 | Default compose format: HTML or プレーンテキスト; retain HTML as the technical format name. |
+| Message style | メール本文の配色 | Reading display setting including text and background colors; distinct from the compose format. |
+| Follow theme | テーマに合わせる | In message style, match the message body's colors to the app's light or dark mode. |
+| Email links | メールリンク | The mailto-link handling setting. |
+| Use Gofer | Goferで開く | In the email-link setting, request browser registration; do not imply registration has succeeded. |
+| Has recipient / Min characters | 宛先（To）あり / 最低文字数 | Draft autosave conditions: recipient checks To; the count includes addresses, subject and body with whitespace removed, not just the body. |
 | Schedule send | 送信予約 | Delay delivery until selected time. |
 | From / To / Cc / Bcc | 差出人 / 宛先 / CC / BCC | UI headers. Preserve actual RFC header names and address values. |
 | Subject | 件名 | Mail field. |
@@ -38,6 +46,10 @@ These are the standard Japanese terms for Gofer's interface. Keep new messages c
 | Newsletter | ニュースレター | Message category. |
 | Remote images | 外部画像 | Images loaded from outside the message; explain privacy implications in context. |
 | Signature | 署名 | Compose signature. |
+| Rendered | ビジュアル編集 | Signature editor's normal visual editing mode, opposite HTML source editing; not merely a preview. |
+| After / Before quoted content | 引用の後に署名を配置 / 引用の前に署名を配置 | Signature placement relative to quoted content in replies and forwards. |
+| Place signature | 署名の配置位置 | Accessible label for choosing signature placement. |
+| Signature sections | 署名管理タブ | Accessible label for the Signatures and Accounts tab group, distinct from the saved signatures list. |
 | Identity | 差出人情報 | Sender identity used to compose mail; distinguish from authentication identity. Candidate「送信者ID」not preferred without UI context. |
 | Use for new messages | 新規メールに使用 | Action that selects the sender identity for new messages; distinguish from its current state and sender selection for replies. |
 | Reply-To | Reply-To | Preserve the RFC mail header name in English. |
