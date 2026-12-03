@@ -54,6 +54,29 @@ These are the standard Japanese terms for Gofer's interface. Keep new messages c
 | Use for new messages | 新規メールに使用 | Action that selects the sender identity for new messages; distinguish from its current state and sender selection for replies. |
 | Reply-To | Reply-To | Preserve the RFC mail header name in English. |
 
+## About, build information and shared controls
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| About | Goferについて | About settings page. |
+| Branch / Commit / Commit date | ブランチ / コミット / コミット日 | Git build metadata; commit date is neither build nor release date. |
+| Built with (Go build information) | Goのバージョン | Label for info.GoVersion on About; do not apply mechanically to other languages or build tools. |
+| Release / Version / Development build | リリース / バージョン / 開発ビルド | Development build is a non-release source build, not necessarily a beta or release candidate. |
+| Release notes / Open-source software | リリースノート / オープンソースソフトウェア | About section headings. |
+| Check for updates / Check again (updates) | 更新を確認 / 再確認 | Check for updates, not download or install; judge other uses of Check again separately. |
+| See all changes / Updates (About) | すべての変更を表示 / 更新情報 | The former opens the GitHub comparison after the source-build commit count; the latter is a section heading. |
+| Gofer on GitHub | GitHubでGoferを見る | Link to the Gofer repository. |
+| Choose the month / Choose the year | 月を選択 / 年を選択 | Accessible names in the shared calendar. |
+| Clear selection | 選択を解除 | Clear a single or multiple selection in a shared selectbox, not the selected items themselves; consistent with shortcuts and mail rules. |
+| Hour / Minute (time picker) | 時 / 分 | Time-of-day selection labels; do not mechanically use for elapsed time or duration. |
+| Select a date / Select time | 日付を選択 / 時刻を選択 | Default placeholders in shared date and time pickers. |
+| Browser tab (notification method) | ブラウザーのタブ | Use consistently for the notification choice and active method. |
+| New mail (notification fallback) | 新着メール | Fallback when a new mail notification has no sender name or address. |
+| Tomorrow's meeting (notification preview) | 明日の会議 | Fictional sample email subject. |
+| Open Mail operations | メールの処理を開く | Open the existing「メールの処理」screen, not execute or retry an operation. |
+
+Shared calendar, date and time pickers and selectboxes appear in events, scheduled mail, mail search, general settings, contacts, rules and administration; retain wording that fits each use. Web Push is the established English technical name listed below and is used consistently for the notification setting and active method.
+
 ## Activity and history
 
 | English / context | 日本語 | Usage |
