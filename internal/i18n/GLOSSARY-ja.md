@@ -549,3 +549,20 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Backfill run / Backfilling | 連絡先の再取得状況 / 連絡先を再取得中 | 再取得の実行状況の見出しと実行中の状態。 |
 | Contact Sync Queued | 連絡先の同期待ち | 連絡先同期の履歴イベント。他のQueued関連の既存確定訳には一律適用しない。 |
 | Observed contacts / Suppressed contacts | 自動検出した連絡先 / 自動検出を抑制した連絡先 | メール等から自動検出した連絡先と、自動検出を抑制した連絡先の数。 |
+
+## Administration: label and mail operation diagnostics
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| History cursor（Gmail同期） | 同期履歴ID | Gmail APIのhistoryIdを使用した同期位置。 |
+| IMAP rows / Known labels | IMAPのメールレコード数 / 把握済みのラベル数 | IMAP由来のメールレコード数と把握済みラベル数。画面上の行数ではない。 |
+| Gmail API parity / Outlook Graph parity | Gmail APIとIMAPの対応状況 / Outlook GraphとIMAPの対応状況 | 各APIとIMAPのメール・フォルダーの対応状況。 |
+| Parity delta / Parity status | メール件数の差 / 対応状態 | APIまたはGraph側とIMAP側のメール件数の差、および対応状態。 |
+| Mutation queue / Queued mutations | ラベル変更キュー / ラベル変更の実行待ち | ラベル変更のキューと実行待ち件数。Mutationはラベルやメール状態を変更する処理で、対象に応じて訳す。 |
+| Scanned / Skipped identity | スキャン済み / スキップ数 | 直近同期の走査数／プロバイダー処理のスキップ数。後者は識別子不足以外のスキップも集計する。 |
+| Not found / Not found remotely | 見つからなかったメール / 接続先で見つからなかったメール | 直近同期／直近プロバイダー処理の集計に応じて使い分ける。 |
+| Backfillable（ラベル診断） | プロバイダーIDの補完対象 | Gmail／Graph IDが欠ける一方、有効なInternet Message-IDを持つメールの候補数。保存済みメールから連絡先を作成する連絡先診断のBackfill「再取得」とは別。 |
+| SMTP ambiguous | SMTP処理の結果不明 | SMTP処理の結果が不明な件数。失敗とは断定しない。送信と送信済みメールの保存も別の処理として区別する。 |
+| Active（メール処理） | 待機中・処理中 | 両状態の合計を示す場合は処理中だけを表す訳にしない。 |
+| Oldest pending | 未処理操作の最長経過時間 | 対象となる未完了操作の最古のcreated_atからの経過。待機だけでなく処理中・失敗・結果不明等も含み、処理できず保留された操作は除外する。 |
+| Messages in no folder pruned | フォルダー未所属メールの削除数 | どのフォルダーにも所属しないメール自体の削除数。フォルダーや処理記録の削除ではない。Prunedは保持期間整理における削除対象を明確にする。 |
