@@ -5732,7 +5732,7 @@
   "server.session.go_http_client": "Go HTTP client",
   "server.session.legacy_assurance": "旧形式の認証",
   "server.session.passkey_verified": "PINまたは生体認証を使ったパスキー",
-  "server.session.single_factor": "認証アプリを使用せず",
+  "server.session.single_factor": "認証アプリ不使用",
   "server.session.two_factor": "With authenticator app (TOTP)",
   "server.session.unknown_client": "不明なブラウザーまたはデバイス",
   "server.setup.token_unavailable": "現在セットアップトークンを確認できません。しばらくしてから再試行してください。",
