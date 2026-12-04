@@ -603,3 +603,17 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Outlined / Filled | 縁取り / 塗りつぶし | アイコンスタイルの選択肢と関連エラーに適用し、Outlinedに「輪郭線」を使わない。フォルダーおよびビューの外観設定で共用される。 |
 
 `internal/views/folder_appearance.templ:58` は `appearance.outlined` と `appearance.filled` を直接参照する。未翻訳の `server.error.choose_an_outlined_or_filled_icon_style_2` にも後続翻訳時に同じ用語を適用する。
+
+## P7B-02: mail error messages
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| message body is empty | メールの本文がありません | 本文翻訳の元になるテキストを取得できない場合にも発生する。画像のみのHTML等では本文データが存在しても発生し得るが、実際の発生は未確認。原文の意味を保持してこの訳を維持する。 |
+| message body unavailable | メールの本文を取得できません | 本文の取得・利用ができないエラー。本文がない状態と区別する。 |
+| failed to load message | メールを読み込めませんでした | メール情報の取得失敗。使用先を特定の操作に限定しない。 |
+| gmail message not found / outlook message not found | Gmailでメールが見つかりません / Outlookでメールが見つかりません | 各プロバイダーでのメール検索結果が空、または結果のIDがない場合等に使う。 |
+| missing message / no messages selected | メールが指定されていません / メールが選択されていません | 必要なメール指定の不足と操作対象の未選択を区別し、不存在を推測しない。 |
+| missing id | IDが指定されていません | 必須IDの指定不足。共用文言のためIDの種類を限定しない。 |
+| store failed / update failed | 保存できませんでした / 更新できませんでした | 保存と更新を区別し、共用文言の対象・失敗原因を特定操作に限定しない。 |
+
+「メールの本文」は今回の利用者向けエラーで採用した表現であり、見出し・設定項目等の既存「メール本文」を一律に変更しない。後続の `server.error.message_html_has_no_translatable_text` はHTMLに翻訳可能なテキストがないことを表し、本文がない／取得できない状態と区別する。既存確定訳への遡及変更は行わない。
