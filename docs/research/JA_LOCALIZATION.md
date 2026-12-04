@@ -1584,3 +1584,21 @@ F001のプロフィール画像未取得は `GOFER_AVATAR_PROVIDERS=none` とい
 011のreviewed状態と原文ハッシュを維持し、正規スクリプトで訳文ハッシュを更新した。中間実機検証後の累積辞書修正は12キー。新規レビュー確定数には加算せず、過去の初回翻訳実績は変更しない。
 
 残存Go監査としてWindows上で権限を確保し `go test ./...` を実行したが失敗。`internal/authoperator` ではUnixソケットの長いパスが失敗し、短い一時パスでの再実行でもディレクトリ権限と接続拒否の期待値が一致しなかった。`internal/mailauth`・`internal/storage` ではWindowsパスを含むSQLite URI等の失敗、`internal/store` ではパーミッションとシンボリックリンク権限の失敗が確認された。大量の出力は実行環境で一部切り詰められ、全失敗の詳細は取得できていない。全パッケージの成功は未確認。`internal/i18n`、`internal/views` および本人確認通知に対応する `TestSecuritySettingsStaleSessionRequiresTOTPVerification` は成功した。実機・ブラウザーでの修正後確認は未実施。
+
+## 中間実機検証・翻訳修正工程の完了
+
+中間実機検証で承認された12キーの修正を完了し、修正版のCI、ChatGPTによる独立監査、Portainer更新、ユーザーによる修正後の実機確認が完了した。ユーザー確認はPASS。この中間実機検証・翻訳修正工程を完了とする。P7-A固定対象は1,769／1,769キー確定、全体レビュー確定は3,332／7,660キー（43.50%）。修正対象外の製品コード・CSS・英語辞書は変更していない。Outlook、未使用プロトコル、管理者専用機能等を含む全機能の網羅的検証は完了を意味せず、従来の各工程からの未確認事項を維持する。
+
+### 修正版のCI・公開・実機確認
+
+基準版は `v0.26.0`、基準コミットは `e7c193c3a5cb9b0c00a00d638c3e520c235a4491`。翻訳コミット `eea8242f365489e3d3b41a5a977c495607229d29` を指定し、CI実行元 `507a2cfb9803930a807a9d7be7de60fc5a41fbf6` の既存Workflowを実行した。[GitHub Actions Run #8（47280743288）](https://github.com/Ikuo-310/gofer/actions/runs/47280743288) は10分46秒で完了。LinuxのGo全テスト、JavaScript統合テスト、linux/amd64 Dockerビルド、GHCR公開、`ja-dev` 更新はいずれもPASS。ChatGPTによる独立監査もPASS。
+
+固定タグは `ghcr.io/ikuo-310/gofer-ja:v0.26.0-ja.eea8242f3654`、固定タグdigestは `sha256:86ed60c3be32900a99f5fcc6299fd9a027f5a578b73d377ceb308cdc48522bd1`。ユーザーはPortainerを修正版に更新し、修正後の実機確認をPASSとした。
+
+前節のWindows上のGoテスト失敗は正式な検証環境での結果ではない。今回のLinux CIで `go test ./...` は全パッケージ成功した。Windowsはソース編集・静的検証、GitHub Actionsは統合テスト・ビルド、Portainerは実機検証という役割分担を維持する。CI作業ツリーに残っていた再生成可能な未追跡キャッシュ2件は削除済み。Git除外設定・製品コード・Workflowは変更していない。
+
+### F002：Gmail API接続タイムアウト
+
+Portainerで修正版に更新後、一時的にGmail APIへの接続が失敗した。既読処理の `batchModify` で `context deadline exceeded` が発生し、アカウント接続テストも失敗した。同時期に確認したGoogle CloudダッシュボードのGmail APIエラー率は0%、中央値165ms、95パーセンタイル305msだった。これらの指標だけで原因を断定しない。
+
+Goferコンテナの再起動後に接続テストが成功し、ユーザーによる復旧後の確認もPASS。OAuth再認証、旧版への切り戻し、コード修正は不要だった。根本原因は未特定であり、翻訳修正に起因する不具合とは確認されていない。次回以降のコンテナ更新時に同様の現象が発生した場合の参考情報として保持する。
