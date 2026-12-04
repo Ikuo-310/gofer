@@ -642,3 +642,25 @@ Apply Working / Not working wording to webhook or similar system operating state
 | No proxies are saved yet. / Saved. The account is reconnecting. | 保存済みのプロキシはありません。 / 保存しました。アカウントを再接続しています。 | 接続経路のプロキシ設定。保存後の再接続表示は実際の開始を保証するか後続確認。 |
 
 後続のSTARTTLS関連文言ではTLSハンドシェイクと暗号化後の確認という固有の意味を保持する。既存確定訳には遡及適用しない。
+
+## P7B-04: account services and connection tests
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Connection successful | 接続に成功しました | 通常の接続テストの成功。P7B-03の自動検出時のサーバー応答確認とは区別する。 |
+| Gmail API mail access successful | Gmail APIによるメールアクセスに成功しました | Gmail APIによるメールアクセスの確認成功。 |
+| Microsoft Graph mail access successful | Microsoft Graphによるメールアクセスに成功しました | Microsoft Graphによるメールアクセスの確認成功。 |
+| Checking incoming mail access… / Checking outgoing mail delivery… | 受信サーバーへの接続を確認中… / 送信サーバーへの接続を確認中… | IMAP／SMTPの接続・認証確認中の表示。 |
+| Google auth is not configured / Google OAuth is not configured | Google認証が設定されていません / Google OAuthが設定されていません | 各使用箇所における認証・OAuthの未設定。 |
+| Microsoft OAuth is not configured | Microsoft OAuthが設定されていません | Microsoft OAuthの未設定。 |
+| Shows events from the selected provider calendars. | 接続したサービスのカレンダーから、選択したカレンダーの予定を表示します。 | Gofer側で選択したカレンダーの予定を表示する。 |
+| Syncs provider contacts into Gofer. | 接続したサービスの連絡先をGoferに同期します。 | 接続したサービスからGoferへの同期。 |
+| Calendar not configured. / Contacts not configured. | カレンダーは設定されていません。 / 連絡先は設定されていません。 | 各サービスの未設定。 |
+| Not used for contacts. | 連絡先には使用していません。 | 連絡先の同期が有効でない状態を未設定と区別する。 |
+| Use Edit to enable/disable services. | 「編集」からサービスを有効または無効にできます。 | サービスの編集操作の案内。 |
+| Nothing changes until you add the email. | メール機能を追加するまでは変更されません。 | 既存アカウントにメール機能を追加するウィザード。 |
+| JMAP session URL is required | JMAPセッションURLが必要です | JMAPセッションURLの必須入力。通常のホスト指定と区別する。 |
+| Leave blank to use the email address. | 空欄の場合はメールアドレスを使用します。 | JMAPユーザー名の入力案内。 |
+| webmail account is not available | 一般ユーザーのアカウントを利用できません | Gofer一般ユーザーのアカウントに関する共用エラー。接続先メールアカウントと区別する。 |
+
+Gmail APIのプロフィール取得、Microsoft Graphのメールフォルダー取得、IMAP／SMTPの接続・認証確認は、実際のメール送受信や配送完了を保証しない。Providerは技術名称やプロバイダー別診断では「プロバイダー」を維持し、接続済み外部サービスについての利用者向け説明では文脈に応じて「接続したサービス」を採用する。「接続先の連絡先」のような語感の重複は避ける。既存の「プロバイダー」「接続先」等の確定訳に一律に遡及適用しない。
