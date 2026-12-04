@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "status": "revised_awaiting_independent_reaudit_and_final_user_approval",
+  "status": "fixed_independent_reaudit_passed_user_approved",
   "base": {
     "release": "v0.26.0",
     "commit": "e7c193c3a5cb9b0c00a00d638c3e520c235a4491",
     "translation_head": "eea8242f365489e3d3b41a5a977c495607229d29",
     "research_start_head": "c1225a2fd0ef317f7876f8f7473b4f7e89a62543"
   },
-  "method": "P6 B 737とP7-A延期B 483を照合し、辞書・進捗、キーと原文の静的参照および動的生成箇所を記録。分類とバッチは承認前の提案。参照なしは未使用を意味しない。source_refsは原文一致の候補であり直接利用の証明ではない。shared_withは使用元ファイルからの参照先候補であり、呼び出し画面と表示条件の確定は後続レビューで確認する。",
+  "method": "P6 B 737とP7-A延期B 483を照合し、辞書・進捗、キーと原文の静的参照および動的生成箇所を記録。分類・対象集合・グループ・バッチは独立再監査PASSとユーザー最終承認により固定。参照なしは未使用を意味しない。source_refsは原文一致の候補であり直接利用の証明ではない。shared_withは使用元ファイルからの参照先候補であり、呼び出し画面と表示条件の確定は後続レビューで確認する。",
   "counts": {
     "candidate": 1220,
     "p6_untranslated_B": 737,
