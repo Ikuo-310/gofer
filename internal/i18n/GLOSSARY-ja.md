@@ -452,7 +452,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Pending (user enrollment) | 登録待ち | User enrollment status for both G507 `admin.users.stat.pending` and G516 `admin.value.pending`. It is independent of invitation-token status, which can be unissued, active, expired or revoked. Pending for queued work remains「実行待ち」. |
 | Idle / Waiting / Pending (processing) | 停止中 / 待機中 / 実行待ち | A diagnostic run that is not running, a process waiting, and queued work respectively. Keep the server and JS Idle labels consistent. |
 | Verifying… | 本人確認中… | Additional administrator identity verification in progress. |
-| Latest administrative changes | 最新の管理操作履歴 | The management overview's recent administrative history. For recorded administrative changes,「管理操作履歴」is a reference term, not approval of other untranslated keys. |
+| Latest administrative changes | 最新の管理者操作履歴 | The management overview’s recent administration history, including system and CLI operator activity where applicable. |
 | Save retention | 保存 | The confirmation button within a retention-settings dialog; use the established common action name. |
 | Security activity settings | セキュリティの履歴設定 | Security-history retention settings. |
 | Domain brand fallback / Website icon fallback | ドメインブランドによる代替 / Webサイトのアイコンによる代替 | Avatar provider roles for BIMI and the website icon. |
@@ -464,7 +464,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 |---|---|---|
 | Sign out / Sign out everywhere (admin action) | セッションを無効化 / すべてのセッションを無効化 | An administrator ends another user's individual session or all their sessions. A person's voluntary sign-out remains「サインアウト」. |
 | Remove from group / Remove selected | グループから外す / 選択したメンバーを外す | Remove group membership, not the user's account. |
-| Remove two-factor requirement / Require two-factor | 2段階認証の必須設定を解除 / 2段階認証を必須にする | Change an administrator-imposed requirement; removing the requirement does not delete enrolled credentials. Distinguish two-step verification, two-factor authentication and multi-factor authentication by actual policy and usage. |
+| Remove two-factor requirement / Require two-factor | 2要素認証の必須設定を解除 / 2要素認証を必須にする | Change an administrator-imposed requirement; removing the requirement does not delete enrolled credentials. Distinguish two-step verification, two-factor authentication and multi-factor authentication by actual policy and usage. |
 | Still to set up two-factor | 2段階認証の設定待ち | A user has not finished required two-factor setup. |
 | Allowed servers / Mail sync off | サーバー許可リスト / メール同期無効 | The mail account's allowlist application status and its mail-sync setting respectively. |
 | Linked sign-in accounts | 関連付け済みのサインインID | External identities linked for sign-in, distinct from Gofer users and connected mail accounts. |
@@ -511,4 +511,10 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Change two-factor requirement（個別要件） | 2要素認証の必須設定を変更 | 個別利用者に対する要素要件の変更。 |
 | Two-factor sign-in（全体方針） | サインイン時の2段階認証 | システム全体の認証方針における段階を表す。 |
 
-管理者操作関連と認証要件関連の既存確定訳には、未修正の後続レビュー候補が残る。個別候補は研究文書に記録し、承認されるまで辞書や進捗を変更しない。
+管理者操作関連3キーと個別認証要件の一括操作2キーの後続修正は完了した。共通項目G105・G489は実装調査の上、現行訳維持が承認された。個別要件と同じ用語へ機械的に置き換えず、将来の周辺文言・実機確認で包括的表現を再検討できる。
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Changes made to them / Changes they made | このユーザーへの管理者操作 / このユーザーによる管理者操作 | 管理操作履歴の対象ユーザーと操作者による絞り込みを区別。 |
+| Require two-factor / Remove two-factor requirement（個別要件・一括操作） | 2要素認証を必須にする / 2要素認証の必須設定を解除 | 一括操作の個別要件。解除は認証情報の削除ではなく、全体要件は残り得る。 |
+| Two-factor / Still to set up two-factor（G105・G489） | 2段階認証 / 2段階認証の設定待ち | 複数の認証要件を扱う共通表示と未充足者のフィルター。現行訳維持を承認済み。 |
