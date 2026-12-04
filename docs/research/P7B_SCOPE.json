@@ -44532,6 +44532,50 @@
     },
     "notes": "Codexは機能監査のみ実施し、独立した日本語表現の再レビューは未実施。ChatGPTは後続バッチの規模変更不要と判断。appearance.outlinedの既存確定訳修正は別枠。"
   },
+  "p7b02_completion": {
+    "batch": "P7B-02",
+    "status": "reviewed",
+    "independent_audit": "PASS",
+    "user_final_approval": true,
+    "translation_start_head": "58ed79ca8c876bc59d488519d93af4a871c578c9",
+    "initial_translation_commit": "ced1008a182d26403b1d154938b2f88ca902e6be",
+    "final_translation_head": "0e121cae1229b7ff9b7c895e4066a1904e6d57a3",
+    "keys": 10,
+    "groups": 10,
+    "reviewed": 10,
+    "intentional_english": 0,
+    "context_needed": 0,
+    "first_translation_changed": 2,
+    "first_translation_retained": 8,
+    "retention_percent": 80,
+    "change_origins": {
+      "user_direct": 2,
+      "chatgpt_independent": 0,
+      "user_guided_chatgpt": 0,
+      "functional_audit": 0
+    },
+    "p7b_cumulative": {
+      "reviewed_keys": 37,
+      "reviewed_groups": 37,
+      "remaining_keys": 1189,
+      "completed_batches": 2,
+      "total_batches": 27,
+      "initial_retained": 25,
+      "total_translated": 37,
+      "retention_percent": 67.57
+    },
+    "overall": {
+      "untranslated": 4175,
+      "translated": 116,
+      "reviewed": 3341,
+      "intentional_english": 28,
+      "context_needed": 0,
+      "review_completed": 3369,
+      "total": 7660,
+      "review_completed_percent": 43.98
+    },
+    "notes": "G0854は画像のみのHTML等でも翻訳用テキストが得られず発生し得るが、実際の発生は未確認。原文の意味を保持し承認訳を維持。Codexは機能監査を実施、固定対象全体の独立翻訳再レビューは未実施。I18N-013を登録。外部画像許可エラーは国際化固有とは未確認で別途調査。"
+  },
   "revision": {
     "research_start_head": "b63e28630094b9b3b7b9936ebc8effe87a6c667b",
     "translation_head": "eea8242f365489e3d3b41a5a977c495607229d29",

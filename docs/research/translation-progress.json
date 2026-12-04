@@ -17409,6 +17409,56 @@
       "status": "reviewed",
       "source_sha256": "8ff8da5acc233bc20956c6370d55f69e2bab1e26695795b73cbe2181c08d2b21",
       "translation_sha256": "61e5777ea0df4434a51b1414c921cd12c80ef060656a27bf4f4149c8b9b58f4d"
+    },
+    "server.error.failed_to_load_message": {
+      "status": "reviewed",
+      "source_sha256": "bed32141d8de6ebee829fd45ab06e1457bfbc8259daa3c232414ede19d7b7662",
+      "translation_sha256": "cebb18e7cfe634af92bb955de7cae6a9020f3b846cdae33c360e7907e579cc1d"
+    },
+    "server.error.gmail_message_not_found": {
+      "status": "reviewed",
+      "source_sha256": "9383b8488e49f93ef23c42aefb6980ef4b4ef019b768535aba1744a0f8fc7827",
+      "translation_sha256": "e643d47dfff1b276d8be41898e7be5935025bcb60361d484f755625623320d01"
+    },
+    "server.error.message_body_is_empty": {
+      "status": "reviewed",
+      "source_sha256": "b703b79385171723d82030660d5b35d21213c045ba07e98535050bec5b015659",
+      "translation_sha256": "9592de84bf060c82724796de4a49e05fbadc42c62a6082fa4ae9e6141394cabe"
+    },
+    "server.error.message_body_unavailable": {
+      "status": "reviewed",
+      "source_sha256": "97e69e84d63620b199c9416022e03750a7c9fe3d71b427841401558d3900b805",
+      "translation_sha256": "705c30207ce71e3d8ca04bac1091b074ea55d35c8b856d87d630510d44b8a0c0"
+    },
+    "server.error.missing_id": {
+      "status": "reviewed",
+      "source_sha256": "e22210a8b3e3c484f090d7946756beae6a9e5ce0383aa54527a9b123d663bdd9",
+      "translation_sha256": "3d5be4796d39ddeeead1cb41402fcb6421ce345a1c6af755a4d98d117bf4660c"
+    },
+    "server.error.missing_message": {
+      "status": "reviewed",
+      "source_sha256": "c24bc0c420530b570510db3501f2814ea6750476fcf9fd989eab7a0369a1c784",
+      "translation_sha256": "9d66a401af13b52ba3d0b77f68896d0e4b30fabb07c39151c300455b7b5483f7"
+    },
+    "server.error.no_messages_selected": {
+      "status": "reviewed",
+      "source_sha256": "7baf5b7c21889a827883fea4f577cced1d14f97568acabfc8784f013cfeedd41",
+      "translation_sha256": "83b5f7b508623d2c8a6ce1bf021a93afc77914589474d27e270609b418713b61"
+    },
+    "server.error.outlook_message_not_found": {
+      "status": "reviewed",
+      "source_sha256": "4233e5fd8462d2a6ad716576806d55926a9740fcdb630493be75557758af6262",
+      "translation_sha256": "7ae8870a8d15c966d78a5641d64a7e60bed474d23064564e18e6804dca6db947"
+    },
+    "server.error.store_failed": {
+      "status": "reviewed",
+      "source_sha256": "65b36cdc21407d2093895ab109d2eadf43e3afdc3b66e109f6b04fc657515734",
+      "translation_sha256": "c5291a547bd5322d8fcfdc8a760a5660ef4a5d1f261dbe787a23bf09b35f52e1"
+    },
+    "server.error.update_failed": {
+      "status": "reviewed",
+      "source_sha256": "4a4e15475b9090a2d1d559062a541282c85b6dd600307a8625fe234b76dfd07f",
+      "translation_sha256": "1d7281170291f8d609ffbd65380bff43c6155ecc100d437d5bf394bf77a1770f"
     }
   }
 }
