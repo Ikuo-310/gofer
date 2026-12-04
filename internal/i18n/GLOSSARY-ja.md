@@ -144,6 +144,8 @@ Copy retains source messages. Distinguish ordinary move from moving with permane
 
 ## Accounts, contacts, calendar
 
+P7B-07以降は以下を現行方針とし、英語の単数・複数だけでなく機能名称、操作対象、表示文脈、実装上の意味を確認する。「連絡先」を機械的に「アドレス帳」に置換しない。過去の確定訳・下記のバッチ別記録は確定当時の履歴として維持し、新方針と異なる表記が残る。既存確定訳の見直しは最終段階の横断的な用語統一監査で候補を調査し、レビュー・承認後に行う。新規翻訳を旧訳に合わせず、一時的な表記差を許容する。
+
 | English | 日本語 | Usage |
 |---|---|---|
 | Account (mail provider connection) | アカウント | Connected service and credentials. |
@@ -153,8 +155,11 @@ Copy retains source messages. Distinguish ordinary move from moving with permane
 | Profile / Profile file (environment migration) | ユーザー設定 / ユーザー設定ファイル | Environment migration data, distinct from personal information and the Gofer user account. |
 | Profile picture | プロフィール画像 | A person's profile image. |
 | Preferences | 設定 | Preferences within the environment migration data. |
-| Contacts | 連絡先 | People/contact records and navigation section. |
-| Address book | アドレス帳 | Source/provider or a named address book. Keep distinct from a person record. |
+| Contacts（機能名・サービス名・ページ名・ナビゲーション） | アドレス帳 | 氏名・住所・電話番号・メールアドレス等を管理する機能。設定カテゴリ・ページ見出し・アカウントのサービス名にも使用する。Local contactsがローカルの管理機能を指す場合は「ローカルアドレス帳」。 |
+| Contact / Contacts（個々の登録データ） | 連絡先 | 個々の人物・組織の登録データ。追加・編集・削除・移動などの操作対象や、自動検出・自動登録禁止の対象にも使用する。 |
+| Address book（個別の保存・管理単位） | アドレス帳 | 個別のアドレス帳。機能名称と複数の個別単位を区別する必要がある場合は対象を補足する。 |
+| Contact card | 連絡先カード | 個々の連絡先に関するカード。 |
+| Contact sync | アドレス帳の同期 / 連絡先の同期 | アドレス帳全体の同期機能と個々の連絡先の同期処理を、実装と表示文脈に応じて区別する。 |
 | Main location (contacts) | 保存先 | The contact's primary location. Keep distinct from sync targets. |
 | Interaction (contacts) | 最新履歴 | The last time the contact was seen in mail, or the time it was moved to Trash while there. Do not apply mechanically to unrelated interactions. |
 | Local card (contacts) | ローカルカード | Contact data stored by Gofer. |
@@ -645,6 +650,8 @@ Apply Working / Not working wording to webhook or similar system operating state
 
 ## P7B-04: account services and connection tests
 
+以下は当時の確定訳の記録。Contactsの機能・サービス名には上記の新方針を適用し、既存辞書の見直しは最終段階の横断監査で行う。
+
 | English / context | 日本語 | Usage |
 |---|---|---|
 | Connection successful | 接続に成功しました | 通常の接続テストの成功。P7B-03の自動検出時のサーバー応答確認とは区別する。 |
@@ -688,6 +695,8 @@ Gmail APIのプロフィール取得、Microsoft Graphのメールフォルダ�
 ゴミ箱への移動、完全削除、復元と各処理中・成功・失敗を区別する。ゴミ箱移動では接続先のコピーも削除対象となり、復元時は接続先への書き戻しが行われ得る。復元表示をすべての接続先への保存完了と同一視しない。インポートの新規追加・既存連絡先の更新・スキップ・接続先への保存失敗も区別し、インポート件数を全接続先への保存成功と同一視しない。
 
 ## P7B-06: contact synchronization and candidates
+
+以下は当時の確定訳の記録。Contactsの機能・サービス名には上記の新方針を適用し、既存辞書の見直しは最終段階の横断監査で行う。
 
 | English / context | 日本語 | Usage |
 |---|---|---|
