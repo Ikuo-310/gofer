@@ -44697,5 +44697,53 @@
         "server.msg.the_response_was_confirmed_on_the_calendar"
       ]
     ]
+  },
+  "p7b04_completion": {
+    "batch": "P7B-04",
+    "status": "reviewed",
+    "independent_audit": "PASS",
+    "user_final_approval": true,
+    "translation_start_head": "537bc320cfd1d31c5932ac35192548f943ad4a24",
+    "initial_translation_commit": "84310ca78ee5944ffca5c7ce1d6c2827398088a0",
+    "final_translation_head": "7dcc1974a9c0d2d6d85536543c69ef91e8756796",
+    "keys": 30,
+    "groups": 30,
+    "reviewed": 30,
+    "intentional_english": 0,
+    "context_needed": 0,
+    "first_translation_changed": 6,
+    "first_translation_retained": 24,
+    "retention_percent": 80,
+    "change_origins": {
+      "user_direct": 2,
+      "user_guided_chatgpt": 2,
+      "chatgpt_independent": 2,
+      "functional_audit": 0
+    },
+    "p7b_cumulative": {
+      "fixed_keys": 1226,
+      "fixed_groups": 1122,
+      "reviewed_keys": 122,
+      "reviewed_groups": 122,
+      "remaining_keys": 1104,
+      "completed_batches": 4,
+      "total_batches": 27,
+      "initial_changed": 28,
+      "initial_retained": 94,
+      "initial_total": 122,
+      "retention_percent": 77.05,
+      "completion_percent": 9.95
+    },
+    "overall": {
+      "untranslated": 4090,
+      "translated": 116,
+      "reviewed": 3426,
+      "intentional_english": 28,
+      "context_needed": 0,
+      "review_completed": 3454,
+      "total": 7660,
+      "review_completed_percent": 45.09
+    },
+    "notes": "Codexは機能的整合性監査を実施し、固定対象全体の独立翻訳再レビューは未実施。Providerは文脈別にプロバイダーまたは接続したサービスを使用。接続成功文言を統一。I18N-015登録、エラー・警告・JMAPの影響と実機表示は後続調査。P7B-02〜04の維持率はいずれも80%以上で、ChatGPTは現行工程・規模を維持と判断。"
   }
 }

@@ -20,6 +20,7 @@
 | I18N-012 | CRLF環境のJSテスト関数抽出 | テスト環境問題、製品動作とは別 |
 | I18N-013 | 本文翻訳の文書表示でエラーが翻訳を経由しない | Codex静的調査・ChatGPT独立コード確認済み、実機未確認 |
 | I18N-014 | メールボックス容量表示の語順固定 | 静的確認、実装改善・実機確認は未実施 |
+| I18N-015 | アカウント接続テスト結果の未翻訳メッセージ | Codex静的調査・ChatGPT独立コード確認済み、実機表示・全影響範囲は未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -119,6 +120,13 @@
 - **箇所・条件・原文**：`internal/views/mailbox_size.templ` の `accountMailboxSizeLine` は数値の後に `mail.size.on_server`／`mail.size.on_device` の翻訳ラベルを固定連結する。辞書だけでは言語ごとに語順を変更できない。現在の組み立て例は「1.7 GB サーバーでの保存容量 · 72.9 MB Goferでの保存容量」、日本語で望ましい例は「サーバーでの保存容量：1.7 GB · Goferでの保存容量：72.9 MB」。これらは形式例で、実機での再描画結果を示すものではない。
 - **確認・暫定・候補**：コード上の固定順序を静的確認。今回の承認済み訳は辞書のみ更新し、語順は変わらない。使用量詳細の `mail.size.on_device` は数値下の独立ラベル、サーバー側は別キー `mail.size.where_server` を使用する。修正後の幅・文字切れは次回実機確認。言語ごとに数値とラベルの配置を調整できる実装を検討し、数値の強調、スケルトン、レスポンシブ表示、`assets/js/actions.js` の動的更新を維持する。テンプレート・CSS・JavaScriptの修正は未実施。
 - **上流追随・出典**：最新上流でテンプレート、動的更新・表示幅と他言語への影響を再確認。Issue・PRは未提出、上流の重複調査は未実施。[JA_LOCALIZATION.md](JA_LOCALIZATION.md) のP6-B4b履歴と今回の限定修正記録を参照。
+
+## I18N-015 アカウント接続テスト結果の未翻訳メッセージ
+
+- **発見・分類・基準**：P7B-04／辞書による翻訳処理を経由しない接続テスト結果表示。Gofer v0.26.0、確認基準翻訳HEAD `7dcc1974a9c0d2d6d85536543c69ef91e8756796`。関連キーは `server.msg.connection_successful`、`server.msg.gmail_api_mail_access_successful`、`server.msg.microsoft_graph_mail_access_successful`。
+- **箇所・条件・原文**：`internal/mail/user_account_connection.go:93–102` の `UserIMAP.TestAccount` が英語の成功メッセージを直接生成し、`internal/handler/user_account_connection.go:13–22` と `internal/handler/handler.go` の `writeConnectionTestResults` を経由して翻訳せず結果を渡す経路がある。`assets/js/settings.js:86` は非空の `result.message` を辞書の代替文言より優先するため、関連キーを翻訳しても英語表示の可能性がある。別の接続テスト経路では `i18n.T` 等で翻訳しており、両経路を区別する。I18N-001〜014とは異なる経路で重複しない。
+- **確認・暫定・候補**：Codex静的調査とChatGPTによるGitHub上の独立コード確認は実施済み。実機表示・全影響範囲は未確認で、エラー・警告・JMAP接続結果の同様の問題は後続調査とする。製品コード変更・上流Issue／PR提出は未実施。既知の定型メッセージを翻訳キーまたは構造化結果コードで扱い、利用者のロケールに応じて表示する方法を検討する。外部サービス由来の自由文エラーを一律に翻訳することは前提としない。
+- **上流追随・出典**：最新上流で該当経路、実機表示、影響範囲、エラー・警告・JMAP結果を再確認する。既存上流Issue／PRとの重複調査は未実施。[P7B_SCOPE.md](P7B_SCOPE.md)、[JA_LOCALIZATION.md](JA_LOCALIZATION.md) のP7B-04を参照。
 
 ## 対象外・区別が必要な後続事項
 
