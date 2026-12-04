@@ -5510,7 +5510,7 @@
   "server.msg.failed_to_store_attachment": "添付ファイルを保存できませんでした",
   "server.msg.failed_to_undo_mail_operation": "変更を取り消せませんでした。もう一度お試しください。",
   "server.msg.failed_to_update_account_color": "failed to update account color",
-  "server.msg.give_each_folder_one_role_at_most": "同じフォルダーを複数の用途に割り当てることはできません。",
+  "server.msg.give_each_folder_one_role_at_most": "フォルダーへの割り当てが不正です。",
   "server.msg.gmail_api_mail_access": "Gmail APIによるメールアクセス",
   "server.msg.gmail_api_mail_access_successful": "Gmail API mail access successful",
   "server.msg.google_auth_is_not_configured": "Google auth is not configured",
