@@ -590,3 +590,16 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Final status / Current run provider activity | 結果 / プロバイダー別の実行結果 | プロフィール画像診断の絞り込み項目／現在または直近の実行結果。 |
 | No reading pane / Infinite scroll | 分割なし / 自動読み込み | それぞれ画面配置とスクロール方式の選択肢。Reading pane一般の確定訳は「メール閲覧領域」を維持する。 |
 | Test and save / Test and create | 接続テストと保存 / 接続テストと追加 | 接続ウィザードの工程名。 |
+
+
+## P7B-01: folder assignments and icon styles
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Folder roles | フォルダーの割り当て | IMAPアカウントで送信済み・下書き・ゴミ箱・迷惑メール・アーカイブ等に使用するフォルダーを指定する設定画面。 |
+| Folder role errors / individual role | フォルダーへの割り当て / 用途 | エラーでは「フォルダーへの割り当て」を使い、個々のroleは文脈に応じて「用途」と表現する。 |
+| Chosen by you. | 手動で指定済み | 自動検出との対比を示す状態表示。 |
+| Always the server's INBOX. | サーバーのINBOXに固定されています。 | IMAPの変更できない受信トレイの設定。 |
+| Outlined / Filled | 縁取り / 塗りつぶし | アイコンスタイルの選択肢と関連エラーに適用し、Outlinedに「輪郭線」を使わない。フォルダーおよびビューの外観設定で共用される。 |
+
+`internal/views/folder_appearance.templ:58` は `appearance.outlined` と `appearance.filled` を直接参照する。未翻訳の `server.error.choose_an_outlined_or_filled_icon_style_2` にも後続翻訳時に同じ用語を適用する。
