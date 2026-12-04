@@ -16064,6 +16064,296 @@
       "source_sha256": "4e78770aed25a1bff020a4d0dbc200e491f9ac12aea7ceb8274485dddb058c62",
       "translation_sha256": "4e78770aed25a1bff020a4d0dbc200e491f9ac12aea7ceb8274485dddb058c62",
       "reason": "製品名Goferであり、管理者操作履歴におけるシステム主体を表す固有名称のため維持する。"
+    },
+    "admin.allowlist.add_domain": {
+      "status": "reviewed",
+      "source_sha256": "d86476ae6cc9e4a57c1401337d4a3c5260248ac12c3c45628d72a1462fb1e334",
+      "translation_sha256": "124effbe51e85a8a0f0cbf75acf54f5959af7f19011a012746d26163e42d92e0"
+    },
+    "admin.allowlist.add_server": {
+      "status": "reviewed",
+      "source_sha256": "1099b2a9965f4c54b3167cac90b2e35f1e9a0279b3c71b2dc493f9b279150aae",
+      "translation_sha256": "dfdd55a03355a526f3c084142fc06d6fb6351a51e472a7071f0ba803cb97b1a5"
+    },
+    "admin.allowlist.allow": {
+      "status": "reviewed",
+      "source_sha256": "e213c161d5cefa520c8dd4155c9569076d9a40406111465136a6f1b207045761",
+      "translation_sha256": "20c60ce7423745a77332ea2029ad9c0fdd71421824b0a427345d9a897e3bd97b"
+    },
+    "admin.allowlist.allowed": {
+      "status": "reviewed",
+      "source_sha256": "1bb201d188352e9b4633f85e4fb8a31ea93fd14dec702443fd3e2713d657fd2d",
+      "translation_sha256": "2113d7e34b4bfe7e4b037213cee3031eaaf3f8573374223852b24ee1cab35c84"
+    },
+    "admin.allowlist.apply": {
+      "status": "reviewed",
+      "source_sha256": "ecd08362f2d13da980defb0aeefcff9cf7d6db1f1606a6187ed2b658268025ed",
+      "translation_sha256": "727561a81d0e60023bea7423fc6102851dc92fa40167e5081cfa675e6c8e7352"
+    },
+    "admin.allowlist.choose_user": {
+      "status": "reviewed",
+      "source_sha256": "f89ce255cadb5f511dfff57c06627560c742ef69b1be337c660a8d00b26d45ea",
+      "translation_sha256": "4d8a5a98a7e78cab46070dc5490fe308a97b361aa0ae0d96d294850ae8bafc46"
+    },
+    "admin.allowlist.domains": {
+      "status": "reviewed",
+      "source_sha256": "24b1b55e438231f052de7bbc5c1878c392f1644fc271081c81db2a51ec5e88ab",
+      "translation_sha256": "30866de8f90775872c81805a2a44222f725e5b7416f94987bb7739ad96660006"
+    },
+    "admin.allowlist.dont_apply": {
+      "status": "reviewed",
+      "source_sha256": "785329515057ab7f405671bb4a67c3e901fe8fe011e0ceeb49704dd2b8c281af",
+      "translation_sha256": "6dc8e480aa6ea55cfbecd9dc6a3b70fb8652ab1cb804cd8ee41010a555de5c12"
+    },
+    "admin.allowlist.providers": {
+      "status": "reviewed",
+      "source_sha256": "5ffd7f0c0ff08fef1e3afeb8e96510403aa0f847ae4d0e621b5ca7c776346c6c",
+      "translation_sha256": "9e90decf6235cfe9468cf23e38c8a03f802fd6e3029f79233728589667b4b145"
+    },
+    "admin.allowlist.refused": {
+      "status": "reviewed",
+      "source_sha256": "635fc57883f9bf56c8a0d97cb40020814e4f92985474fdc44ba6bbdf7051aece",
+      "translation_sha256": "7a6363fcfa4afc1fb12a6f0f924eea33a2cb8fd411600b2e946e42bb4113aa6f"
+    },
+    "admin.allowlist.refused_state": {
+      "status": "reviewed",
+      "source_sha256": "66b873543aebf01b33f9a69013d6ba1291d31dafbdcd29051e9dd94fe90b7245",
+      "translation_sha256": "11095d97586fe8337dbb33875f7f68a4014a7d3ada9674b9226de4b0985a222d"
+    },
+    "admin.allowlist.search_users": {
+      "status": "reviewed",
+      "source_sha256": "0718c926f6c2b2c5c3926162c3f5a44a8eec816556fdacad9c5b56cd06180bf4",
+      "translation_sha256": "a99b9c12bcd05cddbb059022993d60b5471f4b7647841f61b515c34b06943c34"
+    },
+    "admin.allowlist.servers": {
+      "status": "reviewed",
+      "source_sha256": "ff5264a9e28a3c105a36311d1fa7f7c7f49fce9f6df3bd9c900d1da2fc9a4120",
+      "translation_sha256": "24e0b0c5a2c0eddd78644838bf26025838e7aacb93f13c4d5164411fdfcc517b"
+    },
+    "admin.allowlist.stop_allowing": {
+      "status": "reviewed",
+      "source_sha256": "864ddaffe5111b2f113f3bbbaa70e6c6aa97b4490460f666b02cd1b407672eda",
+      "translation_sha256": "96e419eaccae7abe7711c7abbdb6bf0b540c66920899c706d3e8044d81c09473"
+    },
+    "admin.allowlist.tab": {
+      "status": "reviewed",
+      "source_sha256": "e80d4dccee6cb2a60507070845d2dcc7ff295eb12ee2bf6114f907aa1f71b2a3",
+      "translation_sha256": "66aebe06ab7ab8df656daea87bdcb98edc2feb8d6240d01a4b7be9ec0f2017f7"
+    },
+    "admin.allowlist.title": {
+      "status": "reviewed",
+      "source_sha256": "b8f1e8f515837ca20294cf62b8406353c0283cbd4da9dd3cf9f139d6862fe535",
+      "translation_sha256": "3d0cfd7657f6cfbf8148b19ba50d37ae0f25fb96fdf3ac48d70184e57d797cf0"
+    },
+    "admin.allowlist.user": {
+      "status": "reviewed",
+      "source_sha256": "f931ea46d20a157c8dc8c8317baf0fe32a3be9c572b400ac4409902fa8deb166",
+      "translation_sha256": "184da0c6aa8726f2abcb095aea291cbaa45f35911c6c6cace069f096eb1d77fb"
+    },
+    "admin.proxies.add": {
+      "status": "reviewed",
+      "source_sha256": "b7fb4a3bf0d4bd10f96650da92cf72dfe0f6ab771cabf5f6f87e18c391386459",
+      "translation_sha256": "7e1c599eb882da4b75dad2c81dbd6f434c6b19ae9e63d3bca35a2b126a4eae05"
+    },
+    "admin.proxies.add_title": {
+      "status": "reviewed",
+      "source_sha256": "ceb16986afa3621a77b4609f24c59188b3a53e9f0de279ced0e23b8317fc04d2",
+      "translation_sha256": "ca884470a0806eba8d260d38dddc3a168563e2b70a6f516c7a6ae52fa2eeca7f"
+    },
+    "admin.proxies.clear_password": {
+      "status": "reviewed",
+      "source_sha256": "d0036124f9529adab9d37de7d60dc72f235ff96651bcdbd57597545dcf4a28a3",
+      "translation_sha256": "919508a401142869941388d30cbb3b08525130ad6e24a9a0781b698c26194254"
+    },
+    "admin.proxies.delete": {
+      "status": "reviewed",
+      "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+      "translation_sha256": "e9653dc3edcbc072d033d200b3aa56539fde84e9b7cc80287fedc9f91cbe03ad"
+    },
+    "admin.proxies.edit": {
+      "status": "reviewed",
+      "source_sha256": "464c4ffd019e1e9691dcf0537c797353ef2b1c1d4833d3d463e5b74ae4547344",
+      "translation_sha256": "11f9049ddab593adbbeccbad6d070f959cb4d60f41351acce2a9ead4281028b8"
+    },
+    "admin.proxies.everyone": {
+      "status": "reviewed",
+      "source_sha256": "1b88b8dd53b7c678ee76bbbdc31cb8d693e598d22ebde16ef3984983974cecfb",
+      "translation_sha256": "83928638e9df34c4d383b5b7da2798a5d9a808b5cde64cda52f6ec3cf6bf7039"
+    },
+    "admin.proxies.limit_people": {
+      "status": "reviewed",
+      "source_sha256": "5348d9e445aec0975b3b02e61920ce80830c6c357888403dfc9324004e1c2918",
+      "translation_sha256": "ab34e91788c39381ddd6fe8bbe71633df70ba4b57c5c1006754f1b03401ccb60"
+    },
+    "admin.proxies.make_default": {
+      "status": "reviewed",
+      "source_sha256": "ae0acbf7d164e8a0333ec9ab0914624c25c70776691e66942fa88bfacf2d4cba",
+      "translation_sha256": "84b106ba60a0eb0d3a96521ee41fa232eee2f3577acd6b8bd74490b0f6bcc75d"
+    },
+    "admin.proxies.name": {
+      "status": "reviewed",
+      "source_sha256": "dcd1d5223f73b3a965c07e3ff5dbee3eedcfedb806686a05b9b3868a2c3d6d50",
+      "translation_sha256": "7ec26292414bccefa35290004928d8cf8f5e19d2bfb8b0c0322ee9e8b2854349"
+    },
+    "admin.proxies.name_placeholder": {
+      "status": "reviewed",
+      "source_sha256": "83ff6d46d362093308fc7814df43eae9bcd9d10b1e3ae95aaf106fb470bdfacf",
+      "translation_sha256": "86e0cd05c6f3996b970b1c145006934dab2660480623783ba4a67b2068b2c167"
+    },
+    "admin.proxies.optional": {
+      "status": "reviewed",
+      "source_sha256": "59be71333c960fd08e7e4fe9862206d9355f0a9884121a5b50ef8b36efdfe4cf",
+      "translation_sha256": "5d7906f5af4290225baffae7ab486517e1388b72d75a5a03660196c8a6d71b8a"
+    },
+    "admin.proxies.password": {
+      "status": "reviewed",
+      "source_sha256": "e7cf3ef4f17c3999a94f2c6f612e8a888e5b1026878e4e19398b23bd38ec221a",
+      "translation_sha256": "d8b076148c939d9d2d6eb60458969c486794a4c0fcf0632be58fa5bf6d15aafa"
+    },
+    "admin.proxies.people_add": {
+      "status": "reviewed",
+      "source_sha256": "9fd728c66c9a256b121472dabf32a34317aed01d8427d70ec830289cf23a7cc8",
+      "translation_sha256": "d91017c932b5fc756522e43c732b39b893d8061e3045e7f942ae7ebbf5bfb043"
+    },
+    "admin.proxies.policy_disable": {
+      "status": "reviewed",
+      "source_sha256": "0218ff37912001a61dda62cc1911ea0df0551102d9a2cafafc23b402ea982a13",
+      "translation_sha256": "c2304881e027be398d5141eb3df7bfab677f533e5e2c7a600c308972ed9e61b1"
+    },
+    "admin.proxies.policy_enable": {
+      "status": "reviewed",
+      "source_sha256": "aded9d447769524b574dbb98de8f3591c80c7e833838a2c64ae35b30ad1191c9",
+      "translation_sha256": "babebdd280ee26129005ed5f83cbb2c408d4e7fe292940d91b6e0c5896c83d01"
+    },
+    "admin.proxies.policy_title": {
+      "status": "reviewed",
+      "source_sha256": "28711dd21e7dda643ed6533a955915b130d430dcab92e7a5c34e60b76083662e",
+      "translation_sha256": "f38994732a9f8a5343dfee96b111f4261948510702f847a8912478a1e1ca6e7f"
+    },
+    "admin.proxies.save": {
+      "status": "reviewed",
+      "source_sha256": "6d242291d3dfc2d4dc50ce415aee3bee4816ee81e224fb3289ec971762dc8bc0",
+      "translation_sha256": "1e93a679648a628e76e82f51221f4ab8f0f0d9d5274428df942aa47f3b40e7fc"
+    },
+    "admin.proxies.tab": {
+      "status": "reviewed",
+      "source_sha256": "29c4349715f320df948fa9e4c1a5e784358c8cb1e77f33a962bdf542b3f7c626",
+      "translation_sha256": "1990bada25aa55a1755815252e0b83cd2e1e270ec27cc40d61ae5ce962ee1b16"
+    },
+    "admin.proxies.title": {
+      "status": "reviewed",
+      "source_sha256": "f325358965f085723a1f2d69e5aa10e952c3379ddbab482d2c82d6515d6e4367",
+      "translation_sha256": "9f4d3a292e9200afa50b3b26df0cf0bf8246c1d21eee26cf5261d92ffee358da"
+    },
+    "admin.proxies.type": {
+      "status": "reviewed",
+      "source_sha256": "baaddf70fb5d432b8bd948ef91d6f910124a6d138edae4d5f000c4610ddc8eae",
+      "translation_sha256": "32c421ae4cbfbcc837e1aad328965832594fe75fea87497ec66b96af3e551aaa"
+    },
+    "admin.proxies.username": {
+      "status": "reviewed",
+      "source_sha256": "e3b89e9d33f88e523083d8b4436adcc3726c89e97fd3179a2e102d765d1b16ed",
+      "translation_sha256": "a7ba12bc530780250f1db8f351276c1e067f0724d268d48216fe6ab5f4756873"
+    },
+    "admin.security.approved": {
+      "status": "reviewed",
+      "source_sha256": "8152ca3e40ca094b5cf25449781067192410834b847b254a32f1f17cde1e3b4e",
+      "translation_sha256": "f91552a3a3a18237cbe69fa4e6b7297da1c451e7be3925db705bec9023aefb2d"
+    },
+    "admin.security.email_domain": {
+      "status": "reviewed",
+      "source_sha256": "f865f1ee55b2684025c40200a88d0408eb316f05c0b03804051969ae25265d17",
+      "translation_sha256": "30866de8f90775872c81805a2a44222f725e5b7416f94987bb7739ad96660006"
+    },
+    "admin.security.exceptions_tab": {
+      "status": "reviewed",
+      "source_sha256": "a3c4fb98e25a8f63e1c47262391773a13c5d925bea15a2e9fea8c41b611b9b44",
+      "translation_sha256": "e7564c7c99c241ff6ee0383cb93ce05567c0d5111691d2856b8ce457abe6e07f"
+    },
+    "admin.security.host": {
+      "status": "reviewed",
+      "source_sha256": "d6de93ce7995ed70517ad8b010233e47672bb33f9effbb7e7ee09ed4bcc15526",
+      "translation_sha256": "641c6a45e4c5f0886f23e2e94d7e8819d9926f7964c8381182702c0ead3ccc97"
+    },
+    "admin.security.http_add": {
+      "status": "reviewed",
+      "source_sha256": "8c870b9cb591ba2f87325a22cef450f9ea83012e55c8aff7c0e024727e18574f",
+      "translation_sha256": "23d6d70cb919f2ab22e5003c4a187985d4e0daa100c6435b8b42b90371e0dcc2"
+    },
+    "admin.security.http_confirm_action": {
+      "status": "reviewed",
+      "source_sha256": "b9b62fdc223b86597f52dda99745591bfc164a636171473220dac7617e8b9d45",
+      "translation_sha256": "aa28c1c0f9854e911cd74fcbf48bbafc742738c05d0faea52ad0910f05efb9c5"
+    },
+    "admin.security.kind.http": {
+      "status": "reviewed",
+      "source_sha256": "59b838a27197ef97dee4ab0d864ad85f192f86b4ade2201e66aef120dedfcab8",
+      "translation_sha256": "89968f5f657cd854531e9d8fbdb0fa85a754ec6d7f668b05015e27949208d858"
+    },
+    "admin.security.kind.plaintext": {
+      "status": "reviewed",
+      "source_sha256": "27795f2cc69b4195d02a77cf57c14efa2218442d5c566bc25ba18d3c93c581af",
+      "translation_sha256": "21836878b31a4bf045c40a15e03edabe4a930e6b00682160e1ea0e4f2b716657"
+    },
+    "admin.security.kind.private": {
+      "status": "reviewed",
+      "source_sha256": "91f9700c76aed6384a86979a8f855c7c6eea1759cc5b8ceafb5c9cb51d695f76",
+      "translation_sha256": "78232c51685e4464761473bfab85128bab1d087bbb1b08abd8746b02940a5e7b"
+    },
+    "admin.security.outside_allowlist": {
+      "status": "reviewed",
+      "source_sha256": "378c1cb992339164003c8ccb6c7827198c30d2374426fbd9580ac297ccbb680a",
+      "translation_sha256": "846abb141f430f57d542e19dbcebe1cc8a1f36ef1af653cb29e385596a303dce"
+    },
+    "admin.security.plaintext_add": {
+      "status": "reviewed",
+      "source_sha256": "ed18e6dfb29b5a212188ce0ff810d07a0584005111cee6198270976bd978d74c",
+      "translation_sha256": "1f362d50313da306d1d3652d74541c368803d52ed1faf7437ce630b071844169"
+    },
+    "admin.security.plaintext_confirm_action": {
+      "status": "reviewed",
+      "source_sha256": "2a1f0490d4f66f4dc7fa41ceccbad0e035f8b64b107980c0ce68ab65965e52f5",
+      "translation_sha256": "51ded0d53ce8f861d6add076c536a35b2d163cc047144caa3faac664b873298b"
+    },
+    "admin.security.plaintext_title": {
+      "status": "reviewed",
+      "source_sha256": "95a4fd4cce5846c631d173baf5aed6b2b547bb3028fbdc561e4b54279cfeac82",
+      "translation_sha256": "e9d7259c841af812c083c9281257f36571efd087a0e575b8b679369a42e795fb"
+    },
+    "admin.security.port": {
+      "status": "reviewed",
+      "source_sha256": "72e9a59f5a1d6289dbacb35df897d6c007c55a27e77018455c37e7b372668475",
+      "translation_sha256": "0122a950d266055a4181c0dfc5f57497489dd148c31f17b321e0b9ba3e2530a9"
+    },
+    "admin.security.private_add": {
+      "status": "reviewed",
+      "source_sha256": "d14d423c0471b2b0bf5fa9757e03ed40cd4d7c3d53af4eaeb118d0d744d8c952",
+      "translation_sha256": "3fef92d05bcbd3bdaa5f5df688d53bb29e70e5b9bbeeac13fad8ba3a1b6fbb93"
+    },
+    "admin.security.private_confirm_action": {
+      "status": "reviewed",
+      "source_sha256": "740f30c8f109e501824a60386581ccccd001683aa3f2d325bf6700989b20fab2",
+      "translation_sha256": "46ff48d807ea124284743f5489ff7301f69d628187ceda1a0361fdcbb3af671c"
+    },
+    "admin.security.private_title": {
+      "status": "reviewed",
+      "source_sha256": "d916278a997b63c85e75c706fef719acc54151777b6444b60fb5772d45b94f5a",
+      "translation_sha256": "f767f9ffe7a49753f6feab426e5858e294be1c7635be93b908669d80c3bb5369"
+    },
+    "admin.security.protocol": {
+      "status": "reviewed",
+      "source_sha256": "cf0883343f4abef779b777c35764f86c9f1f4324e8b5490840245d02ad2f7c6f",
+      "translation_sha256": "f2d42967cfb62da01cc9783371d32c61ebec8d800ab9c9758345fda21746266a"
+    },
+    "admin.security.protocol_proxy": {
+      "status": "reviewed",
+      "source_sha256": "a68ee4167406a050681e0ea3b78907f56b7dd167eff9c9f77dc38026802f0b52",
+      "translation_sha256": "1990bada25aa55a1755815252e0b83cd2e1e270ec27cc40d61ae5ce962ee1b16"
+    },
+    "admin.security.revoke_action": {
+      "status": "reviewed",
+      "source_sha256": "45e713bf8c408dfdd957478244925e965eee37afa58cd7b5ac295f9c8d164de8",
+      "translation_sha256": "663d4cba773f2fec9345dbb9a10bbff0fd60496e57671cf3758b33821c6c7f54"
     }
   }
 }
