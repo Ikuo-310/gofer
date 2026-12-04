@@ -472,3 +472,17 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Never used / Signed in (session count) | 未使用 / 有効なセッション数 | A missing last-used time and a count of currently valid sessions. Signed in as a time field remains「サインイン日時」. |
 | Changed / Will change / Left out | 変更済みのユーザー / 変更対象のユーザー / 対象外のユーザー | The bulk-action result, preview target and excluded people respectively. |
 | Change (user bulk actions) | 一括操作 | Opens the menu of actions on selected users. |
+
+## P7-A11-3 確定用語の補足
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Administrative action / administration history | 管理者操作 / 管理者操作履歴 | 管理者が行った変更とその記録を指す。セキュリティイベントの履歴とは区別する。 |
+| Administrator-only authentication page | 管理者専用認証ページ | 管理者だけが利用する独立したナビゲーション先。既存の確定訳と一時的な表記差がある場合は後続候補として記録し、今回遡及変更しない。 |
+| Page / screen / dialog / panel / tab | ページ / 画面 / ダイアログ / パネル / タブ | 独立したWebページ・ナビゲーション先はページ、UI全体・表示領域は画面。残りは実装構造に従う。 |
+| Issue / reissue / revoke an invitation token | 招待トークンを発行 / 再発行 / 無効化 | 新規発行、既存トークンを置き換えて再発行、利用不能にする操作を区別する。 |
+| Password reset / issue a sign-in reset token | パスワード再設定 / サインイン再設定トークンの発行 | パスワード再設定と、そのために使うトークン発行を区別する。 |
+| Sign-in / additional identity verification | サインイン / 追加本人確認 | 通常のサインイン過程と、追加で管理者本人を確認する段階を混同しない。 |
+| Individual two-factor requirement / instance-wide two-step policy | 個別認証要件の2要素認証 / 全体認証方針の2段階認証 | 利用者個別にパスキー等の要素条件を課す要件と、全体ポリシーで認証段階を求める設定を実際の要件に基づいて使い分ける。 |
+
+既存確定訳との一時的な不整合や個別修正候補は、承認を得るまで保持し、後続修正候補として記録する。
