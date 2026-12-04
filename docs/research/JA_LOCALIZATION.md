@@ -188,6 +188,55 @@ Windows はソース編集と静的検証に使う。Go／JavaScript テスト�
 5. Portainer では検証用スタックの `image:` にサマリーの digest 付き参照を指定する。実際の HTTPS URL を `GOFER_BASE_URL` に設定し、専用ボリュームを `/data` に割り当ててデプロイする。次版への更新は digest を変更して再デプロイする。`ja-dev` で追随するときはイメージの再取得を有効にする。起動後はヘルスチェック、About の版とコミット、言語選択と設定の保持をブラウザで確認する。
 
 
+### 日本語版のビルド基準とWorkflow起動
+
+翻訳基準はGofer v0.26.0（`e7c193c3a5cb9b0c00a00d638c3e520c235a4491`）に固定する。`ci/ja-build` はWorkflow実行元であり、製品ソースの統合先ではない。`i18n/japanese` の承認済みコミットを `source_commit` に指定し、Workflow内で直接チェックアウトする。CIブランチへの翻訳コミットのマージや辞書コピーは不要。CIブランチ自体の製品コードが翻訳基準より新しくても、テスト・ビルド対象は指定コミットである。次期正式版への翻訳追随は別工程とし、中間ビルド時に基準版を変更しない。Windows側にはGo環境がなく、GoテストはGitHub Actions上で実施する。
+
+Workflowは `.github/workflows/gofer-ja.yml` の **Gofer Japanese development image**。GitHub Web画面から `ci/ja-build` を選んで手動実行できる。ユーザー承認後はCodexからGitHub REST APIの `workflow_dispatch` でも起動できる。Pushごとの自動ビルドにはしない。起動前に既存手順と現行Workflowを確認し、基準版やブランチ構成を推測して変更しない。今回、CI実行元と製品ソースを混同してCIブランチへの翻訳統合を検討したため、この区別を起動前に確認する。
+
+2026-12-04にCodexが実際に使ったのは、Git Credential Managerからそのプロセス内で認証情報を取得し、PowerShellの `Invoke-RestMethod` でdispatchする方法。次は同じ入力での再現例であり、**実行には事前のユーザー承認が必要**。認証情報を表示・ファイル保存しない。将来は承認されたコミットと基準版を指定する。
+
+```powershell
+$buildCredentialLines = "protocol=https`nhost=github.com`n`n" | git credential fill
+$buildCredential = @{}
+foreach ($line in $buildCredentialLines) {
+    if ($line -match '^([^=]+)=(.*)$') { $buildCredential[$matches[1]] = $matches[2] }
+}
+if (-not $buildCredential.password) { throw 'GitHub credential unavailable' }
+$buildHeaders = @{
+    Authorization = "Bearer $($buildCredential.password)"
+    Accept = 'application/vnd.github+json'
+    'X-GitHub-Api-Version' = '2022-11-28'
+    'User-Agent' = 'Gofer-JA-CI'
+}
+$buildBody = @{
+    ref = 'ci/ja-build'
+    inputs = @{
+        source_commit = 'c68ee6979ef3692a8e7ded8d8373bd6504746313'
+        base_version = 'v0.26.0'
+    }
+} | ConvertTo-Json -Compress
+Invoke-RestMethod -Method Post -Headers $buildHeaders -ContentType 'application/json' -Uri 'https://api.github.com/repos/Ikuo-310/gofer/actions/workflows/gofer-ja.yml/dispatches' -Body $buildBody
+```
+
+dispatch受付だけでは成功と判断しない。Codexは同じ認証ヘッダーで `GET /repos/Ikuo-310/gofer/actions/workflows/gofer-ja.yml/runs?branch=ci%2Fja-build&event=workflow_dispatch&per_page=5` を照会し、実行時刻と実行番号から対象runを特定する。`GET /repos/Ikuo-310/gofer/actions/runs/{run_id}/jobs?per_page=100` またはGitHub連携のジョブ・ログ取得機能で完了まで確認し、resolve、テスト、publishの結果とテスト・publishジョブのcheckoutログの完全SHAを照合する。公開ログ・サマリーの固定タグ、digest、`ja-dev` 昇格結果と実行URLを報告する。Workflow実行元のHEADとテスト対象のSHAは別である。
+
+### ビルド・公開・デプロイの標準工程
+
+1. 翻訳対象コミットを確定し、ユーザーのWorkflow起動承認を得る。
+2. 英日辞書、進捗、確定済みハッシュを静的に照合する。
+3. 既存Workflowを `ci/ja-build` から手動起動する。
+4. resolveで本家の基準リリースと指定コミットSHAを検証する。
+5. 指定コミットをチェックアウトし、GoとJavaScriptの既存テストを実行する。
+6. 成功後、既存Dockerfileで `linux/amd64` イメージをビルドする。
+7. GHCRに固定タグを公開する。
+8. Workflowの実行番号による昇格条件を満たす場合に `ja-dev` を更新する。
+9. Codexが実行URL、checkout SHA、テスト・公開結果、タグとdigestを報告する。
+10. ChatGPTがGitHub上で独立監査する。
+11. ユーザーがPortainerでイメージを再取得し更新する。
+12. ユーザーがAbout画面のバージョン・コミットを確認する。
+13. 実機で翻訳品質と機能を確認する。起動確認と網羅的な検証は区別する。
+
 ## 9. P1-C 修正と P2 初回デプロイの実績
 
 ### P1-C 本家リリースタグ検証の修正
@@ -1496,3 +1545,11 @@ P7-A1〜A12の固定対象を集合照合し、元候補2,433、固定A確定1,7
 次工程は中間統合検証。具体的な計画は別工程で策定し、既存の中間統合検証方針を維持する。各工程からの実機確認事項は [P7-A1](P7A1_SCOPE.md)、[A2](P7A2_SCOPE.md)、[A3](P7A3_SCOPE.md)、[A4](P7A4_SCOPE.md)、[A5](P7A5_SCOPE.md)、[A6](P7A6_SCOPE.md)、[A7](P7A7_SCOPE.md)、[A8](P7A8_SCOPE.md)、[A9](P7A9_SCOPE.md)、[A10](P7A10_SCOPE.md)、[A11](P7A11_SCOPE.md)、[A12](P7A12_SCOPE.md) および本書の各工程の後続事項を保持して参照する。
 
 P7-A12からはメール内予定カードの種類と追加・更新・削除、Gmail API・Microsoft Graph接続確認の成功・失敗、セッション履歴のサインイン方法と認証状態、長い認証状態ラベルの文字切れ・折り返し・スマートフォン幅、サーバー初期描画とJS更新後の表示整合性を引き継ぐ。`server.session.two_factor` は後続翻訳時に「認証アプリ不使用」と対になる表現を検討する。今回はCI統合、Dockerビルド、GHCR公開、Portainer更新、後続翻訳には着手していない。
+
+## P7-A完了版の中間ビルド・デプロイ実績
+
+2026-12-04、Gofer v0.26.0基準のP7-A完了版を既存Workflowでビルドした。Workflow実行元は `ci/ja-build` の `507a2cfb9803930a807a9d7be7de60fc5a41fbf6`、テスト・ビルド対象は `i18n/japanese` の `c68ee6979ef3692a8e7ded8d8373bd6504746313`。[GitHub Actions実行 47261154367](https://github.com/Ikuo-310/gofer/actions/runs/47261154367) のresolve、Goテスト `go test ./...`、JavaScriptテスト `scripts/test-*.cjs`、linux/amd64 Dockerビルド、GHCR公開はいずれも成功。ジョブログで指定コミットのcheckoutを確認し、ChatGPTによる独立CI監査はPASS。`ja-dev` 更新も成功した。
+
+固定イメージは `ghcr.io/ikuo-310/gofer-ja:v0.26.0-ja.c68ee6979ef3`、固定タグのdigestは `sha256:e9672b73056242e974369ad72fd6b7a893cb56eadc647f37203f96c257a150ee`。ビルド時の進捗はP7-A固定対象1,769／1,769キー確定、全体レビュー確定3,332／7,660キー（43.50%）。
+
+ユーザーがPortainerでイメージを再取得・更新後、Goferの正常起動と日本語UIの反映を確認した。About画面のリリースは `v0.26.0-ja.c68ee6979ef3`、コミットは `c68ee69`、Goバージョンは `go1.27.1`。ここで確認済みなのは起動・ビルド情報・日本語UIの反映であり、PC・スマートフォンでの網羅的な表示確認、各機能の回帰検証、P7-A1〜A12等の各翻訳工程からの実機確認事項は未完了。従来の各工程の引継ぎを維持する。
