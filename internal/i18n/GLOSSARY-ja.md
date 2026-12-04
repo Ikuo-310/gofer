@@ -566,3 +566,18 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Active（メール処理） | 待機中・処理中 | 両状態の合計を示す場合は処理中だけを表す訳にしない。 |
 | Oldest pending | 未処理操作の最長経過時間 | 対象となる未完了操作の最古のcreated_atからの経過。待機だけでなく処理中・失敗・結果不明等も含み、処理できず保留された操作は除外する。 |
 | Messages in no folder pruned | フォルダー未所属メールの削除数 | どのフォルダーにも所属しないメール自体の削除数。フォルダーや処理記録の削除ではない。Prunedは保持期間整理における削除対象を明確にする。 |
+
+## P7-A12: calendar mail, connection checks and session history
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Microsoft Teams meeting | Microsoft Teams会議 | 予定のオンライン会議の参加先がTeamsの場合の表示名。 |
+| Event / Invitation / Invitation response / Cancelled event | 予定 / 招待 / 招待への返信 / 取り消された予定 | メール内の予定カードの種類。予定と招待・返信・取消済みの予定を区別する。管理操作のイベントとは別。 |
+| Add to calendar / Update in calendar / Remove from calendar | カレンダーに追加 / カレンダーの予定を更新 / カレンダーから削除 | 招待メールから対象の予定をカレンダーに追加・更新・削除する操作。削除は取消通知に対応する既存予定に対する操作。 |
+| Untitled event | 無題の予定 | 予定カードの件名がない場合の代替名。 |
+| Gmail API mail access / Microsoft Graph mail | Gmail APIによるメールアクセス / Microsoft Graphによるメールアクセス | 接続確認の対象名。成功時は別の成功メッセージを表示し、この対象名だけで接続成功を意味しない。 |
+| Authenticator app / Existing sign-in | 認証アプリ / 既存のサインイン | セッション履歴のサインイン方法。後者は方法が旧形式など個別に識別されない場合の表示。 |
+| Legacy assurance | 旧形式の認証 | セッション履歴の旧形式等の認証状態。サインイン方法の「既存のサインイン」と別の項目。 |
+| Passkey with PIN or biometrics | PINまたは生体認証を使ったパスキー | PINまたは生体認証を伴うパスキーによる認証状態。 |
+| Without authenticator app | 認証アプリ不使用 | セッション履歴で英語UIが表す認証アプリ使用有無の状態。パスキー未使用や単一要素認証の一般的な同義語にはしない。`server.session.two_factor` は後続翻訳時に対となる表現を検討する。 |
+| Unknown browser or device | 不明なブラウザーまたはデバイス | セッションの利用元を示す情報がない場合の代替表示。 |
