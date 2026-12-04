@@ -549,7 +549,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Backfill requested / Backfill started | 連絡先の再取得を要求 / 連絡先の再取得を開始 | 再取得の要求と開始を示す履歴イベント。 |
 | Backfill run / Backfilling | 連絡先の再取得状況 / 連絡先を再取得中 | 再取得の実行状況の見出しと実行中の状態。 |
 | Contact Sync Queued | 連絡先の同期待ち | 連絡先同期の履歴イベント。他のQueued関連の既存確定訳には一律適用しない。 |
-| Observed contacts / Suppressed contacts | 自動検出した連絡先 / 自動検出を抑制した連絡先 | メール等から自動検出した連絡先と、自動検出を抑制した連絡先の数。 |
+| Observed contacts / Suppressed contacts | 自動検出した連絡先 / 自動登録を禁止した連絡先 | メール等から自動検出した連絡先と、削除後の自動登録を禁止した連絡先の数。 |
 
 ## Administration: label and mail operation diagnostics
 
@@ -664,3 +664,25 @@ Apply Working / Not working wording to webhook or similar system operating state
 | webmail account is not available | 一般ユーザーのアカウントを利用できません | Gofer一般ユーザーのアカウントに関する共用エラー。接続先メールアカウントと区別する。 |
 
 Gmail APIのプロフィール取得、Microsoft Graphのメールフォルダー取得、IMAP／SMTPの接続・認証確認は、実際のメール送受信や配送完了を保証しない。Providerは技術名称やプロバイダー別診断では「プロバイダー」を維持し、接続済み外部サービスについての利用者向け説明では文脈に応じて「接続したサービス」を採用する。「接続先の連絡先」のような語感の重複は避ける。既存の「プロバイダー」「接続先」等の確定訳に一律に遡及適用しない。
+
+## P7B-05: contacts, Trash and import
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Observed contacts / Suppressed contacts | 自動検出した連絡先 / 自動登録を禁止した連絡先 | メール等からの検出・登録と、削除後の自動登録の禁止を区別する。 |
+| Clear suppressed contact | 自動登録の禁止を解除 | 禁止記録を解除する操作。連絡先本体の削除や即時復元ではない。 |
+| In the Trash | ゴミ箱内 | 連絡先がゴミ箱にある状態。 |
+| Deleting contacts…（完全削除） / Moving contacts to the Trash… | 連絡先を完全削除中… / 連絡先をゴミ箱に移動中… | 完全削除とゴミ箱への移動の処理中表示。 |
+| Couldn't empty the Trash / Empty the Trash? / Couldn't restore | ゴミ箱を空にできませんでした / ゴミ箱を空にしますか？ / 復元できませんでした | ゴミ箱を空にする失敗・事前確認・復元失敗を区別する。 |
+| Choose another place for the contact. | 連絡先を保存する場所を選び直してください。 | 保存場所はGofer Local、接続したサービスのアカウント、アドレス帳を含み、特定の接続先に限定しない。「連絡先の保存先」という語感上の重複を避ける。 |
+| Checking the file… / Saving contacts… / Writing to the accounts… / Importing… | ファイルを確認中… / 連絡先を保存中… / アカウントに保存中… / インポート中… | ファイル検証、Goferへの保存、接続先アカウントへの保存、インポート実行中を区別する。 |
+| No new contacts to import | 新規インポート対象の連絡先はありません | 既存項目をスキップし、新規追加・更新がない結果。 |
+| failed to render vCard | vCardを生成できませんでした | エクスポートするvCardの生成失敗。 |
+| Invalid vCard import / invalid vCard import | vCardのインポート要求が不正です | 前者はmultipartフォームの解析失敗。ファイル形式自体の不正とは限らない。後者は別表記として統一し、直接生成元は未確認。 |
+| Missing vCard file / missing vCard file | vCardファイルが指定されていません | vCardファイル未指定の別表記。 |
+| {count} contacts deleted forever / moved to Trash / restored | 連絡先を{count}件完全に削除しました / 連絡先を{count}件ゴミ箱に移動しました / 連絡先を{count}件復元しました | 件数と操作結果を区別。単数・複数キーとも同じ日本語で{count}を保持する。 |
+| {count} contacts imported / updated | 連絡先を{count}件インポートしました / 連絡先を{count}件更新しました | 新規追加と既存連絡先の更新を区別し、単数・複数キーで{count}を保持する。 |
+
+機能名称・見出し・操作名には「自動登録の禁止」を使用する。メール等から連絡先を自動検出・登録する機能で、削除した連絡先が同じアドレスからの後続メールによって再び自動登録されることを防ぐ。自動検出自体を停止する意味ではない。機能説明では「削除した連絡先が再び自動登録されることを防ぐ」と説明し、「自動再登録」は用語として採用しない。後続の settings.contacts.no_recreate_*、settings.contacts.suppressed_*、禁止解除の説明文にも適用する。
+
+ゴミ箱への移動、完全削除、復元と各処理中・成功・失敗を区別する。ゴミ箱移動では接続先のコピーも削除対象となり、復元時は接続先への書き戻しが行われ得る。復元表示をすべての接続先への保存完了と同一視しない。インポートの新規追加・既存連絡先の更新・スキップ・接続先への保存失敗も区別し、インポート件数を全接続先への保存成功と同一視しない。
