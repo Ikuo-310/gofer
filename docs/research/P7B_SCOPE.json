@@ -44490,6 +44490,48 @@
       "prior_reason": "P7-A12確定済み single_factor と対になる状態表示。"
     }
   ],
+  "p7b01_completion": {
+    "batch": "P7B-01",
+    "status": "reviewed",
+    "independent_audit": "PASS",
+    "user_final_approval": true,
+    "keys": 27,
+    "groups": 27,
+    "reviewed": 27,
+    "intentional_english": 0,
+    "context_needed": 0,
+    "first_translation_changed": 10,
+    "first_translation_retained": 17,
+    "retention_percent": 62.96,
+    "change_origins": {
+      "user_direct": 2,
+      "user_guided_chatgpt": 3,
+      "chatgpt_independent": 5
+    },
+    "existing_reviewed_correction_separate": 1,
+    "p7b_reviewed": 27,
+    "p7b_remaining": 1199,
+    "overall": {
+      "untranslated": 4185,
+      "translated": 116,
+      "reviewed": 3331,
+      "intentional_english": 28,
+      "context_needed": 0,
+      "review_completed": 3359,
+      "total": 7660,
+      "review_completed_percent": 43.85
+    },
+    "g0916": {
+      "key": "server.msg.give_each_folder_one_role_at_most",
+      "source": "Give each folder one role at most.",
+      "initial": "各フォルダーに割り当てられる役割は1つまでです。",
+      "first_approved": "同じフォルダーを複数の用途に割り当てることはできません。",
+      "final": "フォルダーへの割り当てが不正です。",
+      "origin": "ユーザー指摘に基づくChatGPT提案",
+      "reason": "共通ErrFolderRoleChoiceは重複、不正な役割、INBOX、存在しない・選択対象外のフォルダー、アカウント・プロバイダー条件不一致にも使われる。ユーザー承認の個別判断として原因を限定しない。原文の重複禁止の具体的説明は失われる。上流提出時に理由を説明し、エラー原因が区分されたら再検討する。コード上の確認であり実機再現は未実施。"
+    },
+    "notes": "Codexは機能監査のみ実施し、独立した日本語表現の再レビューは未実施。ChatGPTは後続バッチの規模変更不要と判断。appearance.outlinedの既存確定訳修正は別枠。"
+  },
   "revision": {
     "research_start_head": "b63e28630094b9b3b7b9936ebc8effe87a6c667b",
     "translation_head": "eea8242f365489e3d3b41a5a977c495607229d29",
