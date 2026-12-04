@@ -450,7 +450,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Require password change | パスワードの変更を要求 | An administrator requires another Gofer user to change their password. |
 | Instance policy / Management policy | システム全体のポリシー / 管理者向けポリシー | Authentication requirements by scope; distinguish from a user's individual requirement. |
 | Pending (user enrollment) | 登録待ち | User enrollment status for both G507 `admin.users.stat.pending` and G516 `admin.value.pending`. It is independent of invitation-token status, which can be unissued, active, expired or revoked. Pending for queued work remains「実行待ち」. |
-| Idle / Waiting / Pending (processing) | 停止中 / 待機中 / 実行待ち | A diagnostic run that is not running, a process waiting, and queued work respectively. Keep the server and JS Idle labels consistent. |
+| Idle / Waiting / Pending (processing) | 待機中 / 待機中 / 実行待ち | A diagnostic run in its normal inactive state, a process waiting, and queued work respectively. Distinguish idle from cancellation and errors; keep server and JS labels consistent. |
 | Verifying… | 本人確認中… | Additional administrator identity verification in progress. |
 | Latest administrative changes | 最新の管理者操作履歴 | The management overview’s recent administration history, including system and CLI operator activity where applicable. |
 | Save retention | 保存 | The confirmation button within a retention-settings dialog; use the established common action name. |
@@ -557,7 +557,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 | History cursor（Gmail同期） | 同期履歴ID | Gmail APIのhistoryIdを使用した同期位置。 |
 | IMAP rows / Known labels | IMAPのメールレコード数 / 把握済みのラベル数 | IMAP由来のメールレコード数と把握済みラベル数。画面上の行数ではない。 |
 | Gmail API parity / Outlook Graph parity | Gmail APIとIMAPの対応状況 / Outlook GraphとIMAPの対応状況 | 各APIとIMAPのメール・フォルダーの対応状況。 |
-| Parity delta / Parity status | メール件数の差 / 対応状態 | APIまたはGraph側とIMAP側のメール件数の差、および対応状態。 |
+| Parity delta / Parity status | メール件数の差 / 状態 | APIまたはGraph側とIMAP側のメール件数の差、および診断対象の状態。Readyは「正常」、Repairは「修復が必要」。 |
 | Mutation queue / Queued mutations | ラベル変更キュー / ラベル変更の実行待ち | ラベル変更のキューと実行待ち件数。Mutationはラベルやメール状態を変更する処理で、対象に応じて訳す。 |
 | Scanned / Skipped identity | スキャン済み / スキップ数 | 直近同期の走査数／プロバイダー処理のスキップ数。後者は識別子不足以外のスキップも集計する。 |
 | Not found / Not found remotely | 見つからなかったメール / 接続先で見つからなかったメール | 直近同期／直近プロバイダー処理の集計に応じて使い分ける。 |
@@ -581,3 +581,12 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Passkey with PIN or biometrics | PINまたは生体認証を使ったパスキー | PINまたは生体認証を伴うパスキーによる認証状態。 |
 | Without authenticator app | 認証アプリ不使用 | セッション履歴で英語UIが表す認証アプリ使用有無の状態。パスキー未使用や単一要素認証の一般的な同義語にはしない。`server.session.two_factor` は後続翻訳時に対となる表現を検討する。 |
 | Unknown browser or device | 不明なブラウザーまたはデバイス | セッションの利用元を示す情報がない場合の代替表示。 |
+
+## 中間実機検証後の表示上の確定訳
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Selected calendars | 同期するカレンダー | 同期対象の選択。表示対象との区別を保つ。 |
+| Final status / Current run provider activity | 結果 / プロバイダー別の実行結果 | プロフィール画像診断の絞り込み項目／現在または直近の実行結果。 |
+| No reading pane / Infinite scroll | 分割なし / 自動読み込み | それぞれ画面配置とスクロール方式の選択肢。Reading pane一般の確定訳は「メール閲覧領域」を維持する。 |
+| Test and save / Test and create | 接続テストと保存 / 接続テストと追加 | 接続ウィザードの工程名。 |
