@@ -477,7 +477,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 
 | English / context | 日本語 | Usage |
 |---|---|---|
-| Administrative action / administration history | 管理者操作 / 管理者操作履歴 | 管理者が行った変更とその記録を指す。セキュリティイベントの履歴とは区別する。 |
+| Administrative action / administration history | 管理者操作 / 管理者操作履歴 | 管理者向け管理機能の操作・記録を指す。管理者本人の操作だけに限定せず、Gofer自身を主体とするシステム処理も含まれる場合がある。セキュリティイベントの履歴とは区別する。 |
 | Administrator-only authentication page | 管理者専用認証ページ | 管理者だけが利用する独立したナビゲーション先。既存の確定訳と一時的な表記差がある場合は後続候補として記録し、今回遡及変更しない。 |
 | Page / screen / dialog / panel / tab | ページ / 画面 / ダイアログ / パネル / タブ | 独立したWebページ・ナビゲーション先はページ、UI全体・表示領域は画面。残りは実装構造に従う。 |
 | Issue / reissue / revoke an invitation token | 招待トークンを発行 / 再発行 / 無効化 | 新規発行、既存トークンを置き換えて再発行、利用不能にする操作を区別する。 |
@@ -486,3 +486,29 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Individual two-factor requirement / instance-wide two-step policy | 個別認証要件の2要素認証 / 全体認証方針の2段階認証 | 利用者個別にパスキー等の要素条件を課す要件と、全体ポリシーで認証段階を求める設定を実際の要件に基づいて使い分ける。 |
 
 既存確定訳との一時的な不整合や個別修正候補は、承認を得るまで保持し、後続修正候補として記録する。
+
+### 承認済み確定訳の具体例
+
+| 英語原文・用途 | 確定訳 | 用途・適用条件 |
+|---|---|---|
+| Administration（履歴タブ） | 管理者操作 | 履歴タブ名。一般ユーザーの操作と区別する。 |
+| Administrative changes | 管理者操作履歴 | 管理者向け管理機能の操作・記録。管理者本人の操作だけに限定せず、Gofer自身を主体とするシステム処理も含まれる場合がある。 |
+| Administration record settings | 管理者操作履歴の設定 | 管理者操作履歴の保存設定。 |
+| Gofer Admin（専用認証ページ） | Gofer管理者ページ | 管理者専用の独立した認証ページ。 |
+| Sign in to Admin | 管理者ページにサインイン | 管理者専用ページへのサインイン。 |
+| Sign in to Gofer Admin | Gofer管理者ページにサインイン | Gofer管理者ページへのサインイン。 |
+| Use webmail sign-in | 一般ユーザーのサインインページへ | 一般ユーザー向け独立ページへの移動。 |
+| Issue and show token | 招待トークンを発行して表示 | 招待トークンを新たに発行する操作。 |
+| Rotate and show token | 招待トークンを再発行して表示 | 既存の招待トークンを置き換えて発行する操作。 |
+| Invite as | 招待時の役割 | 招待時に指定する役割。 |
+| I saved the invitation | 招待情報を保存しました | 招待情報の保存完了を示す。 |
+| Create / Generate reset token | 再設定トークンを発行 | 再設定に使うトークンを発行する操作。 |
+| Password-reset token created | パスワード再設定トークンを発行しました | パスワード再設定トークンの発行結果。 |
+| Sign-in reset token created | サインイン再設定トークンを発行しました | サインイン再設定トークンの発行結果。 |
+| Verify and sign in | 本人確認してサインイン | 本人確認後にサインインする操作。 |
+| Verify administrator session | 管理者の本人確認 | 管理者本人を追加確認する操作。 |
+| Require two-factor（個別要件） | 2要素認証を必須にする | 個別認証要件。パスキー単独で要件を満たせる場合がある。 |
+| Change two-factor requirement（個別要件） | 2要素認証の必須設定を変更 | 個別利用者に対する要素要件の変更。 |
+| Two-factor sign-in（全体方針） | サインイン時の2段階認証 | システム全体の認証方針における段階を表す。 |
+
+管理者操作関連と認証要件関連の既存確定訳には、未修正の後続レビュー候補が残る。個別候補は研究文書に記録し、承認されるまで辞書や進捗を変更しない。
