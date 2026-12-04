@@ -44745,5 +44745,72 @@
       "review_completed_percent": 45.09
     },
     "notes": "Codexは機能的整合性監査を実施し、固定対象全体の独立翻訳再レビューは未実施。Providerは文脈別にプロバイダーまたは接続したサービスを使用。接続成功文言を統一。I18N-015登録、エラー・警告・JMAPの影響と実機表示は後続調査。P7B-02〜04の維持率はいずれも80%以上で、ChatGPTは現行工程・規模を維持と判断。"
+  },
+  "p7b05_completion": {
+    "batch": "P7B-05",
+    "status": "reviewed",
+    "independent_audit": "PASS",
+    "user_final_approval": true,
+    "translation_start_head": "0e06ee42d63de460d709ee68710780ad7c8fc563",
+    "initial_translation_commit": "458ea86858aefa64a6996f72c0eec522969e8fb8",
+    "final_translation_head": "0e19e1b1a9bad4b4ef85ae9ae309a0d280368392",
+    "keys": 60,
+    "groups": 52,
+    "reviewed": 60,
+    "intentional_english": 0,
+    "context_needed": 0,
+    "first_translation_changed": 13,
+    "first_translation_changed_groups": 12,
+    "first_translation_retained": 47,
+    "first_translation_retained_groups": 40,
+    "retention_percent": 78.33,
+    "group_retention_percent": 76.92,
+    "change_origins": {
+      "user_direct": 1,
+      "user_guided_chatgpt": 10,
+      "chatgpt_independent": 2,
+      "functional_audit": 0
+    },
+    "change_origin_groups": {
+      "user_direct": 1,
+      "user_guided_chatgpt": 9,
+      "chatgpt_independent": 2,
+      "functional_audit": 0
+    },
+    "existing_reviewed_correction": {
+      "key": "admin.contacts.metric.suppressed",
+      "keys": 1,
+      "excluded_from_retention": true
+    },
+    "p7b_cumulative": {
+      "fixed_keys": 1226,
+      "fixed_groups": 1122,
+      "reviewed_keys": 182,
+      "reviewed_groups": 174,
+      "remaining_keys": 1044,
+      "remaining_groups": 948,
+      "completed_batches": 5,
+      "total_batches": 27,
+      "initial_changed": 41,
+      "initial_changed_groups": 40,
+      "initial_retained": 141,
+      "initial_retained_groups": 134,
+      "initial_total": 182,
+      "initial_total_groups": 174,
+      "retention_percent": 77.47,
+      "group_retention_percent": 77.01,
+      "completion_percent": 14.85
+    },
+    "overall": {
+      "untranslated": 4030,
+      "translated": 116,
+      "reviewed": 3486,
+      "intentional_english": 28,
+      "context_needed": 0,
+      "review_completed": 3514,
+      "total": 7660,
+      "review_completed_percent": 45.87
+    },
+    "notes": "Codexは機能的整合性監査を実施、固定対象全体の独立翻訳再レビューは未実施。変更13キー中7キーは既存用語の見直しに伴う。80%未満を品質低下と断定せずChatGPTは工程・規模維持を判断。I18N-016を登録。"
   }
 }
