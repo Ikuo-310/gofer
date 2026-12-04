@@ -1,6 +1,6 @@
 # P7-B 全体の対象調査・翻訳計画案
 
-**状態：独立監査・ユーザー承認待ち。** Bは提案集合であり固定対象ではない。追加候補・translatedレビューは新規翻訳対象に含めない。初回翻訳は承認後に開始し、初回バッチのレビュー実績で後続のサイズを再調整する。
+**状態：限定修正済み、独立再監査・ユーザー最終承認待ち。** 追加12キーの編入はユーザー承認済みだが、P7-B全体の対象は最終確定していない。translated 11は別枠レビュー。初回翻訳は両方の完了後に開始する。
 
 ## 基準・候補集合
 
@@ -8,11 +8,11 @@
 - 調査時の翻訳HEAD `eea8242f365489e3d3b41a5a977c495607229d29`、調査開始HEAD `c1225a2fd0ef317f7876f8f7473b4f7e89a62543`。両worktreeは開始時クリーン、リモートHEADと一致。
 - P6残存分類の未翻訳B 737と、P7-A1〜A12でBに延期した483を和集合にした1,220キー。両集合の重複0、現行進捗untranslated 1,220。P7-A12はJSONがないため確定済みMarkdownの208行から抽出した。
 - P6分類のtranslated B 11は別枠レビューとし、上の1,220にも初回翻訳維持率にも含めない。P6-B 813、P6-C 350およびP7-A固定A 1,769との重複は0。歴史的分類・実績を変更しない。
-- 1,220＝B候補 1214＋C延期候補 6＋D延期候補 0。重要操作という理由だけでDにせず、条件が短文と呼び出し元から把握できるものはBで周辺文脈と扱う。追加候補12はこの式の外。
+- 元の1,220＝B候補1,214＋C延期6＋D延期0。ユーザー承認済みの追加12（旧C 11・旧D 1）を別由来としてBに編入し、検討総数1,232＝B候補1,226＋C 6＋D 0。重要操作という理由だけでDにせず、条件が明確なものは関連文脈と扱う。
 
 ## キー台帳・分類方法
 
-[P7B_SCOPE.json](P7B_SCOPE.json) の `entries` が1,220キーの一覧。各行に由来、英語原文、現在状態、領域・小領域、B/C判断、キー直接参照 `refs`、英語原文一致箇所 `source_refs`、プレースホルダー、複数形の対、関連する既存確定訳の参照候補、グループ・主担当バッチを収める。`source_refs` は文字列一致であり呼び出し・表示の証明ではない。既存確定訳も原文一致だけで流用しない。参照不在は未使用の証明ではない。
+[P7B_SCOPE.json](P7B_SCOPE.json) の `entries` が元の1,220キーと追加12キーの一覧。各行に由来、英語原文、現在状態、領域・小領域、B/C判断、キー直接参照 `refs`、英語原文一致箇所 `source_refs`、プレースホルダー、複数形の対、関連する既存確定訳の参照候補、グループ・主担当バッチを収める。`source_refs` は文字列一致であり呼び出し・表示の証明ではない。既存確定訳も原文一致だけで流用しない。参照不在は未使用の証明ではない。
 
 機能と表示役割を優先し、短い状態・説明・入力検証・操作結果・エラーはBとする。意味や表示条件を特定できず、短い原文だけでは用途を判断できないものはC。下記のCにはサーバー変換表のみで発生源を追えないものも含む。特定できなかった理由は台帳に残し、実装の削除や未使用の確定はしない。
 
@@ -25,21 +25,63 @@
 | `server.error.invalid_calendar_date` | C | 静的な使用箇所・表示条件を特定できず、短い原文だけでは対象や用途の確定が難しい。動的生成と呼び出し元を後続で確認する。 |
 | `server.error.invalid_calendar_month` | C | 静的な使用箇所・表示条件を特定できず、短い原文だけでは対象や用途の確定が難しい。動的生成と呼び出し元を後続で確認する。 |
 
+## 独立監査への対応と33キー再調査
+
+独立監査では元の1,220キーの集合・辞書・進捗・全体順序・バッチ規模に問題はなかった。P7B-01の14キーについて機能境界の誤りを修正し、`server_text.go` の変換表・パターンだけが参照されていた33キーを再調査した。結果は**B維持33、C延期0**。変換表の登録自体は使用の証明とせず、発生経路が見つからない場合も対象・条件が原文から明確ならBを維持した。既存C 6は対象・表示条件を特定できない曖昧な語句として区別する。各キーの根拠は以下とJSONの `reinvestigation` に記録する。
+
+| キー | 判断 | 根拠 | 確認箇所 |
+| --- | --- | --- | --- |
+| `server.import.message_files.one` | B | serverTextの複数形パターンと取込元名。パスへの連結を確認する。 | `internal/handler/mail_import.go:242` |
+| `server.import.message_files.other` | B | serverTextの複数形パターンと取込フォルダー名。パスへの連結を確認する。 | `internal/handler/mail_import.go:345` |
+| `server.text.add_at_least_one_action` | B | ルールに操作がない入力検証。sentenceで文にして表示する。 | `internal/mailrules/mailrules.go:239` |
+| `server.text.add_at_least_one_condition` | B | ルールに条件がない入力検証。sentenceで文にして表示する。 | `internal/mailrules/mailrules.go:228` |
+| `server.text.add_who_to_forward_the_invitation_to` | B | 招待の転送先が未入力の場合。 | `internal/handler/calendar_forward.go:68` |
+| `server.text.cancelled_events_cannot_be_deleted_in_gofer` | B | 発生元未特定。キャンセル済み予定をGoferで削除できない条件・対象は原文から明確でB維持。 | `internal/handler/server_text.go:332` |
+| `server.text.choose_the_accounts_the_rule_is_for` | B | 適用アカウント未選択のルール入力検証。 | `internal/mailrules/mailrules.go:214` |
+| `server.text.couldnt_load_folder_appearance` | B | writeFolderErrorが「Couldn't load folder appearance.」を組み立ててserverTextに渡す（internal/handler/folder_manage.go:71）。 | `internal/handler/folder_appearance.go` |
+| `server.text.couldnt_load_tag_appearance` | B | writeFolderErrorが「Couldn't load tag appearance.」を組み立ててserverTextに渡す（internal/handler/folder_manage.go:71）。 | `internal/handler/tag_appearance.go` |
+| `server.text.couldnt_load_view_appearance` | B | writeFolderErrorが「Couldn't load view appearance.」を組み立ててserverTextに渡す（internal/handler/folder_manage.go:71）。 | `internal/handler/folder_appearance.go` |
+| `server.text.choose_the_categories_to_remove` | B | ルールのカテゴリ削除で対象が未選択の場合。sentenceで文を組み立てる。 | `internal/handler/mail_rules.go:710` |
+| `server.text.couldnt_save_folder_appearance` | B | writeFolderErrorが「Couldn't save folder appearance.」を組み立ててserverTextに渡す（internal/handler/folder_manage.go:71）。 | `internal/handler/folder_appearance.go` |
+| `server.text.couldnt_save_tag_appearance` | B | writeFolderErrorが「Couldn't save tag appearance.」を組み立ててserverTextに渡す（internal/handler/folder_manage.go:71）。 | `internal/handler/tag_appearance.go` |
+| `server.text.couldnt_save_view_appearance` | B | writeFolderErrorが「Couldn't save view appearance.」を組み立ててserverTextに渡す（internal/handler/folder_manage.go:71）。 | `internal/handler/folder_appearance.go` |
+| `server.text.every_condition_needs_something_to_compare_with` | B | 各ルール条件の比較値を検証する。 | `internal/mailrules/mailrules.go:295` |
+| `server.text.give_the_folder_a_name` | B | フォルダー名を検証する拒否。 | `internal/handler/folder_manage.go:111` |
+| `server.text.give_the_rule_a_name` | B | ルール名未入力の検証。 | `internal/mailrules/mailrules.go:217` |
+| `server.text.invalid_forward_form_reopen_the_invitation` | B | 招待転送フォームが不正な場合。 | `internal/handler/calendar_forward.go:54` |
+| `server.text.you_can_have_at_most_500_rules` | B | ルール件数上限エラーをsentenceで文章化する。 | `internal/storage/mail_rules.go:53` |
+| `server.error.choose_a_writable_caldav_calendar` | B | 招待取込先の書き込み可能なCalDAVカレンダーを求める。 | `internal/handler/calendar_invitation_import.go:249` |
+| `server.error.configure_smtp_before_inviting_guests` | B | ゲスト招待前にSMTP設定を求める。 | `internal/handler/calendar_meeting_caldav.go:53` |
+| `server.error.contact_isnt_in_the_trash` | B | 選択連絡先がゴミ箱にない状態。 | `internal/handler/contact_trash.go:25` |
+| `server.error.gmail_message_not_found` | B | Gmail側のメッセージが見つからないエラー。 | `internal/mail/provider_labels.go:544` |
+| `server.error.invalid_contact_avatar` | B | 連絡先の画像データを検証する。 | `internal/handler/handler.go:1430` |
+| `server.error.invalid_contact_avatar_action` | B | 連絡先画像の操作指定を検証する。 | `internal/handler/handler.go:1424` |
+| `server.error.invalid_vcard_import_alt` | B | 小文字版の発生元は未特定。大文字版は取込時のファイル／形式検証で、原文の対象と失敗条件は明確。 | `internal/handler/contact_import.go:105` |
+| `server.error.missing_vcard_file_alt` | B | 小文字版の発生元は未特定。大文字版は取込時のファイル／形式検証で、原文の対象と失敗条件は明確。 | `internal/handler/contact_import.go:105` |
+| `server.error.no_inbox_folder_found` | B | 迷惑メール操作の戻し先となる受信トレイが見つからない。 | `internal/handler/spam.go:185` |
+| `server.error.no_invitation_to_forward` | B | 転送可能な招待が存在しない。 | `internal/handler/calendar_forward.go:212` |
+| `server.error.outlook_message_not_found` | B | Outlook側のメッセージが見つからないエラー。 | `internal/mail/provider_labels.go:1135` |
+| `server.text.caldav_server_url_is_required` | B | CalDAV接続先URLの必須検証。 | `internal/handler/caldav_calendar.go:23` |
+| `server.text.carddav_base_url_is_required` | B | CardDAVのベースURLの必須検証。 | `internal/handler/carddav_contacts.go:1747` |
+| `server.text.jmap_session_url_is_required` | B | JMAPアカウントのセッションURLの必須検証。 | `internal/config/accounts.go:649` |
+
+P7B-01の14キーは、メール作成の自動保存3をP7B-17、メールリンク登録2をP7B-18、アカウント間転送9をP7B-21へ移した。さらに既存資料と実装の重点確認で13キーを修正した。署名管理6をP7B-02→17、取込ファイル件数2を02→21、同期フォルダー検証・保存2を01→15、連絡先画像検証2を25→08、JMAP接続URL必須1を20→04へ移した。P6-Bで確立したアカウント間転送とメール一覧の境界を継承する。自動保存条件は同じ値を初期描画とJS更新で表示するため、単複ペアと条件なしの2組について既存グループをそれぞれ統合した（`internal/views/settings_labels.go:33`、`assets/js/settings-page.js:19`）。
+
 ## 機能領域別候補
 
 | 領域 | B | C | Bのグループ数 |
 | --- | ---: | ---: | ---: |
-| メール・フォルダー | 61 | 0 | 57 |
-| アカウント接続・差出人 | 84 | 0 | 84 |
-| 連絡先・アドレス帳 | 213 | 0 | 184 |
-| カレンダー・予定・招待 | 262 | 2 | 256 |
-| 同期・処理結果 | 110 | 1 | 103 |
+| メール・フォルダー | 37 | 0 | 37 |
+| アカウント接続・差出人 | 85 | 0 | 85 |
+| 連絡先・アドレス帳 | 215 | 0 | 186 |
+| カレンダー・予定・招待 | 273 | 2 | 267 |
+| 同期・処理結果 | 112 | 1 | 105 |
 | メールルール | 44 | 0 | 37 |
-| 設定・外観・通知 | 103 | 0 | 98 |
+| 設定・外観・通知 | 114 | 0 | 105 |
 | セキュリティ・認証 | 86 | 1 | 83 |
-| データ移行・入出力 | 57 | 0 | 41 |
+| データ移行・入出力 | 68 | 0 | 50 |
 | 管理・ユーザー | 100 | 2 | 86 |
-| 管理診断・運用 | 85 | 0 | 75 |
+| 管理診断・運用 | 83 | 0 | 73 |
 | 共通操作・情報 | 9 | 0 | 8 |
 
 メール・フォルダーは一覧・閲覧・操作結果とP6-Bの確定用語、アカウントは接続・差出人とP7-A4の確定訳、連絡先はP7-A1、予定はP7-A2、同期はP7-A7を参照する。ルールはP7-A6、設定はP7-A3、認証はP7-A8・A12、移行はP7-A9、管理・診断はP7-A11の訳と操作対象を継承する。中間実機検証で修正された「待機中」「同期するカレンダー」「結果」等は現行辞書を参照する。
@@ -63,54 +105,89 @@
 
 | 順序 | 領域・作業単位 | キー | グループ | 原文文字数 | 負荷 |
 | --- | --- | ---: | ---: | ---: | --- |
-| P7B-01 | メール・フォルダー：フォルダー・ラベル・メール表示・操作 | 43 | 41 | 1050 | 中 |
-| P7B-02 | メール・フォルダー：メール表示・操作 | 18 | 16 | 368 | 中 |
+| P7B-01 | メール・フォルダー：フォルダー・ラベル・メール表示・操作 | 27 | 27 | 692 | 中 |
+| P7B-02 | メール・フォルダー：メール表示・操作 | 10 | 10 | 185 | 中 |
 | P7B-03 | アカウント接続・差出人：アカウント削除・差出人・署名・接続・設定 | 55 | 55 | 1329 | 中 |
-| P7B-04 | アカウント接続・差出人：接続・設定 | 29 | 29 | 821 | 中 |
+| P7B-04 | アカウント接続・差出人：接続・設定・JMAP接続設定 | 30 | 30 | 849 | 中 |
 | P7B-05 | 連絡先・アドレス帳：削除・ゴミ箱・取込・出力 | 60 | 52 | 1462 | 中 |
 | P7B-06 | 連絡先・アドレス帳：同期・接続 | 61 | 55 | 1273 | 中 |
 | P7B-07 | 連絡先・アドレス帳：同期・接続・連絡先表示・編集 | 66 | 55 | 1362 | 中 |
-| P7B-08 | 連絡先・アドレス帳：連絡先表示・編集 | 26 | 22 | 576 | 中 |
+| P7B-08 | 連絡先・アドレス帳：連絡先表示・編集・連絡先画像 | 28 | 24 | 627 | 中 |
 | P7B-09 | カレンダー・予定・招待：カレンダー接続・入出力 | 44 | 42 | 1277 | 中 |
 | P7B-10 | カレンダー・予定・招待：カレンダー表示・更新 | 54 | 53 | 1351 | 中 |
-| P7B-11 | カレンダー・予定・招待：招待・回答・送信状態 | 55 | 54 | 1514 | 中 |
+| P7B-11 | カレンダー・予定・招待：招待・回答・送信状態 | 66 | 65 | 2320 | 高 |
 | P7B-12 | カレンダー・予定・招待：予定の作成・変更 | 57 | 55 | 1212 | 中 |
 | P7B-13 | カレンダー・予定・招待：予定の作成・変更 | 52 | 52 | 1574 | 中 |
 | P7B-14 | 同期・処理結果：操作の再試行・同期・結果 | 61 | 55 | 1437 | 中 |
-| P7B-15 | 同期・処理結果：同期・結果 | 49 | 48 | 1114 | 中 |
+| P7B-15 | 同期・処理結果：同期・結果・同期対象フォルダー設定 | 51 | 50 | 1162 | 中 |
 | P7B-16 | メールルール：メールルール | 44 | 37 | 944 | 中 |
-| P7B-17 | 設定・外観・通知：署名・通知・表示・一般設定 | 59 | 55 | 1463 | 中 |
-| P7B-18 | 設定・外観・通知：表示・一般設定 | 44 | 43 | 1046 | 中 |
+| P7B-17 | 設定・外観・通知：署名・通知・表示・一般設定・メール作成の自動保存設定・署名設定 | 68 | 60 | 1653 | 高 |
+| P7B-18 | 設定・外観・通知：表示・一般設定・メールリンク設定 | 46 | 45 | 1103 | 中 |
 | P7B-19 | セキュリティ・認証：サインイン・権限 | 57 | 55 | 1629 | 高 |
-| P7B-20 | セキュリティ・認証：サインイン・権限・セッション・認証方法 | 29 | 28 | 933 | 高 |
-| P7B-21 | データ移行・入出力：プロフィール・メール移行・取込 | 44 | 31 | 1040 | 高 |
+| P7B-20 | セキュリティ・認証：サインイン・権限・セッション・認証方法・セッション履歴 | 29 | 28 | 934 | 高 |
+| P7B-21 | データ移行・入出力：プロフィール・メール移行・取込・アカウント間メール移行・メール取込 | 55 | 40 | 1286 | 高 |
 | P7B-22 | データ移行・入出力：出力 | 13 | 10 | 271 | 高 |
 | P7B-23 | 管理・ユーザー：グループ・ユーザー・招待 | 53 | 46 | 1307 | 高 |
 | P7B-24 | 管理・ユーザー：管理設定 | 47 | 40 | 1333 | 高 |
-| P7B-25 | 管理診断・運用：プロフィール画像診断 | 39 | 34 | 1071 | 高 |
+| P7B-25 | 管理診断・運用：プロフィール画像診断 | 37 | 32 | 1020 | 高 |
 | P7B-26 | 管理診断・運用：運用・同期診断・連絡先診断 | 46 | 41 | 1186 | 高 |
 | P7B-27 | 共通操作・情報：共通操作・情報 | 9 | 8 | 160 | 中 |
 
 依存はJSONの各バッチに領域単位で記録。関連領域の確定用語を参照し、未処理の共有キーは主担当の順序・参照先を確認する。実装条件の調査が膨らむ場合は分割し、警告や成功／失敗の対を切り離さない。初回バッチの作業時間、英日対訳行数、ユーザー・ChatGPTレビューの指摘量、実装調査の残件を記録し、2回目以降の規模へ反映する。
 
-## C・Dからの追加候補（未編入）
+## 変更バッチの新旧比較
 
-予定通知のラベルと説明は同じ表示行で状態に応じて選択される。セッション履歴の認証アプリ使用状態はP7-A12の `server.session.single_factor` と対になる。次の12キーはP6でC/Dに置かれた現在未翻訳の候補であり、P7-Bへの追加には独立監査とユーザー承認が必要。Dの再送重複警告は意味と影響を省略しない。候補数・バッチ数には入れていない。
+27バッチの順序・境界は維持。追加説明を同じ予定通知バッチに置いたためP7B-11は長文と重要な警告が増え「高」、署名等を移したP7B-17も原文量により「高」とする。P7B-11はレビュー時に状態ごとに分けて確認できるが、対応するラベルと説明は一緒に扱う。
 
-| 追加候補 | 旧分類 | 根拠 |
-| --- | --- | --- |
-| `server.msg.no_email_delivery_record_your_calendar_server` | C | 同じ予定通知画面の送信記録がない場合の説明。追加には別途承認が必要。 |
-| `server.msg.not_sent_check_this_account_s_sending` | C | 候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。 |
-| `server.msg.it_may_already_have_been_sent_check` | D | 候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。 |
-| `server.msg.this_queued_delivery_was_canceled` | C | 候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。 |
-| `server.msg.verifying_the_sender_and_current_meeting_before` | C | 候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。 |
-| `server.msg.sender_verification_is_temporarily_unavailable_the_guest` | C | 候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。 |
-| `server.msg.guest_reply_could_not_be_verified` | C | 同じ予定通知画面の参加者返信検証結果ラベル。追加には別途承認が必要。 |
-| `server.msg.the_email_s_sender_could_not_be` | C | 候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。 |
-| `server.msg.the_calendar_update_could_not_be_confirmed` | C | 候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。 |
-| `server.msg.the_reply_is_outdated_the_meeting_changed` | C | 候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。 |
-| `server.msg.the_response_was_confirmed_on_the_calendar` | C | 候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。 |
-| `server.session.two_factor` | C | P7-A12確定済み single_factor と対になる状態表示。 |
+| バッチ | キー数 | グループ数 | 原文文字数 | 負荷 |
+| --- | ---: | ---: | ---: | --- |
+| P7B-01 | 43 → 27 | 41 → 27 | 1050 → 692 | 中 → 中 |
+| P7B-02 | 18 → 10 | 16 → 10 | 368 → 185 | 中 → 中 |
+| P7B-04 | 29 → 30 | 29 → 30 | 821 → 849 | 中 → 中 |
+| P7B-08 | 26 → 28 | 22 → 24 | 576 → 627 | 中 → 中 |
+| P7B-11 | 55 → 66 | 54 → 65 | 1514 → 2320 | 中 → 高 |
+| P7B-15 | 49 → 51 | 48 → 50 | 1114 → 1162 | 中 → 中 |
+| P7B-17 | 59 → 68 | 55 → 60 | 1463 → 1653 | 中 → 高 |
+| P7B-18 | 44 → 46 | 43 → 45 | 1046 → 1103 | 中 → 中 |
+| P7B-20 | 29 → 29 | 28 → 28 | 933 → 934 | 高 → 高 |
+| P7B-21 | 44 → 55 | 31 → 40 | 1040 → 1286 | 高 → 高 |
+| P7B-25 | 39 → 37 | 34 → 32 | 1071 → 1020 | 高 → 高 |
+
+## 旧C・Dから承認を受けて編入した12キー
+
+ユーザーは12キーのP7-B編入を承認した。元の1,220キーとは別由来で記録し、歴史的分類は変更しない。11キーを予定通知・招待返信のP7B-11、`server.session.two_factor` をP7-A12確定済み `server.session.single_factor`「認証アプリ不使用」と対になるP7B-20へ編入する。P7-B全体は再監査と最終承認待ち。
+
+| キー | 歴史的分類 | 担当案 | 使用箇所 |
+| --- | --- | --- | --- |
+| `server.msg.no_email_delivery_record_your_calendar_server` | C | P7B-11 | `internal/handler/calendar_delivery.go:29` |
+| `server.msg.not_sent_check_this_account_s_sending` | C | P7B-11 | `internal/handler/calendar_delivery.go:79` |
+| `server.msg.it_may_already_have_been_sent_check` | D | P7B-11 | `internal/handler/calendar_delivery.go:82` |
+| `server.msg.this_queued_delivery_was_canceled` | C | P7B-11 | `internal/handler/calendar_delivery.go:85` |
+| `server.msg.verifying_the_sender_and_current_meeting_before` | C | P7B-11 | `internal/handler/calendar_delivery.go:102` |
+| `server.msg.sender_verification_is_temporarily_unavailable_the_guest` | C | P7B-11 | `internal/handler/calendar_delivery.go:105` |
+| `server.msg.guest_reply_could_not_be_verified` | C | P7B-11 | `internal/handler/calendar_delivery.go:107` |
+| `server.msg.the_email_s_sender_could_not_be` | C | P7B-11 | `internal/handler/calendar_delivery.go:108` |
+| `server.msg.the_calendar_update_could_not_be_confirmed` | C | P7B-11 | `internal/handler/calendar_delivery.go:111` |
+| `server.msg.the_reply_is_outdated_the_meeting_changed` | C | P7B-11 | `internal/handler/calendar_delivery.go:114` |
+| `server.msg.the_response_was_confirmed_on_the_calendar` | C | P7B-11 | `internal/handler/calendar_delivery.go:117` |
+| `server.session.two_factor` | C | P7B-20 | `internal/handler/security_sessions.go:137` |
+
+同一画面の送信記録なしの説明を除き、以下の状態ラベルと説明を一体でレビューする。再送重複警告（旧D）は、送信済みの可能性、送信済みの確認、再送による重複の影響と利用者の対応を省略しない。
+
+| 状態ラベル | 対応する説明 |
+| --- | --- |
+| `server.delivery.invitation.queued / server.delivery.cancellation.queued` | `server.msg.waiting_to_send_temporary_failures_retry_automatically` |
+| `server.delivery.invitation.sending / server.delivery.cancellation.sending` | `server.msg.delivery_is_in_progress` |
+| `server.delivery.invitation.sent / server.delivery.cancellation.sent` | `server.msg.accepted_by_the_sending_mail_server` |
+| `server.delivery.invitation.failed / server.delivery.cancellation.failed` | `server.msg.not_sent_check_this_account_s_sending` |
+| `server.delivery.invitation.uncertain / server.delivery.cancellation.uncertain` | `server.msg.it_may_already_have_been_sent_check` |
+| `server.delivery.invitation.canceled / server.delivery.cancellation.canceled` | `server.msg.this_queued_delivery_was_canceled` |
+| `server.msg.processing_guest_reply` | `server.msg.verifying_the_sender_and_current_meeting_before` |
+| `server.msg.reply_verification_waiting_to_retry` | `server.msg.sender_verification_is_temporarily_unavailable_the_guest` |
+| `server.msg.guest_reply_could_not_be_verified` | `server.msg.the_email_s_sender_could_not_be` |
+| `server.msg.guest_reply_waiting_to_retry` | `server.msg.the_calendar_update_could_not_be_confirmed` |
+| `server.msg.guest_reply_not_applied` | `server.msg.the_reply_is_outdated_the_meeting_changed` |
+| `server.msg.guest_reply_processed` | `server.msg.the_response_was_confirmed_on_the_calendar` |
 
 ## translated 11キー：別枠レビュー
 
@@ -133,7 +210,7 @@
 ## 実装上の注意・後続確認
 
 1. `internal/handler/server_text.go:17` は既知の英語を完全一致・パターン・接頭辞で翻訳し、未知の外部サービス文言は元のまま返す。既知のGofer内部エラーと外部プロバイダーの自由文、翻訳可能性と実際の応答経路を混同しない。Go初期描画、HTTP/JSON、JS・htmx更新の両方を各機能のレビュー時に追跡する。
-2. `internal/handler/calendar_delivery.go:28` は invitation／cancellationと状態を組み合わせ、同じ行に説明を付ける。送信サーバー受理は配送完了の保証ではない。uncertainと失敗、待機通知の取消と予定取消、返信確認と予定反映を区別する。追加候補が未承認の間は説明文を勝手に対象へ編入しない。
+2. `internal/handler/calendar_delivery.go:28` は invitation／cancellationと状態を組み合わせ、同じ行に説明を付ける。送信サーバー受理は配送完了の保証ではない。uncertainと失敗、待機通知の取消と予定取消、返信確認と予定反映を区別する。承認を受けて編入した説明文は対応するラベルと一緒に扱う。
 3. `internal/views/calendar_event.go:229` は参加者の状態別件数を ` · ` で連結する。`assets/js/app.js:14236` は同期結果を文単位で連結する。数字の整形と単位、句点と空白、日付・期間の種類を確認し、結合後の自然さを検討する。動的生成には上記のほか管理者一括操作、連絡先列、ルール状態、設定見出しがある。
 4. 認証・権限、削除・取消、保存後のワーカー失敗、複数アカウント、復旧コード、外部サービス由来の障害では対象、前提、制限、可逆性、何が既に保存されたかを落とさない。P7-Aの見出し・操作名と齟齬を生む既存確定訳を発見したら修正候補として別記し、この調査では変更しない。
 5. 既知の `assets/js/app.js:22091` はアップロードの理由を英語の正規表現で分岐する。翻訳済みサーバー理由が流れると分類・案内が変わる可能性があり、未知の外部理由が英語のまま残る問題とは別。送信状態APIの `LastError`／`SentCopyLastError` は翻訳経路を通らない場合がある。詳細はP6-C調査を参照する。
@@ -145,6 +222,6 @@
 
 ## 検証と次工程
 
-Node.jsで候補集合をP6・P7-Aから再構築し、737／483の非重複と1,220の完全性、B・C・Dの排他性、領域・グループ・バッチの重複・漏れ、各集計値を検証した。英日辞書7,660キーの一致、候補全件のuntranslated・英日同値、全P7-A固定1,769の確定状態とP6-B／P6-C固定集合との非重複、プレースホルダー・複数形の対、translated 11と追加12の分離を確認した。正規進捗スクリプトのvalidate／reportは成功し、全体はuntranslated 4,212、translated 116、reviewed 3,304、intentional_english 28、context_needed 0。JSONは構文解析し、キー数・文字数・グループ数を照合した。
+Node.jsで元の候補集合をP6・P7-Aから再構築し、737／483の非重複と1,220の完全性、承認済み追加12との独立性、B・C・Dの排他性、領域・グループ・バッチの重複・漏れ、各集計値を検証した。英日辞書7,660キーの一致、候補全件のuntranslated・英日同値、全P7-A固定1,769の確定状態とP6-B／P6-C固定集合との非重複、プレースホルダー・複数形の対、translated 11を別枠に維持し、追加12を承認済み対象として重複なく編入した。正規進捗スクリプトのvalidate／reportは成功し、全体はuntranslated 4,212、translated 116、reviewed 3,304、intentional_english 28、context_needed 0。JSONは構文解析し、キー数・文字数・グループ数を照合した。元の候補B 1,214と追加12の計1,226キーが全件reviewedまたはintentional_englishになった場合、現行確定3,332から4,558／7,660（59.50%）となる見込み。translated 11のレビュー確定や他工程の進捗は含まない。
 
-ChatGPTによるGitHub上の独立監査とユーザー承認の両方が完了するまで、この分類・グループ・順序・追加候補は案として扱う。承認後も初回翻訳を別工程として開始する。
+修正後のChatGPTによるGitHub上の独立再監査とユーザー最終承認の両方が完了するまで、P7-B全体の分類・グループ・順序は案として扱う。承認後も初回翻訳を別工程として開始する。

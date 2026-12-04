@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "provisional_awaiting_independent_review_and_user_approval",
+  "status": "revised_awaiting_independent_reaudit_and_final_user_approval",
   "base": {
     "release": "v0.26.0",
     "commit": "e7c193c3a5cb9b0c00a00d638c3e520c235a4491",
@@ -12,44 +12,47 @@
     "candidate": 1220,
     "p6_untranslated_B": 737,
     "p7a_deferred_B": 483,
-    "B": 1214,
+    "original_B": 1214,
+    "additional_approved": 12,
+    "B": 1226,
     "C": 6,
     "D": 0,
+    "total_considered": 1232,
     "translated_review": 11,
     "additional_candidates": 12,
-    "groups": 1112,
+    "groups": 1122,
     "batches": 27
   },
   "areas": {
     "mail": {
       "title": "メール・フォルダー",
-      "B": 61,
+      "B": 37,
       "C": 0,
-      "groups": 57
+      "groups": 37
     },
     "accounts": {
       "title": "アカウント接続・差出人",
-      "B": 84,
+      "B": 85,
       "C": 0,
-      "groups": 84
+      "groups": 85
     },
     "contacts": {
       "title": "連絡先・アドレス帳",
-      "B": 213,
+      "B": 215,
       "C": 0,
-      "groups": 184
+      "groups": 186
     },
     "calendar": {
       "title": "カレンダー・予定・招待",
-      "B": 262,
+      "B": 273,
       "C": 2,
-      "groups": 256
+      "groups": 267
     },
     "sync": {
       "title": "同期・処理結果",
-      "B": 110,
+      "B": 112,
       "C": 1,
-      "groups": 103
+      "groups": 105
     },
     "rules": {
       "title": "メールルール",
@@ -59,9 +62,9 @@
     },
     "settings": {
       "title": "設定・外観・通知",
-      "B": 103,
+      "B": 114,
       "C": 0,
-      "groups": 98
+      "groups": 105
     },
     "security": {
       "title": "セキュリティ・認証",
@@ -71,9 +74,9 @@
     },
     "transfer": {
       "title": "データ移行・入出力",
-      "B": 57,
+      "B": 68,
       "C": 0,
-      "groups": 41
+      "groups": 50
     },
     "admin": {
       "title": "管理・ユーザー",
@@ -83,9 +86,9 @@
     },
     "diagnostics": {
       "title": "管理診断・運用",
-      "B": 85,
+      "B": 83,
       "C": 0,
-      "groups": 75
+      "groups": 73
     },
     "common": {
       "title": "共通操作・情報",
@@ -6412,7 +6415,7 @@
         "assets/js/app.js:26511"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "transfer",
       "decision": "B",
       "reason": "短文・状態・操作結果・入力検証として、機能単位で周辺文言と一緒に検討する。",
       "placeholders": [
@@ -6424,8 +6427,14 @@
         "js.mail.transfer.duplicates.other"
       ],
       "group_id": "P7B-G0428",
-      "topic": "メール表示・操作",
-      "batch": "P7B-01"
+      "topic": "アカウント間メール移行",
+      "batch": "P7B-21",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-01"
+      },
+      "assignment_reason": "P6-Bの境界に従い、アカウント間転送と扱う。",
+      "shared_with": []
     },
     {
       "key": "js.mail.transfer.duplicates.other",
@@ -6437,7 +6446,7 @@
         "assets/js/app.js:26511"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "transfer",
       "decision": "B",
       "reason": "短文・状態・操作結果・入力検証として、機能単位で周辺文言と一緒に検討する。",
       "placeholders": [
@@ -6449,8 +6458,14 @@
         "js.mail.transfer.duplicates.other"
       ],
       "group_id": "P7B-G0428",
-      "topic": "メール表示・操作",
-      "batch": "P7B-01"
+      "topic": "アカウント間メール移行",
+      "batch": "P7B-21",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-01"
+      },
+      "assignment_reason": "P6-Bの境界に従い、アカウント間転送と扱う。",
+      "shared_with": []
     },
     {
       "key": "js.mobile.syncing",
@@ -8291,15 +8306,21 @@
         "internal/views/mail_to_account.templ:38"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "transfer",
       "decision": "B",
       "reason": "短文・状態・操作結果・入力検証として、機能単位で周辺文言と一緒に検討する。",
       "placeholders": [],
       "reviewed_examples": [],
       "related_plural": [],
       "group_id": "P7B-G0571",
-      "topic": "メール表示・操作",
-      "batch": "P7B-01"
+      "topic": "アカウント間メール移行",
+      "batch": "P7B-21",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-01"
+      },
+      "assignment_reason": "P6-Bの境界に従い、アカウント間転送と扱う。",
+      "shared_with": []
     },
     {
       "key": "own_proxies.none",
@@ -12138,7 +12159,7 @@
       "source_refs": [
         "internal/handler/server_text.go:1397"
       ],
-      "area": "mail",
+      "area": "sync",
       "shared_with": [],
       "decision": "B",
       "reason": "短文・状態・操作結果・入力検証として、機能単位で周辺文言と一緒に検討する。",
@@ -12146,8 +12167,13 @@
       "reviewed_examples": [],
       "related_plural": [],
       "group_id": "P7B-G0875",
-      "topic": "フォルダー・ラベル",
-      "batch": "P7B-01"
+      "topic": "同期対象フォルダー設定",
+      "batch": "P7B-15",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-01"
+      },
+      "assignment_reason": "同期設定の保存と対象フォルダー検証。"
     },
     {
       "key": "server.error.save_subscription_failed",
@@ -12353,10 +12379,11 @@
       "status": "untranslated",
       "refs": [
         "internal/handler/server_text.go:49",
-        "internal/handler/server_text.go:52"
+        "internal/handler/server_text.go:52",
+        "internal/handler/mail_import.go:242"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "transfer",
       "shared_with": [],
       "decision": "B",
       "reason": "短文・状態・操作結果・入力検証として、機能単位で周辺文言と一緒に検討する。",
@@ -12369,8 +12396,19 @@
         "server.import.message_files.other"
       ],
       "group_id": "P7B-G0903",
-      "topic": "メール表示・操作",
-      "batch": "P7B-02"
+      "topic": "メール取込",
+      "batch": "P7B-21",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "serverTextの複数形パターンと取込元名。パスへの連結を確認する。",
+        "reference": "internal/handler/mail_import.go:242",
+        "source_confirmed": true
+      },
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-02"
+      },
+      "assignment_reason": "取込ファイルの件数とフォルダー名を生成する。"
     },
     {
       "key": "server.import.message_files.other",
@@ -12380,10 +12418,11 @@
       "status": "untranslated",
       "refs": [
         "internal/handler/server_text.go:49",
-        "internal/handler/server_text.go:52"
+        "internal/handler/server_text.go:52",
+        "internal/handler/mail_import.go:345"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "transfer",
       "shared_with": [],
       "decision": "B",
       "reason": "短文・状態・操作結果・入力検証として、機能単位で周辺文言と一緒に検討する。",
@@ -12396,8 +12435,19 @@
         "server.import.message_files.other"
       ],
       "group_id": "P7B-G0903",
-      "topic": "メール表示・操作",
-      "batch": "P7B-02"
+      "topic": "メール取込",
+      "batch": "P7B-21",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "serverTextの複数形パターンと取込フォルダー名。パスへの連結を確認する。",
+        "reference": "internal/handler/mail_import.go:345",
+        "source_confirmed": true
+      },
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-02"
+      },
+      "assignment_reason": "取込ファイルの件数とフォルダー名を生成する。"
     },
     {
       "key": "server.msg.accepted_by_the_sending_mail_server",
@@ -12994,7 +13044,8 @@
       "source": "Add at least one action.",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:351"
+        "internal/handler/server_text.go:351",
+        "internal/mailrules/mailrules.go:239"
       ],
       "source_refs": [
         "internal/handler/server_text.go:351"
@@ -13008,7 +13059,13 @@
       "related_plural": [],
       "group_id": "P7B-G0937",
       "topic": "メールルール",
-      "batch": "P7B-16"
+      "batch": "P7B-16",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "ルールに操作がない入力検証。sentenceで文にして表示する。",
+        "reference": "internal/mailrules/mailrules.go:239",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.text.add_at_least_one_condition",
@@ -13017,7 +13074,8 @@
       "source": "Add at least one condition.",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:353"
+        "internal/handler/server_text.go:353",
+        "internal/mailrules/mailrules.go:228"
       ],
       "source_refs": [
         "internal/handler/server_text.go:353"
@@ -13031,7 +13089,13 @@
       "related_plural": [],
       "group_id": "P7B-G0938",
       "topic": "メールルール",
-      "batch": "P7B-16"
+      "batch": "P7B-16",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "ルールに条件がない入力検証。sentenceで文にして表示する。",
+        "reference": "internal/mailrules/mailrules.go:228",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.text.add_who_to_forward_the_invitation_to",
@@ -13040,7 +13104,8 @@
       "source": "Add who to forward the invitation to.",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:681"
+        "internal/handler/server_text.go:681",
+        "internal/handler/calendar_forward.go:68"
       ],
       "source_refs": [
         "internal/handler/server_text.go:681"
@@ -13054,7 +13119,13 @@
       "related_plural": [],
       "group_id": "P7B-G0939",
       "topic": "招待・回答・送信状態",
-      "batch": "P7B-11"
+      "batch": "P7B-11",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "招待の転送先が未入力の場合。",
+        "reference": "internal/handler/calendar_forward.go:68",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.text.calendar_changed_refresh_and_reopen_the_invitation",
@@ -13251,7 +13322,13 @@
       "related_plural": [],
       "group_id": "P7B-G0949",
       "topic": "予定の作成・変更",
-      "batch": "P7B-13"
+      "batch": "P7B-13",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "発生元未特定。キャンセル済み予定をGoferで削除できない条件・対象は原文から明確でB維持。",
+        "reference": "internal/handler/server_text.go:332",
+        "source_confirmed": false
+      }
     },
     {
       "key": "server.text.cancelled_events_cannot_be_edited_in_gofer",
@@ -13552,7 +13629,8 @@
       "source": "Choose the accounts the rule is for.",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:356"
+        "internal/handler/server_text.go:356",
+        "internal/mailrules/mailrules.go:214"
       ],
       "source_refs": [
         "internal/handler/server_text.go:356"
@@ -13566,7 +13644,13 @@
       "related_plural": [],
       "group_id": "P7B-G0964",
       "topic": "メールルール",
-      "batch": "P7B-16"
+      "batch": "P7B-16",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "適用アカウント未選択のルール入力検証。",
+        "reference": "internal/mailrules/mailrules.go:214",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.text.choose_the_files_to_import",
@@ -13795,7 +13879,8 @@
       "source": "Couldn't load folder appearance.",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:652"
+        "internal/handler/server_text.go:652",
+        "internal/handler/folder_appearance.go"
       ],
       "source_refs": [],
       "area": "settings",
@@ -13807,7 +13892,13 @@
       "related_plural": [],
       "group_id": "P7B-G0974",
       "topic": "表示・一般設定",
-      "batch": "P7B-18"
+      "batch": "P7B-18",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "writeFolderErrorが「Couldn't load folder appearance.」を組み立ててserverTextに渡す（internal/handler/folder_manage.go:71）。",
+        "reference": "internal/handler/folder_appearance.go",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.text.couldnt_load_tag_appearance",
@@ -13816,7 +13907,8 @@
       "source": "Couldn't load tag appearance.",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:633"
+        "internal/handler/server_text.go:633",
+        "internal/handler/tag_appearance.go"
       ],
       "source_refs": [],
       "area": "settings",
@@ -13828,7 +13920,13 @@
       "related_plural": [],
       "group_id": "P7B-G0975",
       "topic": "表示・一般設定",
-      "batch": "P7B-18"
+      "batch": "P7B-18",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "writeFolderErrorが「Couldn't load tag appearance.」を組み立ててserverTextに渡す（internal/handler/folder_manage.go:71）。",
+        "reference": "internal/handler/tag_appearance.go",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.text.couldnt_load_view_appearance",
@@ -13837,7 +13935,8 @@
       "source": "Couldn't load view appearance.",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:650"
+        "internal/handler/server_text.go:650",
+        "internal/handler/folder_appearance.go"
       ],
       "source_refs": [],
       "area": "settings",
@@ -13849,7 +13948,13 @@
       "related_plural": [],
       "group_id": "P7B-G0976",
       "topic": "表示・一般設定",
-      "batch": "P7B-18"
+      "batch": "P7B-18",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "writeFolderErrorが「Couldn't load view appearance.」を組み立ててserverTextに渡す（internal/handler/folder_manage.go:71）。",
+        "reference": "internal/handler/folder_appearance.go",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.text.choose_the_categories_to_remove",
@@ -13858,7 +13963,8 @@
       "source": "Choose the categories to remove.",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:361"
+        "internal/handler/server_text.go:361",
+        "internal/handler/mail_rules.go:710"
       ],
       "source_refs": [
         "internal/handler/server_text.go:361"
@@ -13872,7 +13978,13 @@
       "related_plural": [],
       "group_id": "P7B-G0965",
       "topic": "メールルール",
-      "batch": "P7B-16"
+      "batch": "P7B-16",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "ルールのカテゴリ削除で対象が未選択の場合。sentenceで文を組み立てる。",
+        "reference": "internal/handler/mail_rules.go:710",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.text.couldnt_save_folder_appearance",
@@ -13881,7 +13993,8 @@
       "source": "Couldn't save folder appearance.",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:651"
+        "internal/handler/server_text.go:651",
+        "internal/handler/folder_appearance.go"
       ],
       "source_refs": [],
       "area": "settings",
@@ -13893,7 +14006,13 @@
       "related_plural": [],
       "group_id": "P7B-G0977",
       "topic": "表示・一般設定",
-      "batch": "P7B-18"
+      "batch": "P7B-18",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "writeFolderErrorが「Couldn't save folder appearance.」を組み立ててserverTextに渡す（internal/handler/folder_manage.go:71）。",
+        "reference": "internal/handler/folder_appearance.go",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.text.couldnt_save_tag_appearance",
@@ -13902,7 +14021,8 @@
       "source": "Couldn't save tag appearance.",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:632"
+        "internal/handler/server_text.go:632",
+        "internal/handler/tag_appearance.go"
       ],
       "source_refs": [],
       "area": "settings",
@@ -13914,7 +14034,13 @@
       "related_plural": [],
       "group_id": "P7B-G0978",
       "topic": "表示・一般設定",
-      "batch": "P7B-18"
+      "batch": "P7B-18",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "writeFolderErrorが「Couldn't save tag appearance.」を組み立ててserverTextに渡す（internal/handler/folder_manage.go:71）。",
+        "reference": "internal/handler/tag_appearance.go",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.text.couldnt_save_view_appearance",
@@ -13923,7 +14049,8 @@
       "source": "Couldn't save view appearance.",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:649"
+        "internal/handler/server_text.go:649",
+        "internal/handler/folder_appearance.go"
       ],
       "source_refs": [],
       "area": "settings",
@@ -13935,7 +14062,13 @@
       "related_plural": [],
       "group_id": "P7B-G0979",
       "topic": "表示・一般設定",
-      "batch": "P7B-18"
+      "batch": "P7B-18",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "writeFolderErrorが「Couldn't save view appearance.」を組み立ててserverTextに渡す（internal/handler/folder_manage.go:71）。",
+        "reference": "internal/handler/folder_appearance.go",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.text.delegated_meetings_are_not_supported_yet",
@@ -14067,7 +14200,8 @@
       "source": "Every condition needs something to compare with.",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:346"
+        "internal/handler/server_text.go:346",
+        "internal/mailrules/mailrules.go:295"
       ],
       "source_refs": [
         "internal/handler/server_text.go:346"
@@ -14081,7 +14215,13 @@
       "related_plural": [],
       "group_id": "P7B-G0986",
       "topic": "メールルール",
-      "batch": "P7B-16"
+      "batch": "P7B-16",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "各ルール条件の比較値を検証する。",
+        "reference": "internal/mailrules/mailrules.go:295",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.text.give_the_folder_a_name",
@@ -14090,7 +14230,8 @@
       "source": "Give the folder a name.",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:840"
+        "internal/handler/server_text.go:840",
+        "internal/handler/folder_manage.go:111"
       ],
       "source_refs": [
         "internal/handler/server_text.go:840"
@@ -14104,7 +14245,13 @@
       "related_plural": [],
       "group_id": "P7B-G0987",
       "topic": "フォルダー・ラベル",
-      "batch": "P7B-01"
+      "batch": "P7B-01",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "フォルダー名を検証する拒否。",
+        "reference": "internal/handler/folder_manage.go:111",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.text.give_the_rule_a_name",
@@ -14113,7 +14260,8 @@
       "source": "Give the rule a name.",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:355"
+        "internal/handler/server_text.go:355",
+        "internal/mailrules/mailrules.go:217"
       ],
       "source_refs": [
         "internal/handler/server_text.go:355"
@@ -14127,7 +14275,13 @@
       "related_plural": [],
       "group_id": "P7B-G0988",
       "topic": "メールルール",
-      "batch": "P7B-16"
+      "batch": "P7B-16",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "ルール名未入力の検証。",
+        "reference": "internal/mailrules/mailrules.go:217",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.text.gmail_has_labels_instead_of_folders",
@@ -14237,7 +14391,8 @@
       "source": "Invalid forward form. Reopen the invitation.",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:881"
+        "internal/handler/server_text.go:881",
+        "internal/handler/calendar_forward.go:54"
       ],
       "source_refs": [
         "internal/handler/server_text.go:881"
@@ -14251,7 +14406,13 @@
       "related_plural": [],
       "group_id": "P7B-G0996",
       "topic": "招待・回答・送信状態",
-      "batch": "P7B-11"
+      "batch": "P7B-11",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "招待転送フォームが不正な場合。",
+        "reference": "internal/handler/calendar_forward.go:54",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.text.invalid_meeting_request",
@@ -14791,7 +14952,8 @@
       "source": "You can have at most 500 rules.",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:339"
+        "internal/handler/server_text.go:339",
+        "internal/storage/mail_rules.go:53"
       ],
       "source_refs": [
         "internal/handler/server_text.go:339"
@@ -14805,7 +14967,13 @@
       "related_plural": [],
       "group_id": "P7B-G1022",
       "topic": "メールルール",
-      "batch": "P7B-16"
+      "batch": "P7B-16",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "ルール件数上限エラーをsentenceで文章化する。",
+        "reference": "internal/storage/mail_rules.go:53",
+        "source_confirmed": true
+      }
     },
     {
       "key": "settings.account.service.calendar_on",
@@ -14977,7 +15145,7 @@
         "internal/views/settings_labels.go:45"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "settings",
       "decision": "B",
       "reason": "短文・状態・操作結果・入力検証として、機能単位で周辺文言と一緒に検討する。",
       "placeholders": [
@@ -14988,9 +15156,15 @@
         "settings.compose.autosave.conditions.one",
         "settings.compose.autosave.conditions.other"
       ],
-      "group_id": "P7B-G1041",
-      "topic": "フォルダー・ラベル",
-      "batch": "P7B-01"
+      "group_id": "P7B-G0474",
+      "topic": "メール作成の自動保存設定",
+      "batch": "P7B-17",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-01"
+      },
+      "assignment_reason": "初期描画の自動保存設定ラベル。",
+      "shared_with": []
     },
     {
       "key": "settings.compose.autosave.conditions.other",
@@ -15002,7 +15176,7 @@
         "internal/views/settings_labels.go:45"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "settings",
       "decision": "B",
       "reason": "短文・状態・操作結果・入力検証として、機能単位で周辺文言と一緒に検討する。",
       "placeholders": [
@@ -15013,9 +15187,15 @@
         "settings.compose.autosave.conditions.one",
         "settings.compose.autosave.conditions.other"
       ],
-      "group_id": "P7B-G1041",
-      "topic": "フォルダー・ラベル",
-      "batch": "P7B-01"
+      "group_id": "P7B-G0474",
+      "topic": "メール作成の自動保存設定",
+      "batch": "P7B-17",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-01"
+      },
+      "assignment_reason": "初期描画の自動保存設定ラベル。",
+      "shared_with": []
     },
     {
       "key": "settings.contacts.accounts_count.one",
@@ -15759,15 +15939,21 @@
         "internal/views/settings.templ:3775"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "settings",
       "decision": "B",
       "reason": "短文・状態・操作結果・入力検証として、機能単位で周辺文言と一緒に検討する。",
       "placeholders": [],
       "reviewed_examples": [],
       "related_plural": [],
       "group_id": "P7B-G1077",
-      "topic": "メール表示・操作",
-      "batch": "P7B-02"
+      "topic": "署名設定",
+      "batch": "P7B-17",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-02"
+      },
+      "assignment_reason": "署名管理画面の初期表示。",
+      "shared_with": []
     },
     {
       "key": "settings.signatures.no_accounts",
@@ -15779,15 +15965,21 @@
         "internal/views/settings.templ:3623"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "settings",
       "decision": "B",
       "reason": "短文・状態・操作結果・入力検証として、機能単位で周辺文言と一緒に検討する。",
       "placeholders": [],
       "reviewed_examples": [],
       "related_plural": [],
       "group_id": "P7B-G1078",
-      "topic": "メール表示・操作",
-      "batch": "P7B-02"
+      "topic": "署名設定",
+      "batch": "P7B-17",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-02"
+      },
+      "assignment_reason": "署名管理画面の初期表示。",
+      "shared_with": []
     },
     {
       "key": "settings.signatures.total.one",
@@ -15799,7 +15991,7 @@
         "internal/views/settings.templ:3560"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "settings",
       "decision": "B",
       "reason": "短文・状態・操作結果・入力検証として、機能単位で周辺文言と一緒に検討する。",
       "placeholders": [
@@ -15811,8 +16003,14 @@
         "settings.signatures.total.other"
       ],
       "group_id": "P7B-G1079",
-      "topic": "メール表示・操作",
-      "batch": "P7B-02"
+      "topic": "署名設定",
+      "batch": "P7B-17",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-02"
+      },
+      "assignment_reason": "署名管理画面の初期表示。",
+      "shared_with": []
     },
     {
       "key": "settings.signatures.total.other",
@@ -15824,7 +16022,7 @@
         "internal/views/settings.templ:3560"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "settings",
       "decision": "B",
       "reason": "短文・状態・操作結果・入力検証として、機能単位で周辺文言と一緒に検討する。",
       "placeholders": [
@@ -15836,8 +16034,14 @@
         "settings.signatures.total.other"
       ],
       "group_id": "P7B-G1079",
-      "topic": "メール表示・操作",
-      "batch": "P7B-02"
+      "topic": "署名設定",
+      "batch": "P7B-17",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-02"
+      },
+      "assignment_reason": "署名管理画面の初期表示。",
+      "shared_with": []
     },
     {
       "key": "settings.theme.base_hint",
@@ -22183,7 +22387,7 @@
         "assets/js/app.js:26379"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "transfer",
       "p7a_evidence": {
         "context": "キャンセル要求後の進行中トースト説明",
         "reason": "要求処理中の状態であり操作名ではない。",
@@ -22196,8 +22400,14 @@
       "reviewed_examples": [],
       "related_plural": [],
       "group_id": "P7B-G0425",
-      "topic": "メール表示・操作",
-      "batch": "P7B-01"
+      "topic": "アカウント間メール移行",
+      "batch": "P7B-21",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-01"
+      },
+      "assignment_reason": "P6-Bの境界に従い、アカウント間転送と扱う。",
+      "shared_with": []
     },
     {
       "key": "js.mail.transfer.copy_canceled",
@@ -22209,7 +22419,7 @@
         "assets/js/app.js:26504"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "transfer",
       "p7a_evidence": {
         "context": "コピー中止後の結果トースト見出し",
         "reason": "コピーのキャンセル結果を示す。",
@@ -22222,8 +22432,14 @@
       "reviewed_examples": [],
       "related_plural": [],
       "group_id": "P7B-G0426",
-      "topic": "メール表示・操作",
-      "batch": "P7B-01"
+      "topic": "アカウント間メール移行",
+      "batch": "P7B-21",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-01"
+      },
+      "assignment_reason": "P6-Bの境界に従い、アカウント間転送と扱う。",
+      "shared_with": []
     },
     {
       "key": "js.mail.transfer.copy_paused",
@@ -22235,7 +22451,7 @@
         "assets/js/app.js:26495"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "transfer",
       "p7a_evidence": {
         "context": "コピーが完了せず中断した際のエラートースト見出し",
         "reason": "未完了の処理結果を示し、再開案内と併せて判断する。",
@@ -22248,8 +22464,14 @@
       "reviewed_examples": [],
       "related_plural": [],
       "group_id": "P7B-G0427",
-      "topic": "メール表示・操作",
-      "batch": "P7B-01"
+      "topic": "アカウント間メール移行",
+      "batch": "P7B-21",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-01"
+      },
+      "assignment_reason": "P6-Bの境界に従い、アカウント間転送と扱う。",
+      "shared_with": []
     },
     {
       "key": "js.mail.transfer.move_canceled",
@@ -22261,7 +22483,7 @@
         "assets/js/app.js:26504"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "transfer",
       "p7a_evidence": {
         "context": "移動中止後の結果トースト見出し",
         "reason": "移動のキャンセル結果を示す。",
@@ -22274,8 +22496,14 @@
       "reviewed_examples": [],
       "related_plural": [],
       "group_id": "P7B-G0429",
-      "topic": "メール表示・操作",
-      "batch": "P7B-01"
+      "topic": "アカウント間メール移行",
+      "batch": "P7B-21",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-01"
+      },
+      "assignment_reason": "P6-Bの境界に従い、アカウント間転送と扱う。",
+      "shared_with": []
     },
     {
       "key": "js.mail.transfer.move_paused",
@@ -22287,7 +22515,7 @@
         "assets/js/app.js:26495"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "transfer",
       "p7a_evidence": {
         "context": "移動が完了せず中断した際のエラートースト見出し",
         "reason": "未完了の処理結果を示し、再開案内と併せて判断する。",
@@ -22300,8 +22528,14 @@
       "reviewed_examples": [],
       "related_plural": [],
       "group_id": "P7B-G0430",
-      "topic": "メール表示・操作",
-      "batch": "P7B-01"
+      "topic": "アカウント間メール移行",
+      "batch": "P7B-21",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-01"
+      },
+      "assignment_reason": "P6-Bの境界に従い、アカウント間転送と扱う。",
+      "shared_with": []
     },
     {
       "key": "js.mail.transfer.starting",
@@ -22314,7 +22548,7 @@
         "assets/js/app.js:26453"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "transfer",
       "p7a_evidence": {
         "context": "進捗数を得る前の開始中トースト説明",
         "reason": "開始中の状態表示である。",
@@ -22327,8 +22561,14 @@
       "reviewed_examples": [],
       "related_plural": [],
       "group_id": "P7B-G0431",
-      "topic": "メール表示・操作",
-      "batch": "P7B-01"
+      "topic": "アカウント間メール移行",
+      "batch": "P7B-21",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-01"
+      },
+      "assignment_reason": "P6-Bの境界に従い、アカウント間転送と扱う。",
+      "shared_with": []
     },
     {
       "key": "js.settings.mailto.failed_title",
@@ -22340,7 +22580,7 @@
         "assets/js/settings.js:2612"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "settings",
       "p7a_evidence": {
         "context": "登録APIの例外時のエラートースト見出し",
         "reason": "ブラウザーへの登録要求が失敗した結果を表す。",
@@ -22353,8 +22593,14 @@
       "reviewed_examples": [],
       "related_plural": [],
       "group_id": "P7B-G0491",
-      "topic": "メール表示・操作",
-      "batch": "P7B-01"
+      "topic": "メールリンク設定",
+      "batch": "P7B-18",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-01"
+      },
+      "assignment_reason": "メールリンク登録の設定画面通知。",
+      "shared_with": []
     },
     {
       "key": "js.settings.mailto.requested_title",
@@ -22366,7 +22612,7 @@
         "assets/js/settings.js:2598"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "settings",
       "p7a_evidence": {
         "context": "登録要求後のトースト見出し",
         "reason": "登録成功ではなく要求済みの状態を表す。",
@@ -22379,8 +22625,14 @@
       "reviewed_examples": [],
       "related_plural": [],
       "group_id": "P7B-G0492",
-      "topic": "メール表示・操作",
-      "batch": "P7B-01"
+      "topic": "メールリンク設定",
+      "batch": "P7B-18",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-01"
+      },
+      "assignment_reason": "メールリンク登録の設定画面通知。",
+      "shared_with": []
     },
     {
       "key": "settings.compose.autosave.no_conditions",
@@ -22392,7 +22644,7 @@
         "internal/views/settings_labels.go:43"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "settings",
       "p7a_evidence": {
         "context": "サーバー描画時の条件選択表示の条件なし状態",
         "reason": "選択条件がない状態の表示であり操作名ではない。空値フォールバックに注意。",
@@ -22404,9 +22656,15 @@
       "placeholders": [],
       "reviewed_examples": [],
       "related_plural": [],
-      "group_id": "P7B-G1042",
-      "topic": "フォルダー・ラベル",
-      "batch": "P7B-01"
+      "group_id": "P7B-G0475",
+      "topic": "メール作成の自動保存設定",
+      "batch": "P7B-17",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-01"
+      },
+      "assignment_reason": "初期描画の自動保存設定ラベル。",
+      "shared_with": []
     },
     {
       "key": "settings.signatures.autosave",
@@ -22420,7 +22678,7 @@
       "source_refs": [
         "assets/js/settings.js:2019"
       ],
-      "area": "mail",
+      "area": "settings",
       "p7a_evidence": {
         "context": "署名管理ダイアログの自動保存に関する常時表示通知",
         "reason": "変更が自動保存されるという説明文であり保存済み署名の一覧名ではない。",
@@ -22433,8 +22691,14 @@
       "reviewed_examples": [],
       "related_plural": [],
       "group_id": "P7B-G1075",
-      "topic": "メール表示・操作",
-      "batch": "P7B-02"
+      "topic": "署名設定",
+      "batch": "P7B-17",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-02"
+      },
+      "assignment_reason": "署名管理画面の初期表示。",
+      "shared_with": []
     },
     {
       "key": "settings.signatures.empty",
@@ -22446,7 +22710,7 @@
         "internal/views/settings.templ:3680"
       ],
       "source_refs": [],
-      "area": "mail",
+      "area": "settings",
       "p7a_evidence": {
         "context": "保存署名がないときの一覧内の空状態表示",
         "reason": "署名がまだ存在しない状態を示す文言である。",
@@ -22459,8 +22723,14 @@
       "reviewed_examples": [],
       "related_plural": [],
       "group_id": "P7B-G1076",
-      "topic": "メール表示・操作",
-      "batch": "P7B-02"
+      "topic": "署名設定",
+      "batch": "P7B-17",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-02"
+      },
+      "assignment_reason": "署名管理画面の初期表示。",
+      "shared_with": []
     },
     {
       "key": "rules.accounts.none",
@@ -26305,7 +26575,8 @@
       "source": "choose a writable CalDAV calendar",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:438"
+        "internal/handler/server_text.go:438",
+        "internal/handler/calendar_invitation_import.go:249"
       ],
       "source_refs": [
         "internal/handler/server_text.go:438"
@@ -26327,7 +26598,13 @@
       "related_plural": [],
       "group_id": "P7B-G0677",
       "topic": "カレンダー表示・更新",
-      "batch": "P7B-10"
+      "batch": "P7B-10",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "招待取込先の書き込み可能なCalDAVカレンダーを求める。",
+        "reference": "internal/handler/calendar_invitation_import.go:249",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.error.choose_one_meeting_provider",
@@ -26368,7 +26645,8 @@
       "source": "configure SMTP before inviting guests",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:473"
+        "internal/handler/server_text.go:473",
+        "internal/handler/calendar_meeting_caldav.go:53"
       ],
       "source_refs": [
         "internal/handler/server_text.go:473"
@@ -26390,7 +26668,13 @@
       "related_plural": [],
       "group_id": "P7B-G0685",
       "topic": "招待・回答・送信状態",
-      "batch": "P7B-11"
+      "batch": "P7B-11",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "ゲスト招待前にSMTP設定を求める。",
+        "reference": "internal/handler/calendar_meeting_caldav.go:53",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.error.contact_could_not_be_loaded",
@@ -26431,7 +26715,8 @@
       "source": "contact isn't in the Trash",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:416"
+        "internal/handler/server_text.go:416",
+        "internal/handler/contact_trash.go:25"
       ],
       "source_refs": [],
       "area": "contacts",
@@ -26451,7 +26736,13 @@
       "related_plural": [],
       "group_id": "P7B-G0687",
       "topic": "削除・ゴミ箱",
-      "batch": "P7B-05"
+      "batch": "P7B-05",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "選択連絡先がゴミ箱にない状態。",
+        "reference": "internal/handler/contact_trash.go:25",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.error.contact_not_found",
@@ -27701,7 +27992,8 @@
       "source": "gmail message not found",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:388"
+        "internal/handler/server_text.go:388",
+        "internal/mail/provider_labels.go:544"
       ],
       "source_refs": [
         "internal/handler/server_text.go:388"
@@ -27723,7 +28015,13 @@
       "related_plural": [],
       "group_id": "P7B-G0797",
       "topic": "メール表示・操作",
-      "batch": "P7B-02"
+      "batch": "P7B-02",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "Gmail側のメッセージが見つからないエラー。",
+        "reference": "internal/mail/provider_labels.go:544",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.error.google_oauth_not_configured",
@@ -28183,12 +28481,13 @@
       "source": "invalid contact avatar",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:401"
+        "internal/handler/server_text.go:401",
+        "internal/handler/handler.go:1430"
       ],
       "source_refs": [
         "internal/handler/server_text.go:401"
       ],
-      "area": "diagnostics",
+      "area": "contacts",
       "shared_with": [],
       "p7a_evidence": {
         "context": "要求の失敗・入力検証・処理結果を通知するエラー。呼び出し画面と操作結果を合わせて扱う。",
@@ -28204,8 +28503,19 @@
       "reviewed_examples": [],
       "related_plural": [],
       "group_id": "P7B-G0811",
-      "topic": "プロフィール画像診断",
-      "batch": "P7B-25"
+      "topic": "連絡先画像",
+      "batch": "P7B-08",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "連絡先の画像データを検証する。",
+        "reference": "internal/handler/handler.go:1430",
+        "source_confirmed": true
+      },
+      "previous_assignment": {
+        "area": "diagnostics",
+        "batch": "P7B-25"
+      },
+      "assignment_reason": "連絡先フォームの画像データ・操作検証。"
     },
     {
       "key": "server.error.invalid_contact_avatar_action",
@@ -28214,12 +28524,13 @@
       "source": "invalid contact avatar action",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:402"
+        "internal/handler/server_text.go:402",
+        "internal/handler/handler.go:1424"
       ],
       "source_refs": [
         "internal/handler/server_text.go:402"
       ],
-      "area": "diagnostics",
+      "area": "contacts",
       "shared_with": [],
       "p7a_evidence": {
         "context": "要求の失敗・入力検証・処理結果を通知するエラー。呼び出し画面と操作結果を合わせて扱う。",
@@ -28235,8 +28546,19 @@
       "reviewed_examples": [],
       "related_plural": [],
       "group_id": "P7B-G0812",
-      "topic": "プロフィール画像診断",
-      "batch": "P7B-25"
+      "topic": "連絡先画像",
+      "batch": "P7B-08",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "連絡先画像の操作指定を検証する。",
+        "reference": "internal/handler/handler.go:1424",
+        "source_confirmed": true
+      },
+      "previous_assignment": {
+        "area": "diagnostics",
+        "batch": "P7B-25"
+      },
+      "assignment_reason": "連絡先フォームの画像データ・操作検証。"
     },
     {
       "key": "server.error.invalid_contact_selection",
@@ -28414,10 +28736,8 @@
       "source_refs": [
         "internal/handler/server_text.go:1360"
       ],
-      "area": "mail",
-      "shared_with": [
-        "sync"
-      ],
+      "area": "sync",
+      "shared_with": [],
       "p7a_evidence": {
         "context": "要求の失敗・入力検証・処理結果を通知するエラー。呼び出し画面と操作結果を合わせて扱う。",
         "reason": "要求の失敗・入力検証・処理結果を通知するエラー。呼び出し画面と操作結果を合わせて扱う。",
@@ -28432,8 +28752,13 @@
       "reviewed_examples": [],
       "related_plural": [],
       "group_id": "P7B-G0819",
-      "topic": "フォルダー・ラベル",
-      "batch": "P7B-01"
+      "topic": "同期対象フォルダー設定",
+      "batch": "P7B-15",
+      "previous_assignment": {
+        "area": "mail",
+        "batch": "P7B-01"
+      },
+      "assignment_reason": "同期設定の保存と対象フォルダー検証。"
     },
     {
       "key": "server.error.invalid_form",
@@ -29072,7 +29397,8 @@
       "source": "invalid vCard import",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:1374"
+        "internal/handler/server_text.go:1374",
+        "internal/handler/contact_import.go:105"
       ],
       "source_refs": [
         "internal/handler/server_text.go:1374"
@@ -29094,7 +29420,13 @@
       "related_plural": [],
       "group_id": "P7B-G0842",
       "topic": "取込・出力",
-      "batch": "P7B-05"
+      "batch": "P7B-05",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "小文字版の発生元は未特定。大文字版は取込時のファイル／形式検証で、原文の対象と失敗条件は明確。",
+        "reference": "internal/handler/contact_import.go:105",
+        "source_confirmed": false
+      }
     },
     {
       "key": "server.error.invalid_warmup_request",
@@ -29692,7 +30024,8 @@
       "source": "missing vCard file",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:1388"
+        "internal/handler/server_text.go:1388",
+        "internal/handler/contact_import.go:105"
       ],
       "source_refs": [
         "internal/handler/server_text.go:1388"
@@ -29714,7 +30047,13 @@
       "related_plural": [],
       "group_id": "P7B-G0861",
       "topic": "取込・出力",
-      "batch": "P7B-05"
+      "batch": "P7B-05",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "小文字版の発生元は未特定。大文字版は取込時のファイル／形式検証で、原文の対象と失敗条件は明確。",
+        "reference": "internal/handler/contact_import.go:105",
+        "source_confirmed": false
+      }
     },
     {
       "key": "server.error.no_carddav_address_books_found",
@@ -29755,7 +30094,8 @@
       "source": "no inbox folder found",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:390"
+        "internal/handler/server_text.go:390",
+        "internal/handler/spam.go:185"
       ],
       "source_refs": [
         "internal/handler/server_text.go:390"
@@ -29777,7 +30117,13 @@
       "related_plural": [],
       "group_id": "P7B-G0865",
       "topic": "フォルダー・ラベル",
-      "batch": "P7B-01"
+      "batch": "P7B-01",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "迷惑メール操作の戻し先となる受信トレイが見つからない。",
+        "reference": "internal/handler/spam.go:185",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.error.no_invitation_to_forward",
@@ -29786,7 +30132,8 @@
       "source": "no invitation to forward",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:470"
+        "internal/handler/server_text.go:470",
+        "internal/handler/calendar_forward.go:212"
       ],
       "source_refs": [
         "internal/handler/server_text.go:470"
@@ -29808,7 +30155,13 @@
       "related_plural": [],
       "group_id": "P7B-G0866",
       "topic": "招待・回答・送信状態",
-      "batch": "P7B-11"
+      "batch": "P7B-11",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "転送可能な招待が存在しない。",
+        "reference": "internal/handler/calendar_forward.go:212",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.error.no_messages_selected",
@@ -29881,7 +30234,8 @@
       "source": "outlook message not found",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:387"
+        "internal/handler/server_text.go:387",
+        "internal/mail/provider_labels.go:1135"
       ],
       "source_refs": [
         "internal/handler/server_text.go:387"
@@ -29903,7 +30257,13 @@
       "related_plural": [],
       "group_id": "P7B-G0869",
       "topic": "メール表示・操作",
-      "batch": "P7B-02"
+      "batch": "P7B-02",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "Outlook側のメッセージが見つからないエラー。",
+        "reference": "internal/mail/provider_labels.go:1135",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.error.provider_avatar_is_too_large",
@@ -30956,7 +31316,8 @@
       "source": "CalDAV server URL is required",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:552"
+        "internal/handler/server_text.go:552",
+        "internal/handler/caldav_calendar.go:23"
       ],
       "source_refs": [
         "internal/handler/server_text.go:552"
@@ -30978,7 +31339,13 @@
       "related_plural": [],
       "group_id": "P7B-G0940",
       "topic": "カレンダー表示・更新",
-      "batch": "P7B-10"
+      "batch": "P7B-10",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "CalDAV接続先URLの必須検証。",
+        "reference": "internal/handler/caldav_calendar.go:23",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.text.calendar_oauth_is_not_configured",
@@ -31019,7 +31386,8 @@
       "source": "CardDAV base URL is required",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:425"
+        "internal/handler/server_text.go:425",
+        "internal/handler/carddav_contacts.go:1747"
       ],
       "source_refs": [
         "internal/handler/server_text.go:425"
@@ -31041,7 +31409,13 @@
       "related_plural": [],
       "group_id": "P7B-G0951",
       "topic": "同期・接続",
-      "batch": "P7B-07"
+      "batch": "P7B-07",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "CardDAVのベースURLの必須検証。",
+        "reference": "internal/handler/carddav_contacts.go:1747",
+        "source_confirmed": true
+      }
     },
     {
       "key": "server.text.carddav_url_is_required",
@@ -31215,12 +31589,13 @@
       "source": "JMAP session URL is required",
       "status": "untranslated",
       "refs": [
-        "internal/handler/server_text.go:557"
+        "internal/handler/server_text.go:557",
+        "internal/config/accounts.go:649"
       ],
       "source_refs": [
         "internal/handler/server_text.go:557"
       ],
-      "area": "security",
+      "area": "accounts",
       "shared_with": [],
       "p7a_evidence": {
         "context": "英語文から動的に引く入力検証・構成・処理エラー。呼び出し画面と操作結果を合わせて扱う。",
@@ -31236,8 +31611,19 @@
       "reviewed_examples": [],
       "related_plural": [],
       "group_id": "P7B-G1005",
-      "topic": "セッション",
-      "batch": "P7B-20"
+      "topic": "JMAP接続設定",
+      "batch": "P7B-04",
+      "reinvestigation": {
+        "decision": "B",
+        "finding": "JMAPアカウントのセッションURLの必須検証。",
+        "reference": "internal/config/accounts.go:649",
+        "source_confirmed": true
+      },
+      "previous_assignment": {
+        "area": "security",
+        "batch": "P7B-20"
+      },
+      "assignment_reason": "JMAPアカウントの接続先URLの検証。"
     },
     {
       "key": "server.text.meet_link_is_not_ready",
@@ -31404,6 +31790,272 @@
       "group_id": "P7B-G1023",
       "topic": "表示・一般設定",
       "batch": "P7B-18"
+    },
+    {
+      "key": "server.msg.no_email_delivery_record_your_calendar_server",
+      "origin": "approved_P6_CD_addition",
+      "historical_difficulty": "C",
+      "old_area": "診断・共有サーバー文言",
+      "source": "No email-delivery record. Your calendar server may handle invitations directly.",
+      "status": "untranslated",
+      "refs": [
+        "internal/handler/calendar_delivery.go:29"
+      ],
+      "source_refs": [],
+      "area": "calendar",
+      "decision": "B",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "placeholders": [],
+      "related_plural": [],
+      "reviewed_examples": [],
+      "topic": "招待・回答・送信状態",
+      "group_id": "P7B-G1113",
+      "batch": "P7B-11",
+      "approval": "ユーザーが今回の編入を承認。P7-B全体は独立再監査・最終承認待ち。"
+    },
+    {
+      "key": "server.msg.not_sent_check_this_account_s_sending",
+      "origin": "approved_P6_CD_addition",
+      "historical_difficulty": "C",
+      "old_area": "診断・共有サーバー文言",
+      "source": "Not sent. Check this account’s sending settings and refresh the calendar before retrying.",
+      "status": "untranslated",
+      "refs": [
+        "internal/handler/calendar_delivery.go:79"
+      ],
+      "source_refs": [],
+      "area": "calendar",
+      "decision": "B",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "placeholders": [],
+      "related_plural": [],
+      "reviewed_examples": [],
+      "topic": "招待・回答・送信状態",
+      "group_id": "P7B-G1114",
+      "batch": "P7B-11",
+      "approval": "ユーザーが今回の編入を承認。P7-B全体は独立再監査・最終承認待ち。"
+    },
+    {
+      "key": "server.msg.it_may_already_have_been_sent_check",
+      "origin": "approved_P6_CD_addition",
+      "historical_difficulty": "D",
+      "old_area": "診断・共有サーバー文言",
+      "source": "It may already have been sent. Check Sent before taking further action; resending could duplicate it.",
+      "status": "untranslated",
+      "refs": [
+        "internal/handler/calendar_delivery.go:82"
+      ],
+      "source_refs": [],
+      "area": "calendar",
+      "decision": "B",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "placeholders": [],
+      "related_plural": [],
+      "reviewed_examples": [],
+      "topic": "招待・回答・送信状態",
+      "group_id": "P7B-G1115",
+      "batch": "P7B-11",
+      "approval": "ユーザーが今回の編入を承認。P7-B全体は独立再監査・最終承認待ち。",
+      "warning": "結果不明で既に送信された可能性、送信済みの確認、再送による重複の影響を省略しない。"
+    },
+    {
+      "key": "server.msg.this_queued_delivery_was_canceled",
+      "origin": "approved_P6_CD_addition",
+      "historical_difficulty": "C",
+      "old_area": "診断・共有サーバー文言",
+      "source": "This queued delivery was canceled.",
+      "status": "untranslated",
+      "refs": [
+        "internal/handler/calendar_delivery.go:85"
+      ],
+      "source_refs": [],
+      "area": "calendar",
+      "decision": "B",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "placeholders": [],
+      "related_plural": [],
+      "reviewed_examples": [],
+      "topic": "招待・回答・送信状態",
+      "group_id": "P7B-G1116",
+      "batch": "P7B-11",
+      "approval": "ユーザーが今回の編入を承認。P7-B全体は独立再監査・最終承認待ち。"
+    },
+    {
+      "key": "server.msg.verifying_the_sender_and_current_meeting_before",
+      "origin": "approved_P6_CD_addition",
+      "historical_difficulty": "C",
+      "old_area": "診断・共有サーバー文言",
+      "source": "Verifying the sender and current meeting before applying the response.",
+      "status": "untranslated",
+      "refs": [
+        "internal/handler/calendar_delivery.go:102"
+      ],
+      "source_refs": [],
+      "area": "calendar",
+      "decision": "B",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "placeholders": [],
+      "related_plural": [],
+      "reviewed_examples": [],
+      "topic": "招待・回答・送信状態",
+      "group_id": "P7B-G1117",
+      "batch": "P7B-11",
+      "approval": "ユーザーが今回の編入を承認。P7-B全体は独立再監査・最終承認待ち。"
+    },
+    {
+      "key": "server.msg.sender_verification_is_temporarily_unavailable_the_guest",
+      "origin": "approved_P6_CD_addition",
+      "historical_difficulty": "C",
+      "old_area": "診断・共有サーバー文言",
+      "source": "Sender verification is temporarily unavailable. The guest’s RSVP is unchanged.",
+      "status": "untranslated",
+      "refs": [
+        "internal/handler/calendar_delivery.go:105"
+      ],
+      "source_refs": [],
+      "area": "calendar",
+      "decision": "B",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "placeholders": [],
+      "related_plural": [],
+      "reviewed_examples": [],
+      "topic": "招待・回答・送信状態",
+      "group_id": "P7B-G1118",
+      "batch": "P7B-11",
+      "approval": "ユーザーが今回の編入を承認。P7-B全体は独立再監査・最終承認待ち。"
+    },
+    {
+      "key": "server.msg.guest_reply_could_not_be_verified",
+      "origin": "approved_P6_CD_addition",
+      "historical_difficulty": "C",
+      "old_area": "診断・共有サーバー文言",
+      "source": "Guest reply could not be verified",
+      "status": "untranslated",
+      "refs": [
+        "internal/handler/calendar_delivery.go:107"
+      ],
+      "source_refs": [],
+      "area": "calendar",
+      "decision": "B",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "placeholders": [],
+      "related_plural": [],
+      "reviewed_examples": [],
+      "topic": "招待・回答・送信状態",
+      "group_id": "P7B-G1119",
+      "batch": "P7B-11",
+      "approval": "ユーザーが今回の編入を承認。P7-B全体は独立再監査・最終承認待ち。"
+    },
+    {
+      "key": "server.msg.the_email_s_sender_could_not_be",
+      "origin": "approved_P6_CD_addition",
+      "historical_difficulty": "C",
+      "old_area": "診断・共有サーバー文言",
+      "source": "The email’s sender could not be authenticated. It remains in Mail; the guest’s RSVP is unchanged.",
+      "status": "untranslated",
+      "refs": [
+        "internal/handler/calendar_delivery.go:108"
+      ],
+      "source_refs": [],
+      "area": "calendar",
+      "decision": "B",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "placeholders": [],
+      "related_plural": [],
+      "reviewed_examples": [],
+      "topic": "招待・回答・送信状態",
+      "group_id": "P7B-G1120",
+      "batch": "P7B-11",
+      "approval": "ユーザーが今回の編入を承認。P7-B全体は独立再監査・最終承認待ち。"
+    },
+    {
+      "key": "server.msg.the_calendar_update_could_not_be_confirmed",
+      "origin": "approved_P6_CD_addition",
+      "historical_difficulty": "C",
+      "old_area": "診断・共有サーバー文言",
+      "source": "The calendar update could not be confirmed. Gofer will retry automatically.",
+      "status": "untranslated",
+      "refs": [
+        "internal/handler/calendar_delivery.go:111"
+      ],
+      "source_refs": [],
+      "area": "calendar",
+      "decision": "B",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "placeholders": [],
+      "related_plural": [],
+      "reviewed_examples": [],
+      "topic": "招待・回答・送信状態",
+      "group_id": "P7B-G1121",
+      "batch": "P7B-11",
+      "approval": "ユーザーが今回の編入を承認。P7-B全体は独立再監査・最終承認待ち。"
+    },
+    {
+      "key": "server.msg.the_reply_is_outdated_the_meeting_changed",
+      "origin": "approved_P6_CD_addition",
+      "historical_difficulty": "C",
+      "old_area": "診断・共有サーバー文言",
+      "source": "The reply is outdated, the meeting changed, or this reply is unsupported. The email remains in Mail.",
+      "status": "untranslated",
+      "refs": [
+        "internal/handler/calendar_delivery.go:114"
+      ],
+      "source_refs": [],
+      "area": "calendar",
+      "decision": "B",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "placeholders": [],
+      "related_plural": [],
+      "reviewed_examples": [],
+      "topic": "招待・回答・送信状態",
+      "group_id": "P7B-G1122",
+      "batch": "P7B-11",
+      "approval": "ユーザーが今回の編入を承認。P7-B全体は独立再監査・最終承認待ち。"
+    },
+    {
+      "key": "server.msg.the_response_was_confirmed_on_the_calendar",
+      "origin": "approved_P6_CD_addition",
+      "historical_difficulty": "C",
+      "old_area": "診断・共有サーバー文言",
+      "source": "The response was confirmed on the calendar server.",
+      "status": "untranslated",
+      "refs": [
+        "internal/handler/calendar_delivery.go:117"
+      ],
+      "source_refs": [],
+      "area": "calendar",
+      "decision": "B",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "placeholders": [],
+      "related_plural": [],
+      "reviewed_examples": [],
+      "topic": "招待・回答・送信状態",
+      "group_id": "P7B-G1123",
+      "batch": "P7B-11",
+      "approval": "ユーザーが今回の編入を承認。P7-B全体は独立再監査・最終承認待ち。"
+    },
+    {
+      "key": "server.session.two_factor",
+      "origin": "approved_P6_CD_addition",
+      "historical_difficulty": "C",
+      "old_area": "診断・共有サーバー文言",
+      "source": "With authenticator app (TOTP)",
+      "status": "untranslated",
+      "refs": [
+        "internal/handler/security_sessions.go:137"
+      ],
+      "source_refs": [],
+      "area": "security",
+      "decision": "B",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "placeholders": [],
+      "related_plural": [],
+      "reviewed_examples": [],
+      "topic": "セッション履歴",
+      "group_id": "P7B-G1124",
+      "batch": "P7B-20",
+      "approval": "ユーザーが今回の編入を承認。P7-B全体は独立再監査・最終承認待ち。",
+      "related_reviewed_key": "server.session.single_factor"
     }
   ],
   "groups": [
@@ -34860,7 +35512,7 @@
     },
     {
       "id": "P7B-G0425",
-      "area": "mail",
+      "area": "transfer",
       "keys": [
         "js.mail.transfer.canceling"
       ],
@@ -34868,7 +35520,7 @@
     },
     {
       "id": "P7B-G0426",
-      "area": "mail",
+      "area": "transfer",
       "keys": [
         "js.mail.transfer.copy_canceled"
       ],
@@ -34876,7 +35528,7 @@
     },
     {
       "id": "P7B-G0427",
-      "area": "mail",
+      "area": "transfer",
       "keys": [
         "js.mail.transfer.copy_paused"
       ],
@@ -34884,7 +35536,7 @@
     },
     {
       "id": "P7B-G0428",
-      "area": "mail",
+      "area": "transfer",
       "keys": [
         "js.mail.transfer.duplicates.one",
         "js.mail.transfer.duplicates.other"
@@ -34893,7 +35545,7 @@
     },
     {
       "id": "P7B-G0429",
-      "area": "mail",
+      "area": "transfer",
       "keys": [
         "js.mail.transfer.move_canceled"
       ],
@@ -34901,7 +35553,7 @@
     },
     {
       "id": "P7B-G0430",
-      "area": "mail",
+      "area": "transfer",
       "keys": [
         "js.mail.transfer.move_paused"
       ],
@@ -34909,7 +35561,7 @@
     },
     {
       "id": "P7B-G0431",
-      "area": "mail",
+      "area": "transfer",
       "keys": [
         "js.mail.transfer.starting"
       ],
@@ -35257,17 +35909,20 @@
       "area": "settings",
       "keys": [
         "js.settings.autosave.conditions.one",
-        "js.settings.autosave.conditions.other"
+        "js.settings.autosave.conditions.other",
+        "settings.compose.autosave.conditions.one",
+        "settings.compose.autosave.conditions.other"
       ],
-      "reason": "複数形の対、または同一機能・同一名・同一原文の初期描画とJS表示"
+      "reason": "同じ自動保存条件の初期描画とJS更新。複数形は同じ用途の対として保持。"
     },
     {
       "id": "P7B-G0475",
       "area": "settings",
       "keys": [
-        "js.settings.autosave.no_conditions"
+        "js.settings.autosave.no_conditions",
+        "settings.compose.autosave.no_conditions"
       ],
-      "reason": "同一用途の統合を未確認のため独立"
+      "reason": "同じ自動保存条件の初期描画とJS更新。複数形は同じ用途の対として保持。"
     },
     {
       "id": "P7B-G0476",
@@ -35392,7 +36047,7 @@
     },
     {
       "id": "P7B-G0491",
-      "area": "mail",
+      "area": "settings",
       "keys": [
         "js.settings.mailto.failed_title"
       ],
@@ -35400,7 +36055,7 @@
     },
     {
       "id": "P7B-G0492",
-      "area": "mail",
+      "area": "settings",
       "keys": [
         "js.settings.mailto.requested_title"
       ],
@@ -36036,7 +36691,7 @@
     },
     {
       "id": "P7B-G0571",
-      "area": "mail",
+      "area": "transfer",
       "keys": [
         "mail.to_account.title"
       ],
@@ -37966,7 +38621,7 @@
     },
     {
       "id": "P7B-G0811",
-      "area": "diagnostics",
+      "area": "contacts",
       "keys": [
         "server.error.invalid_contact_avatar"
       ],
@@ -37974,7 +38629,7 @@
     },
     {
       "id": "P7B-G0812",
-      "area": "diagnostics",
+      "area": "contacts",
       "keys": [
         "server.error.invalid_contact_avatar_action"
       ],
@@ -38030,7 +38685,7 @@
     },
     {
       "id": "P7B-G0819",
-      "area": "mail",
+      "area": "sync",
       "keys": [
         "server.error.invalid_folder_selection"
       ],
@@ -38478,7 +39133,7 @@
     },
     {
       "id": "P7B-G0875",
-      "area": "mail",
+      "area": "sync",
       "keys": [
         "server.error.save_idle_folders_failed"
       ],
@@ -38702,7 +39357,7 @@
     },
     {
       "id": "P7B-G0903",
-      "area": "mail",
+      "area": "transfer",
       "keys": [
         "server.import.message_files.one",
         "server.import.message_files.other"
@@ -39519,7 +40174,7 @@
     },
     {
       "id": "P7B-G1005",
-      "area": "security",
+      "area": "accounts",
       "keys": [
         "server.text.jmap_session_url_is_required"
       ],
@@ -39806,23 +40461,6 @@
       "reason": "同一用途の統合を未確認のため独立"
     },
     {
-      "id": "P7B-G1041",
-      "area": "mail",
-      "keys": [
-        "settings.compose.autosave.conditions.one",
-        "settings.compose.autosave.conditions.other"
-      ],
-      "reason": "複数形の対、または同一機能・同一名・同一原文の初期描画とJS表示"
-    },
-    {
-      "id": "P7B-G1042",
-      "area": "mail",
-      "keys": [
-        "settings.compose.autosave.no_conditions"
-      ],
-      "reason": "同一用途の統合を未確認のため独立"
-    },
-    {
       "id": "P7B-G1043",
       "area": "contacts",
       "keys": [
@@ -40086,7 +40724,7 @@
     },
     {
       "id": "P7B-G1075",
-      "area": "mail",
+      "area": "settings",
       "keys": [
         "settings.signatures.autosave"
       ],
@@ -40094,7 +40732,7 @@
     },
     {
       "id": "P7B-G1076",
-      "area": "mail",
+      "area": "settings",
       "keys": [
         "settings.signatures.empty"
       ],
@@ -40102,7 +40740,7 @@
     },
     {
       "id": "P7B-G1077",
-      "area": "mail",
+      "area": "settings",
       "keys": [
         "settings.signatures.new_description"
       ],
@@ -40110,7 +40748,7 @@
     },
     {
       "id": "P7B-G1078",
-      "area": "mail",
+      "area": "settings",
       "keys": [
         "settings.signatures.no_accounts"
       ],
@@ -40118,7 +40756,7 @@
     },
     {
       "id": "P7B-G1079",
-      "area": "mail",
+      "area": "settings",
       "keys": [
         "settings.signatures.total.one",
         "settings.signatures.total.other"
@@ -40404,6 +41042,102 @@
         "transfer.status.starting"
       ],
       "reason": "同一用途の統合を未確認のため独立"
+    },
+    {
+      "id": "P7B-G1113",
+      "area": "calendar",
+      "keys": [
+        "server.msg.no_email_delivery_record_your_calendar_server"
+      ],
+      "reason": "既存のC/D候補から承認を得て編入した独立文言。"
+    },
+    {
+      "id": "P7B-G1114",
+      "area": "calendar",
+      "keys": [
+        "server.msg.not_sent_check_this_account_s_sending"
+      ],
+      "reason": "既存のC/D候補から承認を得て編入した独立文言。"
+    },
+    {
+      "id": "P7B-G1115",
+      "area": "calendar",
+      "keys": [
+        "server.msg.it_may_already_have_been_sent_check"
+      ],
+      "reason": "既存のC/D候補から承認を得て編入した独立文言。"
+    },
+    {
+      "id": "P7B-G1116",
+      "area": "calendar",
+      "keys": [
+        "server.msg.this_queued_delivery_was_canceled"
+      ],
+      "reason": "既存のC/D候補から承認を得て編入した独立文言。"
+    },
+    {
+      "id": "P7B-G1117",
+      "area": "calendar",
+      "keys": [
+        "server.msg.verifying_the_sender_and_current_meeting_before"
+      ],
+      "reason": "既存のC/D候補から承認を得て編入した独立文言。"
+    },
+    {
+      "id": "P7B-G1118",
+      "area": "calendar",
+      "keys": [
+        "server.msg.sender_verification_is_temporarily_unavailable_the_guest"
+      ],
+      "reason": "既存のC/D候補から承認を得て編入した独立文言。"
+    },
+    {
+      "id": "P7B-G1119",
+      "area": "calendar",
+      "keys": [
+        "server.msg.guest_reply_could_not_be_verified"
+      ],
+      "reason": "既存のC/D候補から承認を得て編入した独立文言。"
+    },
+    {
+      "id": "P7B-G1120",
+      "area": "calendar",
+      "keys": [
+        "server.msg.the_email_s_sender_could_not_be"
+      ],
+      "reason": "既存のC/D候補から承認を得て編入した独立文言。"
+    },
+    {
+      "id": "P7B-G1121",
+      "area": "calendar",
+      "keys": [
+        "server.msg.the_calendar_update_could_not_be_confirmed"
+      ],
+      "reason": "既存のC/D候補から承認を得て編入した独立文言。"
+    },
+    {
+      "id": "P7B-G1122",
+      "area": "calendar",
+      "keys": [
+        "server.msg.the_reply_is_outdated_the_meeting_changed"
+      ],
+      "reason": "既存のC/D候補から承認を得て編入した独立文言。"
+    },
+    {
+      "id": "P7B-G1123",
+      "area": "calendar",
+      "keys": [
+        "server.msg.the_response_was_confirmed_on_the_calendar"
+      ],
+      "reason": "既存のC/D候補から承認を得て編入した独立文言。"
+    },
+    {
+      "id": "P7B-G1124",
+      "area": "security",
+      "keys": [
+        "server.session.two_factor"
+      ],
+      "reason": "既存のC/D候補から承認を得て編入した独立文言。"
     }
   ],
   "batches": [
@@ -40425,35 +41159,21 @@
         "P7B-G0789",
         "P7B-G0795",
         "P7B-G0796",
-        "P7B-G0819",
         "P7B-G0844",
         "P7B-G0856",
         "P7B-G0865",
         "P7B-G0868",
-        "P7B-G0875",
         "P7B-G0887",
         "P7B-G0895",
         "P7B-G0916",
         "P7B-G0987",
         "P7B-G0990",
-        "P7B-G1041",
-        "P7B-G1042",
         "P7B-G1050",
         "P7B-G1051",
         "P7B-G1052",
         "P7B-G1053",
         "P7B-G1054",
         "P7B-G1055",
-        "P7B-G0425",
-        "P7B-G0426",
-        "P7B-G0427",
-        "P7B-G0428",
-        "P7B-G0429",
-        "P7B-G0430",
-        "P7B-G0431",
-        "P7B-G0491",
-        "P7B-G0492",
-        "P7B-G0571",
         "P7B-G0741",
         "P7B-G0759"
       ],
@@ -40468,48 +41188,30 @@
         "server.error.failed_to_save_folder_roles",
         "server.error.folder_id_required",
         "server.error.folder_no_longer_exists",
-        "server.error.invalid_folder_selection",
         "server.error.label_name_is_required",
         "server.error.message_not_found",
         "server.error.no_inbox_folder_found",
         "server.error.no_spam_folder_found",
-        "server.error.save_idle_folders_failed",
         "server.error.thread_is_already_archived",
         "server.error.unknown_folder_role",
         "server.msg.give_each_folder_one_role_at_most",
         "server.text.give_the_folder_a_name",
         "server.text.gmail_has_labels_instead_of_folders",
-        "settings.compose.autosave.conditions.one",
-        "settings.compose.autosave.conditions.other",
-        "settings.compose.autosave.no_conditions",
         "settings.folder_roles.chosen",
         "settings.folder_roles.inbox_fixed",
         "settings.folder_roles.missing.archive",
         "settings.folder_roles.missing.junk",
         "settings.folder_roles.missing.sent",
         "settings.folder_roles.missing.trash",
-        "js.mail.transfer.canceling",
-        "js.mail.transfer.copy_canceled",
-        "js.mail.transfer.copy_paused",
-        "js.mail.transfer.duplicates.one",
-        "js.mail.transfer.duplicates.other",
-        "js.mail.transfer.move_canceled",
-        "js.mail.transfer.move_paused",
-        "js.mail.transfer.starting",
-        "js.settings.mailto.failed_title",
-        "js.settings.mailto.requested_title",
-        "mail.to_account.title",
         "server.error.failed_to_clear_message_data",
         "server.error.failed_to_get_unread_counts"
       ],
-      "key_count": 43,
-      "group_count": 41,
-      "source_characters": 1050,
+      "key_count": 27,
+      "group_count": 27,
+      "source_characters": 692,
       "review_load": "中",
       "dependencies": [],
-      "shared_reference_areas": [
-        "sync"
-      ]
+      "shared_reference_areas": []
     },
     {
       "id": "P7B-02",
@@ -40527,13 +41229,7 @@
         "P7B-G0867",
         "P7B-G0869",
         "P7B-G0883",
-        "P7B-G0899",
-        "P7B-G0903",
-        "P7B-G1075",
-        "P7B-G1076",
-        "P7B-G1077",
-        "P7B-G1078",
-        "P7B-G1079"
+        "P7B-G0899"
       ],
       "keys": [
         "server.error.failed_to_load_message",
@@ -40545,19 +41241,11 @@
         "server.error.no_messages_selected",
         "server.error.outlook_message_not_found",
         "server.error.store_failed",
-        "server.error.update_failed",
-        "server.import.message_files.one",
-        "server.import.message_files.other",
-        "settings.signatures.autosave",
-        "settings.signatures.empty",
-        "settings.signatures.new_description",
-        "settings.signatures.no_accounts",
-        "settings.signatures.total.one",
-        "settings.signatures.total.other"
+        "server.error.update_failed"
       ],
-      "key_count": 18,
-      "group_count": 16,
-      "source_characters": 368,
+      "key_count": 10,
+      "group_count": 10,
+      "source_characters": 185,
       "review_load": "中",
       "dependencies": [],
       "shared_reference_areas": []
@@ -40709,7 +41397,8 @@
       "id": "P7B-04",
       "area": "accounts",
       "topics": [
-        "接続・設定"
+        "接続・設定",
+        "JMAP接続設定"
       ],
       "group_ids": [
         "P7B-G0902",
@@ -40740,7 +41429,8 @@
         "P7B-G1049",
         "P7B-G1087",
         "P7B-G1088",
-        "P7B-G1089"
+        "P7B-G1089",
+        "P7B-G1005"
       ],
       "keys": [
         "server.error.webmail_account_is_not_available",
@@ -40771,11 +41461,12 @@
         "settings.edit_account.saved",
         "settings.wizard.nothing_changes",
         "settings.wizard.password_needed",
-        "settings.wizard.username_hint"
+        "settings.wizard.username_hint",
+        "server.text.jmap_session_url_is_required"
       ],
-      "key_count": 29,
-      "group_count": 29,
-      "source_characters": 821,
+      "key_count": 30,
+      "group_count": 30,
+      "source_characters": 849,
       "review_load": "中",
       "dependencies": [
         {
@@ -41213,7 +41904,8 @@
       "id": "P7B-08",
       "area": "contacts",
       "topics": [
-        "連絡先表示・編集"
+        "連絡先表示・編集",
+        "連絡先画像"
       ],
       "group_ids": [
         "P7B-G0379",
@@ -41237,7 +41929,9 @@
         "P7B-G0989",
         "P7B-G1014",
         "P7B-G1045",
-        "P7B-G1046"
+        "P7B-G1046",
+        "P7B-G0811",
+        "P7B-G0812"
       ],
       "keys": [
         "js.contacts.place.move_failed",
@@ -41265,11 +41959,13 @@
         "server.text.outlook_contact_preflight_is_unavailable",
         "settings.contacts.accounts_count.one",
         "settings.contacts.accounts_count.other",
-        "settings.contacts.senders_description"
+        "settings.contacts.senders_description",
+        "server.error.invalid_contact_avatar",
+        "server.error.invalid_contact_avatar_action"
       ],
-      "key_count": 26,
-      "group_count": 22,
-      "source_characters": 576,
+      "key_count": 28,
+      "group_count": 24,
+      "source_characters": 627,
       "review_load": "中",
       "dependencies": [
         {
@@ -41586,7 +42282,18 @@
         "P7B-G0998",
         "P7B-G1000",
         "P7B-G1001",
-        "P7B-G1002"
+        "P7B-G1002",
+        "P7B-G1113",
+        "P7B-G1114",
+        "P7B-G1115",
+        "P7B-G1116",
+        "P7B-G1117",
+        "P7B-G1118",
+        "P7B-G1119",
+        "P7B-G1120",
+        "P7B-G1121",
+        "P7B-G1122",
+        "P7B-G1123"
       ],
       "keys": [
         "calendar.participant.none",
@@ -41643,12 +42350,23 @@
         "server.text.invalid_response_form_reopen_the_invitation",
         "server.text.invitations_cannot_be_changed_in_gofer_yet",
         "server.text.invitations_cannot_be_deleted_in_gofer_yet",
-        "server.text.invitations_cannot_be_edited_in_gofer_yet"
+        "server.text.invitations_cannot_be_edited_in_gofer_yet",
+        "server.msg.no_email_delivery_record_your_calendar_server",
+        "server.msg.not_sent_check_this_account_s_sending",
+        "server.msg.it_may_already_have_been_sent_check",
+        "server.msg.this_queued_delivery_was_canceled",
+        "server.msg.verifying_the_sender_and_current_meeting_before",
+        "server.msg.sender_verification_is_temporarily_unavailable_the_guest",
+        "server.msg.guest_reply_could_not_be_verified",
+        "server.msg.the_email_s_sender_could_not_be",
+        "server.msg.the_calendar_update_could_not_be_confirmed",
+        "server.msg.the_reply_is_outdated_the_meeting_changed",
+        "server.msg.the_response_was_confirmed_on_the_calendar"
       ],
-      "key_count": 55,
-      "group_count": 54,
-      "source_characters": 1514,
-      "review_load": "中",
+      "key_count": 66,
+      "group_count": 65,
+      "source_characters": 2320,
+      "review_load": "高",
       "dependencies": [
         {
           "area": "accounts",
@@ -41657,6 +42375,10 @@
         {
           "area": "contacts",
           "reason": "用語・画面の関連を参照。固定対象への編入や再翻訳はしない。"
+        },
+        {
+          "area": "mail",
+          "reason": "招待通知のSMTP送信、送信済み確認、再送時の重複警告をメールの確定用語と照合する。"
         }
       ],
       "shared_reference_areas": []
@@ -42078,7 +42800,8 @@
       "id": "P7B-15",
       "area": "sync",
       "topics": [
-        "同期・結果"
+        "同期・結果",
+        "同期対象フォルダー設定"
       ],
       "group_ids": [
         "P7B-G0541",
@@ -42128,7 +42851,9 @@
         "P7B-G1007",
         "P7B-G1009",
         "P7B-G1010",
-        "P7B-G1013"
+        "P7B-G1013",
+        "P7B-G0875",
+        "P7B-G0819"
       ],
       "keys": [
         "js.sync.done.running",
@@ -42179,11 +42904,13 @@
         "server.text.mail_sync_is_already_running",
         "server.text.mail_sync_is_not_available",
         "server.text.mail_sync_started_for_1_account",
-        "server.text.no_mail_sync_is_running"
+        "server.text.no_mail_sync_is_running",
+        "server.error.save_idle_folders_failed",
+        "server.error.invalid_folder_selection"
       ],
-      "key_count": 49,
-      "group_count": 48,
-      "source_characters": 1114,
+      "key_count": 51,
+      "group_count": 50,
+      "source_characters": 1162,
       "review_load": "中",
       "dependencies": [
         {
@@ -42309,7 +43036,9 @@
       "topics": [
         "署名",
         "通知",
-        "表示・一般設定"
+        "表示・一般設定",
+        "メール作成の自動保存設定",
+        "署名設定"
       ],
       "group_ids": [
         "P7B-G0506",
@@ -42366,7 +43095,12 @@
         "P7B-G0502",
         "P7B-G0503",
         "P7B-G0504",
-        "P7B-G0505"
+        "P7B-G0505",
+        "P7B-G1077",
+        "P7B-G1078",
+        "P7B-G1079",
+        "P7B-G1075",
+        "P7B-G1076"
       ],
       "keys": [
         "js.settings.signature.assign_failed",
@@ -42427,12 +43161,21 @@
         "js.settings.service.failed.calendar",
         "js.settings.service.failed.contacts",
         "js.settings.service.saving.calendar",
-        "js.settings.service.saving.contacts"
+        "js.settings.service.saving.contacts",
+        "settings.compose.autosave.conditions.one",
+        "settings.compose.autosave.conditions.other",
+        "settings.compose.autosave.no_conditions",
+        "settings.signatures.new_description",
+        "settings.signatures.no_accounts",
+        "settings.signatures.total.one",
+        "settings.signatures.total.other",
+        "settings.signatures.autosave",
+        "settings.signatures.empty"
       ],
-      "key_count": 59,
-      "group_count": 55,
-      "source_characters": 1463,
-      "review_load": "中",
+      "key_count": 68,
+      "group_count": 60,
+      "source_characters": 1653,
+      "review_load": "高",
       "dependencies": [
         {
           "area": "mail",
@@ -42451,7 +43194,8 @@
       "id": "P7B-18",
       "area": "settings",
       "topics": [
-        "表示・一般設定"
+        "表示・一般設定",
+        "メールリンク設定"
       ],
       "group_ids": [
         "P7B-G0510",
@@ -42496,7 +43240,9 @@
         "P7B-G1083",
         "P7B-G1084",
         "P7B-G1085",
-        "P7B-G1086"
+        "P7B-G1086",
+        "P7B-G0491",
+        "P7B-G0492"
       ],
       "keys": [
         "js.settings.status.failed",
@@ -42542,11 +43288,13 @@
         "settings.theme.primary_hint",
         "settings.translation.button_description",
         "settings.translation.google_basic_description",
-        "settings.translation.search_languages"
+        "settings.translation.search_languages",
+        "js.settings.mailto.failed_title",
+        "js.settings.mailto.requested_title"
       ],
-      "key_count": 44,
-      "group_count": 43,
-      "source_characters": 1046,
+      "key_count": 46,
+      "group_count": 45,
+      "source_characters": 1103,
       "review_load": "中",
       "dependencies": [
         {
@@ -42705,7 +43453,8 @@
       "topics": [
         "サインイン・権限",
         "セッション",
-        "認証方法"
+        "認証方法",
+        "セッション履歴"
       ],
       "group_ids": [
         "P7B-G1019",
@@ -42722,7 +43471,6 @@
         "P7B-G0924",
         "P7B-G0925",
         "P7B-G0930",
-        "P7B-G1005",
         "P7B-G0127",
         "P7B-G0134",
         "P7B-G0144",
@@ -42735,7 +43483,8 @@
         "P7B-G0932",
         "P7B-G0933",
         "P7B-G0934",
-        "P7B-G1021"
+        "P7B-G1021",
+        "P7B-G1124"
       ],
       "keys": [
         "server.text.unable_to_disconnect_google_sign_in_right_now",
@@ -42752,7 +43501,6 @@
         "server.msg.no_other_active_sessions_needed_signing_out",
         "server.msg.other_active_sessions_signed_out",
         "server.msg.session_signed_out",
-        "server.text.jmap_session_url_is_required",
         "auth.admin.sign_in.request_invalid",
         "auth.admin.users.mfa_request_invalid",
         "auth.mfa.enrollment_action",
@@ -42766,16 +43514,21 @@
         "server.passkey_signin.complete_failed",
         "server.passkey_signin.start_failed",
         "server.passkey_signin.verify_start_failed",
-        "server.text.unable_to_start_passkey_registration_right_now"
+        "server.text.unable_to_start_passkey_registration_right_now",
+        "server.session.two_factor"
       ],
       "key_count": 29,
       "group_count": 28,
-      "source_characters": 933,
+      "source_characters": 934,
       "review_load": "高",
       "dependencies": [
         {
           "area": "accounts",
           "reason": "用語・画面の関連を参照。固定対象への編入や再翻訳はしない。"
+        },
+        {
+          "area": "security",
+          "reason": "P7-A12確定済みserver.session.single_factor「認証アプリ不使用」を参照する。"
         }
       ],
       "shared_reference_areas": []
@@ -42786,7 +43539,9 @@
       "topics": [
         "プロフィール",
         "メール移行",
-        "取込"
+        "取込",
+        "アカウント間メール移行",
+        "メール取込"
       ],
       "group_ids": [
         "P7B-G0694",
@@ -42819,7 +43574,16 @@
         "P7B-G1094",
         "P7B-G1095",
         "P7B-G1096",
-        "P7B-G1110"
+        "P7B-G1110",
+        "P7B-G0428",
+        "P7B-G0571",
+        "P7B-G0425",
+        "P7B-G0426",
+        "P7B-G0427",
+        "P7B-G0429",
+        "P7B-G0430",
+        "P7B-G0431",
+        "P7B-G0903"
       ],
       "keys": [
         "server.error.could_not_export_profile",
@@ -42865,11 +43629,22 @@
         "transfer.import.status.imported.one",
         "transfer.import.status.imported.other",
         "transfer.status.already_there.one",
-        "transfer.status.already_there.other"
+        "transfer.status.already_there.other",
+        "js.mail.transfer.duplicates.one",
+        "js.mail.transfer.duplicates.other",
+        "mail.to_account.title",
+        "js.mail.transfer.canceling",
+        "js.mail.transfer.copy_canceled",
+        "js.mail.transfer.copy_paused",
+        "js.mail.transfer.move_canceled",
+        "js.mail.transfer.move_paused",
+        "js.mail.transfer.starting",
+        "server.import.message_files.one",
+        "server.import.message_files.other"
       ],
-      "key_count": 44,
-      "group_count": 31,
-      "source_characters": 1040,
+      "key_count": 55,
+      "group_count": 40,
+      "source_characters": 1286,
       "review_load": "高",
       "dependencies": [
         {
@@ -43207,8 +43982,6 @@
         "P7B-G0765",
         "P7B-G0780",
         "P7B-G0781",
-        "P7B-G0811",
-        "P7B-G0812",
         "P7B-G0828",
         "P7B-G0843",
         "P7B-G0871",
@@ -43248,17 +44021,15 @@
         "server.error.failed_to_load_avatar",
         "server.error.failed_to_read_avatar_visibility",
         "server.error.failed_to_read_provider_avatar",
-        "server.error.invalid_contact_avatar",
-        "server.error.invalid_contact_avatar_action",
         "server.error.invalid_provider_avatar",
         "server.error.invalid_warmup_request",
         "server.error.provider_avatar_is_too_large",
         "server.error.provider_avatar_unavailable",
         "server.error.unsupported_provider_avatar"
       ],
-      "key_count": 39,
-      "group_count": 34,
-      "source_characters": 1071,
+      "key_count": 37,
+      "group_count": 32,
+      "source_characters": 1020,
       "review_load": "高",
       "dependencies": [
         {
@@ -43568,8 +44339,12 @@
       "historical_difficulty": "C",
       "current_status": "untranslated",
       "area": "calendar",
-      "reference": "internal/handler/calendar_delivery.go",
-      "reason": "同じ予定通知画面の送信記録がない場合の説明。追加には別途承認が必要。"
+      "reference": "internal/handler/calendar_delivery.go:29",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "approved_for_inclusion": true,
+      "batch": "P7B-11",
+      "group_id": "P7B-G1113",
+      "prior_reason": "同じ予定通知画面の送信記録がない場合の説明。追加には別途承認が必要。"
     },
     {
       "key": "server.msg.not_sent_check_this_account_s_sending",
@@ -43577,8 +44352,12 @@
       "historical_difficulty": "C",
       "current_status": "untranslated",
       "area": "calendar",
-      "reference": "internal/handler/calendar_delivery.go",
-      "reason": "候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。"
+      "reference": "internal/handler/calendar_delivery.go:79",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "approved_for_inclusion": true,
+      "batch": "P7B-11",
+      "group_id": "P7B-G1114",
+      "prior_reason": "候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。"
     },
     {
       "key": "server.msg.it_may_already_have_been_sent_check",
@@ -43586,8 +44365,12 @@
       "historical_difficulty": "D",
       "current_status": "untranslated",
       "area": "calendar",
-      "reference": "internal/handler/calendar_delivery.go",
-      "reason": "候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。"
+      "reference": "internal/handler/calendar_delivery.go:82",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "approved_for_inclusion": true,
+      "batch": "P7B-11",
+      "group_id": "P7B-G1115",
+      "prior_reason": "候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。"
     },
     {
       "key": "server.msg.this_queued_delivery_was_canceled",
@@ -43595,8 +44378,12 @@
       "historical_difficulty": "C",
       "current_status": "untranslated",
       "area": "calendar",
-      "reference": "internal/handler/calendar_delivery.go",
-      "reason": "候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。"
+      "reference": "internal/handler/calendar_delivery.go:85",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "approved_for_inclusion": true,
+      "batch": "P7B-11",
+      "group_id": "P7B-G1116",
+      "prior_reason": "候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。"
     },
     {
       "key": "server.msg.verifying_the_sender_and_current_meeting_before",
@@ -43604,8 +44391,12 @@
       "historical_difficulty": "C",
       "current_status": "untranslated",
       "area": "calendar",
-      "reference": "internal/handler/calendar_delivery.go",
-      "reason": "候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。"
+      "reference": "internal/handler/calendar_delivery.go:102",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "approved_for_inclusion": true,
+      "batch": "P7B-11",
+      "group_id": "P7B-G1117",
+      "prior_reason": "候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。"
     },
     {
       "key": "server.msg.sender_verification_is_temporarily_unavailable_the_guest",
@@ -43613,8 +44404,12 @@
       "historical_difficulty": "C",
       "current_status": "untranslated",
       "area": "calendar",
-      "reference": "internal/handler/calendar_delivery.go",
-      "reason": "候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。"
+      "reference": "internal/handler/calendar_delivery.go:105",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "approved_for_inclusion": true,
+      "batch": "P7B-11",
+      "group_id": "P7B-G1118",
+      "prior_reason": "候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。"
     },
     {
       "key": "server.msg.guest_reply_could_not_be_verified",
@@ -43622,8 +44417,12 @@
       "historical_difficulty": "C",
       "current_status": "untranslated",
       "area": "calendar",
-      "reference": "internal/handler/calendar_delivery.go",
-      "reason": "同じ予定通知画面の参加者返信検証結果ラベル。追加には別途承認が必要。"
+      "reference": "internal/handler/calendar_delivery.go:107",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "approved_for_inclusion": true,
+      "batch": "P7B-11",
+      "group_id": "P7B-G1119",
+      "prior_reason": "同じ予定通知画面の参加者返信検証結果ラベル。追加には別途承認が必要。"
     },
     {
       "key": "server.msg.the_email_s_sender_could_not_be",
@@ -43631,8 +44430,12 @@
       "historical_difficulty": "C",
       "current_status": "untranslated",
       "area": "calendar",
-      "reference": "internal/handler/calendar_delivery.go",
-      "reason": "候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。"
+      "reference": "internal/handler/calendar_delivery.go:108",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "approved_for_inclusion": true,
+      "batch": "P7B-11",
+      "group_id": "P7B-G1120",
+      "prior_reason": "候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。"
     },
     {
       "key": "server.msg.the_calendar_update_could_not_be_confirmed",
@@ -43640,8 +44443,12 @@
       "historical_difficulty": "C",
       "current_status": "untranslated",
       "area": "calendar",
-      "reference": "internal/handler/calendar_delivery.go",
-      "reason": "候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。"
+      "reference": "internal/handler/calendar_delivery.go:111",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "approved_for_inclusion": true,
+      "batch": "P7B-11",
+      "group_id": "P7B-G1121",
+      "prior_reason": "候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。"
     },
     {
       "key": "server.msg.the_reply_is_outdated_the_meeting_changed",
@@ -43649,8 +44456,12 @@
       "historical_difficulty": "C",
       "current_status": "untranslated",
       "area": "calendar",
-      "reference": "internal/handler/calendar_delivery.go",
-      "reason": "候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。"
+      "reference": "internal/handler/calendar_delivery.go:114",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "approved_for_inclusion": true,
+      "batch": "P7B-11",
+      "group_id": "P7B-G1122",
+      "prior_reason": "候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。"
     },
     {
       "key": "server.msg.the_response_was_confirmed_on_the_calendar",
@@ -43658,8 +44469,12 @@
       "historical_difficulty": "C",
       "current_status": "untranslated",
       "area": "calendar",
-      "reference": "internal/handler/calendar_delivery.go",
-      "reason": "候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。"
+      "reference": "internal/handler/calendar_delivery.go:117",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "approved_for_inclusion": true,
+      "batch": "P7B-11",
+      "group_id": "P7B-G1123",
+      "prior_reason": "候補中の予定通知・招待返信状態と同じ表示行にある説明。追加には別途承認が必要。"
     },
     {
       "key": "server.session.two_factor",
@@ -43667,8 +44482,86 @@
       "historical_difficulty": "C",
       "current_status": "untranslated",
       "area": "security",
-      "reference": "internal/handler/security_sessions.go",
-      "reason": "P7-A12確定済み single_factor と対になる状態表示。"
+      "reference": "internal/handler/security_sessions.go:137",
+      "reason": "過去のC/D分類を保持し、関連表示と一緒に扱うためユーザーが今回の編入を承認。",
+      "approved_for_inclusion": true,
+      "batch": "P7B-20",
+      "group_id": "P7B-G1124",
+      "prior_reason": "P7-A12確定済み single_factor と対になる状態表示。"
     }
-  ]
+  ],
+  "revision": {
+    "research_start_head": "b63e28630094b9b3b7b9936ebc8effe87a6c667b",
+    "translation_head": "eea8242f365489e3d3b41a5a977c495607229d29",
+    "review": "独立監査で元の集合・進捗・順序・規模を確認。指摘の所属と33キーを重点確認。ユーザーは限定修正と追加12の編入を承認。全体の最終確定ではない。",
+    "table_only_review": {
+      "total": 33,
+      "retained_B": 33,
+      "deferred_C": 0
+    },
+    "projection": {
+      "baseline_reviewed_including_intentional_english": 3332,
+      "new_B": 1226,
+      "total_keys": 7660,
+      "if_all_reviewed": 4558,
+      "percent": 59.503916449086155,
+      "excludes_translated_11": true
+    },
+    "change_summary": {
+      "requested_moves": 14,
+      "additional_moves": 13,
+      "group_merges": 2,
+      "reason": "自動保存条件の初期描画・JS更新を同用途として統合。その他は機能境界と実使用箇所に基づく。"
+    },
+    "delivery_state_pairs": [
+      [
+        "server.delivery.invitation.queued / server.delivery.cancellation.queued",
+        "server.msg.waiting_to_send_temporary_failures_retry_automatically"
+      ],
+      [
+        "server.delivery.invitation.sending / server.delivery.cancellation.sending",
+        "server.msg.delivery_is_in_progress"
+      ],
+      [
+        "server.delivery.invitation.sent / server.delivery.cancellation.sent",
+        "server.msg.accepted_by_the_sending_mail_server"
+      ],
+      [
+        "server.delivery.invitation.failed / server.delivery.cancellation.failed",
+        "server.msg.not_sent_check_this_account_s_sending"
+      ],
+      [
+        "server.delivery.invitation.uncertain / server.delivery.cancellation.uncertain",
+        "server.msg.it_may_already_have_been_sent_check"
+      ],
+      [
+        "server.delivery.invitation.canceled / server.delivery.cancellation.canceled",
+        "server.msg.this_queued_delivery_was_canceled"
+      ],
+      [
+        "server.msg.processing_guest_reply",
+        "server.msg.verifying_the_sender_and_current_meeting_before"
+      ],
+      [
+        "server.msg.reply_verification_waiting_to_retry",
+        "server.msg.sender_verification_is_temporarily_unavailable_the_guest"
+      ],
+      [
+        "server.msg.guest_reply_could_not_be_verified",
+        "server.msg.the_email_s_sender_could_not_be"
+      ],
+      [
+        "server.msg.guest_reply_waiting_to_retry",
+        "server.msg.the_calendar_update_could_not_be_confirmed"
+      ],
+      [
+        "server.msg.guest_reply_not_applied",
+        "server.msg.the_reply_is_outdated_the_meeting_changed"
+      ],
+      [
+        "server.msg.guest_reply_processed",
+        "server.msg.the_response_was_confirmed_on_the_calendar"
+      ]
+    ]
+  }
 }
