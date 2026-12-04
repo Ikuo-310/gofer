@@ -44576,6 +44576,54 @@
     },
     "notes": "G0854は画像のみのHTML等でも翻訳用テキストが得られず発生し得るが、実際の発生は未確認。原文の意味を保持し承認訳を維持。Codexは機能監査を実施、固定対象全体の独立翻訳再レビューは未実施。I18N-013を登録。外部画像許可エラーは国際化固有とは未確認で別途調査。"
   },
+  "p7b03_completion": {
+    "batch": "P7B-03",
+    "status": "reviewed",
+    "independent_audit": "PASS",
+    "user_final_approval": true,
+    "translation_start_head": "88dbdfd675072d5d6ccf111bb8dbffa0d90c5f49",
+    "initial_translation_commit": "42789558ff110dede15f5672fca813eca4b2d442",
+    "final_translation_head": "d2c050375d7e5e6f9838a59539806d588b37ddeb",
+    "keys": 55,
+    "groups": 55,
+    "reviewed": 55,
+    "intentional_english": 0,
+    "context_needed": 0,
+    "first_translation_changed": 10,
+    "first_translation_retained": 45,
+    "retention_percent": 81.82,
+    "change_origins": {
+      "user_direct": 3,
+      "user_guided_chatgpt": 2,
+      "chatgpt_independent": 5,
+      "functional_audit": 0
+    },
+    "p7b_cumulative": {
+      "fixed_keys": 1226,
+      "fixed_groups": 1122,
+      "reviewed_keys": 92,
+      "reviewed_groups": 92,
+      "remaining_keys": 1134,
+      "completed_batches": 3,
+      "total_batches": 27,
+      "initial_changed": 22,
+      "initial_retained": 70,
+      "initial_total": 92,
+      "retention_percent": 76.09,
+      "completion_percent": 7.5
+    },
+    "overall": {
+      "untranslated": 4120,
+      "translated": 116,
+      "reviewed": 3396,
+      "intentional_english": 28,
+      "context_needed": 0,
+      "review_completed": 3424,
+      "total": 7660,
+      "review_completed_percent": 44.7
+    },
+    "notes": "Codexは機能監査を実施し、固定対象全体の独立翻訳再レビューは未実施。ChatGPTは現行バッチ規模・工程の変更不要と判断。G0007は一般的な再接続表示の後続調査、G0236は表示幅の後続実機確認。国際化実装問題台帳は変更しない。"
+  },
   "revision": {
     "research_start_head": "b63e28630094b9b3b7b9936ebc8effe87a6c667b",
     "translation_head": "eea8242f365489e3d3b41a5a977c495607229d29",
