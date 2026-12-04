@@ -466,7 +466,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Remove from group / Remove selected | グループから外す / 選択したメンバーを外す | Remove group membership, not the user's account. |
 | Remove two-factor requirement / Require two-factor | 2要素認証の必須設定を解除 / 2要素認証を必須にする | Change an administrator-imposed requirement; removing the requirement does not delete enrolled credentials. Distinguish two-step verification, two-factor authentication and multi-factor authentication by actual policy and usage. |
 | Still to set up two-factor | 2段階認証の設定待ち | A user has not finished required two-factor setup. |
-| Allowed servers / Mail sync off | サーバー許可リスト / メール同期無効 | The mail account's allowlist application status and its mail-sync setting respectively. |
+| Allowed servers / Mail sync off | サーバー許可リスト / メール同期無効 | The mail account's allowlist application status and its mail-sync setting respectively. Allowed servers is also the mail security settings tab. |
 | Linked sign-in accounts | 関連付け済みのサインインID | External identities linked for sign-in, distinct from Gofer users and connected mail accounts. |
 | Application identity and invitation state | サインインIDと招待の状態 | The user-list description distinguishes the Gofer sign-in identity and the invitation state. |
 | Never used / Signed in (session count) | 未使用 / 有効なセッション数 | A missing last-used time and a count of currently valid sessions. Signed in as a time field remains「サインイン日時」. |
@@ -518,3 +518,19 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Changes made to them / Changes they made | このユーザーへの管理者操作 / このユーザーによる管理者操作 | 管理操作履歴の対象ユーザーと操作者による絞り込みを区別。 |
 | Require two-factor / Remove two-factor requirement（個別要件・一括操作） | 2要素認証を必須にする / 2要素認証の必須設定を解除 | 一括操作の個別要件。解除は認証情報の削除ではなく、全体要件は残り得る。 |
 | Two-factor / Still to set up two-factor（G105・G489） | 2段階認証 / 2段階認証の設定待ち | 複数の認証要件を扱う共通表示と未充足者のフィルター。現行訳維持を承認済み。 |
+
+## Administration: mail security
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Mailbox address domains / Email domain | メールアドレスのドメイン | メールボックス自身のアドレスに対する制限またはHTTP自動検出の例外対象。メール送信先のドメインを制限するものではない。 |
+| Apply the lists / Don't apply the lists | 許可リストを適用する / 許可リストから除外 | 選択した一般ユーザーへの許可リスト適用を戻す／適用対象から外す操作。登録項目の削除ではない。適用除外後もメール接続のセキュリティ例外による制限は適用される。 |
+| Allowed / Refused | 許可 / 拒否 | Gmail・Outlookへの接続に関する設定状態。許可・取り消しの操作名とは区別する。 |
+| Outbound proxies | 外部接続用プロキシ | Goferから外部への接続に使用する。Goferへの接続に用いるリバースプロキシとは別。 |
+| Make it for everyone / Limit to chosen people | すべての一般ユーザーに許可 / 選択したユーザーのみ許可 | 管理者が登録したプロキシの利用対象を指定する操作。 |
+| Use as the default proxy | 既定のプロキシとして使用 | 既定の接続経路の指定。プロキシの利用対象の指定とは別。 |
+| HTTP discovery | HTTPによる自動検出 | HTTPSの検出元がすべて失敗した後、指定したメールドメインにHTTP自動検出を許可する例外。暗号化されていないメール通信の例外とは別。 |
+| Plaintext transport / Plaintext mail transport | 暗号化されていない通信 / 暗号化されていないメール通信 | 指定されたHTTP・IMAP・SMTP接続先でTLSなしの通信を許可する例外。HTTP自動検出およびプライベート接続先の例外とは別。 |
+| Private target / Private discovery or mail target | プライベート接続先 / 自動検出・メール接続のプライベート接続先 | 非公開接続先の例外。プライベートIPのほか、ループバック、リンクローカル、その他の内部アドレス等を含む。プロキシの接続先も指定できる。 |
+| Security exceptions | セキュリティ例外 | HTTP自動検出、暗号化されていない通信、プライベート接続先の例外は別々の設定。承認はメール接続許可リストへの登録を意味しない。 |
+| Exact host | ホスト（完全一致） | 例外と外部接続用プロキシの共用入力欄。例外ではホストの完全一致条件を保持する。 |
