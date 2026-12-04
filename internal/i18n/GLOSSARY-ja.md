@@ -617,3 +617,27 @@ Apply Working / Not working wording to webhook or similar system operating state
 | store failed / update failed | 保存できませんでした / 更新できませんでした | 保存と更新を区別し、共用文言の対象・失敗原因を特定操作に限定しない。 |
 
 「メールの本文」は今回の利用者向けエラーで採用した表現であり、見出し・設定項目等の既存「メール本文」を一律に変更しない。後続の `server.error.message_html_has_no_translatable_text` はHTMLに翻訳可能なテキストがないことを表し、本文がない／取得できない状態と区別する。既存確定訳への遡及変更は行わない。
+
+## P7B-03: account deletion, discovery and connection
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Starting… | 処理中… | 今回のアカウント削除要求の送信中。ほかのStartingに一律適用しない。 |
+| Deleting account… / Deleting… / Deleting | アカウントを削除中… / 削除中… / 削除中 | 受付後の非同期削除の通知・処理中表示・状態表示。 |
+| Account deleted / Could not delete account | アカウントを削除しました / アカウントを削除できませんでした | 削除完了の確認後／削除要求失敗時の通知。受付と完了を区別する。 |
+| IMAP capability probe succeeded. / SMTP EHLO probe succeeded. | IMAPサーバーの応答を確認しました。 / SMTPサーバーの応答を確認しました。 | 自動検出のCAPABILITY／EHLO応答確認。利用者に分かりやすくコマンド名を省略したもので、認証や送受信を含む接続テスト成功とは別。 |
+| Connection successful / Connection failed | 接続に成功しました / 接続に失敗しました | 接続テストの成功／失敗。 |
+| Test could not be completed / No result returned | 接続テストを完了できませんでした / 接続テストの結果を取得できませんでした | 結果全体を取得できない場合／対象サービスの結果がない場合。 |
+| Could not test the connection. / Testing connection… | 接続テストを実行できませんでした。 / 接続テスト中… | テスト要求の失敗／実行中。 |
+| Saved; type to replace | 保存済み。変更する場合は入力してください。 | 差出人情報の保存済みSMTPパスワード欄のプレースホルダー。 |
+| enter the SMTP server | SMTPサーバーを指定してください | SMTPホストが空の場合と独自SMTPサーバーが未指定の場合。 |
+| server host is required | サーバーのホストを指定してください | 複数の接続・セキュリティ処理でのホスト必須検証。 |
+| choose a valid hex color | 有効なカラーコードを指定してください | 16進数形式のカラーコードの検証。 |
+| invalid form | フォームデータが無効です | 共用フォーム解析エラー。`server.error.invalid_form_data` と統一。 |
+| too many accounts | アカウント数の上限を超えています | 同期設定で更新対象が256を超えた場合等。Gofer全体の登録可能数の上限と混同しない。 |
+| account saved; synchronization could not be started / restarted | アカウントは保存されましたが、同期を開始できませんでした / アカウントは保存されましたが、同期を再開できませんでした | 設定保存成功と同期開始／再開の失敗を区別する。 |
+| mailbox OAuth is not configured / mailbox OAuth is unavailable / unsupported oauth provider | メールアカウントのOAuthが設定されていません / メールアカウントのOAuthを利用できません / 対応していないOAuthプロバイダーです | 未設定、利用不可、非対応を区別し、連絡先・カレンダーを含む共用先でも成立させる。 |
+| No further identities yet. / Used for new messages / Uses the account's signature | 追加の差出人情報はありません。 / 新規メールに使用 / アカウントの署名を使用 | 追加差出人の一覧、既定状態、アカウント署名の利用状態。 |
+| No proxies are saved yet. / Saved. The account is reconnecting. | 保存済みのプロキシはありません。 / 保存しました。アカウントを再接続しています。 | 接続経路のプロキシ設定。保存後の再接続表示は実際の開始を保証するか後続確認。 |
+
+後続のSTARTTLS関連文言ではTLSハンドシェイクと暗号化後の確認という固有の意味を保持する。既存確定訳には遡及適用しない。
