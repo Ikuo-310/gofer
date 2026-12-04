@@ -6565,12 +6565,12 @@
     "mail.size.on_device": {
       "status": "reviewed",
       "source_sha256": "9b489748db55366483de31dce4506665368f689a1aef10938e90a49582a6bf8a",
-      "translation_sha256": "fd136112b19789ac36c6b2e41ad917fef072a2da38c037e54628150a36a46a3e"
+      "translation_sha256": "89078850f6cbd8e7e2f200871a59820f33557bf2abdb0afa60c60fc064b83244"
     },
     "mail.size.on_server": {
       "status": "reviewed",
       "source_sha256": "0e3e4de3fa5563eeec0a3faeb95754427d1f92fed2479ef922de643acece7b34",
-      "translation_sha256": "0269af58cf7c99978bd66d7d19fe8d3982dcf18046a362abf659fa9f657f46f2"
+      "translation_sha256": "8e94930625dce67750dade9b32529e99424fbbd66e489ab4906d61216ae25ae7"
     },
     "mail.size.outside_folders": {
       "status": "reviewed",
