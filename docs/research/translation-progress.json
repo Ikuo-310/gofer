@@ -14627,7 +14627,7 @@
     "admin.overview.recent": {
       "status": "reviewed",
       "source_sha256": "5c62c653a74fca773dc8b6ef7f5387195617456933a799938692ae2e7298d5ed",
-      "translation_sha256": "67c1fd591d90e342f6e57e9d09c111151e66941c497e902f67a65479a3e7f3fc"
+      "translation_sha256": "99e8fbf1beccbb07c8473ed28ef7dd4d491682c164b967484ae71a7b3cae43b5"
     },
     "admin.owner.blocked": {
       "status": "reviewed",
@@ -15067,12 +15067,12 @@
     "admin.user.changes": {
       "status": "reviewed",
       "source_sha256": "b6a102fa4f60a0a5e725b5f88f1d45ac4f09da8a4358c3abbf14a371bd938e8a",
-      "translation_sha256": "639e95974fd9619089a49e66914fa90070dd1f2e5666fee08247f0aa8cc25b09"
+      "translation_sha256": "ba165db2ba806d160e5faf137aa0fb77df028fb7a6d23bd29d767077a7c9b7e1"
     },
     "admin.user.changes_made": {
       "status": "reviewed",
       "source_sha256": "ae4966ea60183f8f50fbc8c034ee5d9b6346ae14cf8959d7a6da9adec6f0f9a8",
-      "translation_sha256": "aa13125b150481b1a0f25ec016f833c10e78e9e72e4605d2f07a3c5586bc4eae"
+      "translation_sha256": "6fb9b92ad7698a0ce278d83211d7e9f7733016ef5a2fa3dd5a4714cb7be8dcfb"
     },
     "admin.user.created": {
       "status": "reviewed",
@@ -15282,7 +15282,7 @@
     "admin.users.bulk.action.clear-mfa": {
       "status": "reviewed",
       "source_sha256": "9ac966d2e54421d96880c0b6adc6c80edf13ea5d00f9e6539a6fa5686f4387d5",
-      "translation_sha256": "8527c59c5ba74e8537acb96e85570de476394e44abf768486d9f8e7a1c72cfd5"
+      "translation_sha256": "67192c62f31df942d7b162bbc15adc3c29bd65189ffbd94b539565cbf9a280b2"
     },
     "admin.users.bulk.action.disable": {
       "status": "reviewed",
@@ -15302,7 +15302,7 @@
     "admin.users.bulk.action.require-mfa": {
       "status": "reviewed",
       "source_sha256": "92d7617da3d334a92155be36e8a94037cf031fb1fefed1127b4a13c2c4cd7252",
-      "translation_sha256": "edaab66a63f745c5173eadd7d40d2920d6d508924c7692484bb90890ac185084"
+      "translation_sha256": "fa1124f3e9c27e2300c96266f1fc0a027b7af5e04ba670869ec67228f2a10009"
     },
     "admin.users.bulk.action.require-password-change": {
       "status": "reviewed",
