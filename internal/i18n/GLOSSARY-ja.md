@@ -534,3 +534,18 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Private target / Private discovery or mail target | プライベート接続先 / 自動検出・メール接続のプライベート接続先 | 非公開接続先の例外。プライベートIPのほか、ループバック、リンクローカル、その他の内部アドレス等を含む。プロキシの接続先も指定できる。 |
 | Security exceptions | セキュリティ例外 | HTTP自動検出、暗号化されていない通信、プライベート接続先の例外は別々の設定。承認はメール接続許可リストへの登録を意味しない。 |
 | Exact host | ホスト（完全一致） | 例外と外部接続用プロキシの共用入力欄。例外ではホストの完全一致条件を保持する。 |
+
+## Administration: avatar and contact diagnostics
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| All outcomes / All providers / All statuses | すべて | 対象名が独立した見出しとして表示されるフィルターの全件選択肢。対象が不明瞭になる表示に一律適用しない。同じ機能のサーバー描画とJavaScript更新は統一する。 |
+| Found / Missing / Missing avatars | 検出 / 未検出 / 未検出のプロフィール画像 | プロフィール画像の検出結果・件数。エラー、スキップ、未確認、未試行と実装上の状態に応じて区別する。 |
+| Due check / Full recheck | 定期チェック中 / 全件再チェック中 | 定期チェックはチェック待ち、再試行可能、有効期限切れ等を対象とする。全件再チェックは既知の全送信者を対象とする。 |
+| Avatar source mix / Sender registry | プロフィール画像の取得元の内訳 / 送信者一覧 | 使用中のプロフィール画像の取得元別内訳／登録済み送信者の一覧。 |
+| Contact registry | 連絡先の登録状況 | 連絡先数の指標群の見出し。 |
+| Backfill（連絡先診断） | 再取得 | Goferに保存済みのメールを走査し、送信者・受信者から不足する連絡先を作成する。外部プロバイダーからの連絡先取得・同期とは別。G113のselected accountはGofer一般ユーザー、G129のinstance backfillは全Gofer一般ユーザーを対象とする。 |
+| Backfill requested / Backfill started | 連絡先の再取得を要求 / 連絡先の再取得を開始 | 再取得の要求と開始を示す履歴イベント。 |
+| Backfill run / Backfilling | 連絡先の再取得状況 / 連絡先を再取得中 | 再取得の実行状況の見出しと実行中の状態。 |
+| Contact Sync Queued | 連絡先の同期待ち | 連絡先同期の履歴イベント。他のQueued関連の既存確定訳には一律適用しない。 |
+| Observed contacts / Suppressed contacts | 自動検出した連絡先 / 自動検出を抑制した連絡先 | メール等から自動検出した連絡先と、自動検出を抑制した連絡先の数。 |
