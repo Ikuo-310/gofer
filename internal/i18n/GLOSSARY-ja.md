@@ -22,6 +22,7 @@ These are the standard Japanese terms for Gofer's interface. Keep new messages c
 | Thread / conversation | スレッド | Group of related messages. Candidate「会話」is natural in some screens, but consistent with common Japanese mail UI and search wording needs review. |
 | Message | メール / メッセージ | User-facing mail item:「メール」. Technical MIME/server object:「メッセージ」. |
 | Mailbox | メールボックス | Account/server mailbox, not the Gofer account profile. |
+| On server / On this device（メールボックス容量） | サーバーでの保存容量 / Goferでの保存容量 | アカウントの容量サマリーにおける接続先サーバーの容量とGofer側に保存された容量。後者はブラウザー端末の容量ではなく、使用量詳細でも共用する。`mail.size.where_server` の所在説明とは別。 |
 | Compose | 新規メール作成 | For a new message, distinct from replies and forwards. A button may use「作成」when context is clear. |
 | Compose window / Compose windows | メール作成画面 | Editor and its display settings shared by new messages, replies and forwards; distinguish Compose as the action for a new message. |
 | Reply / Reply all | 返信 / 全員に返信 | Message actions. |
