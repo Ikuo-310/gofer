@@ -160,7 +160,7 @@ P7B-07以降は以下を現行方針とし、英語の単数・複数だけで�
 | Address book（個別の保存・管理単位） | アドレス帳 | 個別のアドレス帳。機能名称と複数の個別単位を区別する必要がある場合は対象を補足する。 |
 | Contact card | 連絡先カード | 個々の連絡先に関するカード。 |
 | Contact sync | アドレス帳の同期 / 連絡先の同期 | アドレス帳全体の同期機能と個々の連絡先の同期処理を、実装と表示文脈に応じて区別する。 |
-| Main location (contacts) | 保存先 | The contact's primary location. Keep distinct from sync targets. |
+| Main location (contacts) | 保存先 / メインの保存場所 | 個々の連絡先の主たる保存場所。短い既存ラベルは「保存先」を維持し、他の同期場所との区別が必要な説明・確認では「メインの保存場所」を使う。 |
 | Interaction (contacts) | 最新履歴 | The last time the contact was seen in mail, or the time it was moved to Trash while there. Do not apply mechanically to unrelated interactions. |
 | Local card (contacts) | ローカルカード | Contact data stored by Gofer. |
 | Provider card (contacts) | プロバイダーのカード | Contact data in an external account. |
@@ -713,3 +713,19 @@ Gmail APIのプロフィール取得、Microsoft Graphのメールフォルダ�
 | Gofer Sync enabled / Gofer Sync complete | Gofer Syncを有効にしました / Gofer Syncが完了しました | 設定の有効化と、同期処理の完了は別の段階。 |
 
 通常の連絡先同期は接続したサービスとの同期、Gofer Syncは個々の連絡先を選択した複数の場所で同期する機能。アドレス帳の同期停止ではサーバー上の連絡先を削除しない。Gofer Syncの無効化は同期先の選択を保持し、一時停止や同期先からのコピー削除と区別する。CardDAVは技術名称のまま維持する。
+
+## P7B-07: address book setup and contact storage
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| CardDAV base URL is required / CardDAV URL is required | CardDAVのベースURLを指定してください / CardDAVのURLを指定してください | 必須項目の入力不足。文脈に応じ利用者が行うべき操作を示す。 |
+| Invalid contact sync settings. / Invalid contact sync test. | アドレス帳の同期設定を処理できませんでした。 / アドレス帳の同期テストを実行できませんでした。 | フォーム解析失敗時の表示。設定の無効化や実行後の接続テスト失敗とは区別する。 |
+| Contacts already sync / CardDAV connection succeeded. | アドレス帳の同期は設定済み / CardDAVへの接続に成功しました。 | 設定済み、接続テスト成功、同期処理成功を区別する。 |
+| Every contact has a new main location. | すべての連絡先の新しいメインの保存場所を指定しました。 | 同期停止前の振り分け画面。件数付きの単数・複数形も「メインの保存場所を指定」とする。他の同期場所、実際の保存・移動・同期停止の完了とは区別し、「連絡先」と「保存先」の語感上の重複を避ける。 |
+| Observed from mail / Found in mail / Observed | メールから自動検出 / メールから自動検出 / 自動検出 | メール由来の連絡先カード・項目の取得元と、連絡先の自動検出を示す。 |
+| Created / Edited / Updated（連絡先の日時） | 作成日時 / 更新日時 / 更新日時 | 一覧・並べ替え・カード項目で、EditedおよびUpdatedがUpdatedAtを表示・使用する場合に適用する。 |
+| Duplicate（連絡先） | 複製 | 同じ情報を持つ独立した連絡先データを別の場所に作る操作。移動や同期とは区別する。 |
+| New picture ready / Picture will be removed | 新しい画像を選択済み / 画像は保存時に削除されます | プロフィール画像の選択・準備、保存、削除予定を区別する。 |
+| Remote data is being shown（連絡先候補） | 同期または自動検出したデータを表示中 | 手動の値がなく、synced:またはobservedの値があると候補が生成される。表示側には自動検出由来プロフィールの候補を除外する処理があり、実画面の表示範囲は未確定。Remote一般には適用しない。 |
+
+アドレス帳の検出・設定・接続テストの各段階、連絡先の読み込み・検索・複製、および接続したサービス由来・メールから自動検出・Goferに保存されたデータを区別する。
