@@ -510,7 +510,7 @@
     "server.msg.security_verification_complete_sensitive_actions_are_available": {
       "status": "reviewed",
       "source_sha256": "e94d04cafc81e581d25e450ee9ce42510b6ae2f47b1551e31a346845603d34dc",
-      "translation_sha256": "f58cf3456f4fc18a9a1c5affeea1b775ab22f77f1abb02f31c3dc8a0d3bfb6cf"
+      "translation_sha256": "e2f25c3f076e00345b579f358fb3bf5f7254b238414d322efd0c1a370d0e9466"
     },
     "server.msg.that_security_change_expired_or_was_replaced": {
       "status": "translated",
