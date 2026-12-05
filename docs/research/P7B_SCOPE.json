@@ -46049,5 +46049,95 @@
       "mismatches": 0
     },
     "notes": "別枠修正0。Codexは機能的整合性監査を実施し固定対象全体の独立した日本語翻訳品質再レビューは未実施。ChatGPTは初回翻訳品質を良好と評価し現行工程・固定バッチ規模を維持。I18N-033にセッション履歴を追加し、G0604英語原文は問題番号なしで後続確認。P7B-19・20完了後は既定のチャット移行方針を適用。"
+  },
+  "p7b21_completion": {
+    "batch": "P7B-21",
+    "status": "reviewed",
+    "independent_audit": "PASS",
+    "user_final_approval": true,
+    "translation_start_head": "bc5055d092f3019990c9bd54d9b48d5c832c218f",
+    "research_start_head": "7aa0a262c74fc3dbc1a91c0c2b26edbddcb14ab2",
+    "initial_translation_commit": "92eb809321cf93aa62d40dff92507a77889104f0",
+    "review_revision_head": "04ec0d770396d6bd8180808e49e8e752eb1df0d6",
+    "final_translation_head": "e8951d63ad776c0a900bb1564cda8ff434d7095a",
+    "keys": 55,
+    "groups": 40,
+    "initial_table_rows": 40,
+    "reviewed": 55,
+    "intentional_english": 0,
+    "context_needed": 0,
+    "pending": 0,
+    "first_translation_changed": 10,
+    "first_translation_changed_groups": 7,
+    "first_translation_retained": 45,
+    "first_translation_retained_groups": 33,
+    "retention_percent": 81.82,
+    "group_retention_percent": 82.5,
+    "change_origins": {
+      "user_direct": 1,
+      "user_guided_chatgpt": 0,
+      "chatgpt_independent": 7,
+      "functional_audit": 2
+    },
+    "change_origin_groups": {
+      "user_direct": 1,
+      "user_guided_chatgpt": 0,
+      "chatgpt_independent": 5,
+      "functional_audit": 1
+    },
+    "change_origin_ids": {
+      "user_direct": [
+        "P7B-G0698"
+      ],
+      "user_guided_chatgpt": [],
+      "chatgpt_independent": [
+        "P7B-G0955",
+        "P7B-G1110",
+        "P7B-G0427",
+        "P7B-G0430",
+        "P7B-G0903"
+      ],
+      "functional_audit": [
+        "P7B-G1093"
+      ]
+    },
+    "separate_reviewed_revisions": [],
+    "outside_approved_changed": 0,
+    "p7b_cumulative": {
+      "fixed_keys": 1226,
+      "fixed_groups": 1122,
+      "reviewed_keys": 1021,
+      "reviewed_groups": 945,
+      "remaining_keys": 205,
+      "remaining_groups": 177,
+      "completed_batches": 21,
+      "total_batches": 27,
+      "initial_changed": 203,
+      "initial_changed_groups": 192,
+      "initial_retained": 818,
+      "initial_retained_groups": 753,
+      "initial_total": 1021,
+      "initial_total_groups": 945,
+      "retention_percent": 80.12,
+      "group_retention_percent": 79.68,
+      "completion_percent": 83.28
+    },
+    "overall": {
+      "untranslated": 3191,
+      "translated": 116,
+      "reviewed": 4325,
+      "intentional_english": 28,
+      "context_needed": 0,
+      "review_completed": 4353,
+      "total": 7660,
+      "review_completed_percent": 56.83
+    },
+    "hashes": {
+      "source": 4469,
+      "translation": 4469,
+      "total": 8938,
+      "mismatches": 0
+    },
+    "notes": "Codexは機能的整合性監査を実施し、固定対象全体の独立した日本語翻訳品質再レビューは未実施。ChatGPTは初回翻訳品質を良好と評価し現行工程・固定バッチ規模を維持。I18N-034・035を登録。G0571は現行訳を維持し問題登録不要。"
   }
 }
