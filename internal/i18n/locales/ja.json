@@ -5105,7 +5105,7 @@
   "server.error.enter_the_server_as_a_host_name_or": "enter the server as a host name, or as an https:// or http:// session URL",
   "server.error.enter_the_smtp_server": "SMTPサーバーを指定してください",
   "server.error.enter_up_to_50_valid_guest_email_addresses": "enter up to 50 valid guest email addresses, separated by commas",
-  "server.error.enter_valid_guest_email_addresses": "参加者のメールアドレスを正しく入力してください",
+  "server.error.enter_valid_guest_email_addresses": "参加者の名前またはメールアドレスを確認してください",
   "server.error.event_description_is_invalid_or_too_long": "event description is invalid or too long",
   "server.error.event_details_are_invalid_or_too_long": "event details are invalid or too long",
   "server.error.event_details_could_not_be_read": "event details could not be read",
