@@ -205,7 +205,13 @@ P7B-07以降は以下を現行方針とし、英語の単数・複数だけで�
 | Uses the last day in shorter months | 指定した日付がその月にない場合は、月末に予定が設定されます。 | Monthly and yearly recurring events fall back to the last day when the date is absent. |
 | Empty hours condensed | 予定のない時間帯を縮小表示しています。拡大すると元に戻ります。 | The timeline reduces space for empty hours; zoom restores the expanded display. |
 | Move undone / Move not undone / Guest notifications are being delivered | 予定の移動を元に戻しました / 予定の移動を元に戻せませんでした / 参加者への通知を送信中です。 | Event movement, undo, and guest notification are separate stages; notification is not described as completed. |
-| Calendar reply / Mail reply | 予定への返信 / メールへの返信 | Distinguish an invitation response and its sending identity from a reply to an email. |
+| Calendar response / Incoming guest response / Mail reply | 返答 / 回答 / 返信 | Use「返答」for one's own response to an invitation, its intent, sending and state;「回答」for another participant's response, state and incoming processing;「返信」for an ordinary email reply. Judge Answer, Response and Reply by context and direction rather than mapping words mechanically. |
+| Awaiting response / Reply / Not answered | 返答待ち / 要返答 / 未返答 | The first two describe the same pending invitation state in full and compact indicators; the last is the person's unanswered response field. |
+| Reply queued / Response saved / Response submitted / Response not confirmed | 返答の送信待ち / 返答を保存しました / 返答を送信しました / 返答の結果を確認できませんでした | Distinguish a queued email, confirmed save, submission still being processed by the provider, and an unconfirmed result. |
+| Invitation/update / Guest cancellation | 招待・変更通知 / 予定の取消通知 | Distinguish the notification being sent from cancellation of a queued email or a response operation. |
+| Delivery queued / sending / sent / failed / uncertain / canceled | 送信待ち / 送信中 / 送信済み / 送信失敗 / 送信結果不明 / 送信中止 | The sending server's acceptance does not establish recipient receipt. An uncertain result is not a confirmed failure; resending may duplicate delivery. |
+| Guest reply processing | 参加者の回答の確認・反映・再試行 | Incoming guest responses: distinguish sender authentication, the calendar's RSVP state and retention of the received email. Retry of verification or application does not mean the guest resends. |
+| Calendar is busy | カレンダーで別の処理を実行中です。 | A calendar lock is unavailable because another operation is active. |
 | Choose calendars or contacts (DAV service) | カレンダーまたはアドレス帳を選択してください。 | Contacts names the address-book service here, not individual contact records. |
 | Import events / Create calendar | 予定をインポート / カレンダーを作成 | Import into an existing calendar or create a new calendar first. Existing events are identified by UID and left unchanged. |
 | Preparing / Signing in / Creating / Adding events / Imported | 準備中… / カレンダーにサインインしています… / カレンダーを作成しています… / カレンダーに予定を追加しています… / 予定をインポートしました | Import stages: the sign-in label is shown from request submission until progress starts, which may include file receipt and parsing. Counts use 件 and retain both plural keys. |
@@ -222,7 +228,7 @@ P7B-07以降は以下を現行方針とし、英語の単数・複数だけで�
 | Decline / Reject (invitation response) | 欠席 | Decline a calendar invitation. |
 | Maybe (invitation response) | 未定 | Tentative attendance response to a calendar invitation. |
 | Optional (calendar attendee) | 参加は任意 | Indicates an attendee whose participation is optional. |
-| Reply (pending calendar invitation indicator) | 要回答 | Compact status indicator for an unanswered calendar invitation. Not a mail reply action. |
+| Reply (pending calendar invitation indicator) | 要返答 | Compact indicator for the person's unanswered calendar invitation; not an ordinary mail reply. |
 
 In the contacts activity filter, use「メール履歴」for Activity,「すべて」for the unfiltered state, and「メール履歴あり／メール履歴なし」for contacts with or without related messages. These meanings do not apply automatically to other features.
 
@@ -594,7 +600,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 | English / context | 日本語 | Usage |
 |---|---|---|
 | Microsoft Teams meeting | Microsoft Teams会議 | 予定のオンライン会議の参加先がTeamsの場合の表示名。 |
-| Event / Invitation / Invitation response / Cancelled event | 予定 / 招待 / 招待への返信 / 取り消された予定 | メール内の予定カードの種類。予定と招待・返信・取消済みの予定を区別する。管理操作のイベントとは別。 |
+| Event / Invitation / Invitation response / Cancelled event | 予定 / 招待 / 招待への回答 / 取り消された予定 | メール内の予定カードの種類。Invitation responseはiCalendar METHOD:REPLYに基づく共用種別名で、送受信方向を判定せず通常表示・スレッド表示に使う方向別方針の例外。送信済みメールにも適用され得るが実表示は未確認。管理操作のイベントとは別。 |
 | Add to calendar / Update in calendar / Remove from calendar | カレンダーに追加 / カレンダーの予定を更新 / カレンダーから削除 | 招待メールから対象の予定をカレンダーに追加・更新・削除する操作。削除は取消通知に対応する既存予定に対する操作。 |
 | Untitled event | 無題の予定 | 予定カードの件名がない場合の代替名。 |
 | Gmail API mail access / Microsoft Graph mail | Gmail APIによるメールアクセス / Microsoft Graphによるメールアクセス | 接続確認の対象名。成功時は別の成功メッセージを表示し、この対象名だけで接続成功を意味しない。 |
