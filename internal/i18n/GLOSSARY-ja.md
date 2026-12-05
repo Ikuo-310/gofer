@@ -386,7 +386,7 @@ the same English text.
 | 120-bit | 120bit | Technical unit for security strength. |
 | Authenticator credential | 2段階認証情報 | The enrolled factor/secret, distinct from the authenticator app used to generate codes. |
 | Remaining recovery codes | 未使用のリカバリーコード | Codes that have not been used. State whether they remain valid when explaining recovery. |
-| Authenticator repair | 2段階認証アプリの再設定 | Recovery flow that enrolls a new app and invalidates the prior factor. Avoid「修復」and「交換用認証アプリ」. |
+| Authenticator repair | 2段階認証アプリの再設定 | 新しいアプリの登録により以前の認証情報を無効にする復旧・再設定。新規設定・登録とは区別する。Avoid「修復」and「交換用認証アプリ」. |
 | Private token | 非公開トークン | A secret token issued or shown to a user/admin. Keep invitation, setup, and reset tokens distinct. |
 | Webmail user | Goferの一般ユーザー | A Gofer account for a webmail user, as distinct from a connected mail-provider account and from an administrator. |
 | Request (password reset) | リクエスト | Use for the IT operation of asking an administrator to issue a reset token. Do not mechanically translate it as「申請」. |
@@ -404,7 +404,7 @@ In setup and recovery flows, translate the user-visible result rather than inter
 |---|---|---|
 | Security activity events / View activity | セキュリティの履歴 / セキュリティの履歴を開く | Security history; name the kind of recorded history as appropriate in other contexts. |
 | Learn what application sign-in authorizes | 外部サービスでのサインインに伴うアクセス権限を確認 | Accessible name for the authorization scope explanation, not sign-in instructions. |
-| Sign-in identity connected / disconnected | サインインIDを関連付け / サインインIDの関連付けを解除 | Events for external Gofer sign-in identities. Provider controls and states may use「接続」「接続済み」「接続を解除」. |
+| Sign-in identity connected / disconnected | サインインIDを関連付け / サインインIDの関連付けを解除 | Goferへの外部サインイン手段の関連付け・解除であり、メールアカウント接続解除とは別。Provider controls and states may use「接続」「接続済み」「接続を解除」. |
 | Enrollment invitation revoked | 登録用の招待を無効化 | 管理者による意図的な招待の無効化。自然失効とは区別する。 |
 | Setup access issued / rotated / verified | セットアップトークンを発行 / セットアップトークンを再発行 / セットアップトークンを検証 | These events identify the token; distinguish issuance, replacement, verification and completion of setup. Do not apply mechanically to every use of setup access. |
 | Generate a different batch | リカバリーコードを再生成 | Generate a different pending batch, not additional active codes. |
@@ -418,6 +418,10 @@ In setup and recovery flows, translate the user-visible result rather than inter
 | Sign out all other sessions | このセッション以外はすべてサインアウト | Other active sessions end; the current session remains. |
 | Show older (session history) | 過去のセッションを表示 | Open older session history. |
 | Verify with a passkey | パスキーで本人確認 | Additional verification for sensitive actions, distinct from signing in again. |
+| Passkey extra authentication setting | パスキー認証後の追加認証の設定 | パスキー認証に続いて認証アプリのコードを要求する設定。有効化・無効化の双方に使い、Goferへのサインイン完了後の認証とはしない。 |
+| Registered passkeys / remaining recovery codes | {count}件登録済み / 残り{count}個 | 前者は登録済みパスキー数、後者は未使用かつ無効化されていないリカバリーコード数。 |
+| No other active sessions / other active sessions signed out | 無効化の対象となるセッションはありませんでした。 / 他の有効なセッションを無効にしました。 | 対象0件と実際の無効化を区別する。現在のセッションは対象外。通常の本人によるサインアウトとも区別する。 |
+| Loading older / no older / no session history | 過去のセッションを読み込み中… / これより前のセッションはありません。 / セッションの履歴はありません。 | 過去のセッションの取得中、追加取得対象なし、設定画面の履歴全体が空の状態を区別する。 |
 | Manual setup key | 手動設定用キー | Authenticator setup key, distinct from the Gofer setup token. The existing general term「セットアップキー」remains valid. |
 | New authenticator manual setup key | 新しい2段階認証アプリの手動設定用キー | Accessible name for the new authenticator's key. |
 | Replacement authenticator manual setup key | 再設定用の2段階認証アプリの手動設定用キー | Accessible name for the replacement authenticator's key. |
@@ -607,7 +611,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Authenticator app / Existing sign-in | 認証アプリ / 既存のサインイン | セッション履歴のサインイン方法。後者は方法が旧形式など個別に識別されない場合の表示。 |
 | Legacy assurance | 旧形式の認証 | セッション履歴の旧形式等の認証状態。サインイン方法の「既存のサインイン」と別の項目。 |
 | Passkey with PIN or biometrics | PINまたは生体認証を使ったパスキー | PINまたは生体認証を伴うパスキーによる認証状態。 |
-| Without authenticator app | 認証アプリ不使用 | セッション履歴で英語UIが表す認証アプリ使用有無の状態。パスキー未使用や単一要素認証の一般的な同義語にはしない。`server.session.two_factor` は後続翻訳時に対となる表現を検討する。 |
+| With / without authenticator app | 認証アプリ使用 / 認証アプリ不使用 | セッション履歴のTOTP使用有無に対応する認証状態。認証要素数一般やパスキーのPIN・生体認証とは区別する。 |
 | Unknown browser or device | 不明なブラウザーまたはデバイス | セッションの利用元を示す情報がない場合の代替表示。 |
 
 ## 中間実機検証後の表示上の確定訳
