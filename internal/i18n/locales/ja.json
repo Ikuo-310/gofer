@@ -4980,7 +4980,7 @@
   "server.error.calendar_write_access_changed_reopen_the_event": "カレンダーの書き込み権限が変更されました。予定を開き直してください。",
   "server.error.check_account_deletion_status": "アカウントの削除状況を確認できませんでした",
   "server.error.choose_1_to_999_occurrences_including_the_first": "choose 1 to 999 occurrences, including the first event",
-  "server.error.choose_a_calendar_before_checking_meeting_availability": "空き時間を確認する前に、カレンダーを選択してください。",
+  "server.error.choose_a_calendar_before_checking_meeting_availability": "オンライン会議の利用可否を確認する前に、カレンダーを選択してください。",
   "server.error.choose_a_calendar_to_import_into": "インポート先のカレンダーを選択してください。",
   "server.error.choose_where_to_store_imported_contacts": "インポートする連絡先の保存先を選択してください。",
   "server.error.choose_another_place_for_the_contact": "連絡先を保存する場所を選び直してください。",
