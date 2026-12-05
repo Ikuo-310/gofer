@@ -430,7 +430,7 @@ In setup and recovery flows, translate the user-visible result rather than inter
 |---|---|---|
 | Regular sync | 通常の同期 | Ordinary mail synchronization, distinct from Gmail repair and full resync. |
 | Background mail work | バックグラウンドメール処理 | Heading for retained background mail work. |
-| Mail operations / Mail operation | メールの処理 | Settings heading / fallback operation type. |
+| Mail operations / Mail operation | メールの処理 | 設定見出し・種別の代替名のほか、通知、エラー、状態取得、処理一覧にも適用する。一般的なユーザー操作に一律適用しない。 |
 | Mark folder as read / Mark a folder as read | フォルダー内をすべて既読にする | Bulk action on the messages in a folder. |
 | Next try | 次回再試行日時 | Next retry time in operation details. |
 | Retry now | 今すぐ再試行 | Schedule a failed operation to retry. |
@@ -800,3 +800,23 @@ Series方針変更に伴う固定3キーと別枠11キーの修正により、�
 | Could not show meeting availability. / Invalid meeting availability request. | オンライン会議の利用可否を表示できませんでした。 / オンライン会議の利用可否を確認するリクエストが正しくありません。 | P7B-12の方針をG0718・G0826に適用。Google Meet／Teamsの利用可否で、空き時間確認ではない。 |
 
 P7B-12までのSeries／Occurrenceおよび返答／回答／返信の方向別方針を維持する。
+
+## P7B-14 メール同期とバックグラウンド処理
+
+| English / context | 日本語 | 適用条件 |
+| --- | --- | --- |
+| Conversation regroup / Regroup | スレッドの再構築 / 再構築 | 件名によるグループ化設定を既存メールに適用し、スレッドの統合・分割を行う。メールの再取得・再同期ではない。一般的なGroup／Groupingには一律適用しない。後続の関連未翻訳キーにも適用する。 |
+| Conversations regrouped / Regrouping stopped / Regrouping conversations… | スレッドを再構築しました / スレッドの再構築が中断されました / スレッドを再構築中… | 処理完了・中断・進行中を区別。確認件数はメール数で変更件数とは限らない。 |
+| Regroup / Regroup existing mail | 再構築 / 既存メールのスレッドを再構築 | 設定画面の操作ボタン・見出し。 |
+| Mail operation queued / Could not retry mail operation / failed to get mail operation status / Loading mail operations... | メールの処理を実行待ちに登録しました / メールの処理を再試行できませんでした / メールの処理状況を取得できませんでした / メールの処理一覧を読み込み中… | 既存の「メールの処理」方針を通知・エラー・状態取得・一覧に適用する。 |
+| Gofer is trying them again now. | Goferが再試行を受け付けました。 | 再試行登録とワーカー通知後の表示。接続先での実行開始・成功を保証しない。後続の一括再試行見出しも受付・登録段階とし、I18N-027を参照。 |
+| Cancel / Cancelling mail sync / Cancelling Gmail repair / Cancelling... / Sync cancelled | 中止 / メールの同期を中止しています / Gmailの修復を中止しています / 中止処理中… / 同期を中止しました | 中止要求、終了前の処理中表示、完了を区別する。他領域のCancelには一律適用しない。 |
+| Could not cancel sync | 同期の中止要求の結果を確認できませんでした | 通信例外時もサーバーへの要求到達はあり得る。明確な失敗と結果未確認を区別し、I18N-029を参照。 |
+| Mail sync already running / Mail sync is already running / Another sync is already running. | メールの同期を実行中です / メールの同期を実行中です / 別の同期を実行中です。 | 実行中と別同期との競合を区別する。 |
+| Sync finished / Sync finished with issues / Sync cancelled / Sync could not start | 同期が終了しました / 同期に問題が発生し、終了しました / 同期を中止しました / 同期を開始できませんでした | 通常終了、問題を伴う終了、中止、開始失敗を区別する。問題を伴う終了は全成功やユーザーによる中止を意味しない。 |
+| {count} cancelled. / failed. / did not finish. | {count}アカウントの処理が中止されました。 / {count}アカウントの処理に失敗しました。 / {count}アカウントの処理が完了しませんでした。 | 通常のメール同期とGmail修復・全再同期の通常経路でアカウント単位。中止・失敗・スキップはdone／completedに含まれ、not_doneは総数との差で重複しない。user_imap_manual.go、sync.goのsyncAccountsWithOperation、app.jsを確認。従来内部関数への重複ID直接入力は排除が保証されず将来経路へ一般化しない。原文にない単位を補う場合はサーバー側の集計元まで確認する。 |
+| {count} operation(s) currently retained locally | ローカルに保持されている処理一覧：{count}項目 | MailOperationsList.Totalはlen(Groups)+len(Operations)。一覧項目数、要確認項目数、個々の再試行可能処理数、対象メール数を区別する。I18N-028参照。 |
+| Not scheduled | 日時未設定 | mailOperationTimeLabelのゼロ日時の共用表示。再試行予定時刻に限定せず個別問題番号は付けない。 |
+| Updates as work changes | 処理状況に応じて自動更新 | 操作一覧が状態変更に応じて更新される。 |
+
+設定保存とWorkerの再起動・反映失敗を区別する。UndoはGofer内の変更取り消しであり接続先での取り消し完了を意味しない。同期進捗情報がない状態と対象アカウントがない状態、メールボックスとアカウント、同期とGmail修復の共用通知を区別する。
