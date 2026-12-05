@@ -45397,5 +45397,116 @@
       "review_completed_percent": 51.46
     },
     "notes": "G0736はChatGPT独立提案に含め、機能監査による最終訳の再修正を重複計上しない。Codexは機能的整合性監査を実施し固定対象全体の独立した日本語翻訳品質再レビューは未実施。ChatGPTは現行工程・規模を維持。I18N-023更新・024〜026登録、G0949は生成元未特定で後続調査。実機未確認。"
+  },
+  "p7b14_completion": {
+    "batch": "P7B-14",
+    "status": "reviewed",
+    "independent_audit": "PASS",
+    "user_final_approval": true,
+    "translation_start_head": "9eec72bc18754e14c0481262dcbb13b9584ecb3d",
+    "initial_translation_commit": "8c877976417b7d15d752893f1341e36fd3d2cae2",
+    "review_revision_head": "20cf840b72a79d445515e76800f2e7902f982b7b",
+    "final_translation_head": "1bf1032eac600dea941e2b88810b5decacce21ce",
+    "keys": 61,
+    "groups": 55,
+    "initial_table_rows": 55,
+    "reviewed": 61,
+    "intentional_english": 0,
+    "context_needed": 0,
+    "pending": 0,
+    "first_translation_changed": 24,
+    "first_translation_changed_groups": 23,
+    "first_translation_retained": 37,
+    "first_translation_retained_groups": 32,
+    "retention_percent": 60.66,
+    "group_retention_percent": 58.18,
+    "policy_related_changed": 3,
+    "policy_related_changed_groups": 3,
+    "policy_adjusted_retained_reference": 40,
+    "policy_adjusted_retained_groups_reference": 35,
+    "policy_adjusted_retention_reference_percent": 65.57,
+    "policy_adjusted_group_retention_reference_percent": 63.64,
+    "change_origins": {
+      "user_direct": 5,
+      "user_guided_chatgpt": 6,
+      "chatgpt_independent": 12,
+      "functional_audit": 1
+    },
+    "change_origin_groups": {
+      "user_direct": 5,
+      "user_guided_chatgpt": 6,
+      "chatgpt_independent": 11,
+      "functional_audit": 1
+    },
+    "change_origin_ids": {
+      "user_direct": [
+        "P7B-G0450",
+        "P7B-G0520",
+        "P7B-G0527",
+        "P7B-G0528",
+        "P7B-G0531"
+      ],
+      "user_guided_chatgpt": [
+        "P7B-G0421",
+        "P7B-G0423",
+        "P7B-G0424",
+        "P7B-G0523",
+        "P7B-G0524",
+        "P7B-G0525"
+      ],
+      "chatgpt_independent": [
+        "P7B-G0445",
+        "P7B-G0447",
+        "P7B-G0449",
+        "P7B-G0537",
+        "P7B-G0538",
+        "P7B-G0539",
+        "P7B-G0757",
+        "P7B-G1063",
+        "P7B-G1064",
+        "P7B-G1065",
+        "P7B-G1069"
+      ],
+      "functional_audit": [
+        "P7B-G0522"
+      ]
+    },
+    "separate_reviewed_revisions": [
+      "settings.list.subject_threading.regroup_button",
+      "settings.list.subject_threading.regroup_title"
+    ],
+    "final_dictionary_changed": 63,
+    "outside_approved_changed": 0,
+    "first_translation_dictionary_changed": 26,
+    "p7b_cumulative": {
+      "fixed_keys": 1226,
+      "fixed_groups": 1122,
+      "reviewed_keys": 671,
+      "reviewed_groups": 630,
+      "remaining_keys": 555,
+      "remaining_groups": 492,
+      "completed_batches": 14,
+      "total_batches": 27,
+      "initial_changed": 139,
+      "initial_changed_groups": 134,
+      "initial_retained": 532,
+      "initial_retained_groups": 496,
+      "initial_total": 671,
+      "initial_total_groups": 630,
+      "retention_percent": 79.28,
+      "group_retention_percent": 78.73,
+      "completion_percent": 54.73
+    },
+    "overall": {
+      "untranslated": 3541,
+      "translated": 116,
+      "reviewed": 3975,
+      "intentional_english": 28,
+      "context_needed": 0,
+      "review_completed": 4003,
+      "total": 7660,
+      "review_completed_percent": 52.26
+    },
+    "notes": "G0537〜0539は集計単位確認後に承認。G0522は機能監査による追加修正。Regroup方針変更の固定3キーを正式変更に含め、別枠2キーは実績に含めない。初回の既存用語適用不足を踏まえ正本照合を強化し、バッチ規模維持。Codexは機能監査のみ、独立した日本語品質再レビュー未実施。I18N-027〜029登録、実機未確認。"
   }
 }
