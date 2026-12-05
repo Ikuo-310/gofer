@@ -45773,5 +45773,94 @@
       "review_completed_percent": 54.39
     },
     "notes": "G1079は2キー。G0483・G0808のユーザーによる表現調整はChatGPT独立レビューに含め重複計上しない。別枠修正0。Codexは機能的整合性監査を実施し、固定対象全体の独立した日本語翻訳品質再レビューは未実施。ChatGPTは現行工程・バッチ規模を維持。I18N-031・032は一般的な製品表示問題。G0483のID未取得時の通常到達は未確認。"
+  },
+  "p7b18_completion": {
+    "batch": "P7B-18",
+    "status": "reviewed",
+    "independent_audit": "PASS",
+    "user_final_approval": true,
+    "translation_start_head": "c2ecd86f5be7719dd941bd94e718cb91a01f2383",
+    "initial_translation_commit": "380b2b15a48cddc5709deb0d7b46d6176a82bc85",
+    "review_revision_head": "5f8fb31c5f19464cfbe7c81ba20661db61d93faf",
+    "final_translation_head": "5f8fb31c5f19464cfbe7c81ba20661db61d93faf",
+    "glossary_commit": "1e2d5cefc35cd1bb68c416028d8c1d1c3f727a87",
+    "keys": 46,
+    "groups": 45,
+    "initial_table_rows": 45,
+    "reviewed": 46,
+    "intentional_english": 0,
+    "context_needed": 0,
+    "pending": 0,
+    "first_translation_changed": 12,
+    "first_translation_changed_groups": 11,
+    "first_translation_retained": 34,
+    "first_translation_retained_groups": 34,
+    "retention_percent": 73.91,
+    "group_retention_percent": 75.56,
+    "change_origins": {
+      "user_direct": 0,
+      "user_guided_chatgpt": 3,
+      "chatgpt_independent": 9,
+      "functional_audit": 0
+    },
+    "change_origin_groups": {
+      "user_direct": 0,
+      "user_guided_chatgpt": 3,
+      "chatgpt_independent": 8,
+      "functional_audit": 0
+    },
+    "change_origin_ids": {
+      "user_direct": [],
+      "user_guided_chatgpt": [
+        "P7B-G1034",
+        "P7B-G1080",
+        "P7B-G1084"
+      ],
+      "chatgpt_independent": [
+        "P7B-G0517",
+        "P7B-G0818",
+        "P7B-G0825",
+        "P7B-G0891",
+        "P7B-G1036",
+        "P7B-G1056",
+        "P7B-G1085",
+        "P7B-G0491"
+      ],
+      "functional_audit": []
+    },
+    "separate_reviewed_revisions": [],
+    "final_dictionary_changed": 46,
+    "outside_approved_changed": 0,
+    "first_translation_dictionary_changed": 12,
+    "p7b_cumulative": {
+      "fixed_keys": 1226,
+      "fixed_groups": 1122,
+      "reviewed_keys": 880,
+      "reviewed_groups": 822,
+      "remaining_keys": 346,
+      "remaining_groups": 300,
+      "completed_batches": 18,
+      "total_batches": 27,
+      "initial_changed": 180,
+      "initial_changed_groups": 172,
+      "initial_retained": 700,
+      "initial_retained_groups": 650,
+      "initial_total": 880,
+      "initial_total_groups": 822,
+      "retention_percent": 79.55,
+      "group_retention_percent": 79.08,
+      "completion_percent": 71.78
+    },
+    "overall": {
+      "untranslated": 3332,
+      "translated": 116,
+      "reviewed": 4184,
+      "intentional_english": 28,
+      "context_needed": 0,
+      "review_completed": 4212,
+      "total": 7660,
+      "review_completed_percent": 54.99
+    },
+    "notes": "G0517は2キー。G1036のユーザーによる表現調整はChatGPT独立レビューに含め重複計上しない。別枠修正0。Codexは機能的整合性監査を実施し、固定対象全体の独立した日本語翻訳品質再レビューは未実施。ChatGPTは現行工程・バッチ規模を維持。共用外観検証エラーは後続確認、I18N-033登録なし。"
   }
 }
