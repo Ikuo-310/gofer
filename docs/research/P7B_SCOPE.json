@@ -45596,5 +45596,91 @@
       "review_completed_percent": 52.92
     },
     "notes": "別枠2キーはユーザー承認後にreviewedと原文ハッシュを維持し訳文ハッシュを更新、初回翻訳維持率から除外。G1006のユーザー表現調整は独立提案に含む。Codexは機能監査、独立日本語品質再レビュー未実施。ChatGPTは初回品質改善を確認し工程・バッチ規模を維持。I18N-030登録、実機未確認。"
+  },
+  "p7b16_completion": {
+    "batch": "P7B-16",
+    "status": "reviewed",
+    "independent_audit": "PASS",
+    "user_final_approval": true,
+    "translation_start_head": "2efbf06820f4d9045784d6f2a3265760553e16f6",
+    "initial_translation_commit": "b6e046b00802edf1a590ade688ccd83c41d0c3ab",
+    "review_revision_head": "04151c07055f21b49bf23a79e68e62bf5ab60691",
+    "final_translation_head": "04151c07055f21b49bf23a79e68e62bf5ab60691",
+    "glossary_commit": "084673cbdc1a72d1240663ecca58b6ffbe48ff15",
+    "keys": 44,
+    "groups": 37,
+    "initial_table_rows": 37,
+    "reviewed": 44,
+    "intentional_english": 0,
+    "context_needed": 0,
+    "pending": 0,
+    "first_translation_changed": 9,
+    "first_translation_changed_groups": 8,
+    "first_translation_retained": 35,
+    "first_translation_retained_groups": 29,
+    "retention_percent": 79.55,
+    "group_retention_percent": 78.38,
+    "change_origins": {
+      "user_direct": 0,
+      "user_guided_chatgpt": 1,
+      "chatgpt_independent": 8,
+      "functional_audit": 0
+    },
+    "change_origin_groups": {
+      "user_direct": 0,
+      "user_guided_chatgpt": 1,
+      "chatgpt_independent": 7,
+      "functional_audit": 0
+    },
+    "change_origin_ids": {
+      "user_direct": [],
+      "user_guided_chatgpt": [
+        "P7B-G0596"
+      ],
+      "chatgpt_independent": [
+        "P7B-G0575",
+        "P7B-G0577",
+        "P7B-G0585",
+        "P7B-G0592",
+        "P7B-G0595",
+        "P7B-G0597",
+        "P7B-G1022"
+      ],
+      "functional_audit": []
+    },
+    "separate_reviewed_revisions": [],
+    "final_dictionary_changed": 44,
+    "outside_approved_changed": 0,
+    "first_translation_dictionary_changed": 9,
+    "p7b_cumulative": {
+      "fixed_keys": 1226,
+      "fixed_groups": 1122,
+      "reviewed_keys": 766,
+      "reviewed_groups": 717,
+      "remaining_keys": 460,
+      "remaining_groups": 405,
+      "completed_batches": 16,
+      "total_batches": 27,
+      "initial_changed": 155,
+      "initial_changed_groups": 149,
+      "initial_retained": 611,
+      "initial_retained_groups": 568,
+      "initial_total": 766,
+      "initial_total_groups": 717,
+      "retention_percent": 79.77,
+      "group_retention_percent": 79.22,
+      "completion_percent": 62.48
+    },
+    "overall": {
+      "untranslated": 3446,
+      "translated": 116,
+      "reviewed": 4070,
+      "intentional_english": 28,
+      "context_needed": 0,
+      "review_completed": 4098,
+      "total": 7660,
+      "review_completed_percent": 53.5
+    },
+    "notes": "G0592は2キー。G0585のユーザー表現調整はChatGPT独立提案に含め重複計上しない。別枠修正0。Codexは機能監査を実施し独立日本語品質再レビュー未実施。ChatGPTは現行工程・バッチ規模を維持。G0596は実機確認対象で問題番号なし。インポート0件時のスキップ件数非表示は一般的製品改善候補、実機・全影響範囲・上流Issue重複未確認。"
   }
 }
