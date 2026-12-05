@@ -177,7 +177,7 @@ P7B-07以降は以下を現行方針とし、英語の単数・複数だけで�
 | Gofer Local | Gofer Local | Gofer's local storage location for contacts; retain the English name and capitalization. |
 | Calendar | カレンダー | Calendar container. |
 | Event | 予定 | Calendar item. Prefer「イベント」only in protocol/API or provider terminology. |
-| Series / occurrence | 予定シリーズ / 個々の予定 | Recurring series versus one instance. |
+| Series / entire series / occurrence / series ends | 繰り返しの予定 / 繰り返しの予定すべて / 繰り返しの中の個々の予定 / 繰り返しの終了 | Seriesは繰り返し条件による一連の予定で、単発の予定を含む一般的なスケジュールではない。短いラベル・機能名称は「繰り返し予定」。個々の予定と全体の操作範囲を区別し、必要に応じて「すべて」を補う。 |
 | Guest / organizer | 参加者 / 主催者 | Calendar event roles. |
 | Reminder | リマインダー | Calendar alert before an event. |
 | Subscription | 購読 | Read-only calendar feed subscription. Distinguish from user account subscription. |
@@ -766,3 +766,19 @@ Gmail APIのプロフィール取得、Microsoft Graphのメールフォルダ�
 | invalid contact avatar / invalid contact avatar action | プロフィール画像のデータが無効です / プロフィール画像の操作指定が無効です | 画像データと、維持・削除・置換の操作指定の検証を区別する。 |
 
 Gmail／Outlookの同期先追加時の検索では、一致なし、条件を満たす1件の既存データとの関連付け、複数件による保存中断を区別する。
+
+## P7B-12 カレンダー予定の作成・変更
+
+| English / concept | 日本語 | 適用条件 |
+| --- | --- | --- |
+| Checking the selection… | 削除対象を確認しています… | 削除範囲の取得・確認中。 |
+| Accepted / declined / tentative / awaiting / delegated | 参加 / 不参加 / 未定 / 未回答 / 代理を指定 | 他の参加者の回答・状態。人数集計では「人」を使用し、Tentativeの空き時間における「仮の予定」と区別する。主催者は参加側に集計される。 |
+| Old time / new time notification | 参加者に元の日時が通知されます。 / 参加者に新しい日時が通知されます。 | 予定の移動を元に戻す場合と移動する場合の事前案内。 |
+| Event created / updated / deleted / moved | 予定を作成しました / 予定を更新しました / 予定を削除しました / 予定を移動しました | 作成・更新・削除・移動の成功を区別する。繰り返し全体では範囲を明示し、単発作成と繰り返し予定作成を区別する。 |
+| Deletion not confirmed / Event not moved | 削除結果を確認できませんでした / 予定の移動 | 結果未確認は明確な失敗と区別する。移動見出しは失敗と結果未確認で共用されるため断定しない。 |
+| Meeting saved. Guest notifications are being delivered. | 予定を保存しました。参加者への通知を送信中です。 | 予定の保存と通知送信を別段階として扱い、通知完了を断定しない。 |
+| Copy without Teams / Meeting replaced | Teams情報を含まない予定のコピー / 会議の置き換え | Teams情報を除いたコピーを先に作成し、元の予定を削除して置き換える。 |
+| Meeting availability | オンライン会議の利用可否 | Google Meet／Microsoft Teamsの対応状況・機能の利用可否を確認する処理。カレンダーや参加者の空き時間確認とは区別する。 |
+| Choose a calendar before checking meeting availability. | オンライン会議の利用可否を確認する前に、カレンダーを選択してください。 | handleUserCalendarMeetingOptions、readMeetingCapabilityおよび予定作成画面のオンライン会議設定経路。後続の server.error.invalid_meeting_availability_request と server.error.could_not_show_meeting_availability にも同じ条件で適用する。 |
+
+Series方針変更に伴う固定3キーと別枠11キーの修正により、現行日本語辞書から「予定シリーズ」はなくなった。既存の返答／回答／返信の方向別方針は維持する。
