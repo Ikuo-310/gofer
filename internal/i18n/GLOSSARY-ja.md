@@ -441,7 +441,7 @@ In setup and recovery flows, translate the user-visible result rather than inter
 | Queued (background operation) | 実行待ち | Background mail work awaiting execution. |
 | Queued (operation details) | 登録日時 | Time the operation was queued; a timestamp field, not its state. |
 | Queued (outgoing mail) | 送信待ち | Existing outgoing-message status. |
-| Already running (sync progress) | 別の処理が実行中 | The current attempt skipped the target because another operation is already running. |
+| Skipped (sync progress) | スキップ済み | 共用状態表示。同期無効や修復実行中など、スキップ理由を限定しない。I18N-030参照。 |
 | Waiting | 待機中 | A waiting status; retain the specific operation context. |
 | Account Sync Mode | アカウントの同期方式 | Account-level synchronization methods and targets; distinct from Sync interval「同期間隔」. |
 | Real-time | リアルタイム | IMAP IDLE folder synchronization area. |
@@ -820,3 +820,17 @@ P7B-12までのSeries／Occurrenceおよび返答／回答／返信の方向別�
 | Updates as work changes | 処理状況に応じて自動更新 | 操作一覧が状態変更に応じて更新される。 |
 
 設定保存とWorkerの再起動・反映失敗を区別する。UndoはGofer内の変更取り消しであり接続先での取り消し完了を意味しない。同期進捗情報がない状態と対象アカウントがない状態、メールボックスとアカウント、同期とGmail修復の共用通知を区別する。
+
+
+## P7B-15 同期結果とIDLE設定
+
+| English / context | 日本語 | 適用条件 |
+| --- | --- | --- |
+| IMAP IDLE / IDLE folders | IMAP IDLE / IDLE監視対象のフォルダー | IDLEはIMAPの技術名称として維持し、一般的な待機状態と区別する。 |
+| Force sync, including IDLE folders. | IDLE監視対象のフォルダーを含めて強制同期します。 | IDLE監視対象を含む強制同期。既存のmail.sync.force_tipと統一する。 |
+| Polled folders | 定期確認するフォルダー | IDLE監視対象を除外して定期的に確認する対象。 |
+| Sync complete / Mail synced / Mail sync partly finished | 同期が終了しました / メールの同期が完了しました / メールの同期に問題が発生し、終了しました | 総数なしのモード終了、正常完了、部分失敗を区別する。 |
+| Mail sync cancellation requested. / Stopping the foreground sync... / Cancelled | メール同期の中止要求を受け付けました。 / 実行中の同期を中止しています… / 中止済み | 中止要求受付、処理中、個別状態を区別し、受付を中止完了としない。 |
+| Skipped / {count} already running. | スキップ済み / {count}アカウントの処理をスキップしました。 | 同期無効や修復実行中など理由を限定しない。G0541の集計単位はアカウント数。失敗とスキップを併記する通知など関連未翻訳キーにも適用する。I18N-030参照。 |
+| save idle folders failed / restart idle watchers failed | IDLE監視対象のフォルダー設定を保存できませんでした / 設定は保存されましたが、IDLE監視を再開できませんでした | フォルダー設定の保存失敗と、保存後の再開に必要なアカウント取得失敗を区別する。前者でも同期間隔は先に保存され得る。 |
+| Mail sync started for 1 account. | 1件のアカウントでメール同期を開始しました。 | 1アカウントを対象とする同期開始の応答。 |
