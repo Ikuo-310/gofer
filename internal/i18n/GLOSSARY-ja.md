@@ -128,7 +128,7 @@ In rule management, Turn on / Turn off are「有効にする／無効にする�
 | Don't import | インポートしない | Exclude a selected mail import source. |
 | Copy or move | コピーまたは移動 | Cross-account mail operation or mode. |
 | Folders and where they go | 移行元と移行先 | Folder mapping heading for both copy and move. |
-| Transfers (job list) | コピー・移動一覧 | Cross-account mail job list. |
+| Transfers (job list) / Could not list transfers | コピー・移動一覧 / コピー・移動の一覧を取得できませんでした | Cross-account job list heading and its retrieval error. |
 | Transfer (between accounts) | コピー・移動 / 移行 | Choose according to the operation; distinguish mail Forward「転送」. |
 | Keep both / Replace / Replace settings | 両方を残す / 置き換える / 設定を置き換える | Distinguish contact replacement from account settings replacement. |
 | Skip (import) | スキップ | Exclude an item during import; do not apply mechanically to skipping connection tests. |
@@ -141,6 +141,16 @@ In rule management, Turn on / Turn off are「有効にする／無効にする�
 Environment migration data includes preferences, accounts, signatures, mail rules and contacts. It excludes passwords and sign-in information and is distinct from mail content import and export. Explain the included data when「ユーザー設定」alone is insufficient. Profile means personal information「プロフィール」, the Gofer sign-in account「ユーザーアカウント」or environment migration data「ユーザー設定」according to context.
 
 Copy retains source messages. Distinguish ordinary move from moving with permanent source deletion, as specified in the mail terms. Keep both and Skip are shared conflict choices and must not be restricted to one item type. Contacts sharing an email address cannot both be kept. Align account settings replacement descriptions with the conditions for retaining credentials and existing mail. Importing settings does not complete account authentication or connection. Distinguish list headings from action buttons. Mail rule import and export follow the rules section above.
+
+### P7B-21: profile import and mail migration results
+
+Profile／Profile fileは環境移行データの「ユーザー設定／ユーザー設定ファイル」とし、個人情報の「プロフィール」と区別する。プレビューの連絡先・署名・メールルール件数はファイル内の対象数であり、実行結果では連絡先の追加・置き換え・スキップ、署名の追加を別々に示す。署名名は先頭4件と「ほか{count}件」をリストとして連結する。
+
+コピー・移動の移行元と移行先、メールファイルのインポート先を区別し、Forwardの「転送」と混同しない。コピー済み・インポート済み・失敗・重複は個々のメールを「通」で数える。重複は移行先フォルダーのMessage-IDとの一致で判定し、処理中に保存したIDも対象となる。移動では重複も移行先に保存済みとして元メールの削除対象になり得る。一覧は「重複メール：{count}通」、通知は「移行先に同じメールが{count}通ありました。」とする。
+
+中止要求中は「中止処理中…」、中止済みは「コピーを中止しました／移動を中止しました」、エラーによる再開可能な未完了は「メールのコピーを完了できませんでした／メールの移動を完了できませんでした」と区別する。
+
+G0903「メールファイル{count}件」は独立したインポート元名とZIP内フォルダー名に続く名称に用いる。G1093「インポート元{count}件」は物理フォルダー数ではなく `len(data.Sources)` によるmbox、eml群、ZIP内フォルダー等のインポート元単位の数で、英語原文より実際の集計対象を優先する。後続の `transfer.import.summary` 翻訳時はこの句との自然な連結を構成する。
 
 ## Accounts, contacts, calendar
 
