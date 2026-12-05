@@ -193,6 +193,12 @@ P7B-07以降は以下を現行方針とし、英語の単数・複数だけで�
 | Remove subscription (calendar) | 購読を解除 | Removes the feed subscription from Gofer without deleting the original calendar. |
 | Refresh (calendar subscription interval) | 更新間隔 | Automatic retrieval interval of a subscribed calendar feed. Not an immediate refresh action. |
 | Calendar address (subscription) | カレンダーのURL | URL input for subscribing to an external calendar feed. |
+| Stop syncing (calendar) | カレンダーの同期を停止 | Remove a calendar from the sync selection without deleting it at its provider. |
+| Delete calendar / Remove from your list | カレンダーを削除 / カレンダーを一覧から削除 | Deleting the calendar and its events at the provider differs from removing a shared Google calendar from the account's list. |
+| Save subscription / Reading the calendar | 購読設定を保存 / カレンダーを読み込んでいます… | Saving subscription settings is distinct from fetching and checking the feed; editing without changing the URL may not fetch it. |
+| Calendar source selection | 同期対象のカレンダーの選択 | Select and save the calendars to sync; discovery, saving the selection and actual synchronization are separate operations. |
+| Import events / Create calendar | 予定をインポート / カレンダーを作成 | Import into an existing calendar or create a new calendar first. Existing events are identified by UID and left unchanged. |
+| Preparing / Signing in / Creating / Adding events / Imported | 準備中… / カレンダーにサインインしています… / カレンダーを作成しています… / カレンダーに予定を追加しています… / 予定をインポートしました | Import stages: the sign-in label is shown from request submission until progress starts, which may include file receipt and parsing. Counts use 件 and retain both plural keys. |
 | Discover calendars | カレンダーを探す | Discover calendars available in a connected external account. |
 | Refresh calendars (event synchronization) | カレンダーを同期 | Synchronizes calendar and event data with connected providers. |
 | Refresh calendars (account settings discovery) | カレンダー一覧を更新 | Refreshes the list of calendars available in a connected account. |
