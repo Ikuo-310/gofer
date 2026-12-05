@@ -136,6 +136,13 @@
 - **確認・暫定・候補**：Codex静的調査とChatGPTによるGitHub上の独立コード確認済み。実機表示・全影響範囲は未確認。製品コード変更・上流Issue／PR提出は未実施。既知の定型失敗理由を翻訳キーまたは構造化結果コードで扱い利用者のロケールで表示する方法を検討する。外部サービス由来の自由文エラーの一律翻訳は前提としない。
 - **上流追随・出典**：最新上流で該当経路、実機表示と影響範囲を再確認。上流Issue・PRの重複調査は未実施。[P7B_SCOPE.md](P7B_SCOPE.md)、[JA_LOCALIZATION.md](JA_LOCALIZATION.md) のP7B-05記録を参照。
 
+## I18N-017 同期対象のカレンダーの選択保存時に成功メッセージが翻訳されない
+
+- **発見・分類・基準**：P7B-09／辞書による翻訳処理を経由しない成功メッセージ。Gofer v0.26.0、翻訳HEAD `280a7a07b1a4b86ada73d3254cc1dc5ab0df882c`。関連キーは `server.text.calendar_sources_saved`。
+- **箇所・条件・原文**：`internal/handler/calendar_sources.go:49` と `internal/handler/user_calendar_controls.go:50` は同期対象のカレンダーの選択保存後、固定英語 `Calendar sources saved.` を翻訳せず `CalendarSyncSettingsResult` に渡す。`internal/views/settings.templ` は受け取ったmessageを直接表示する。`internal/handler/server_text.go:713` に対応キーが登録されているが、この2経路では辞書の訳文を使用しない。同一原因・同一文言のため1件とし、I18N-001〜016とは別経路で重複しない。
+- **確認・暫定・候補**：Codexの静的調査およびChatGPTによるGitHub上の独立コード確認は実施済み。実機再現・全影響範囲は未確認。製品コード修正・上流Issue／PR提出は未実施。両経路で利用者のロケールに応じて既知の成功文言を翻訳する方法を検討する。
+- **上流追随・出典**：最新上流の実装と表示経路、実機再現、既存上流Issue／PRとの重複は未確認。[P7B_SCOPE.md](P7B_SCOPE.md)、[JA_LOCALIZATION.md](JA_LOCALIZATION.md) のP7B-09を参照。
+
 ## 対象外・区別が必要な後続事項
 
 - P7-A5の自動保存条件を全解除すると設定が既定値に戻る可能性は、静的調査のみの一般的な製品不具合候補で、翻訳や国際化との因果は未確認。[P7A5_SCOPE.md](P7A5_SCOPE.md) を参照し、別件として実機確認する。
