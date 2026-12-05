@@ -45312,5 +45312,90 @@
       "review_completed_percent": 50.78
     },
     "notes": "G0669はChatGPT独立提案に含め、機能監査で最終訳を追加修正した経緯を重複計上しない。別枠11キーは過去実績に含めない。Codexは機能的整合性監査を実施、固定対象全体の独立翻訳品質再レビューは未実施。ChatGPTは現行工程・規模を維持。I18N-021〜023を登録。実機未確認。"
+  },
+  "p7b13_completion": {
+    "batch": "P7B-13",
+    "status": "reviewed",
+    "independent_audit": "PASS",
+    "user_final_approval": true,
+    "translation_start_head": "6390d85ed6d98b9542b3c9fc3ce06eb76d6f6ac3",
+    "initial_translation_commit": "54a520cb20601ecc5ef84cf8f961e496bec53eff",
+    "review_revision_head": "5e4393b218459a3143f6e76e083ab94fd27dce6e",
+    "final_translation_head": "d7f7cefa8971f69645683515589fc3b4a2130029",
+    "keys": 52,
+    "groups": 52,
+    "initial_table_rows": 52,
+    "reviewed": 52,
+    "intentional_english": 0,
+    "context_needed": 0,
+    "pending": 0,
+    "first_translation_changed": 7,
+    "first_translation_changed_groups": 7,
+    "first_translation_retained": 45,
+    "first_translation_retained_groups": 45,
+    "retention_percent": 86.54,
+    "group_retention_percent": 86.54,
+    "change_origins": {
+      "user_direct": 0,
+      "user_guided_chatgpt": 3,
+      "chatgpt_independent": 4,
+      "functional_audit_additional_revision_overlapping": 1
+    },
+    "change_origin_groups": {
+      "user_direct": 0,
+      "user_guided_chatgpt": 3,
+      "chatgpt_independent": 4,
+      "functional_audit_additional_revision_overlapping": 1
+    },
+    "change_origin_ids": {
+      "user_guided_chatgpt": [
+        "P7B-G0676",
+        "P7B-G0832",
+        "P7B-G0947"
+      ],
+      "chatgpt_independent": [
+        "P7B-G0736",
+        "P7B-G0826",
+        "P7B-G0837",
+        "P7B-G0909"
+      ],
+      "functional_audit_additional_revision_overlapping": [
+        "P7B-G0736"
+      ]
+    },
+    "separate_reviewed_revisions": [],
+    "final_dictionary_changed": 52,
+    "outside_approved_changed": 0,
+    "first_translation_dictionary_changed": 7,
+    "p7b_cumulative": {
+      "fixed_keys": 1226,
+      "fixed_groups": 1122,
+      "reviewed_keys": 610,
+      "reviewed_groups": 575,
+      "remaining_keys": 616,
+      "remaining_groups": 547,
+      "completed_batches": 13,
+      "total_batches": 27,
+      "initial_changed": 115,
+      "initial_changed_groups": 111,
+      "initial_retained": 495,
+      "initial_retained_groups": 464,
+      "initial_total": 610,
+      "initial_total_groups": 575,
+      "retention_percent": 81.15,
+      "group_retention_percent": 80.7,
+      "completion_percent": 49.76
+    },
+    "overall": {
+      "untranslated": 3602,
+      "translated": 116,
+      "reviewed": 3914,
+      "intentional_english": 28,
+      "context_needed": 0,
+      "review_completed": 3942,
+      "total": 7660,
+      "review_completed_percent": 51.46
+    },
+    "notes": "G0736はChatGPT独立提案に含め、機能監査による最終訳の再修正を重複計上しない。Codexは機能的整合性監査を実施し固定対象全体の独立した日本語翻訳品質再レビューは未実施。ChatGPTは現行工程・規模を維持。I18N-023更新・024〜026登録、G0949は生成元未特定で後続調査。実機未確認。"
   }
 }

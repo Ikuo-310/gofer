@@ -29,6 +29,9 @@
 | I18N-021 | 移動結果未確認時にも未移動を断定する見出し | Codex静的調査・ChatGPT独立コード確認済み、実機・全影響範囲未確認 |
 | I18N-022 | 削除結果未確認時にも失敗を断定する見出し | Codex静的調査・ChatGPT独立コード確認済み、実機・全影響範囲未確認 |
 | I18N-023 | Meeting availabilityの英語原文が処理対象を明確に表していない | Codex静的調査・ChatGPT独立コード確認済み、実機・全影響範囲未確認 |
+| I18N-024 | 委任会議メッセージとグループ所属を含む表示条件の不一致 | 静的調査・独立コード確認済み、実機・全影響範囲未確認 |
+| I18N-025 | 繰り返し予定編集の通常到達しないと考えられる分岐 | 静的調査・独立コード確認済み、実機・全影響範囲未確認 |
+| I18N-026 | 参加者の表示名長超過時にもメールアドレスの修正を求める | 静的調査・独立コード確認済み、実機・全影響範囲未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -185,10 +188,31 @@
 ## I18N-023 Meeting availabilityの英語原文が処理対象を明確に表していない
 
 - **発見・分類・基準**：P7B-12、Gofer v0.26.0、翻訳HEAD `fa4d1670fc7646d19a29f7a2ff54097397111395`。英語原文の曖昧性であり、国際化固有の実装不具合とは断定しない。
-- **箇所・条件**：`server.error.choose_a_calendar_before_checking_meeting_availability` は `internal/handler/user_calendar_meeting_options.go` の `handleUserCalendarMeetingOptions` で使われ、`readMeetingCapability` はGoogle Meet／Microsoft Teamsの利用可否を確認する。`internal/views/calendar_create.templ` のオンライン会議設定経路であり空き時間確認ではない。関連する `server.error.invalid_meeting_availability_request`、`server.error.could_not_show_meeting_availability` も後続調査対象。
+- **箇所・条件**：`server.error.choose_a_calendar_before_checking_meeting_availability` は `internal/handler/user_calendar_meeting_options.go` の `handleUserCalendarMeetingOptions` で使われ、`readMeetingCapability` はGoogle Meet／Microsoft Teamsの利用可否を確認する。`internal/views/calendar_create.templ` のオンライン会議設定経路であり空き時間確認ではない。関連する `server.error.invalid_meeting_availability_request`、`server.error.could_not_show_meeting_availability` はP7B-13で同一のオンライン会議利用可否確認経路と調査確認し、空き時間確認と区別した。確定訳は順に「オンライン会議の利用可否を確認するリクエストが正しくありません。」「オンライン会議の利用可否を表示できませんでした。」。
 - **確認状況**：Codex静的調査・ChatGPTのGitHub上の独立コード確認済み。実機再現・全影響範囲、最新上流、既存上流Issue／PRとの重複は未確認。製品コード・英語辞書修正と上流提出は未実施。I18N-001〜022とは別の原文・経路。
+
+
+## I18N-024 委任会議の非対応メッセージと表示条件の不一致
+
+- **発見・分類・基準**：P7B-13、Gofer v0.26.0、翻訳HEAD `d7f7cefa8971f69645683515589fc3b4a2130029`。英語原文と表示条件の不一致であり、国際化固有の実装不具合ではない。
+- **箇所・条件・候補**：`internal/handler/calendar_meeting_caldav.go` は参加者・主催者属性の `SENT-BY`、`DELEGATED-TO`、`DELEGATED-FROM`、`MEMBER` のいずれかで `server.text.delegated_meetings_are_not_supported_yet` を返す。グループ所属を示すMEMBER単独でも委任会議の英語文言となる。日本語確定訳「代理や委任を含む会議にはまだ対応していません。」は維持。属性に応じた文言の分離または対象条件を包含する原文を検討する。
+- **確認状況**：Codex静的調査・ChatGPTのGitHub上の独立コード確認済み。実機再現・全影響範囲、最新上流、上流Issue／PRとの重複は未確認。製品コード・英語辞書修正と上流提出は未実施。I18N-001〜023とは別経路。
+
+## I18N-025 通常到達しないと考えられる繰り返し予定編集のエラー分岐
+
+- **発見・分類・基準**：P7B-13、Gofer v0.26.0、翻訳HEAD `d7f7cefa8971f69645683515589fc3b4a2130029`。国際化固有の問題ではなく、到達可能性・不要な翻訳キーの調査候補。
+- **箇所・条件・候補**：`internal/handler/calendar_update.go` でseriesが真になる条件にscope=seriesが含まれ、その後のif series内で同じscope条件を再検証する。静的調査では `server.error.choose_edit_series_to_change_all_occurrences` の分岐に通常到達しないと考えられる。確定訳を維持し、製品コード・辞書キーは削除しない。
+- **確認状況**：Codex静的調査・ChatGPTのGitHub上の独立コード確認済み。実機再現・全影響範囲、最新上流、上流Issue／PRとの重複は未確認。製品コード・英語辞書修正と上流提出は未実施。I18N-001〜024とは別経路。
+
+## I18N-026 参加者の表示名の長さ超過時にもメールアドレスの修正を求める
+
+- **発見・分類・基準**：P7B-13、Gofer v0.26.0、翻訳HEAD `d7f7cefa8971f69645683515589fc3b4a2130029`。英語原文と表示条件の不一致であり、国際化固有の実装不具合ではない。
+- **箇所・条件・候補**：`internal/handler/calendar_create.go:247` 付近ではメールアドレス不正または参加者の表示名長超過に同じ `server.error.enter_valid_guest_email_addresses` を返し、原文は後者を表さない。確定訳「参加者の名前またはメールアドレスを確認してください」を維持し、アドレス検証と表示名長超過のエラー分離を検討する。`len(address.Name)` による上限は255文字ではなく255バイトで、日本語等のマルチバイト文字はASCIIより少ない文字数で上限に達し得る。制限自体の妥当性は未調査で、不具合と断定しない。
+- **確認状況**：Codex静的調査・ChatGPTのGitHub上の独立コード確認済み。実機再現・全影響範囲、最新上流、上流Issue／PRとの重複は未確認。製品コード・英語辞書修正と上流提出は未実施。I18N-001〜025とは別の検証経路。
 
 ## 対象外・区別が必要な後続事項
 
 - P7-A5の自動保存条件を全解除すると設定が既定値に戻る可能性は、静的調査のみの一般的な製品不具合候補で、翻訳や国際化との因果は未確認。[P7A5_SCOPE.md](P7A5_SCOPE.md) を参照し、別件として実機確認する。
 - 画面幅・ARIA・連結表示の一般的な後続検証、外部サービス自由文、未翻訳文言だけでは個別の実装不具合を確定しない。具体的な不一致や再現条件を得た時点で登録する。過去の実機検証で修正済みの翻訳文は未解決の製品問題として数えない。
+
+G0949 `server.text.cancelled_events_cannot_be_deleted_in_gofer` は原文・キーの登録を確認したがエラー生成元・表示経路は未特定。具体的な不具合は未確認で、個別番号を割り当てず後続調査する。
