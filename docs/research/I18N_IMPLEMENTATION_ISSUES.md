@@ -24,6 +24,8 @@
 | I18N-016 | 連絡先の一括ゴミ箱移動の個別失敗理由が未翻訳 | Codex静的調査・ChatGPT独立コード確認済み、実機表示・全影響範囲は未確認 |
 | I18N-017 | 同期対象のカレンダーの選択保存時に成功メッセージが翻訳されない | Codex静的調査・ChatGPT独立コード確認済み、実機再現・全影響範囲は未確認 |
 | I18N-018 | 予定への返信操作失敗時の状態変更メッセージが未翻訳 | Codex静的調査・ChatGPT独立コード確認済み、実機表示・全影響範囲は未確認 |
+| I18N-019 | 招待通知の送信再試行時のメッセージが翻訳されない | Codex静的調査・ChatGPT独立コード確認済み、実機再現・全影響範囲は未確認 |
+| I18N-020 | メール詳細のカレンダーカードに表示される参加者の回答状態が翻訳されない | Codex静的調査・ChatGPT独立コード確認済み、実機表示・全影響範囲は未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -151,6 +153,18 @@
 - **箇所・条件・原文**：`internal/handler/calendar_reply.go:342` と `internal/handler/user_calendar_reply_controls.go:123` は予定への返信操作の失敗時に同じ固定英語を生成し、`internal/views/calendar_response.templ:139` は受け取った文言を翻訳せず直接表示する。対応キーは登録済みだが、この2経路では辞書の訳文を使用しない。同一原因・同一文言のため1件とし、I18N-001〜017とは重複しない。I18N-017とは操作・表示経路が異なる。
 - **確認・暫定・候補**：Codex静的調査とChatGPTによるGitHub上の独立コード確認は実施済み。実機再現・全影響範囲は未確認。製品コード修正・上流Issue／PR提出は未実施。利用者のロケールで既知の状態文言を翻訳する方法を検討する。
 - **上流追随・出典**：最新上流の状況および上流Issue／PRとの重複は未確認。[P7B_SCOPE.md](P7B_SCOPE.md)、[JA_LOCALIZATION.md](JA_LOCALIZATION.md) のP7B-10を参照。
+
+## I18N-019 招待通知の送信再試行時のメッセージが翻訳されない
+
+- **発見・分類・基準**：P7B-11／辞書を経由しない再試行メッセージ。Gofer v0.26.0、翻訳HEAD `e1175a3102de37f7252524f4378d7b31b8330c97`。Codex静的調査とChatGPT独立コード確認済み。
+- **箇所・条件・原文**：`internal/handler/user_calendar_notification_retry.go:60–81` は、送信状態が失敗以外の場合に `This delivery cannot be retried safely in its current state. No new email was queued.`、再試行登録に失敗した場合に `Delivery changed or retry could not be queued. No additional email was queued by this request.`、再試行登録後にワーカーへ通知できない場合に `Retry was queued. Delivery will resume when this account's worker is available.` を翻訳せず表示データに渡し、`internal/views/calendar_delivery.templ:52` が直接表示する。対応キーは順に `server.text.this_delivery_cannot_be_retried_safely_in_its`、`server.text.delivery_changed_or_retry_could_not_be_queued`、`server.text.retry_was_queued_delivery_will_resume_when_this`。共有ストア側の最初の2文は `internal/handler/calendar_delivery.go:145` でserverTextを経由する。3文は同一原因・表示経路の1件とし、I18N-018とは操作・経路が異なりI18N-001〜018と重複しない。
+- **未確認・候補**：実機再現、全影響範囲、最新上流、上流Issue／PRとの重複は未確認。既知の定型文を利用者のロケールで翻訳する方法を検討する。製品コード修正・上流提出は未実施。
+
+## I18N-020 メール詳細のカレンダーカードに表示される参加者の回答状態が翻訳されない
+
+- **発見・分類・基準**：P7B-11／翻訳を経由しない動的文と固定語順。Gofer v0.26.0、翻訳HEAD `e1175a3102de37f7252524f4378d7b31b8330c97`。ChatGPT独立コード監査で発見し、Codexが表示経路を追加調査した。
+- **箇所・条件・原文**：`internal/handler/calendar_mail_event.go:245–258` はMETHOD:REPLYの参加者名またはアドレスに `name + " accepted"`、`name + " replied Maybe"`、`name + " declined"` を連結する。`mailCalendarCard` がitem.ReplyをMailCalendarEventData.Statusに渡し、`internal/views/mail_calendar.templ:43` が翻訳せず直接表示する。名前と状態の語順は固定。既存の `calendar.participant.accepted`、`calendar.participant.declined`、`calendar.participant.tentative` 等は名前付き文の組み立てに直接使われず、辞書翻訳だけでは解消できない。I18N-001〜019とは別経路で重複しない。
+- **未確認・候補**：状態を構造化して表示処理に渡し、言語別のプレースホルダー付き文で組み立てる方法を検討する。実機表示、送信済みメールでの実際の発生、全影響範囲、最新上流、上流Issue／PRとの重複は未確認。Codex静的調査・ChatGPT独立コード確認は実施済み。製品コード修正・上流提出は未実施。
 
 ## 対象外・区別が必要な後続事項
 
