@@ -276,7 +276,7 @@ In the contacts activity filter, use「メール履歴」for Activity,「すべ�
 | Owner (initial setup role) | 所有者 | The Gofer user that owns existing or newly initialized data during initial setup. Keep distinct from「管理者」, which is an administrative role. |
 | Setup token | セットアップトークン | Private token used to open initial setup. Keep distinct from invitation and password-reset tokens. |
 | Username | ユーザー名 | Identifier used to sign in to a Gofer account. |
-| Allowlist | 許可リスト | Host/network policy. |
+| Allowlist | 許可リスト | Host/network policy。メール接続の通知・エラーで操作対象を明示する必要がある場合は「リスト」と省略しない。 |
 | Exception | 例外 | Explicitly approved security exception. |
 | Plaintext | 平文 | Unencrypted network traffic. |
 | Private network | プライベートネットワーク | Technical explanation; user-facing help may say「ローカルネットワーク」when accurate. |
@@ -405,7 +405,7 @@ In setup and recovery flows, translate the user-visible result rather than inter
 | Security activity events / View activity | セキュリティの履歴 / セキュリティの履歴を開く | Security history; name the kind of recorded history as appropriate in other contexts. |
 | Learn what application sign-in authorizes | 外部サービスでのサインインに伴うアクセス権限を確認 | Accessible name for the authorization scope explanation, not sign-in instructions. |
 | Sign-in identity connected / disconnected | サインインIDを関連付け / サインインIDの関連付けを解除 | Events for external Gofer sign-in identities. Provider controls and states may use「接続」「接続済み」「接続を解除」. |
-| Enrollment invitation revoked | 登録用の招待を無効化 | Intentional invitation revocation, distinct from expiration. |
+| Enrollment invitation revoked | 登録用の招待を無効化 | 管理者による意図的な招待の無効化。自然失効とは区別する。 |
 | Setup access issued / rotated / verified | セットアップトークンを発行 / セットアップトークンを再発行 / セットアップトークンを検証 | These events identify the token; distinguish issuance, replacement, verification and completion of setup. Do not apply mechanically to every use of setup access. |
 | Generate a different batch | リカバリーコードを再生成 | Generate a different pending batch, not additional active codes. |
 | Generate new recovery codes | 新しいリカバリーコードを生成 | Generate a pending batch; existing codes remain valid at this stage. |
@@ -560,7 +560,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 | HTTP discovery | HTTPによる自動検出 | HTTPSの検出元がすべて失敗した後、指定したメールドメインにHTTP自動検出を許可する例外。暗号化されていないメール通信の例外とは別。 |
 | Plaintext transport / Plaintext mail transport | 暗号化されていない通信 / 暗号化されていないメール通信 | 指定されたHTTP・IMAP・SMTP接続先でTLSなしの通信を許可する例外。HTTP自動検出およびプライベート接続先の例外とは別。 |
 | Private target / Private discovery or mail target | プライベート接続先 / 自動検出・メール接続のプライベート接続先 | 非公開接続先の例外。プライベートIPのほか、ループバック、リンクローカル、その他の内部アドレス等を含む。プロキシの接続先も指定できる。 |
-| Security exceptions | セキュリティ例外 | HTTP自動検出、暗号化されていない通信、プライベート接続先の例外は別々の設定。承認はメール接続許可リストへの登録を意味しない。 |
+| Security exceptions | セキュリティ例外 | 通常は禁止されている通信・接続を管理者が指定条件に限って許可する設定で、プログラム上の例外処理とは異なる。HTTP自動検出、暗号化されていない通信、プライベート接続先は別々の例外。承認は許可リストへの登録を意味しない。revokeは「取り消す」とし、許可リストへの登録・削除と区別する。 |
 | Exact host | ホスト（完全一致） | 例外と外部接続用プロキシの共用入力欄。例外ではホストの完全一致条件を保持する。 |
 
 ## Administration: avatar and contact diagnostics
@@ -878,3 +878,11 @@ P7B-12までのSeries／Occurrenceおよび返答／回答／返信の方向別�
 | Heading font weight | タイトルや件名に使用する見出し用フォントの文字の太さ | フォントの種類ではなく文字の太さを調整する。 |
 | Translate action / translation service | メール本文の表示領域に翻訳ボタンを表示します。 / GoogleのWeb翻訳サービス | 本文の右横や本文データ内に限定せず、内部接続先は利用者向けにサービスとする。 |
 | Email-link registration | メールリンクの登録を要求しました / メールリンクの登録を要求できませんでした | ブラウザーへの要求、ブラウザーでの承認、メールリンク経由の確認を区別する。要求だけでは登録完了を確認できない。 |
+
+## Security event and access wording
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Setup token verified / Setup verification failed | セットアップトークンを確認 / セットアップトークンの確認に失敗 | 利用者向けセキュリティイベントの成功・失敗。初期設定の完了とは別。 |
+| Administrator access lost / Could not verify administrator access | 管理者権限が失われました / 管理者権限を確認できませんでした | 権限の喪失とアクセス確認の失敗を区別し、追加本人確認そのものの失敗と混同しない。 |
+| Security activity / Security activity completed or failed | セキュリティの履歴 / セキュリティに関する処理の完了・失敗 | 履歴画面と、個々のセキュリティ関連処理の成否を区別する。 |
