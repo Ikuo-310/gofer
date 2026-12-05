@@ -26,6 +26,9 @@
 | I18N-018 | 予定への返信操作失敗時の状態変更メッセージが未翻訳 | Codex静的調査・ChatGPT独立コード確認済み、実機表示・全影響範囲は未確認 |
 | I18N-019 | 招待通知の送信再試行時のメッセージが翻訳されない | Codex静的調査・ChatGPT独立コード確認済み、実機再現・全影響範囲は未確認 |
 | I18N-020 | メール詳細のカレンダーカードに表示される参加者の回答状態が翻訳されない | Codex静的調査・ChatGPT独立コード確認済み、実機表示・全影響範囲は未確認 |
+| I18N-021 | 移動結果未確認時にも未移動を断定する見出し | Codex静的調査・ChatGPT独立コード確認済み、実機・全影響範囲未確認 |
+| I18N-022 | 削除結果未確認時にも失敗を断定する見出し | Codex静的調査・ChatGPT独立コード確認済み、実機・全影響範囲未確認 |
+| I18N-023 | Meeting availabilityの英語原文が処理対象を明確に表していない | Codex静的調査・ChatGPT独立コード確認済み、実機・全影響範囲未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -165,6 +168,25 @@
 - **発見・分類・基準**：P7B-11／翻訳を経由しない動的文と固定語順。Gofer v0.26.0、翻訳HEAD `e1175a3102de37f7252524f4378d7b31b8330c97`。ChatGPT独立コード監査で発見し、Codexが表示経路を追加調査した。
 - **箇所・条件・原文**：`internal/handler/calendar_mail_event.go:245–258` はMETHOD:REPLYの参加者名またはアドレスに `name + " accepted"`、`name + " replied Maybe"`、`name + " declined"` を連結する。`mailCalendarCard` がitem.ReplyをMailCalendarEventData.Statusに渡し、`internal/views/mail_calendar.templ:43` が翻訳せず直接表示する。名前と状態の語順は固定。既存の `calendar.participant.accepted`、`calendar.participant.declined`、`calendar.participant.tentative` 等は名前付き文の組み立てに直接使われず、辞書翻訳だけでは解消できない。I18N-001〜019とは別経路で重複しない。
 - **未確認・候補**：状態を構造化して表示処理に渡し、言語別のプレースホルダー付き文で組み立てる方法を検討する。実機表示、送信済みメールでの実際の発生、全影響範囲、最新上流、上流Issue／PRとの重複は未確認。Codex静的調査・ChatGPT独立コード確認は実施済み。製品コード修正・上流提出は未実施。
+
+
+## I18N-021 予定の移動結果が未確認でも未移動と断定する見出し
+
+- **発見・分類・基準**：P7B-12、Gofer v0.26.0、翻訳HEAD `fa4d1670fc7646d19a29f7a2ff54097397111395`。英語表示にも存在する一般的な製品表示上の問題。
+- **箇所・条件**：`assets/js/app.js` の `moveCalendarEvent` と `saveCalendarMove` は、明確な移動失敗と保存要求後の通信エラーによる結果未確認に共通の `js.calendar.move.not_moved` を見出しとして使う。後者の本文は `js.calendar.move.unconfirmed` で確認を促すが、英語見出しは未移動を断定する。画面上の位置を戻しても接続先での保存結果は確定しない。日本語の暫定見出し「予定の移動」は維持。結果に応じた見出しの分離を検討する。
+- **確認状況**：Codex静的調査・ChatGPTのGitHub上の独立コード確認済み。実機再現・全影響範囲、最新上流、既存上流Issue／PRとの重複は未確認。製品コード・英語辞書修正と上流提出は未実施。I18N-001〜020とは別経路。
+
+## I18N-022 削除結果が未確認でも削除失敗と断定する見出し
+
+- **発見・分類・基準**：P7B-12、Gofer v0.26.0、翻訳HEAD `fa4d1670fc7646d19a29f7a2ff54097397111395`。英語表示にも存在する一般的な製品表示上の問題。
+- **箇所・条件**：`assets/js/app.js` の `deleteCalendarContextEvent` はHTTPエラーで `uncertain` が設定されても `js.calendar.delete.failed_title` を用いる。`internal/handler/user_calendar_delete.go` には削除結果未確認や接続先で削除後にローカル更新が未完了となる応答がある。既存の `js.calendar.delete.not_confirmed` を適切な条件で使用する方法を検討する。両キーの承認済み日本語訳は維持。
+- **確認状況**：Codex静的調査・ChatGPTのGitHub上の独立コード確認済み。実機再現・全影響範囲、最新上流、既存上流Issue／PRとの重複は未確認。製品コード・英語辞書修正と上流提出は未実施。I18N-021とは別の操作・経路でありI18N-001〜020とも重複しない。
+
+## I18N-023 Meeting availabilityの英語原文が処理対象を明確に表していない
+
+- **発見・分類・基準**：P7B-12、Gofer v0.26.0、翻訳HEAD `fa4d1670fc7646d19a29f7a2ff54097397111395`。英語原文の曖昧性であり、国際化固有の実装不具合とは断定しない。
+- **箇所・条件**：`server.error.choose_a_calendar_before_checking_meeting_availability` は `internal/handler/user_calendar_meeting_options.go` の `handleUserCalendarMeetingOptions` で使われ、`readMeetingCapability` はGoogle Meet／Microsoft Teamsの利用可否を確認する。`internal/views/calendar_create.templ` のオンライン会議設定経路であり空き時間確認ではない。関連する `server.error.invalid_meeting_availability_request`、`server.error.could_not_show_meeting_availability` も後続調査対象。
+- **確認状況**：Codex静的調査・ChatGPTのGitHub上の独立コード確認済み。実機再現・全影響範囲、最新上流、既存上流Issue／PRとの重複は未確認。製品コード・英語辞書修正と上流提出は未実施。I18N-001〜022とは別の原文・経路。
 
 ## 対象外・区別が必要な後続事項
 
