@@ -782,3 +782,21 @@ Gmail／Outlookの同期先追加時の検索では、一致なし、条件を�
 | Choose a calendar before checking meeting availability. | オンライン会議の利用可否を確認する前に、カレンダーを選択してください。 | handleUserCalendarMeetingOptions、readMeetingCapabilityおよび予定作成画面のオンライン会議設定経路。後続の server.error.invalid_meeting_availability_request と server.error.could_not_show_meeting_availability にも同じ条件で適用する。 |
 
 Series方針変更に伴う固定3キーと別枠11キーの修正により、現行日本語辞書から「予定シリーズ」はなくなった。既存の返答／回答／返信の方向別方針は維持する。
+
+## P7B-13 カレンダーの入力検証と会議設定
+
+| English / concept | 日本語 | 適用条件 |
+| --- | --- | --- |
+| Repeat frequency / repeat interval | 繰り返し周期 / 繰り返し間隔 | parseCalendarRecurrenceDraftは日・週・月・年の周期と1〜99の数値の間隔を別に管理する。「2週間ごと」では周期は週、間隔は2。既存の同期間隔等の方針は変更しない。 |
+| choose a valid repeat frequency | 正しい繰り返し周期を選択してください | 周期値の入力検証。 |
+| invalid series confirmation | 繰り返し予定の日付リセットの確認内容が正しくありません | reset_series_datesと確認チェックボックスの値の検証。個別変更した日付のリセットを確認し、日時そのものの検証と区別する。関連確認メッセージ・操作ラベルにも整合させる。 |
+| Calendar OAuth is not configured | カレンダーのOAuth認証が設定されていません | Gmail／OutlookのOAuth認証基盤が未設定の場合。CalDAV等を含む一般的なカレンダー認証とは区別し、既存のOAuth関連確定訳は維持する。 |
+| Could not load cached calendar events. | キャッシュされた予定を読み込めませんでした。 | 接続先から取得してローカルに保存されたキャッシュの読込失敗。利用者による予定の保存と区別する。 |
+| invalid Teams details setting | Teamsの会議情報を削除する設定が正しくありません | 会議置き換え時に元のTeams参加情報を説明文から除くremove_teams_detailsの検証。一般的な会議設定やリンク生成と区別する。 |
+| enter valid guest email addresses | 参加者の名前またはメールアドレスを確認してください | 不正なアドレスと表示名の長さ超過で共用。原文と条件の不一致はI18N-026。 |
+| Calendar is busy / write access could not be verified | カレンダーで別の処理を実行中です / カレンダーの書き込み権限を確認できませんでした | 処理競合と空き状況、権限確認不能と権限不足を区別する。 |
+| Meeting request / draft / setting / link not ready | オンライン会議のリクエスト / 会議の作成途中のデータ / 会議の設定 / リンクの準備ができていません | Meet／Teamsの準備要求を会議招待メールと区別し、作成途中データ・設定値・リンク未準備と失敗を区別する。 |
+| Cancelled event / configuration changed | 取り消された予定 / カレンダーの設定が変更されました | 予定の取消と操作のキャンセルを区別。設定変更後は対象に応じて予定の作成画面または予定を開き直す。 |
+| Could not show meeting availability. / Invalid meeting availability request. | オンライン会議の利用可否を表示できませんでした。 / オンライン会議の利用可否を確認するリクエストが正しくありません。 | P7B-12の方針をG0718・G0826に適用。Google Meet／Teamsの利用可否で、空き時間確認ではない。 |
+
+P7B-12までのSeries／Occurrenceおよび返答／回答／返信の方向別方針を維持する。
