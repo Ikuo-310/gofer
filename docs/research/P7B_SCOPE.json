@@ -45076,5 +45076,71 @@
       "review_completed_percent": 48.47
     },
     "notes": "Codexは機能的整合性監査を実施し、固定対象全体の独立した日本語翻訳再レビューは未実施。ChatGPTはGitHub上の独立差分・重点コード監査PASS、現行工程・バッチ規模を維持と判断。I18N-017を登録。G0294・G1038は一般的な製品文言と表示条件の後続実機確認事項。"
+  },
+  "p7b10_completion": {
+    "batch": "P7B-10",
+    "status": "reviewed",
+    "independent_audit": "PASS",
+    "user_final_approval": true,
+    "translation_start_head": "36d898fabf79ad4d7be68b8ff94e1a1be67c8565",
+    "initial_translation_commit": "a0fb2984736479e680328ea61355a7c773784c97",
+    "final_translation_head": "814fbfc62813bdd58c4221e50fa05b5222b297dc",
+    "keys": 54,
+    "groups": 53,
+    "initial_table_rows": 53,
+    "reviewed": 54,
+    "intentional_english": 0,
+    "context_needed": 0,
+    "pending": 0,
+    "first_translation_changed": 6,
+    "first_translation_changed_groups": 6,
+    "first_translation_retained": 48,
+    "first_translation_retained_groups": 47,
+    "retention_percent": 88.89,
+    "group_retention_percent": 88.68,
+    "change_origins": {
+      "user_direct": 0,
+      "user_guided_chatgpt": 3,
+      "chatgpt_independent": 3,
+      "functional_audit": 0
+    },
+    "change_origin_groups": {
+      "user_direct": 0,
+      "user_guided_chatgpt": 3,
+      "chatgpt_independent": 3,
+      "functional_audit": 0
+    },
+    "final_dictionary_changed": 54,
+    "outside_dictionary_changed": 0,
+    "p7b_cumulative": {
+      "fixed_keys": 1226,
+      "fixed_groups": 1122,
+      "reviewed_keys": 435,
+      "reviewed_groups": 403,
+      "remaining_keys": 791,
+      "remaining_groups": 719,
+      "completed_batches": 10,
+      "total_batches": 27,
+      "initial_changed": 80,
+      "initial_changed_groups": 76,
+      "initial_retained": 355,
+      "initial_retained_groups": 327,
+      "initial_total": 435,
+      "initial_total_groups": 403,
+      "retention_percent": 81.61,
+      "group_retention_percent": 81.14,
+      "completion_percent": 35.48
+    },
+    "overall": {
+      "untranslated": 3777,
+      "translated": 116,
+      "reviewed": 3739,
+      "intentional_english": 28,
+      "context_needed": 0,
+      "review_completed": 3767,
+      "total": 7660,
+      "review_completed_percent": 49.18
+    },
+    "notes": "Codexは機能的整合性監査を実施し、固定対象全体の独立した日本語翻訳再レビューは未実施。ChatGPTは独立差分・重点コード監査PASS、現行工程・バッチ規模維持と判断。G0307は独立レビュー提案後のユーザーとの表現調整であり由来を重複計上しない。I18N-018登録。固定語順はI18N-019を登録せず後続確認。G0163・G0181は一般的な製品文言の後続確認。"
   }
 }

@@ -22,6 +22,7 @@
 | I18N-014 | メールボックス容量表示の語順固定 | 静的確認、実装改善・実機確認は未実施 |
 | I18N-015 | アカウント接続テスト結果の未翻訳メッセージ | Codex静的調査・ChatGPT独立コード確認済み、実機表示・全影響範囲は未確認 |
 | I18N-016 | 連絡先の一括ゴミ箱移動の個別失敗理由が未翻訳 | Codex静的調査・ChatGPT独立コード確認済み、実機表示・全影響範囲は未確認 |
+| I18N-018 | 予定への返信操作失敗時の状態変更メッセージが未翻訳 | Codex静的調査・ChatGPT独立コード確認済み、実機表示・全影響範囲は未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -142,6 +143,13 @@
 - **箇所・条件・原文**：`internal/handler/calendar_sources.go:49` と `internal/handler/user_calendar_controls.go:50` は同期対象のカレンダーの選択保存後、固定英語 `Calendar sources saved.` を翻訳せず `CalendarSyncSettingsResult` に渡す。`internal/views/settings.templ` は受け取ったmessageを直接表示する。`internal/handler/server_text.go:713` に対応キーが登録されているが、この2経路では辞書の訳文を使用しない。同一原因・同一文言のため1件とし、I18N-001〜016とは別経路で重複しない。
 - **確認・暫定・候補**：Codexの静的調査およびChatGPTによるGitHub上の独立コード確認は実施済み。実機再現・全影響範囲は未確認。製品コード修正・上流Issue／PR提出は未実施。両経路で利用者のロケールに応じて既知の成功文言を翻訳する方法を検討する。
 - **上流追随・出典**：最新上流の実装と表示経路、実機再現、既存上流Issue／PRとの重複は未確認。[P7B_SCOPE.md](P7B_SCOPE.md)、[JA_LOCALIZATION.md](JA_LOCALIZATION.md) のP7B-09を参照。
+
+## I18N-018 予定への返信操作失敗時の状態変更メッセージが翻訳されない
+
+- **発見・分類・基準**：P7B-10／辞書を経由しない状態変更メッセージ。Gofer v0.26.0、翻訳HEAD `814fbfc62813bdd58c4221e50fa05b5222b297dc`。原文は `The reply status changed. Check its current state before trying again.`、関連キーは `server.text.the_reply_status_changed_check_its_current_state`。
+- **箇所・条件・原文**：`internal/handler/calendar_reply.go:342` と `internal/handler/user_calendar_reply_controls.go:123` は予定への返信操作の失敗時に同じ固定英語を生成し、`internal/views/calendar_response.templ:139` は受け取った文言を翻訳せず直接表示する。対応キーは登録済みだが、この2経路では辞書の訳文を使用しない。同一原因・同一文言のため1件とし、I18N-001〜017とは重複しない。I18N-017とは操作・表示経路が異なる。
+- **確認・暫定・候補**：Codex静的調査とChatGPTによるGitHub上の独立コード確認は実施済み。実機再現・全影響範囲は未確認。製品コード修正・上流Issue／PR提出は未実施。利用者のロケールで既知の状態文言を翻訳する方法を検討する。
+- **上流追随・出典**：最新上流の状況および上流Issue／PRとの重複は未確認。[P7B_SCOPE.md](P7B_SCOPE.md)、[JA_LOCALIZATION.md](JA_LOCALIZATION.md) のP7B-10を参照。
 
 ## 対象外・区別が必要な後続事項
 
