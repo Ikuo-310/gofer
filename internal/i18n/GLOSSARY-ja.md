@@ -729,3 +729,18 @@ Gmail APIのプロフィール取得、Microsoft Graphのメールフォルダ�
 | Remote data is being shown（連絡先候補） | 同期または自動検出したデータを表示中 | 手動の値がなく、synced:またはobservedの値があると候補が生成される。表示側には自動検出由来プロフィールの候補を除外する処理があり、実画面の表示範囲は未確定。Remote一般には適用しない。 |
 
 アドレス帳の検出・設定・接続テストの各段階、連絡先の読み込み・検索・複製、および接続したサービス由来・メールから自動検出・Goferに保存されたデータを区別する。
+
+## P7B-08: contact operations and provider checks
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Gmail contact preflight is unavailable / Outlook contact preflight is unavailable | Gmailに同じメールアドレスの連絡先があるか確認できません / Outlookに同じメールアドレスの連絡先があるか確認できません | 新しく追加する同期先で同じメールアドレスの既存連絡先を検索する処理で、認証情報を扱う機能が利用できず検索を開始できない。確認対象を示し、Preflightを機械的に「事前確認」と訳さない。同じアドレスを必ずしも重複登録とみなさない。 |
+| It is being written there now. | 指定した場所への書き込みを処理中です。 | 外部サービスへの複製で書き込み操作がキューに登録された段階でも表示され、実際の書き込み開始・完了は保証しない。Gofer内の保存完了と外部への書き込み完了を区別する。 |
+| Contact saved / Could not move the contact | 連絡先を保存しました / 連絡先を移動できませんでした | Gofer内の保存成功／移動失敗。移動では外部への書き込み完了を待ってから元の連絡先を削除する処理へ進む。複製時の書き込み通知とは区別する。 |
+| failed to unify contact | 連絡先を統合できませんでした | 連絡先の統合処理で保存に失敗した場合。 |
+| {count} selected. | {count}件選択中 | P7B-07と統一し、単数・複数キーで同じ表現を使用する。 |
+| Create contacts from message From addresses. | メールの差出人アドレスから連絡先を自動作成します。 | 差出人を検出元とする自動作成の設定。自動検出と自動作成・自動登録の各処理を区別する。 |
+| {count} contact(s) kept | 連絡先を{count}件保持しました | 同期先で削除された連絡先を、その場所を除いて保持した件数。処理方法の選択が必要な連絡先と区別する。 |
+| invalid contact avatar / invalid contact avatar action | プロフィール画像のデータが無効です / プロフィール画像の操作指定が無効です | 画像データと、維持・削除・置換の操作指定の検証を区別する。 |
+
+Gmail／Outlookの同期先追加時の検索では、一致なし、条件を満たす1件の既存データとの関連付け、複数件による保存中断を区別する。
