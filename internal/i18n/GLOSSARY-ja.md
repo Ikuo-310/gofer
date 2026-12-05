@@ -197,6 +197,16 @@ P7B-07以降は以下を現行方針とし、英語の単数・複数だけで�
 | Delete calendar / Remove from your list | カレンダーを削除 / カレンダーを一覧から削除 | Deleting the calendar and its events at the provider differs from removing a shared Google calendar from the account's list. |
 | Save subscription / Reading the calendar | 購読設定を保存 / カレンダーを読み込んでいます… | Saving subscription settings is distinct from fetching and checking the feed; editing without changing the URL may not fetch it. |
 | Calendar source selection | 同期対象のカレンダーの選択 | Select and save the calendars to sync; discovery, saving the selection and actual synchronization are separate operations. |
+| Show / hide a calendar | カレンダーを表示 / 非表示 | Display preference only; distinct from selecting or stopping synchronization. |
+| Waiting for first refresh / Calendar sync pending | 初回同期待ち / カレンダーの同期待ち | No completed sync information is available; neither label guarantees that preparation or synchronization has started. Initial rendering and JavaScript updates distinguish these from syncing, completed and failed states. |
+| Refreshing calendars / Calendar synchronized / Calendar sync needs attention | カレンダーを同期中 / カレンダーの同期が完了しました / カレンダーの同期を確認してください | Calendar event synchronization status, distinct from refreshing the available calendar list. |
+| Refreshing… (shared status) | 更新中… | Shared by calendar-list discovery refresh and the mail operations list; keep neutral for both. |
+| Loading actions… (calendar) | 操作メニューを読み込み中… | The event context menu is waiting for available actions. |
+| Uses the last day in shorter months | 指定した日付がその月にない場合は、月末に予定が設定されます。 | Monthly and yearly recurring events fall back to the last day when the date is absent. |
+| Empty hours condensed | 予定のない時間帯を縮小表示しています。拡大すると元に戻ります。 | The timeline reduces space for empty hours; zoom restores the expanded display. |
+| Move undone / Move not undone / Guest notifications are being delivered | 予定の移動を元に戻しました / 予定の移動を元に戻せませんでした / 参加者への通知を送信中です。 | Event movement, undo, and guest notification are separate stages; notification is not described as completed. |
+| Calendar reply / Mail reply | 予定への返信 / メールへの返信 | Distinguish an invitation response and its sending identity from a reply to an email. |
+| Choose calendars or contacts (DAV service) | カレンダーまたはアドレス帳を選択してください。 | Contacts names the address-book service here, not individual contact records. |
 | Import events / Create calendar | 予定をインポート / カレンダーを作成 | Import into an existing calendar or create a new calendar first. Existing events are identified by UID and left unchanged. |
 | Preparing / Signing in / Creating / Adding events / Imported | 準備中… / カレンダーにサインインしています… / カレンダーを作成しています… / カレンダーに予定を追加しています… / 予定をインポートしました | Import stages: the sign-in label is shown from request submission until progress starts, which may include file receipt and parsing. Counts use 件 and retain both plural keys. |
 | Discover calendars | カレンダーを探す | Discover calendars available in a connected external account. |
