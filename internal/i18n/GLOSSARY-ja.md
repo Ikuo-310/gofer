@@ -863,3 +863,18 @@ P7B-12までのSeries／Occurrenceおよび返答／回答／返信の方向別�
 | Passkey registration / creation / saving | パスキーの登録開始 / パスキーの作成 / パスキーの保存 | 登録開始、端末での作成、作成後の保存を処理段階に応じて区別する。 |
 | Invalid color / invalid choice | 無効な設定値 / 選択した設定が無効です | 前者は色設定の検証表示、後者は通知設定の選択値エラー。前者のアカウントID未取得時の到達は後続確認。 |
 | Finishing Microsoft sign-in | 最終処理中… | 認証完了後、リダイレクト前の表示。 |
+
+## P7B-18 外観と設定の状態表示
+
+| English / context | 日本語 | 適用条件 |
+| --- | --- | --- |
+| Failed / Save failed / Saved / Saving / Saving… / Success | 失敗 / 保存に失敗しました / 保存済み / 保存中 / 保存中… / 成功 | 複数の設定・色・署名で共用する状態表示。特定機能に限定しない。 |
+| Colors changed | 色の変更：{count}項目 | ライト・ダーク両モードの上書き項目数の合計。同一項目でも両モードにあれば2項目。 |
+| Invalid appearance / folder appearance | 外観設定が無効です。 | フォルダー・ビュー・タグの共用入力検証。対象別の読み込み・保存失敗には対象名を付ける。 |
+| Invalid JSON / invalid settings | JSONの形式が不正です / 選択した設定が無効です | JSON解析と設定値の検証を区別する。 |
+| Translation request is too large | 翻訳リクエストがサイズ制限を超えています | 翻訳要求のサイズ制限。翻訳対象のメール本文のサイズとは区別する。 |
+| Express has no dark mode | エクスプレススタイルではダークモードを利用できません | 表示スタイルとカラーモードを区別する。 |
+| Theme base | ここで選択したモードがすべての外観設定のベースになります。 | カスタムテーマのライト・ダークのベースモードと後続設定の関係。 |
+| Heading font weight | タイトルや件名に使用する見出し用フォントの文字の太さ | フォントの種類ではなく文字の太さを調整する。 |
+| Translate action / translation service | メール本文の表示領域に翻訳ボタンを表示します。 / GoogleのWeb翻訳サービス | 本文の右横や本文データ内に限定せず、内部接続先は利用者向けにサービスとする。 |
+| Email-link registration | メールリンクの登録を要求しました / メールリンクの登録を要求できませんでした | ブラウザーへの要求、ブラウザーでの承認、メールリンク経由の確認を区別する。要求だけでは登録完了を確認できない。 |
