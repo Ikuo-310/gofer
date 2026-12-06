@@ -10561,7 +10561,7 @@
     "calendar.sync.by_account": {
       "status": "reviewed",
       "source_sha256": "0e2cfdecc1a6b26d5c28730e6dcd9a0d7f9a6dc2718d2ad7fad7af7202e101e3",
-      "translation_sha256": "ad6fad3e7a5d23e5005acde7f9cfe5442a6ff59cc7148a68efba2080ff5c9245"
+      "translation_sha256": "5dca678d78806f826c17cce5f66cf9c17b0164069646e4906e01fb9f486cacb7"
     },
     "calendar.untitled_calendar": {
       "status": "reviewed",
