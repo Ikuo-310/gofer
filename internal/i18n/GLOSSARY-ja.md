@@ -620,9 +620,13 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Avatar visibility / authorization / access expired | 閲覧権限の確認 / アクセス権の確認 / アクセス期限切れ | 閲覧可能範囲、取得前のアクセス権確認、アクセス期限切れを区別する。後者の共用エラーと実際の失敗理由の不一致はI18N-045を参照。 |
 | Invalid provider avatar / fetch / read / unsupported image / too large | プロバイダーのプロフィール画像のURLが無効 / 取得できない / 読み取れない / 画像形式非対応 / サイズ超過 | URL解析・リクエスト生成、取得要求、応答本文の読み取り、応答形式、サイズの各段階を区別する。 |
 | Avatar warmup / recheck | プロフィール画像の事前取得 / 再チェック | 事前取得は表示対象の候補を確認しバックグラウンド取得に登録する。再チェックは対象を改めてチェック処理に登録する。定期チェック・全件再チェックの範囲は上記を参照。 |
+| Contact event history / no activity | 連絡先のイベント履歴 / 連絡先のイベント履歴はまだありません。 | 自動検出・再取得・削除だけでなく同期なども含む履歴と空状態。 |
+| Last completed backfill / started / finished | 最終再取得日時 / 開始 / 終了 | 最終完了イベントの日時と、現在または直近の実行開始・終了日時を区別する。 |
+| Account contacts synced | アカウントの連絡先の同期が完了 | メールアカウントの外部サービスとの連絡先同期完了。個々の連絡先のGofer Syncとは区別する。 |
+| Diagnostic status retrieval failed | 診断データを取得できませんでした | 連絡先・ラベル等の診断対象を付け、状態・集計データの取得失敗を示す。 |
 | Contact registry | 連絡先の登録状況 | 連絡先数の指標群の見出し。 |
 | Backfill（連絡先診断） | 再取得 | Goferに保存済みのメールを走査し、送信者・受信者から不足する連絡先を作成する。外部プロバイダーからの連絡先取得・同期とは別。G113のselected accountはGofer一般ユーザー、G129のinstance backfillは全Gofer一般ユーザーを対象とする。 |
-| Backfill requested / Backfill started | 連絡先の再取得を要求 / 連絡先の再取得を開始 | 再取得の要求と開始を示す履歴イベント。 |
+| Backfill requested / Backfill started | 連絡先の再取得を要求 / 連絡先の再取得を開始 | 再取得の要求・開始を示す履歴イベント。完了は「連絡先の再取得が完了」。要求の表現は既存確定訳との整合を優先する。 |
 | Backfill run / Backfilling | 連絡先の再取得状況 / 連絡先を再取得中 | 再取得の実行状況の見出しと実行中の状態。 |
 | Contact Sync Queued | 連絡先の同期待ち | 連絡先同期の履歴イベント。他のQueued関連の既存確定訳には一律適用しない。 |
 | Observed contacts / Suppressed contacts | 自動検出した連絡先 / 自動登録を禁止した連絡先 | メール等から自動検出した連絡先と、削除後の自動登録を禁止した連絡先の数。 |
@@ -635,6 +639,8 @@ Apply Working / Not working wording to webhook or similar system operating state
 | IMAP rows / Known labels | IMAPのメールレコード数 / 把握済みのラベル数 | IMAP由来のメールレコード数と把握済みラベル数。画面上の行数ではない。 |
 | Gmail API parity / Outlook Graph parity | Gmail APIとIMAPの対応状況 / Outlook GraphとIMAPの対応状況 | 各APIとIMAPのメール・フォルダーの対応状況。 |
 | Parity delta / Parity status | メール件数の差 / 状態 | APIまたはGraph側とIMAP側のメール件数の差、および診断対象の状態。Readyは「正常」、Repairは「修復が必要」。 |
+| Outgoing failed / SMTP failed / Sent-copy failed | 送信失敗 / SMTP処理の失敗 / 送信済みメールの保存失敗 | 送信、SMTP処理、送信成功後のコピー保存の各失敗を区別する。 |
+| Completed sends pruned | 送信完了記録の削除数 | 保持期間整理で削除された送信完了の処理記録。メール本体の削除数とは別。 |
 | Mutation queue / Queued mutations | ラベル変更キュー / ラベル変更の実行待ち | ラベル変更のキューと実行待ち件数。Mutationはラベルやメール状態を変更する処理で、対象に応じて訳す。 |
 | Scanned / Skipped identity | スキャン済み / スキップ数 | 直近同期の走査数／プロバイダー処理のスキップ数。後者は識別子不足以外のスキップも集計する。 |
 | Not found / Not found remotely | 見つからなかったメール / 接続先で見つからなかったメール | 直近同期／直近プロバイダー処理の集計に応じて使い分ける。 |
@@ -935,3 +941,11 @@ P7B-12までのSeries／Occurrenceおよび返答／回答／返信の方向別�
 | Setup token verified / Setup verification failed | セットアップトークンを確認 / セットアップトークンの確認に失敗 | 利用者向けセキュリティイベントの成功・失敗。初期設定の完了とは別。 |
 | Administrator access lost / Could not verify administrator access | 管理者権限が失われました / 管理者権限を確認できませんでした | 権限の喪失とアクセス確認の失敗を区別し、追加本人確認そのものの失敗と混同しない。 |
 | Security activity / Security activity completed or failed | セキュリティの履歴 / セキュリティに関する処理の完了・失敗 | 履歴画面と、個々のセキュリティ関連処理の成否を区別する。 |
+
+## Updates and shared controls
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Not checked / No releases / Up to date / newer commits | まだ確認していません。 / リリースはまだ公開されていません。 / Gofer最新版を利用中です。 / 新しいコミットが{count}件あります。 | 確認前、公開リリースなし、リリース版の更新なし、ソース版の比較結果を区別する。新しいコミット数は比較先の説明に続く。 |
+| Search / Select | 検索… / 選択… | 共用選択欄の検索入力と未選択時の既定表示。個別指定があればそちらを優先する。 |
+| Request blocked | リクエストがブロックされました | HTTPガードがHTMXリクエストを拒否した通知のタイトル。理由は別の本文で示す。 |
