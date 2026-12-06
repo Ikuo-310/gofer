@@ -219,7 +219,7 @@ $buildBody = @{
 Invoke-RestMethod -Method Post -Headers $buildHeaders -ContentType 'application/json' -Uri 'https://api.github.com/repos/Ikuo-310/gofer/actions/workflows/gofer-ja.yml/dispatches' -Body $buildBody
 ```
 
-dispatch受付だけでは成功と判断しない。Codexは同じ認証ヘッダーで `GET /repos/Ikuo-310/gofer/actions/workflows/gofer-ja.yml/runs?branch=ci%2Fja-build&event=workflow_dispatch&per_page=5` を照会し、実行時刻と実行番号から対象runを特定する。`GET /repos/Ikuo-310/gofer/actions/runs/{run_id}/jobs?per_page=100` またはGitHub連携のジョブ・ログ取得機能で完了まで確認し、resolve、テスト、publishの結果とテスト・publishジョブのcheckoutログの完全SHAを照合する。公開ログ・サマリーの固定タグ、digest、`ja-dev` 昇格結果と実行URLを報告する。Workflow実行元のHEADとテスト対象のSHAは別である。
+dispatch受付だけでは成功と判断しない。Codexは同じ認証ヘッダーでworkflow_dispatchのrun一覧を照会し、受付と実行番号・run ID・URLを特定して終了する。AI利用枠の節約のためCodexは完了までポーリングしない。ユーザーがActionsを監視し、テスト・GHCR公開・Portainer更新・実機検証を確認する。ChatGPTは結果分析、修正方針の検討と独立監査を担当する。Workflow実行元のHEADとテスト対象のSHAは別である。
 
 ### ビルド・公開・デプロイの標準工程
 
@@ -231,11 +231,10 @@ dispatch受付だけでは成功と判断しない。Codexは同じ認証ヘッ�
 6. 成功後、既存Dockerfileで `linux/amd64` イメージをビルドする。
 7. GHCRに固定タグを公開する。
 8. Workflowの実行番号による昇格条件を満たす場合に `ja-dev` を更新する。
-9. Codexが実行URL、checkout SHA、テスト・公開結果、タグとdigestを報告する。
-10. ChatGPTがGitHub上で独立監査する。
-11. ユーザーがPortainerでイメージを再取得し更新する。
-12. ユーザーがAbout画面のバージョン・コミットを確認する。
-13. 実機で翻訳品質と機能を確認する。起動確認と網羅的な検証は区別する。
+9. Codexはdispatch受付とrun ID・実行番号・URLを確認し、完了を待たず結果未確認として報告する。
+10. ユーザーがActionsの進行・テスト・公開結果を監視し、GHCR固定タグ・digest・ja-devを確認する。
+11. ユーザーがPortainerでイメージを再取得して更新し、About画面の版・コミットと実機動作を確認する。
+12. ChatGPTが結果を分析し、修正方針を検討して独立監査する。起動確認と実機検証は区別する。
 
 ## 9. P1-C 修正と P2 初回デプロイの実績
 
@@ -2080,3 +2079,14 @@ I18N-046は連絡先診断の動的更新時におけるイベント表示の翻
 連絡先診断の初期表示・動的更新でのイベント名と詳細（I18N-046）、再取得・同期の対象と状態、メール操作診断の件数・保持期間整理、更新確認、共用選択欄、句読点の視覚的な違和感、狭幅表示・折り返しを通常操作で確認する。実機再現は未実施。
 
 ChatGPTの最終独立監査後、P7-A完了時の標準手順を継承し、製品基準版v0.26.0、`ci/ja-build` の `.github/workflows/gofer-ja.yml` を `workflow_dispatch` で起動する。P7-B完了時の最終承認済み翻訳ブランチコミットを `source_commit` で直接チェックアウトし、CIブランチへマージしない。公開先 `ghcr.io/ikuo-310/gofer-ja:ja-dev`、Portainer更新後にユーザーが実機検証する予定。今回はビルド・デプロイを開始しない。実機検証完了まで後続翻訳工程に着手しない。
+
+
+## P7-B完了版の実機検証と別枠修正
+
+製品基準v0.26.0、ビルド `v0.26.0-ja.120d7b0999e5`、source_commit `120d7b0999e5b465492717e62793da88bd2ae5fc`、[Actions Run #9](https://github.com/Ikuo-310/gofer/actions/runs/47606838677)。ユーザーはGHCR公開、Portainerデプロイ、起動、About画面のバージョン・コミット一致を確認した。ユーザーの通常操作・各画面の確認範囲では機能回帰の報告なし。診断カードの項目名の折り返しは可読性・機能性を損なわず許容。アドレス帳画面中央・右ペインの個別データを指す「連絡先」は維持。I18N-046の実機再現は未確認で未解決。テストジョブの個別結果・digestは今回独立確認していない。
+
+承認済み実機後の別枠修正14キーを実施。About更新確認状態1キー、ラベル作成例3キー、手動同期10キー。reviewed・原文ハッシュを維持し正規スクリプトで訳文ハッシュを更新する。P7-Bの固定対象・確定数・初回翻訳維持率は変更しない。句読点は文の長さよりUIの役割を優先し、入力例は『』、画面項目名は「」とする。既存の句読点・括弧・アドレス帳／連絡先の横断確認は全翻訳完了後の品質管理工程で、辞書と実装上の使用箇所・共用範囲を照合する。単純な一括置換は行わない。
+
+サイドバーの個別同期メニューはアカウントを選ぶ。カレンダーの `calendar.sync.by_account` は複数カレンダーを含み得るアカウント単位であるため、単一の「選択したカレンダー」への置換は行わず保留する。未翻訳の `calendar.sync.refresh_account`、`contacts.sync.account`、`contacts.sync.by_account`、`js.sync.force_label` は先行翻訳せず、後続工程でプレースホルダー・実際の対象とJS更新後のアクセシビリティ表示を確認し手動同期方針を適用する。
+
+I18N-047候補：複数アカウントの連絡先同期で一部失敗しても履歴には `Account contacts synced` が記録される。英語原文と日本語の「同期が完了」が部分失敗を示さない。製品実装上の問題として分離し承認済み訳を維持する。実機再現・全影響範囲・上流Issue重複は未確認。

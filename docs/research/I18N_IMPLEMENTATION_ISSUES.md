@@ -380,3 +380,10 @@ I18N-040〜044はCodex静的調査・ChatGPT独立コード確認済み。実機
 - **確認済み**：`internal/views/admin_diagnostics_contacts.templ` は初期描画でイベント名と既知の保存済み詳細を翻訳する。`internal/handler/admin.go` の状態APIはイベントデータをJSONで返す。`assets/js/diagnostics.js` の `contactEventLabel()` は一部イベント種別を英語風の代替表示にし、`renderContactEventRow()` は `event.message` を翻訳せず表示する。初期化時および連絡先関連SSE受信時に状態APIを再取得し一覧を再描画する。`internal/handler/sse_event.go` のSSE自体の翻訳とは別経路。初期描画で日本語だったイベント名・履歴詳細が動的更新後に英語へ戻る可能性がある。
 - **対象・対応候補**：同期失敗等のイベント名（G0026を含む）と既知の保存済み詳細（G0029〜G0046等）を、動的更新でも適切にローカライズする。外部の自由文は不用意に翻訳しない。P7-B完了後の実機検証における重点確認事項とする。
 - **確認状況**：Codex静的調査・ChatGPT独立実装確認済み。実機再現・全影響範囲・最新上流・既存上流Issue／PRとの重複は未確認。製品コード・英語辞書の変更、上流提出、一般的な異常系の意図的再現は行わない。
+
+
+## I18N-047 連絡先同期の部分失敗と履歴の完了表示
+
+- **分類**：一般的な製品実装・表示上の問題。対象はP7B-G0030・G0041。
+- **確認済み**：`internal/handler/google_contacts.go` の `handleSyncAccountContacts` と `internal/handler/user_contact_pull.go` の `handleUserSyncAccountContacts` は全アカウント失敗の場合は戻るが、一部失敗の場合は `Account contacts synced` の履歴を記録した後、部分成功の応答を返す。履歴詳細の英語原文と承認済み日本語「アカウントの連絡先の同期が完了」は部分失敗を明示しない。動的更新で履歴詳細に翻訳が適用されないI18N-046とは別の問題。
+- **候補・確認状況**：全成功と部分成功に応じて履歴を分ける。承認済み訳は維持。Codex静的確認済み、実機再現・全影響範囲・最新上流・既存上流Issue／PR重複は未確認。製品コード・英語辞書の変更、異常系の意図的再現、上流提出は行わない。
