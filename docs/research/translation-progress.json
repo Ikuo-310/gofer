@@ -22944,6 +22944,191 @@
       "status": "reviewed",
       "source_sha256": "29d40964089a2e96b48a9d3bef53ca053ec09ee8d87bfcc0bc5eeb1fa03a94c6",
       "translation_sha256": "d5246ad8733f3b595457fe3da02d549883c0cf04fad0caeab6f89441ac004d76"
+    },
+    "admin.avatars.assigned_count": {
+      "status": "reviewed",
+      "source_sha256": "be600508551a363fa1a6173089c63241a990886dc8807f90c901f013479d5ae5",
+      "translation_sha256": "cd6aa3f79a88e17313fad88bd6754a436e2b2b5a71d2e3b98bbd9d8c4b106949"
+    },
+    "admin.avatars.events_detail": {
+      "status": "reviewed",
+      "source_sha256": "746efd567695006432d76ebfcd36321165109663fe5ec64879a8cba4750e6cc3",
+      "translation_sha256": "1b74ab27db2fe249d4e2370cb6c68818ffdc6cc6103262d7a13cfc4d9234dae8"
+    },
+    "admin.avatars.loading_events": {
+      "status": "reviewed",
+      "source_sha256": "f5b89b70863b7f57e9175b1f52787fa4443260ae3b7b8607279de9c4eb906674",
+      "translation_sha256": "a7593727983d9f77a34045ce241bfa414547c51c81893e62517b2a61bc821973"
+    },
+    "admin.avatars.loading_senders": {
+      "status": "reviewed",
+      "source_sha256": "aa933d14247f4d0718e42eecd8b47b5b91cc7bdf91554889fd9526cb00f2ec85",
+      "translation_sha256": "546ce1ba090837fac968be1a048d575846400e463a8276ebdce47cfbcbe33c03"
+    },
+    "admin.avatars.lookups.one": {
+      "status": "reviewed",
+      "source_sha256": "b1267267071838c1ca8e225fe28c2c7acff0ab491f72f46aa0aa475d3ff7f57b",
+      "translation_sha256": "6992e40996172aef309fdf503aefe452a5641983685c2d25795398e8e517748c"
+    },
+    "admin.avatars.lookups.other": {
+      "status": "reviewed",
+      "source_sha256": "17d54e433d69080221053a68c113c0a085a252454d4818ffeb34ab9debe9a3e2",
+      "translation_sha256": "6992e40996172aef309fdf503aefe452a5641983685c2d25795398e8e517748c"
+    },
+    "js.admin.avatars.events_failed": {
+      "status": "reviewed",
+      "source_sha256": "c88c9a64c868316404930943a77347f7695fb1ba158a1e8118e2f477533df5fe",
+      "translation_sha256": "e61df15d4e84f00cbbfe63b9929b23151842b8ded87719251b1e695fc6bf600e"
+    },
+    "js.admin.avatars.loading_events": {
+      "status": "reviewed",
+      "source_sha256": "f5b89b70863b7f57e9175b1f52787fa4443260ae3b7b8607279de9c4eb906674",
+      "translation_sha256": "a7593727983d9f77a34045ce241bfa414547c51c81893e62517b2a61bc821973"
+    },
+    "js.admin.avatars.loading_more_events": {
+      "status": "reviewed",
+      "source_sha256": "c68f79bfb0c839c937b66a6e52a8ae664594739986e750632d442b78a6b111c8",
+      "translation_sha256": "0db8f81e8db5d5b13d27c0363ae42b9a8b53ddb7c06a5842d3bd9144446cb530"
+    },
+    "js.admin.avatars.loading_more_senders": {
+      "status": "reviewed",
+      "source_sha256": "34312a062b825f6fa9d3b93e9ab13a70deb7deda8000196181e292de5c9ab74b",
+      "translation_sha256": "6e8d5d4242e0740f9b2b53e21434408d4d5783b341c3e16f86fbdb44c540917b"
+    },
+    "js.admin.avatars.loading_senders": {
+      "status": "reviewed",
+      "source_sha256": "aa933d14247f4d0718e42eecd8b47b5b91cc7bdf91554889fd9526cb00f2ec85",
+      "translation_sha256": "546ce1ba090837fac968be1a048d575846400e463a8276ebdce47cfbcbe33c03"
+    },
+    "js.admin.avatars.matching_events.one": {
+      "status": "reviewed",
+      "source_sha256": "53b05d83e4053896129b52322091a32aa735a98ad2dfd186530b51162207138c",
+      "translation_sha256": "106c2d947fe09ce999419bad75b0432f5ad4dfac3e1cddfdbdc36f63a58c6f4d"
+    },
+    "js.admin.avatars.matching_events.other": {
+      "status": "reviewed",
+      "source_sha256": "628fbca905ae64c720bbb9ceb887443de648c520913c424a2d1dcad054709cbf",
+      "translation_sha256": "106c2d947fe09ce999419bad75b0432f5ad4dfac3e1cddfdbdc36f63a58c6f4d"
+    },
+    "js.admin.avatars.matching_senders.one": {
+      "status": "reviewed",
+      "source_sha256": "b4116281cc5bbbfed65ffbc989f9991ae64a4e07ee5c759b1aa7b26d7a83d0d5",
+      "translation_sha256": "88d2e38c9700fd055b00b1f88e22bde642cdd6e810345f08d4fcf657eb48bfd7"
+    },
+    "js.admin.avatars.matching_senders.other": {
+      "status": "reviewed",
+      "source_sha256": "3abf1a3d1ff40f1d304dbd5787641e99ce2513d77ab2c9ba357247d962df45ed",
+      "translation_sha256": "88d2e38c9700fd055b00b1f88e22bde642cdd6e810345f08d4fcf657eb48bfd7"
+    },
+    "js.admin.avatars.no_events": {
+      "status": "reviewed",
+      "source_sha256": "ecbf0cae2306612953cc2a6789d0b73d37d4a30319289295d5dcc1f2d7d44c6d",
+      "translation_sha256": "aaaa280ebf8f6caca849c8db55c7c6a9388ae10a983490708e0f3d2f2ebb0941"
+    },
+    "js.admin.avatars.no_senders": {
+      "status": "reviewed",
+      "source_sha256": "38a853ea65305a7bcaa475b5771edacfd615e320091ac06abf9a405260f66b1f",
+      "translation_sha256": "94ea518730c4ac881e13ef04a17b066e927abe5d57f3c43caabe3b0f5b325c16"
+    },
+    "js.admin.avatars.senders_failed": {
+      "status": "reviewed",
+      "source_sha256": "0e4016b832d080f14866b45df44cafad9aab9a3a11e6f6fe2e83ac21fdd0ce07",
+      "translation_sha256": "6c98519926f39272678f7d3a8431b491ce6a83c2517286a56084ec8f6c202755"
+    },
+    "server.error.failed_to_authorize_avatar_warmup_candidates": {
+      "status": "reviewed",
+      "source_sha256": "ce825da5f1d8704aa08eab4fd9adc10a01132ac6e4871836ddb6f67a6416a826",
+      "translation_sha256": "76f80b11860ef24d0ab3653290fc6137a54a77286b4c660bd4fc37a904c78824"
+    },
+    "server.error.failed_to_authorize_provider_avatar": {
+      "status": "reviewed",
+      "source_sha256": "c859ff33716bad16f2772748e55424f28c4789e6f9044fcbe2619588d505c91f",
+      "translation_sha256": "73263965cc6a2f4020e1129c455f5dd6c1d0fce215f2573a94553b7fa35adccf"
+    },
+    "server.error.failed_to_fetch_provider_avatar": {
+      "status": "reviewed",
+      "source_sha256": "be7def2578ee7568785486d1c97c8bf7760f2f3089b11fc9b002aeb959ed9417",
+      "translation_sha256": "a4db2d0d3af2db66de7444a182383b1ac8272f6c4b416fd5b883af82b14b837a"
+    },
+    "server.error.failed_to_get_avatar_attempt_logs": {
+      "status": "reviewed",
+      "source_sha256": "8e00902c6338aaee5028b9bf72f1c668efe1b5871c257aa99074c8e868f7703d",
+      "translation_sha256": "8f65205bfbac105700c6710f839ebc61672dce60a3bcd4f2b88aa1aff5588f44"
+    },
+    "server.error.failed_to_get_avatar_providers": {
+      "status": "reviewed",
+      "source_sha256": "964435a37348e4dea1b90ae395348441d9fdac4faf8f1817f5cc91bb9ae6c4a7",
+      "translation_sha256": "9c0abfcc84a4b897e5b4f966e246bb980925e2f899df418413cc941d4b26f772"
+    },
+    "server.error.failed_to_get_avatar_senders": {
+      "status": "reviewed",
+      "source_sha256": "cab1f9cbc6ccd3fb4dcb7409f4c4ea5dab0f9db4c492c50a22aac5d68d5e9edc",
+      "translation_sha256": "ec5036319e6983b472b4bfa30332590d12a9e57df6dd75cee423756548739054"
+    },
+    "server.error.failed_to_get_avatar_status": {
+      "status": "reviewed",
+      "source_sha256": "da6f0279b23f740be9bab3a6d0ab6f0fd66edd52543c89d621afc56d6f7ec3da",
+      "translation_sha256": "791d2979a6251d6645384af86389cf865f2a0408e20ea9f9a511d0f64806b0ec"
+    },
+    "server.error.failed_to_get_provider_contact_avatars": {
+      "status": "reviewed",
+      "source_sha256": "6c88e0b71a906454880fa4aae5753cf39acada1ca520f194eda34a70512b1c28",
+      "translation_sha256": "1b5b16cfece0d97d27d823dcc48f99491d78bef22e75a88b553b07a6daadd3a2"
+    },
+    "server.error.failed_to_inspect_avatar_warmup_candidates": {
+      "status": "reviewed",
+      "source_sha256": "1873b3852e22a0788938253aac0859db9026a064bd518bfa21135acecdc68699",
+      "translation_sha256": "b65c1694fa9da860b64e5d9a3fbd9dc6de855bd8d10af97966b5883e66d72c29"
+    },
+    "server.error.failed_to_load_avatar": {
+      "status": "reviewed",
+      "source_sha256": "b178e38ea048265aba2e0bdf88da6beed42fec97a2cfa5b789fa628d85c55589",
+      "translation_sha256": "506f7c09d7b13b4b96913a2513ddc90a0ff3ae6a8ea15427da6453667125420a"
+    },
+    "server.error.failed_to_read_avatar_visibility": {
+      "status": "reviewed",
+      "source_sha256": "059ed66b8b20dae259c2f66e10d71132bf9d1fb98012f5309c98243dbb8248e3",
+      "translation_sha256": "b68b87d7472ea0996104ab5082f48cb189e57d265282dc5c46d3d59ac3b82c3a"
+    },
+    "server.error.failed_to_read_provider_avatar": {
+      "status": "reviewed",
+      "source_sha256": "7d3e12aeb2b55a0a57f7228d470ddb0bb59b76bb650479594a2f5f35e16b88df",
+      "translation_sha256": "12aea199a964b9f9813450e31e541f70ed15a3d6cc124f1854732dabf9a31fee"
+    },
+    "server.error.avatar_access_expired": {
+      "status": "reviewed",
+      "source_sha256": "4599647427317a4282a9a8e81d40d141496197dbafab6ddb7ac0b58319b41d7a",
+      "translation_sha256": "be4a4de1959662e51bd46478a55c7cb7bf00b062484225a3e76a9d6b2a1c82c5"
+    },
+    "server.error.avatar_recheck_unavailable": {
+      "status": "reviewed",
+      "source_sha256": "8f9c9137890ce0c6353da095a389f56b7789488b401f8ddf2a79d7e47dd2e7c1",
+      "translation_sha256": "41303bedd16b82262297515567ae8008570f5310bb4d44086b1af527adc99fb5"
+    },
+    "server.error.invalid_provider_avatar": {
+      "status": "reviewed",
+      "source_sha256": "a5ebd512ac16dde058cd60bb87186e729005c510558826cef6ce9b6625aca702",
+      "translation_sha256": "e6a5383327aeab761a3a7a9ca6a223edf7e8b6ae1999f6a0bb29b4015fe71740"
+    },
+    "server.error.invalid_warmup_request": {
+      "status": "reviewed",
+      "source_sha256": "1bd42ae5543e7d31fc8e3dcc4c22fe92683b443819653099072aa9b5e8390ef2",
+      "translation_sha256": "ac9e73fb4329974acaafee1af0b3e72caa993e3294dd6c7012d72b59e11d6801"
+    },
+    "server.error.provider_avatar_is_too_large": {
+      "status": "reviewed",
+      "source_sha256": "612f35d5df9cef9974e00afb7ca9e7e9ce1261d105e31536babf83fde80678ba",
+      "translation_sha256": "f0d5fa5cec6a6f041fff2171929fe692258a49a51f78ad6cb7488f1b4a552af4"
+    },
+    "server.error.provider_avatar_unavailable": {
+      "status": "reviewed",
+      "source_sha256": "b080bd6cd9100cc5ee338a3abad8eba09ca29a1fe89e5a6e09c8091dfdb906d9",
+      "translation_sha256": "9d0585fb5dd3d94a777f6bd1ebe0e40325cdb316f4a1b1ce01f219201f11546b"
+    },
+    "server.error.unsupported_provider_avatar": {
+      "status": "reviewed",
+      "source_sha256": "78b7de13505f9591e28b8b4594309bfabddcd8cb97b0d6c0556006b5d376115b",
+      "translation_sha256": "ed6f6b9660e1199e240b17fa0a5354fd2f6a7cf1c25bb4358adf89f228329abd"
     }
   }
 }

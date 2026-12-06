@@ -46368,5 +46368,80 @@
       "I18N-044"
     ],
     "notes": "G0763の保存設定取得時の共用エラーはI18N-044に分離し承認済み訳を維持。Codexは機能的整合性監査を実施し、固定対象全体の独立した日本語翻訳品質再レビューは未実施。"
+  },
+  "p7b25_completion": {
+    "batch": "P7B-25",
+    "status": "reviewed",
+    "independent_audit": "PASS",
+    "user_final_approval": true,
+    "translation_start_head": "cf7d463e44eb0c588e363fd7a288dba4f257d9cf",
+    "research_start_head": "b2fc0a33e94a639e2021f0da13e664cb3781af06",
+    "initial_translation_commit": "eb87222c7e7825a3b1b991020857886d000c888a",
+    "final_translation_head": "3e325d07b8cd9f5e7bc98ae9eb6302472e9f9627",
+    "keys": 37,
+    "groups": 32,
+    "reviewed": 37,
+    "intentional_english": 0,
+    "context_needed": 0,
+    "pending": 0,
+    "first_translation_changed": 7,
+    "first_translation_changed_groups": 7,
+    "first_translation_retained": 30,
+    "first_translation_retained_groups": 25,
+    "retention_percent": 81.08,
+    "group_retention_percent": 78.13,
+    "change_origins": {
+      "user_direct": 0,
+      "user_guided_chatgpt": 1,
+      "chatgpt_independent": 6,
+      "functional_audit": 0
+    },
+    "change_origin_groups": {
+      "user_direct": 0,
+      "user_guided_chatgpt": 1,
+      "chatgpt_independent": 6,
+      "functional_audit": 0
+    },
+    "separate_reviewed_revisions": [],
+    "outside_approved_changed": 0,
+    "p7b_cumulative": {
+      "fixed_keys": 1226,
+      "fixed_groups": 1122,
+      "reviewed_keys": 1171,
+      "reviewed_groups": 1073,
+      "remaining_keys": 55,
+      "remaining_groups": 49,
+      "completed_batches": 25,
+      "total_batches": 27,
+      "initial_changed": 232,
+      "initial_changed_groups": 220,
+      "initial_retained": 939,
+      "initial_retained_groups": 853,
+      "initial_total": 1171,
+      "initial_total_groups": 1073,
+      "retention_percent": 80.19,
+      "group_retention_percent": 79.5,
+      "completion_percent": 95.51
+    },
+    "overall": {
+      "untranslated": 3041,
+      "translated": 116,
+      "reviewed": 4475,
+      "intentional_english": 28,
+      "context_needed": 0,
+      "review_completed": 4503,
+      "total": 7660,
+      "review_completed_percent": 58.79
+    },
+    "hashes": {
+      "source": 4619,
+      "translation": 4619,
+      "total": 9238,
+      "mismatches": 0
+    },
+    "issues": [
+      "I18N-045"
+    ],
+    "notes": "Codexは機能的整合性監査を実施し、固定対象全体の独立した日本語翻訳品質再レビューは未実施。ChatGPTは初回翻訳品質を良好と評価し、現行翻訳・レビュー工程を維持。残りP7B-26・27は固定対象とバッチ別集計を維持し、一括工程を予定。開始指示まで着手しない。"
   }
 }
