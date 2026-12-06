@@ -387,3 +387,11 @@ I18N-040〜044はCodex静的調査・ChatGPT独立コード確認済み。実機
 - **分類**：一般的な製品実装・表示上の問題。対象はP7B-G0030・G0041。
 - **確認済み**：`internal/handler/google_contacts.go` の `handleSyncAccountContacts` と `internal/handler/user_contact_pull.go` の `handleUserSyncAccountContacts` は全アカウント失敗の場合は戻るが、一部失敗の場合は `Account contacts synced` の履歴を記録した後、部分成功の応答を返す。履歴詳細の英語原文と承認済み日本語「アカウントの連絡先の同期が完了」は部分失敗を明示しない。動的更新で履歴詳細に翻訳が適用されないI18N-046とは別の問題。
 - **候補・確認状況**：全成功と部分成功に応じて履歴を分ける。承認済み訳は維持。Codex静的確認済み、実機再現・全影響範囲・最新上流・既存上流Issue／PR重複は未確認。製品コード・英語辞書の変更、異常系の意図的再現、上流提出は行わない。
+
+
+## I18N-048 Gofer Sync無効時の英語説明とコピー保持の不一致
+
+- **分類・対象**：一般的な製品の説明文と実装の不一致。P7C-G0009、`contacts.sync.info`。英語原文は無効時に連絡先がメインの保存場所にのみ存在すると説明する。
+- **静的確認済み**：`internal/storage/contact_profiles.go` の `SetContactProfileSyncEnabled` は同期有効状態を更新し、`internal/storage/user_contact_edit.go` は保存時に同期設定・同期先を扱う。`internal/storage/contacts_test.go` の `TestStoppingContactSyncKeepsExistingProviderCopy` は同期先の関連付け変更後に既存プロバイダー側コピーが保持されることを検証する。このテストだけで無効化の全経路を証明しない。
+- **対応候補**：英語を含む説明を実際の停止・コピー保持動作に整合させる。承認済み日本語訳は同期の停止を説明する。製品コード・英語辞書は変更しない。
+- **未確認**：無効化の全経路・全影響範囲、実機再現、最新上流の状態、既存上流Issue／PRとの重複。Codex静的確認済み。上流提出は未実施。
