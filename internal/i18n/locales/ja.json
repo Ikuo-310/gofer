@@ -1729,7 +1729,7 @@
   "calendar.status.refreshing_all": "カレンダーを同期中…",
   "calendar.status.refreshing_one": "カレンダーを同期中…",
   "calendar.status.waiting_first": "初回同期待ち",
-  "calendar.sync.by_account": "アカウントごとにカレンダーを同期",
+  "calendar.sync.by_account": "選択したアカウント内のカレンダーを手動同期",
   "calendar.sync.none_selected": "同期するカレンダーが選択されていません",
   "calendar.sync.none_selected_tip": "Choose calendars in account setup to enable refresh.",
   "calendar.sync.refresh_account": "Refresh calendars for {account}",
