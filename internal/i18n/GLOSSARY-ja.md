@@ -882,7 +882,7 @@ P7B-12までのSeries／Occurrenceおよび返答／回答／返信の方向別�
 | English / context | 日本語 | 適用条件 |
 | --- | --- | --- |
 | IMAP IDLE / IDLE folders | IMAP IDLE / IDLE監視対象のフォルダー | IDLEはIMAPの技術名称として維持し、一般的な待機状態と区別する。 |
-| Force sync, including IDLE folders. | IDLE監視対象のフォルダーを含めて強制同期します。 | IDLE監視対象を含む強制同期。既存のmail.sync.force_tipと統一する。 |
+| Force sync, including IDLE folders. | すべてのアカウントを手動同期 | サイドバーの手動同期はIDLE監視対象も含む。定期同期とは対象が異なるため、操作名では技術的補足を省いても処理の違いを維持する。 |
 | Polled folders | 定期確認するフォルダー | IDLE監視対象を除外して定期的に確認する対象。 |
 | Sync complete / Mail synced / Mail sync partly finished | 同期が終了しました / メールの同期が完了しました / メールの同期に問題が発生し、終了しました | 総数なしのモード終了、正常完了、部分失敗を区別する。 |
 | Mail sync cancellation requested. / Stopping the foreground sync... / Cancelled | メール同期の中止要求を受け付けました。 / 実行中の同期を中止しています… / 中止済み | 中止要求受付、処理中、個別状態を区別し、受付を中止完了としない。 |
@@ -946,6 +946,14 @@ P7B-12までのSeries／Occurrenceおよび返答／回答／返信の方向別�
 
 | English / context | 日本語 | Usage |
 |---|---|---|
-| Not checked / No releases / Up to date / newer commits | まだ確認していません。 / リリースはまだ公開されていません。 / Gofer最新版を利用中です。 / 新しいコミットが{count}件あります。 | 確認前、公開リリースなし、リリース版の更新なし、ソース版の比較結果を区別する。新しいコミット数は比較先の説明に続く。 |
+| Not checked / No releases / Up to date / newer commits | 未確認 / リリースはまだ公開されていません。 / Gofer最新版を利用中です。 / 新しいコミットが{count}件あります。 | 確認前、公開リリースなし、リリース版の更新なし、ソース版の比較結果を区別する。新しいコミット数は比較先の説明に続く。 |
 | Search / Select | 検索… / 選択… | 共用選択欄の検索入力と未選択時の既定表示。個別指定があればそちらを優先する。 |
 | Request blocked | リクエストがブロックされました | HTTPガードがHTMXリクエストを拒否した通知のタイトル。理由は別の本文で示す。 |
+
+## Manual synchronization and UI notation
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Manual sync: mail | すべてのアカウントを手動同期 / 選択したアカウントを手動同期 / {account}を手動同期 / すべてのメールを手動同期 | 一括・個別・アカウント名付き・メール全体の各表示。IDLE対象を含む手動同期と定期同期の処理上の違いは維持する。 |
+| Manual sync: address books / calendars | すべてのアドレス帳を手動同期 / すべてのカレンダーを手動同期 | 同期対象としてのアドレス帳・カレンダー。個別メニューは実装上アカウント単位であり、複数のアドレス帳・カレンダーを含み得る。対象を単一と断定しない。 |
+| UI name / literal input example | 「項目名」 / 『入力例』 | ボタン・メニュー・画面の項目名は「」、入力する文字列・具体例は『』。既存訳は最終品質管理で文脈別に確認する。 |
