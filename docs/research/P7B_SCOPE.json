@@ -46288,5 +46288,85 @@
       "I18N-039"
     ],
     "notes": "G0060の位置条件は英語原文にもないため承認済み訳を維持し、I18N-039として製品側の改善候補に分離。Codexは機能的整合性監査を実施し、固定対象全体の独立した日本語翻訳品質再レビューは未実施。"
+  },
+  "p7b24_completion": {
+    "batch": "P7B-24",
+    "status": "reviewed",
+    "independent_audit": "PASS",
+    "user_final_approval": true,
+    "translation_start_head": "91b1795ca8a5413438ffa03d75cd1dcffc606780",
+    "research_start_head": "8723c594d0d9988e42ef92727606e5314702c773",
+    "initial_translation_commit": "35e925b2cb29b99ef90f3ae3c7a7de3e6b77ee0e",
+    "final_translation_head": "51fbd3f66a79e3aff657a002d9ba444b2b33e0fb",
+    "keys": 47,
+    "groups": 40,
+    "reviewed": 47,
+    "intentional_english": 0,
+    "context_needed": 0,
+    "pending": 0,
+    "first_translation_changed": 9,
+    "first_translation_changed_groups": 8,
+    "first_translation_retained": 38,
+    "first_translation_retained_groups": 32,
+    "retention_percent": 80.85,
+    "group_retention_percent": 80,
+    "change_origins": {
+      "user_direct": 2,
+      "user_guided_chatgpt": 0,
+      "chatgpt_independent": 7,
+      "functional_audit": 0
+    },
+    "change_origin_groups": {
+      "user_direct": 2,
+      "user_guided_chatgpt": 0,
+      "chatgpt_independent": 6,
+      "functional_audit": 0
+    },
+    "separate_reviewed_revisions": [],
+    "outside_approved_changed": 0,
+    "p7b_cumulative": {
+      "fixed_keys": 1226,
+      "fixed_groups": 1122,
+      "reviewed_keys": 1134,
+      "reviewed_groups": 1041,
+      "remaining_keys": 92,
+      "remaining_groups": 81,
+      "completed_batches": 24,
+      "total_batches": 27,
+      "initial_changed": 225,
+      "initial_changed_groups": 213,
+      "initial_retained": 909,
+      "initial_retained_groups": 828,
+      "initial_total": 1134,
+      "initial_total_groups": 1041,
+      "retention_percent": 80.16,
+      "group_retention_percent": 79.54,
+      "completion_percent": 92.5
+    },
+    "overall": {
+      "untranslated": 3078,
+      "translated": 116,
+      "reviewed": 4438,
+      "intentional_english": 28,
+      "context_needed": 0,
+      "review_completed": 4466,
+      "total": 7660,
+      "review_completed_percent": 58.3
+    },
+    "hashes": {
+      "source": 4582,
+      "translation": 4582,
+      "total": 9164,
+      "mismatches": 0
+    },
+    "issues": [
+      "I18N-010",
+      "I18N-040",
+      "I18N-041",
+      "I18N-042",
+      "I18N-043",
+      "I18N-044"
+    ],
+    "notes": "G0763の保存設定取得時の共用エラーはI18N-044に分離し承認済み訳を維持。Codexは機能的整合性監査を実施し、固定対象全体の独立した日本語翻訳品質再レビューは未実施。"
   }
 }
