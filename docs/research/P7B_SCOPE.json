@@ -46211,5 +46211,82 @@
       "mismatches": 0
     },
     "notes": "初回翻訳全件維持。ユーザー個別承認により機能的整合性監査から最終確定まで一括実施し、今後の工程を一律変更しない。Codexによる独立した日本語翻訳品質再レビューは未実施。I18N-036登録。"
+  },
+  "p7b23_completion": {
+    "batch": "P7B-23",
+    "status": "reviewed",
+    "independent_audit": "PASS",
+    "user_final_approval": true,
+    "translation_start_head": "4b8e1b8c7c3466adc4df6270e7bc712fd1b58cfc",
+    "research_start_head": "642c9c9c3fc8a682ee533723778fb3dcd620af00",
+    "initial_translation_commit": "3f1d3aa959edb1b81c6d21e83fe74c8259a4a479",
+    "final_translation_head": "d712d76301954a5045ba48dd1614a176ae9173ce",
+    "keys": 53,
+    "groups": 46,
+    "reviewed": 53,
+    "intentional_english": 0,
+    "context_needed": 0,
+    "pending": 0,
+    "first_translation_changed": 13,
+    "first_translation_changed_groups": 13,
+    "first_translation_retained": 40,
+    "first_translation_retained_groups": 33,
+    "retention_percent": 75.47,
+    "group_retention_percent": 71.74,
+    "change_origins": {
+      "user_direct": 4,
+      "user_guided_chatgpt": 1,
+      "chatgpt_independent": 8,
+      "functional_audit": 0
+    },
+    "change_origin_groups": {
+      "user_direct": 4,
+      "user_guided_chatgpt": 1,
+      "chatgpt_independent": 8,
+      "functional_audit": 0
+    },
+    "separate_reviewed_revisions": [],
+    "outside_approved_changed": 0,
+    "p7b_cumulative": {
+      "fixed_keys": 1226,
+      "fixed_groups": 1122,
+      "reviewed_keys": 1087,
+      "reviewed_groups": 1001,
+      "remaining_keys": 139,
+      "remaining_groups": 121,
+      "completed_batches": 23,
+      "total_batches": 27,
+      "initial_changed": 216,
+      "initial_changed_groups": 205,
+      "initial_retained": 871,
+      "initial_retained_groups": 796,
+      "initial_total": 1087,
+      "initial_total_groups": 1001,
+      "retention_percent": 80.13,
+      "group_retention_percent": 79.52,
+      "completion_percent": 88.66
+    },
+    "overall": {
+      "untranslated": 3125,
+      "translated": 116,
+      "reviewed": 4391,
+      "intentional_english": 28,
+      "context_needed": 0,
+      "review_completed": 4419,
+      "total": 7660,
+      "review_completed_percent": 57.69
+    },
+    "hashes": {
+      "source": 4535,
+      "translation": 4535,
+      "total": 9070,
+      "mismatches": 0
+    },
+    "issues": [
+      "I18N-037",
+      "I18N-038",
+      "I18N-039"
+    ],
+    "notes": "G0060の位置条件は英語原文にもないため承認済み訳を維持し、I18N-039として製品側の改善候補に分離。Codexは機能的整合性監査を実施し、固定対象全体の独立した日本語翻訳品質再レビューは未実施。"
   }
 }
