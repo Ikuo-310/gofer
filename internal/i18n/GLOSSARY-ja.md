@@ -613,6 +613,13 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Found / Missing / Missing avatars | 検出 / 未検出 / 未検出のプロフィール画像 | プロフィール画像の検出結果・件数。エラー、スキップ、未確認、未試行と実装上の状態に応じて区別する。 |
 | Due check / Full recheck | 定期チェック中 / 全件再チェック中 | 定期チェックはチェック待ち、再試行可能、有効期限切れ等を対象とする。全件再チェックは既知の全送信者を対象とする。 |
 | Avatar source mix / Sender registry | プロフィール画像の取得元の内訳 / 送信者一覧 | 使用中のプロフィール画像の取得元別内訳／登録済み送信者の一覧。 |
+| Avatar provider / source / destination | プロバイダー / 取得元 / 取得先 | サービス提供者、画像の由来、URLの接続先を文脈で区別する。取得先URLのスキーム・ホスト等の非対応と画像形式の非対応は別。 |
+| Avatar events / senders / attempt history | イベント / 送信者一覧 / プロフィール画像のチェック履歴 | イベントは取得試行の個別記録で、送信者一覧とは別。履歴はエラー詳細を含むが取得元別のグループ表示とは限らない。 |
+| Loading / loading more / no matches / unable to load | 読み込み中 / さらに読み込み中 / 条件に一致する対象なし / 読み込めませんでした | プロフィール画像診断で初回・追加読込、絞り込み後の空状態、取得失敗を区別し、GoとJavaScriptの同義文言を揃える。 |
+| Avatar assignments / lookup outcomes / matching items | 割り当て済み {count}件 / チェック結果の合計 {count}件 / 条件に一致する… {count}件 | 割り当て済みは取得元別使用数の合計、チェック結果は取得元ごとの確認済みとスキップの合計。一覧の一致件数は絞り込み後の送信者またはイベントの全件数で、読み込み済み件数ではない。 |
+| Avatar visibility / authorization / access expired | 閲覧権限の確認 / アクセス権の確認 / アクセス期限切れ | 閲覧可能範囲、取得前のアクセス権確認、アクセス期限切れを区別する。後者の共用エラーと実際の失敗理由の不一致はI18N-045を参照。 |
+| Invalid provider avatar / fetch / read / unsupported image / too large | プロバイダーのプロフィール画像のURLが無効 / 取得できない / 読み取れない / 画像形式非対応 / サイズ超過 | URL解析・リクエスト生成、取得要求、応答本文の読み取り、応答形式、サイズの各段階を区別する。 |
+| Avatar warmup / recheck | プロフィール画像の事前取得 / 再チェック | 事前取得は表示対象の候補を確認しバックグラウンド取得に登録する。再チェックは対象を改めてチェック処理に登録する。定期チェック・全件再チェックの範囲は上記を参照。 |
 | Contact registry | 連絡先の登録状況 | 連絡先数の指標群の見出し。 |
 | Backfill（連絡先診断） | 再取得 | Goferに保存済みのメールを走査し、送信者・受信者から不足する連絡先を作成する。外部プロバイダーからの連絡先取得・同期とは別。G113のselected accountはGofer一般ユーザー、G129のinstance backfillは全Gofer一般ユーザーを対象とする。 |
 | Backfill requested / Backfill started | 連絡先の再取得を要求 / 連絡先の再取得を開始 | 再取得の要求と開始を示す履歴イベント。 |
