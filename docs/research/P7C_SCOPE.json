@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "provisional_scope_for_independent_review",
+  "status": "fixed_independent_reaudit_passed_user_approved",
   "base": {
     "release": "v0.26.0",
     "translation_head": "c47f90db33a92339a6b83f85b731ff7862d07e7b",
@@ -187846,10 +187846,10 @@
   ],
   "checklist": {
     "candidate_inventory": "全2,986キーのP6・P7-A・P7-B由来を照合済み",
-    "context_and_classification": "全領域の静的参照と暫定判断を記録。未特定の条件・経路は台帳に明示",
-    "translated_review": "116キーを別枠の関連レビューに暫定割当",
-    "groups": "暫定構成を生成し複数形・確認済み連結・サーバー／JS対応を関連付け",
-    "batches": "試験31キーを含む暫定構成。関連するDと複数バッチの関係を記録",
+    "context_and_classification": "C/D分類は独立再監査ALL PASS・ユーザー承認により固定。未特定の条件・経路は台帳に維持。",
+    "translated_review": "116キーを別枠管理。初回翻訳対象・維持率には含めない。",
+    "groups": "2,663グループをユーザー承認により固定。",
+    "batches": "78バッチをユーザー承認により固定。P7C-01は31キー／28グループ。",
     "validation": "P7-C再調査後、辞書・進捗・履歴、C/D、グループ、バッチ、複数形、連結、初期描画・JS、translated、試験バッチを自動照合し正規validateを実行。",
     "commit_push": "Git履歴とリモートHEADを確認する。"
   },
@@ -188336,7 +188336,7 @@
       "js.contacts.sync.remove_places_confirm"
     ],
     "reason": "選択アカウントの手動同期と連絡先のGofer Syncを区別しつつ、設定説明、場所削除の確認、件数・名称の引数、サーバー初期表示とJS更新、複数機能で使う認証情報設定を試せる。既存P7-A1／P7-B訳と実機検証後方針を参照する。 操作確定ボタンは削除説明の複数形と同じ試験バッチで扱う。",
-    "status": "候補・未固定"
+    "status": "固定・試験作業方式の確定待ち"
   },
   "unresolved_notes": [
     "キー検索は生成ファイル・minify・テストを除く静的検索。キー組立て・外部入力・実行条件を網羅する証明ではない。",
@@ -188346,7 +188346,7 @@
   ],
   "shared_key_count": 294,
   "audit_revision": {
-    "status": "独立再監査待ち・対象未確定",
+    "status": "ChatGPT独立再監査ALL PASS・ユーザー承認済み",
     "research_start_head": "793d8dfb6aa41ba5eaacdd3e4f52dbd3c68a09a8",
     "original_counts": {
       "C": 2880,
@@ -188365,8 +188365,7 @@
       "集合・グループ・バッチと対象キーの参照関係を検証"
     ],
     "pending_sections": [
-      "ChatGPTの独立再監査とユーザー対象承認",
-      "Commit／Push結果はGit履歴とリモートHEADを参照"
+      "P7C-01試験作業方式の確定"
     ],
     "boundary_changes": [
       "admin.delete.title",
@@ -191107,5 +191106,19 @@
         "certainty": "英語原文一致・呼出し経路未確定"
       }
     ]
+  },
+  "approval": {
+    "scope": "P7-C対象・C/D分類・グループ・バッチ構成",
+    "research_baseline": "2261f8baf9f7aa53018052b059c4e70332199969",
+    "independent_reaudit": "ChatGPT独立再監査ALL PASS（ユーザー報告）",
+    "user_approval": "対象調査案を承認し正式固定",
+    "fixed_C_keys": 2859,
+    "fixed_C_groups": 2663,
+    "fixed_batches": 78,
+    "p7d_candidates": 127,
+    "translated_separate": 116,
+    "pilot_keys": 31,
+    "pilot_groups": 28,
+    "translation_status": "未着手。試験作業方式の確定待ち。"
   }
 }
