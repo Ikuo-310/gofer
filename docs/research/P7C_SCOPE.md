@@ -1,6 +1,6 @@
 # P7-C 全体対象調査・分類・翻訳計画案
 
-**状態：独立監査・ユーザー承認前の対象調査案。対象、グループ、バッチはいずれも未固定。** P7C-01を含め初回翻訳には着手していない。過去の分類・確定実績とP7-B実機検証後の別枠修正は変更しない。
+**状態：独立再監査・ユーザー承認前の対象調査案。対象、グループ、バッチはいずれも未固定。** P7C-01を含め初回翻訳には着手していない。過去の分類・確定実績とP7-B実機検証後の別枠修正は変更しない。
 
 ## 基準と候補集合
 
@@ -19,7 +19,7 @@
 
 P7-AのC延期はA1 54、A2 25、A3 31、A4 5、A5 3、A6 20、A7 1、A10 2、A11 27、A12 4。P7-A8・A9はC延期なし。A12は確定済みMarkdownの表を参照。P7-B延期6は旧B 2・旧A 4であり、上記の旧C・P7-A C延期と重複しない。現行の旧分類別内訳はC 2,436・D 363・A 185・B 2。候補ごとの由来、現行状態と原文は[JSON台帳](P7C_SCOPE.json)に記録した。
 
-暫定案は **C 2880キー／2683グループ／72バッチ、D 106キー**。旧D 363のうち266、P7-A D延期9のうち9をCに提案し、旧C 9をDに提案する。残る旧Dは97。C/Dは重要領域かどうかではなく、対象・条件・副作用の複雑さと意味の特定可能性で検討する。例えば本人確認を求める単純な指示はC、プロキシの適用範囲・DNS解決と例外が複合する `admin.proxies.detail`、許可リストの空・非空とワイルドカードの境界が絡む `admin.allowlist.description` はD案。削除確認などでD側に残す説明は、対応するC側操作と関連付けた。各行の `classification_reason`・`context`・`unresolved` を確認し、分類の独立監査を行う。
+暫定案は **C 2859キー／2663グループ／78バッチ、D 127キー**。旧D 363のうち259、P7-A D延期9のうち6をCに提案し、旧C 18をDに提案する。C/Dは対象・条件・副作用の複雑さと意味の特定可能性で検討する。今回、管理者ユーザー削除、予定削除、Googleカレンダー権限付与の21キーを、同一操作の影響説明と一緒にDでレビューする案に変更した。各行の `classification_reason`・`context`・`unresolved` と `audit_boundary` を参照する。
 
 ## 台帳・調査方法
 
@@ -27,7 +27,7 @@ JSONの `entries` は未翻訳全2,986キーを収録し、原文、旧分類、
 
 `serverText` は英語の完全一致表、正規表現、接頭辞、認証文言の順に処理し、未知の文言を維持する。`internal/handler/server_text.go` の変換表登録と、実際に英語を生成する箇所は分けて扱う。`i18n.Stored`、操作種別や記録Actionによるキー生成、`i18n.N`・`goferTn`、他の関数経由の複数形も別に記録した。検索範囲で参照・動的候補・英語一致を記録できなかったのは 8 キー：`admin.mfa.change`、`admin.mode_local`、`admin.title`、`admin.value.individual_policy_passkey`、`js.settings.rules.new_subfolder`、`rules.new_subfolder`、`server.error.invalid_calendar_date`、`server.error.invalid_calendar_month`。全条件を特定できていないものは各行に残し、翻訳時に具体的な引数の型・書式や表示条件を確認する。
 
-文章断片は同じグループにする。例：メールリンク設定、DAV接続、管理者削除確認、アカウント修復、テーマのプレビュー、Outlook webhook設定。アカウント削除とGoogleのフルアクセス説明は前後の断片をDで揃えた。ルール履歴は名前・差出人・結果を中点で連結し、操作メモはセミコロンで連結する。C側に属する複数形のone／other、確認済みの初期描画／JS更新ペアを統合し、同一原文だけでは統合しない。Dの断片・警告とC側操作は `related_keys`／`related_d` に記録した。
+Cに残る文章断片は同じグループにする。例：メールリンク設定、DAV接続、アカウント修復、テーマのプレビュー、Outlook webhook設定。管理者削除確認の断片はDに揃え、D側でも連結関係を記録する。アカウント削除とGoogleのフルアクセス説明は前後の断片をDで揃えた。ルール履歴は名前・差出人・結果を中点で連結し、操作メモはセミコロンで連結する。C側に属する複数形のone／other、確認済みの初期描画／JS更新ペアを統合し、同一原文だけでは統合しない。Dの断片・警告とC側操作は `related_keys`／`related_d` に記録した。
 
 ## 同期文言の重点確認
 
@@ -40,84 +40,485 @@ JSONの `entries` は未翻訳全2,986キーを収録し、原文、旧分類、
 
 ## グループとバッチ案
 
-[P7B_SCOPE](P7B_SCOPE.md)の機能・操作フロー優先を踏襲し、`groups` がC候補を一度ずつ、`batches` がグループを一度ずつ担当する。共用キーは主担当で処理し、他の参照先は関連・依存として記録する。`source_characters` はUnicode文字数、負荷は文量、長文、参照、重要な条件の確認量の目安。広い機能や複数バッチにまたがる操作は関連バッチに記録し、実作業前に具体的な境界を照合する。短いバッチは機能境界・残余を優先した。
+[P7B_SCOPE](P7B_SCOPE.md)の機能・操作フロー優先を踏襲し、`groups` がC候補を一度ずつ、`batches` がグループを一度ずつ担当する。共用キーは主担当で処理し、他の参照先は関連・依存として記録する。`source_characters` はUnicode文字数、負荷は文量、長文、参照、重要な条件の確認量の目安。広い機能や複数バッチにまたがる操作は関連バッチに記録し、実作業前に具体的な境界を照合する。短いバッチは機能境界・残余を優先した。表の順序欄を実施順とし、既存案との対応を保つためバッチIDは数値順に並べ直していない。
 
 P7C-01は連絡先・アドレス帳の同期31キー／28グループ。手動のアカウント同期と個々の連絡先のGofer Syncを区別しつつ、説明、アカウント名、件数、同期先削除の確認、共用の認証情報設定、初期表示とJS更新を試せる。既存のP7-A1・P7-B確定訳と実機後の同期方針を参照する。ChatGPT初回翻訳・辞書反映方式の試験は対象固定承認後に実施する。
 
-| 順序 | 機能領域 | 作業単位 | キー | グループ | 原文文字数 | 負荷 |
-| --- | --- | --- | ---: | ---: | ---: | --- |
-| P7C-01 | 連絡先・アドレス帳 | 連絡先とアドレス帳の同期（試験） | 31 | 28 | 1752 | 中 |
-| P7C-02 | 連絡先・アドレス帳 | 連絡先・アドレス帳の削除と復元 | 48 | 39 | 2386 | 高 |
-| P7C-03 | 連絡先・アドレス帳 | 連絡先・アドレス帳の削除と復元・連絡先・アドレス帳の同期と接続 | 48 | 46 | 1725 | 高 |
-| P7C-04 | 連絡先・アドレス帳 | 連絡先・アドレス帳の同期と接続・連絡先の一覧・検索・選択 | 39 | 36 | 2609 | 高 |
-| P7C-05 | 連絡先・アドレス帳 | 連絡先の一覧・検索・選択・連絡先の取込・出力 | 46 | 36 | 1978 | 中 |
-| P7C-06 | 連絡先・アドレス帳 | 連絡先の重複・競合解決・連絡先の表示・編集・保存 | 48 | 46 | 1808 | 中 |
-| P7C-07 | 連絡先・アドレス帳 | 連絡先の表示・編集・保存 | 48 | 47 | 2051 | 中 |
-| P7C-08 | 連絡先・アドレス帳 | 連絡先の表示・編集・保存 | 44 | 42 | 1932 | 中 |
-| P7C-09 | メール関連 | アカウント間のメール移行・メールフォルダーの設定と操作 | 41 | 39 | 2000 | 中 |
-| P7C-10 | メール関連 | メールリンクの設定・メール作成と表示の設定・メール署名と差出人・メール表示・操作 | 35 | 34 | 2162 | 中 |
-| P7C-11 | メール関連 | 招待メール | 10 | 10 | 276 | 低〜中 |
-| P7C-12 | アカウント接続・差出人 | アカウントの削除・アカウントの設定・検証 | 45 | 44 | 2468 | 高 |
-| P7C-13 | アカウント接続・差出人 | アカウントの追加と接続 | 44 | 44 | 2620 | 高 |
-| P7C-14 | アカウント接続・差出人 | アカウントの追加と接続 | 30 | 23 | 2542 | 高 |
-| P7C-15 | アカウント接続・差出人 | 差出人と送信設定 | 33 | 31 | 2140 | 中 |
-| P7C-16 | アカウント接続・差出人 | 接続プロキシ・接続情報と再接続 | 31 | 30 | 2051 | 中 |
-| P7C-17 | カレンダー・予定 | カレンダー・予定の表示 | 48 | 46 | 1916 | 中 |
-| P7C-18 | カレンダー・予定 | カレンダー・予定の表示 | 37 | 37 | 1896 | 中 |
-| P7C-19 | カレンダー・予定 | カレンダーの接続と同期 | 48 | 47 | 2248 | 中 |
-| P7C-20 | カレンダー・予定 | カレンダーの接続と同期 | 35 | 35 | 2629 | 高 |
-| P7C-21 | カレンダー・予定 | 繰り返し予定 | 48 | 39 | 1620 | 中 |
-| P7C-22 | カレンダー・予定 | 繰り返し予定 | 45 | 45 | 2657 | 高 |
-| P7C-23 | カレンダー・予定 | 繰り返し予定・招待・参加・オンライン会議 | 41 | 41 | 2624 | 高 |
-| P7C-24 | カレンダー・予定 | 招待・参加・オンライン会議 | 48 | 48 | 2450 | 高 |
-| P7C-25 | カレンダー・予定 | 招待・参加・オンライン会議 | 41 | 41 | 2630 | 高 |
-| P7C-26 | カレンダー・予定 | 招待・参加・オンライン会議・予定・カレンダーの削除 | 44 | 44 | 2610 | 高 |
-| P7C-27 | カレンダー・予定 | 予定・カレンダーの削除 | 39 | 39 | 2624 | 高 |
-| P7C-28 | カレンダー・予定 | 予定・カレンダーの削除・予定の作成・変更 | 48 | 48 | 2407 | 高 |
-| P7C-29 | カレンダー・予定 | 予定の作成・変更 | 39 | 39 | 2597 | 高 |
-| P7C-30 | カレンダー・予定 | 予定の取込・出力 | 29 | 26 | 1474 | 中 |
-| P7C-31 | 同期・処理 | メールの処理と履歴 | 48 | 35 | 1972 | 中 |
-| P7C-32 | 同期・処理 | メールの処理と履歴 | 31 | 21 | 1840 | 高 |
-| P7C-33 | 同期・処理 | 同期の実行・進捗・結果 | 45 | 45 | 2445 | 高 |
-| P7C-34 | 同期・処理 | 同期方式とフォールバック | 42 | 37 | 2573 | 高 |
-| P7C-35 | メールルール | ルールのカテゴリ・ルールの実行履歴 | 48 | 42 | 1291 | 中 |
-| P7C-36 | メールルール | ルールの実行履歴・ルールの取込・出力 | 40 | 36 | 2023 | 中 |
-| P7C-37 | メールルール | ルールの手動実行・ルールの条件・操作・編集 | 48 | 41 | 1632 | 中 |
-| P7C-38 | メールルール | ルールの条件・操作・編集 | 28 | 28 | 928 | 低〜中 |
-| P7C-39 | 設定・外観・地域 | アカウント設定・テーマと外観 | 48 | 47 | 2405 | 高 |
-| P7C-40 | 設定・外観・地域 | テーマと外観 | 48 | 46 | 1679 | 中 |
-| P7C-41 | 設定・外観・地域 | テーマと外観・メールルール設定 | 30 | 25 | 1252 | 低〜中 |
-| P7C-42 | 設定・外観・地域 | メール署名・一般設定 | 44 | 44 | 2264 | 中 |
-| P7C-43 | 設定・外観・地域 | 一覧・表示・地域・日時 | 37 | 37 | 2611 | 高 |
-| P7C-44 | 設定・外観・地域 | 地域・日時・通知設定 | 11 | 11 | 651 | 低〜中 |
-| P7C-45 | セキュリティ・認証 | サインインと認証 | 45 | 44 | 2632 | 高 |
-| P7C-46 | セキュリティ・認証 | サインインと認証・セッション・本人確認・パスキー | 48 | 48 | 2619 | 高 |
-| P7C-47 | セキュリティ・認証 | パスキー・管理操作と本人確認 | 45 | 42 | 2605 | 高 |
-| P7C-48 | セキュリティ・認証 | 管理操作と本人確認・接続先の許可 | 32 | 31 | 1806 | 中 |
-| P7C-49 | セキュリティ・認証 | 認証アプリ・リカバリー | 25 | 25 | 1476 | 高 |
-| P7C-50 | データ移行 | アカウント間のメール移行・プロフィールの取込・出力 | 48 | 44 | 2475 | 高 |
-| P7C-51 | データ移行 | プロフィールの取込・出力・メールの取込 | 36 | 32 | 2128 | 中 |
-| P7C-52 | データ移行 | メールの出力 | 18 | 16 | 948 | 低〜中 |
-| P7C-53 | 管理機能 | ユーザーと認証情報の管理 | 36 | 33 | 1739 | 高 |
-| P7C-54 | 管理機能 | ユーザーの一括操作 | 48 | 32 | 1597 | 中 |
-| P7C-55 | 管理機能 | ユーザーの一括操作・ユーザーの招待 | 30 | 22 | 1615 | 中 |
-| P7C-56 | 管理機能 | 管理グループ | 38 | 34 | 1521 | 中 |
-| P7C-57 | 管理機能 | 管理コンソール・ユーザー | 47 | 44 | 2605 | 高 |
-| P7C-58 | 管理機能 | 管理コンソール・ユーザー | 48 | 44 | 2297 | 中 |
-| P7C-59 | 管理機能 | 管理コンソール・ユーザー・管理診断・運用 | 46 | 38 | 2607 | 高 |
-| P7C-60 | 管理機能 | 管理診断・運用・管理履歴と保持期間 | 48 | 44 | 2153 | 中 |
-| P7C-61 | 管理機能 | 管理履歴と保持期間 | 48 | 47 | 1882 | 中 |
-| P7C-62 | 管理機能 | 管理履歴と保持期間 | 33 | 30 | 1200 | 低〜中 |
-| P7C-63 | 管理機能 | 接続先とセキュリティ例外 | 21 | 21 | 1240 | 低〜中 |
-| P7C-64 | 診断・共有サーバー文言 | 共有サーバー文言：httpguard.cross_origin・共有サーバー文言：httpguard.untrusted_host・共有サーバー文言：server.calendar・共有サーバー文言：server.check・共有サーバー文言：server.error | 43 | 40 | 2620 | 高 |
-| P7C-65 | 診断・共有サーバー文言 | 共有サーバー文言：server.error | 43 | 43 | 2037 | 中 |
-| P7C-66 | 診断・共有サーバー文言 | 共有サーバー文言：server.msg | 40 | 40 | 2620 | 高 |
-| P7C-67 | 診断・共有サーバー文言 | 共有サーバー文言：server.msg・共有サーバー文言：server.passkey・共有サーバー文言：server.pattern | 43 | 40 | 2626 | 高 |
-| P7C-68 | 診断・共有サーバー文言 | 共有サーバー文言：server.pattern | 46 | 41 | 2630 | 高 |
-| P7C-69 | 診断・共有サーバー文言 | 共有サーバー文言：server.pattern・共有サーバー文言：server.prefix | 42 | 42 | 1783 | 中 |
-| P7C-70 | 診断・共有サーバー文言 | 共有サーバー文言：server.session・共有サーバー文言：server.text | 43 | 43 | 2617 | 高 |
-| P7C-71 | 診断・共有サーバー文言 | 共有サーバー文言：server.text | 32 | 32 | 1936 | 中 |
-| P7C-72 | その他・共有 | メールの処理・共通表示・About・通知 | 49 | 46 | 2140 | 中 |
+| 順序 | バッチID | 機能領域 | 作業単位 | キー | グループ | 原文文字数 | 負荷 |
+| ---: | --- | --- | --- | ---: | ---: | ---: | --- |
+| 1 | P7C-01 | 連絡先・アドレス帳 | 連絡先とアドレス帳の同期（試験） | 31 | 28 | 1752 | 中 |
+| 2 | P7C-64 | 診断・共有サーバー文言 | DAV共用文言・発生元未特定 | 22 | 22 | 972 | 低〜中 |
+| 3 | P7C-02 | 連絡先・アドレス帳 | 連絡先・アドレス帳の削除と復元 | 50 | 41 | 2559 | 高 |
+| 4 | P7C-73 | 連絡先・アドレス帳 | サーバー文言：連絡先・アドレス帳の削除と復元 | 3 | 3 | 195 | 低〜中 |
+| 5 | P7C-03 | 連絡先・アドレス帳 | 連絡先・アドレス帳の削除と復元・連絡先・アドレス帳の同期と接続 | 48 | 46 | 1725 | 中 |
+| 6 | P7C-04 | 連絡先・アドレス帳 | 連絡先・アドレス帳の同期と接続・連絡先の一覧・検索・選択 | 50 | 47 | 3145 | 高 |
+| 7 | P7C-74 | 連絡先・アドレス帳 | サーバー文言：連絡先・アドレス帳の同期と接続・連絡先の一覧・検索・選択 | 26 | 24 | 1805 | 中 |
+| 8 | P7C-05 | 連絡先・アドレス帳 | 連絡先の一覧・検索・選択・連絡先の取込・出力 | 48 | 37 | 2145 | 中 |
+| 9 | P7C-06 | 連絡先・アドレス帳 | 連絡先の重複・競合解決・連絡先の表示・編集・保存 | 50 | 48 | 1909 | 中 |
+| 10 | P7C-75 | 連絡先・アドレス帳 | サーバー文言：連絡先の重複・競合解決・連絡先の表示・編集・保存 | 8 | 8 | 417 | 低〜中 |
+| 11 | P7C-07 | 連絡先・アドレス帳 | 連絡先の表示・編集・保存 | 48 | 47 | 2051 | 中 |
+| 12 | P7C-08 | 連絡先・アドレス帳 | 連絡先の表示・編集・保存 | 44 | 42 | 1932 | 中 |
+| 13 | P7C-09 | メール関連 | アカウント間のメール移行・メールフォルダーの設定と操作 | 50 | 48 | 2364 | 中 |
+| 14 | P7C-76 | メール関連 | サーバー文言：アカウント間のメール移行・メールフォルダーの設定と操作 | 16 | 16 | 940 | 低〜中 |
+| 15 | P7C-10 | メール関連 | メールリンクの設定・メール作成と表示の設定・メール署名と差出人・メール表示・操作 | 35 | 34 | 2162 | 中 |
+| 16 | P7C-11 | メール関連 | 招待メール | 10 | 10 | 276 | 低〜中 |
+| 17 | P7C-12 | アカウント接続・差出人 | アカウントの削除・アカウントの設定・検証 | 48 | 47 | 2580 | 高 |
+| 18 | P7C-13 | アカウント接続・差出人 | アカウントの追加と接続 | 44 | 44 | 2620 | 高 |
+| 19 | P7C-14 | アカウント接続・差出人 | アカウントの追加と接続 | 51 | 44 | 3531 | 高 |
+| 20 | P7C-77 | アカウント接続・差出人 | サーバー文言：アカウントの追加と接続 | 5 | 5 | 213 | 低〜中 |
+| 21 | P7C-15 | アカウント接続・差出人 | 差出人と送信設定 | 43 | 41 | 2654 | 高 |
+| 22 | P7C-16 | アカウント接続・差出人 | 接続プロキシ・接続情報と再接続 | 47 | 46 | 3317 | 高 |
+| 23 | P7C-17 | カレンダー・予定 | カレンダー・予定の表示 | 48 | 46 | 1916 | 中 |
+| 24 | P7C-18 | カレンダー・予定 | カレンダー・予定の表示 | 37 | 37 | 1896 | 中 |
+| 25 | P7C-19 | カレンダー・予定 | カレンダーの接続と同期 | 43 | 42 | 2065 | 中 |
+| 26 | P7C-20 | カレンダー・予定 | カレンダーの接続と同期 | 50 | 47 | 3429 | 高 |
+| 27 | P7C-78 | カレンダー・予定 | サーバー文言：カレンダーの接続と同期 | 34 | 30 | 1833 | 中 |
+| 28 | P7C-21 | カレンダー・予定 | 繰り返し予定 | 48 | 39 | 1620 | 中 |
+| 29 | P7C-22 | カレンダー・予定 | 繰り返し予定 | 45 | 45 | 2657 | 高 |
+| 30 | P7C-23 | カレンダー・予定 | 繰り返し予定・招待・参加・オンライン会議 | 41 | 41 | 2624 | 高 |
+| 31 | P7C-24 | カレンダー・予定 | 招待・参加・オンライン会議 | 48 | 48 | 2450 | 高 |
+| 32 | P7C-25 | カレンダー・予定 | 招待・参加・オンライン会議 | 51 | 51 | 3183 | 高 |
+| 33 | P7C-79 | カレンダー・予定 | サーバー文言：招待・参加・オンライン会議 | 3 | 3 | 148 | 低〜中 |
+| 34 | P7C-26 | カレンダー・予定 | 招待・参加・オンライン会議・予定・カレンダーの削除 | 36 | 36 | 2341 | 中 |
+| 35 | P7C-27 | カレンダー・予定 | 予定・カレンダーの削除 | 50 | 50 | 3243 | 高 |
+| 36 | P7C-80 | カレンダー・予定 | サーバー文言：予定・カレンダーの削除 | 9 | 9 | 686 | 低〜中 |
+| 37 | P7C-28 | カレンダー・予定 | 予定・カレンダーの削除・予定の作成・変更 | 48 | 48 | 2407 | 高 |
+| 38 | P7C-29 | カレンダー・予定 | 予定の作成・変更 | 42 | 42 | 2788 | 高 |
+| 39 | P7C-30 | カレンダー・予定 | 予定の取込・出力 | 33 | 30 | 1728 | 中 |
+| 40 | P7C-31 | 同期・処理 | メールの処理と履歴 | 48 | 35 | 1972 | 中 |
+| 41 | P7C-32 | 同期・処理 | メールの処理と履歴 | 31 | 21 | 1840 | 高 |
+| 42 | P7C-33 | 同期・処理 | 同期の実行・進捗・結果 | 50 | 50 | 2722 | 高 |
+| 43 | P7C-81 | 同期・処理 | サーバー文言：同期の実行・進捗・結果 | 3 | 2 | 121 | 低〜中 |
+| 44 | P7C-34 | 同期・処理 | 同期方式とフォールバック | 42 | 37 | 2573 | 高 |
+| 45 | P7C-35 | メールルール | ルールのカテゴリ・ルールの実行履歴 | 48 | 42 | 1291 | 中 |
+| 46 | P7C-36 | メールルール | ルールの実行履歴・ルールの取込・出力 | 40 | 36 | 2023 | 中 |
+| 47 | P7C-37 | メールルール | ルールの手動実行・ルールの条件・操作・編集 | 48 | 41 | 1632 | 中 |
+| 48 | P7C-38 | メールルール | ルールの条件・操作・編集 | 42 | 42 | 1557 | 中 |
+| 49 | P7C-39 | 設定・外観・地域 | アカウント設定・テーマと外観 | 48 | 47 | 2405 | 高 |
+| 50 | P7C-40 | 設定・外観・地域 | テーマと外観 | 48 | 46 | 1679 | 中 |
+| 51 | P7C-41 | 設定・外観・地域 | テーマと外観・メールルール設定 | 30 | 25 | 1252 | 低〜中 |
+| 52 | P7C-42 | 設定・外観・地域 | メール署名・一般設定 | 46 | 46 | 2344 | 中 |
+| 53 | P7C-43 | 設定・外観・地域 | 一覧・表示・地域・日時 | 37 | 37 | 2611 | 高 |
+| 54 | P7C-44 | 設定・外観・地域 | 地域・日時・通知設定 | 11 | 11 | 651 | 低〜中 |
+| 55 | P7C-45 | セキュリティ・認証 | サインインと認証 | 50 | 49 | 3058 | 高 |
+| 56 | P7C-82 | セキュリティ・認証 | サーバー文言：サインインと認証 | 25 | 25 | 1868 | 中 |
+| 57 | P7C-46 | セキュリティ・認証 | サインインと認証・セッション・本人確認・パスキー | 50 | 50 | 2751 | 高 |
+| 58 | P7C-83 | セキュリティ・認証 | サーバー文言：サインインと認証・セッション・本人確認・パスキー | 8 | 8 | 178 | 低〜中 |
+| 59 | P7C-47 | セキュリティ・認証 | パスキー・管理操作と本人確認 | 43 | 40 | 2466 | 高 |
+| 60 | P7C-48 | セキュリティ・認証 | 管理操作と本人確認・接続先の許可 | 32 | 31 | 1806 | 中 |
+| 61 | P7C-49 | セキュリティ・認証 | 認証アプリ・リカバリー | 29 | 29 | 1799 | 中 |
+| 62 | P7C-50 | データ移行 | アカウント間のメール移行・プロフィールの取込・出力 | 50 | 46 | 2588 | 高 |
+| 63 | P7C-84 | データ移行 | サーバー文言：アカウント間のメール移行・プロフィールの取込・出力 | 6 | 6 | 359 | 低〜中 |
+| 64 | P7C-51 | データ移行 | プロフィールの取込・出力・メールの取込 | 36 | 32 | 2128 | 中 |
+| 65 | P7C-52 | データ移行 | メールの出力 | 18 | 16 | 948 | 低〜中 |
+| 66 | P7C-53 | 管理機能 | ユーザーと認証情報の管理 | 33 | 31 | 1716 | 中 |
+| 67 | P7C-54 | 管理機能 | ユーザーの一括操作 | 48 | 32 | 1597 | 中 |
+| 68 | P7C-55 | 管理機能 | ユーザーの一括操作・ユーザーの招待 | 30 | 22 | 1615 | 中 |
+| 69 | P7C-56 | 管理機能 | 管理グループ | 38 | 34 | 1521 | 中 |
+| 70 | P7C-57 | 管理機能 | 管理コンソール・ユーザー | 47 | 44 | 2605 | 高 |
+| 71 | P7C-58 | 管理機能 | 管理コンソール・ユーザー | 48 | 44 | 2297 | 中 |
+| 72 | P7C-59 | 管理機能 | 管理コンソール・ユーザー・管理診断・運用 | 46 | 38 | 2607 | 高 |
+| 73 | P7C-60 | 管理機能 | 管理診断・運用・管理履歴と保持期間 | 48 | 44 | 2153 | 中 |
+| 74 | P7C-61 | 管理機能 | 管理履歴と保持期間 | 48 | 47 | 1882 | 中 |
+| 75 | P7C-62 | 管理機能 | 管理履歴と保持期間 | 33 | 30 | 1200 | 低〜中 |
+| 76 | P7C-63 | 管理機能 | 接続先とセキュリティ例外 | 21 | 21 | 1240 | 低〜中 |
+| 77 | P7C-72 | その他・共有 | メールの処理・共通表示・About・通知 | 50 | 47 | 2180 | 中 |
+| 78 | P7C-85 | その他・共有 | サーバー文言：メールの処理・共通表示・About・通知 | 7 | 7 | 364 | 低〜中 |
+
+## 独立監査への対応（再監査待ち）
+
+調査開始HEAD `793d8dfb6aa41ba5eaacdd3e4f52dbd3c68a09a8`。監査でPASSとなった未翻訳集合・進捗・P6履歴・translated 116キーを維持し、P7C-64〜71の332キーを再調査した。164キーに `server_text.go` 以外の直接キー参照または英語原文一致があることを照合。310キーを機能領域へ移し、22キーを共通・未特定として残した。変換表登録は共用の根拠としない。原文一致・変換パターンから機能候補を絞ったものについては、個々の実際の生成元が未確認であることを台帳に明記する。
+
+| 指標 | 修正前 | 修正後 |
+| --- | ---: | ---: |
+| Cキー | 2880 | 2859 |
+| Dキー | 106 | 127 |
+| Cグループ | 2683 | 2663 |
+| バッチ | 72 | 78 |
+
+以下はC側の主担当バッチによる機能領域別キー数。Dへ移した21キーを含まない。
+
+| 機能領域 | 修正前 | 修正後 | 差 |
+| --- | ---: | ---: | ---: |
+| 連絡先・アドレス帳 | 352 | 406 | +54 |
+| メール関連 | 86 | 111 | +25 |
+| アカウント接続・差出人 | 183 | 238 | +55 |
+| カレンダー・予定 | 590 | 666 | +76 |
+| 同期・処理 | 166 | 174 | +8 |
+| メールルール | 164 | 178 | +14 |
+| 設定・外観・地域 | 218 | 220 | +2 |
+| セキュリティ・認証 | 195 | 237 | +42 |
+| データ移行 | 102 | 110 | +8 |
+| 管理機能 | 443 | 440 | -3 |
+| 診断・共有サーバー文言 | 332 | 22 | -310 |
+| その他・共有 | 49 | 57 | +8 |
+
+### C/D境界の変更
+
+管理者ユーザー削除は対象・削除範囲・バックアップ・確認入力を同じダイアログで示す（`internal/views/admin_users.templ:911-970`）。このため見出し・確認入力・削除可能条件を既存Dの説明と一体でレビューする。予定の単発／シリーズ削除とGoogleカレンダーの追加権限も同様にタイトル・操作と影響説明を揃える。連絡先の同期停止・復元とメール操作の取消はC/Dを分け、`related_keys`・`related_d` に対象と条件の照合を記録する。変更したキーはすべてC→D、下表の21キー。
+
+| キー | 根拠 |
+| --- | --- |
+| `admin.delete.title` | 同じ管理者ユーザー削除フローの対象・永久削除・確認入力・削除可能条件を、既存Dの影響説明と一体でレビューする。 |
+| `admin.delete.removes` | 同じ管理者ユーザー削除フローの対象・永久削除・確認入力・削除可能条件を、既存Dの影響説明と一体でレビューする。 |
+| `admin.delete.confirm_before` | 同じ管理者ユーザー削除フローの対象・永久削除・確認入力・削除可能条件を、既存Dの影響説明と一体でレビューする。 |
+| `admin.delete.confirm_after` | 同じ管理者ユーザー削除フローの対象・永久削除・確認入力・削除可能条件を、既存Dの影響説明と一体でレビューする。 |
+| `auth.admin.users.delete_confirm` | 同じ管理者ユーザー削除フローの対象・永久削除・確認入力・削除可能条件を、既存Dの影響説明と一体でレビューする。 |
+| `auth.admin.users.delete_only_disabled` | 同じ管理者ユーザー削除フローの対象・永久削除・確認入力・削除可能条件を、既存Dの影響説明と一体でレビューする。 |
+| `calendar.delete.title_event` | 予定の単発／繰り返しの削除確認のタイトルと説明は、プロバイダーへの影響と対象範囲を示すD警告と同一操作として一体確認する。 |
+| `calendar.delete.title_occurrence` | 予定の単発／繰り返しの削除確認のタイトルと説明は、プロバイダーへの影響と対象範囲を示すD警告と同一操作として一体確認する。 |
+| `js.calendar.delete.confirm_event` | 予定の単発／繰り返しの削除確認のタイトルと説明は、プロバイダーへの影響と対象範囲を示すD警告と同一操作として一体確認する。 |
+| `js.calendar.delete.confirm_event_detail` | 予定の単発／繰り返しの削除確認のタイトルと説明は、プロバイダーへの影響と対象範囲を示すD警告と同一操作として一体確認する。 |
+| `js.calendar.delete.confirm_occurrence` | 予定の単発／繰り返しの削除確認のタイトルと説明は、プロバイダーへの影響と対象範囲を示すD警告と同一操作として一体確認する。 |
+| `js.calendar.delete.confirm_occurrence_detail` | 予定の単発／繰り返しの削除確認のタイトルと説明は、プロバイダーへの影響と対象範囲を示すD警告と同一操作として一体確認する。 |
+| `js.calendar.access.allow` | Googleカレンダーのフルアクセス付与の見出し・確認・操作は、所有物／共有物や他カレンダーへの影響を説明するD文言と一体確認する。 |
+| `js.calendar.access.title.delete` | Googleカレンダーのフルアクセス付与の見出し・確認・操作は、所有物／共有物や他カレンダーへの影響を説明するD文言と一体確認する。 |
+| `js.calendar.access.title.remove` | Googleカレンダーのフルアクセス付与の見出し・確認・操作は、所有物／共有物や他カレンダーへの影響を説明するD文言と一体確認する。 |
+| `js.calendar.access.title.rename` | Googleカレンダーのフルアクセス付与の見出し・確認・操作は、所有物／共有物や他カレンダーへの影響を説明するD文言と一体確認する。 |
+| `js.calendar.access.title.rename_mine` | Googleカレンダーのフルアクセス付与の見出し・確認・操作は、所有物／共有物や他カレンダーへの影響を説明するD文言と一体確認する。 |
+| `js.calendar.access.title.color` | Googleカレンダーのフルアクセス付与の見出し・確認・操作は、所有物／共有物や他カレンダーへの影響を説明するD文言と一体確認する。 |
+| `settings.calendar_sync.full_access_title` | Googleカレンダーのフルアクセス付与の見出し・確認・操作は、所有物／共有物や他カレンダーへの影響を説明するD文言と一体確認する。 |
+| `settings.calendar_sync.allow_full` | Googleカレンダーのフルアクセス付与の見出し・確認・操作は、所有物／共有物や他カレンダーへの影響を説明するD文言と一体確認する。 |
+| `calendar.color.allow_access` | Googleカレンダーのフルアクセス付与の見出し・確認・操作は、所有物／共有物や他カレンダーへの影響を説明するD文言と一体確認する。 |
+
+### サーバー文言の移動一覧
+
+下表は再調査対象332キーの全行。旧・新バッチが同じ行は共通枠に残したもの。直接参照、原文一致、動的経路、生成元未特定の区別と個別根拠はJSONの `entries[].audit_reclassification` および `audit_revision.moves` に記載する。共用先候補、主担当、関連バッチ・依存関係もJSONを参照する。
+
+| キー | 旧 | 新 | 主担当領域 | 根拠の種別 |
+| --- | --- | --- | --- | --- |
+| `httpguard.cross_origin` | P7C-64 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `httpguard.untrusted_host` | P7C-64 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `server.calendar.more_errors.one` | P7C-64 | P7C-20 | カレンダー・予定 | 動的経路 |
+| `server.calendar.more_errors.other` | P7C-64 | P7C-20 | カレンダー・予定 | 動的経路 |
+| `server.calendar.refresh_failed_count.one` | P7C-64 | P7C-20 | カレンダー・予定 | 動的経路 |
+| `server.calendar.refresh_failed_count.other` | P7C-64 | P7C-20 | カレンダー・予定 | 動的経路 |
+| `server.calendar.synced.one` | P7C-64 | P7C-20 | カレンダー・予定 | 動的経路 |
+| `server.calendar.synced.other` | P7C-64 | P7C-20 | カレンダー・予定 | 動的経路 |
+| `server.check.add_plaintext` | P7C-64 | P7C-16 | アカウント接続・差出人 | 動的経路 |
+| `server.check.add_private` | P7C-64 | P7C-16 | アカウント接続・差出人 | 動的経路 |
+| `server.check.ask_plaintext` | P7C-64 | P7C-16 | アカウント接続・差出人 | 動的経路 |
+| `server.check.ask_private` | P7C-64 | P7C-16 | アカウント接続・差出人 | 動的経路 |
+| `server.check.plaintext_approved` | P7C-64 | P7C-16 | アカウント接続・差出人 | 直接キー参照 |
+| `server.check.plaintext_blocked` | P7C-64 | P7C-16 | アカウント接続・差出人 | 直接キー参照 |
+| `server.check.private_blocked` | P7C-64 | P7C-16 | アカウント接続・差出人 | 直接キー参照 |
+| `server.error.account_cleanup_busy_retry_deletion` | P7C-64 | P7C-12 | アカウント接続・差出人 | 直接キー参照 |
+| `server.error.account_created_but_setup_details_could_not` | P7C-64 | P7C-14 | アカウント接続・差出人 | 直接キー参照 |
+| `server.error.account_settings_changed_retry_the_connection_test` | P7C-64 | P7C-04 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.error.add_email_to_this_account_before_turning` | P7C-64 | P7C-33 | 同期・処理 | 直接キー参照 |
+| `server.error.all_required_fields_must_be_filled_in` | P7C-64 | P7C-14 | アカウント接続・差出人 | 直接キー参照 |
+| `server.error.authorize_this_mailbox_again_to_change_its` | P7C-64 | P7C-14 | アカウント接続・差出人 | 直接キー参照 |
+| `server.error.contact_move_remove_failed` | P7C-64 | P7C-02 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.error.contact_move_write_failed` | P7C-64 | P7C-02 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.error.turn_off_gofer_sync_to_move_contact` | P7C-65 | P7C-73 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.error.choose_some_contacts_but_not_too_many` | P7C-64 | P7C-04 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.error.choose_tls_starttls_or_no_encryption_for_the` | P7C-64 | P7C-14 | アカウント接続・差出人 | 英語原文一致・呼出し経路未確定 |
+| `server.error.contact_avatar_content_does_not_match_its_image` | P7C-64 | P7C-06 | 連絡先・アドレス帳 | 英語原文一致・呼出し経路未確定 |
+| `server.error.contact_avatar_must_be_a_jpeg_png_or` | P7C-64 | P7C-06 | 連絡先・アドレス帳 | 英語原文一致・呼出し経路未確定 |
+| `server.error.contact_or_sync_locations_changed_reload_the` | P7C-64 | P7C-04 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.error.resolve_contact_first` | P7C-65 | P7C-75 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.error.could_not_attach_the_selected_contact` | P7C-64 | P7C-75 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.error.could_not_change_whether_this_calendar_syncs` | P7C-64 | P7C-20 | カレンダー・予定 | 直接キー参照 |
+| `server.error.could_not_check_this_calendar` | P7C-64 | P7C-20 | カレンダー・予定 | 直接キー参照 |
+| `server.error.could_not_compare_the_selected_contact` | P7C-64 | P7C-75 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.error.could_not_load_contact_sync_setup` | P7C-64 | P7C-04 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.error.could_not_load_this_occurrence` | P7C-64 | P7C-27 | カレンダー・予定 | 直接キー参照 |
+| `server.error.could_not_render_contact_sync_findings` | P7C-64 | P7C-04 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.error.could_not_render_contact_sync_setup` | P7C-64 | P7C-04 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.error.could_not_start_account_authorization` | P7C-64 | P7C-14 | アカウント接続・差出人 | 直接キー参照 |
+| `server.error.dav_services_not_saved_calendar` | P7C-64 | P7C-20 | カレンダー・予定 | 参照元を再調査 |
+| `server.error.dav_services_not_saved_contacts` | P7C-64 | P7C-04 | 連絡先・アドレス帳 | 参照元を再調査 |
+| `server.error.discover_at_least_one_calendar_before_enabling` | P7C-64 | P7C-20 | カレンダー・予定 | 直接キー参照 |
+| `server.error.email_added_synchronization_could_not_be_started` | P7C-64 | P7C-14 | アカウント接続・差出人 | 参照元を再調査 |
+| `server.error.failed_to_render_mfa_enrollment` | P7C-64 | P7C-45 | セキュリティ・認証 | 直接キー参照 |
+| `server.error.gofer_sync_is_disabled_for_this_contact` | P7C-65 | P7C-04 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.error.interval_must_be_between_1_and_1440` | P7C-65 | P7C-33 | 同期・処理 | 直接キー参照 |
+| `server.error.invalid_calendar_date` | P7C-65 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `server.error.invalid_calendar_month` | P7C-65 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `server.error.mail_changes_for_this_account_are_not` | P7C-65 | P7C-09 | メール関連 | 直接キー参照 |
+| `server.error.message_content_changed_during_external_work` | P7C-65 | P7C-09 | メール関連 | 英語原文一致・呼出し経路未確定 |
+| `server.error.message_html_has_no_translatable_text` | P7C-65 | P7C-42 | 設定・外観・地域 | 英語原文一致・呼出し経路未確定 |
+| `server.error.no_enabled_sync_locations_are_available` | P7C-65 | P7C-04 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.error.one_of_the_accounts_these_emails_are` | P7C-65 | P7C-50 | データ移行 | 直接キー参照 |
+| `server.error.provider_avatar_is_not_a_supported_image` | P7C-65 | P7C-75 | 連絡先・アドレス帳 | 生成元・使用元を追加確認 |
+| `server.error.restore_this_contact_from_the_trash_to` | P7C-65 | P7C-73 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.error.settings_saved_calendar_worker_refresh_failed_retry` | P7C-65 | P7C-33 | 同期・処理 | 直接キー参照 |
+| `server.error.settings_saved_contact_worker_refresh_failed_retry` | P7C-65 | P7C-33 | 同期・処理 | 直接キー参照 |
+| `server.error.sync_location_could_not_be_found` | P7C-65 | P7C-04 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.error.sync_locations_could_not_be_loaded` | P7C-65 | P7C-74 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.error.that_folder_can_t_take_mail_from` | P7C-65 | P7C-50 | データ移行 | 直接キー参照 |
+| `server.error.that_isnt_an_address_book_on_this_server` | P7C-65 | P7C-74 | 連絡先・アドレス帳 | 参照元を再調査 |
+| `server.error.the_emails_could_not_be_sent_to` | P7C-65 | P7C-84 | データ移行 | 直接キー参照 |
+| `server.error.the_file_is_larger_than_10_mb` | P7C-65 | P7C-20 | カレンダー・予定 | 直接キー参照 |
+| `server.error.the_request_could_not_be_read` | P7C-65 | P7C-20 | カレンダー・予定 | 直接キー参照 |
+| `server.error.the_server_returned_an_invalid_home_url` | P7C-65 | P7C-64 | 診断・共有サーバー文言 | 共用関数と変換経路を確認 |
+| `server.error.the_smtp_port_must_be_between_1_and` | P7C-65 | P7C-15 | アカウント接続・差出人 | 英語原文一致・呼出し経路未確定 |
+| `server.error.this_account_connection_method_can_t_be` | P7C-65 | P7C-14 | アカウント接続・差出人 | 直接キー参照 |
+| `server.error.this_account_connection_method_is_not_available` | P7C-65 | P7C-14 | アカウント接続・差出人 | 直接キー参照 |
+| `server.error.this_account_has_no_archive_folder` | P7C-65 | P7C-09 | メール関連 | 直接キー参照 |
+| `server.error.this_account_has_no_trash_folder` | P7C-65 | P7C-09 | メール関連 | 直接キー参照 |
+| `server.error.this_calendar_is_no_longer_offered_refresh` | P7C-65 | P7C-20 | カレンダー・予定 | 直接キー参照 |
+| `server.error.this_calendar_is_no_longer_synced_refresh` | P7C-65 | P7C-20 | カレンダー・予定 | 直接キー参照 |
+| `server.error.this_contact_was_restored_from_the_trash` | P7C-65 | P7C-73 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.error.this_identity_cant_send_through_its_own_server` | P7C-65 | P7C-15 | アカウント接続・差出人 | 英語原文一致・呼出し経路未確定 |
+| `server.error.this_mailbox_is_already_connected_to_gofer` | P7C-65 | P7C-14 | アカウント接続・差出人 | 直接キー参照 |
+| `server.error.this_series_is_no_longer_available_refresh` | P7C-65 | P7C-27 | カレンダー・予定 | 直接キー参照 |
+| `server.error.this_view_s_symbol_cannot_be_changed` | P7C-65 | P7C-09 | メール関連 | 直接キー参照 |
+| `server.error.thread_cannot_be_archived_from_this_folder` | P7C-65 | P7C-09 | メール関連 | 直接キー参照 |
+| `server.error.translated_html_was_removed_by_sanitization` | P7C-65 | P7C-42 | 設定・外観・地域 | 英語原文一致・呼出し経路未確定 |
+| `server.error.translation_provider_cannot_preserve_html_structure` | P7C-65 | P7C-09 | メール関連 | 英語原文一致・呼出し経路未確定 |
+| `server.error.user_deletion_runtime_unavailable_retry_later` | P7C-65 | P7C-53 | 管理機能 | 直接キー参照 |
+| `server.error.web_push_is_not_set_up_for` | P7C-65 | P7C-72 | その他・共有 | 直接キー参照 |
+| `server.error.web_push_is_not_set_up_for_alt` | P7C-65 | P7C-85 | その他・共有 | 直接キー参照 |
+| `server.error.your_accounts_changed_reload_the_page_and` | P7C-65 | P7C-14 | アカウント接続・差出人 | 直接キー参照 |
+| `server.error.your_rules_changed_reload_the_page_and` | P7C-65 | P7C-38 | メールルール | 直接キー参照 |
+| `server.error.contact_books_lookup_failed` | P7C-64 | P7C-04 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.msg.a_folder_condition_names_a_folder_of` | P7C-66 | P7C-38 | メールルール | 直接キー参照 |
+| `server.msg.account_settings_changed_or_the_connection_was` | P7C-66 | P7C-74 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.msg.an_identity_from_the_provider_can_only` | P7C-66 | P7C-15 | アカウント接続・差出人 | 直接キー参照 |
+| `server.msg.authenticator_disabled_and_recovery_codes_revoked_other` | P7C-66 | P7C-49 | セキュリティ・認証 | 直接キー参照 |
+| `server.msg.authenticator_enabled_generate_and_save_recovery_codes` | P7C-66 | P7C-49 | セキュリティ・認証 | 直接キー参照 |
+| `server.msg.authenticator_replaced_other_signed_in_devices_were` | P7C-66 | P7C-49 | セキュリティ・認証 | 直接キー参照 |
+| `server.msg.caldav_discovery_needs_this_mailbox_s_password` | P7C-66 | P7C-20 | カレンダー・予定 | 直接キー参照 |
+| `server.msg.calendar_discovery_failed_the_caldav_server_url` | P7C-66 | P7C-20 | カレンダー・予定 | 直接キー参照 |
+| `server.msg.calendar_discovery_is_not_available_for_this` | P7C-66 | P7C-20 | カレンダー・予定 | 直接キー参照 |
+| `server.msg.calendars_were_found_but_the_caldav_settings` | P7C-66 | P7C-78 | カレンダー・予定 | 直接キー参照 |
+| `server.msg.carddav_password_is_required` | P7C-66 | P7C-74 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.msg.choose_at_least_one_carddav_address_book` | P7C-66 | P7C-74 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.msg.could_not_read_the_saved_caldav_password` | P7C-66 | P7C-78 | カレンダー・予定 | 直接キー参照 |
+| `server.msg.google_calendar_access_is_missing_reconnect_this` | P7C-66 | P7C-78 | カレンダー・予定 | 直接キー参照 |
+| `server.msg.google_oauth_is_not_configured_for_this` | P7C-66 | P7C-78 | カレンダー・予定 | 直接キー参照 |
+| `server.msg.google_sign_in_connected_you_can_now` | P7C-66 | P7C-45 | セキュリティ・認証 | 直接キー参照 |
+| `server.msg.google_sign_in_disconnected_that_identity_can` | P7C-66 | P7C-45 | セキュリティ・認証 | 直接キー参照 |
+| `server.msg.invitation_add_to` | P7C-66 | P7C-25 | カレンダー・予定 | 直接キー参照 |
+| `server.msg.invitation_forwarded_by` | P7C-66 | P7C-25 | カレンダー・予定 | 直接キー参照 |
+| `server.msg.mail_needs_an_account_to_come_from` | P7C-66 | P7C-84 | データ移行 | 直接キー参照 |
+| `server.msg.microsoft_calendar_access_is_missing_reconnect_this` | P7C-66 | P7C-78 | カレンダー・予定 | 直接キー参照 |
+| `server.msg.microsoft_graph_auth_is_not_configured` | P7C-66 | P7C-14 | アカウント接続・差出人 | 参照元を再調査 |
+| `server.msg.microsoft_oauth_is_not_configured_for_this` | P7C-66 | P7C-78 | カレンダー・予定 | 直接キー参照 |
+| `server.msg.microsoft_sign_in_connected_you_can_now` | P7C-66 | P7C-45 | セキュリティ・認証 | 直接キー参照 |
+| `server.msg.microsoft_sign_in_disconnected_that_identity_can` | P7C-66 | P7C-45 | セキュリティ・認証 | 直接キー参照 |
+| `server.msg.only_the_signature_of_an_identity_from` | P7C-66 | P7C-15 | アカウント接続・差出人 | 直接キー参照 |
+| `server.msg.passkey_added_you_can_register_another_device` | P7C-66 | P7C-46 | セキュリティ・認証 | 直接キー参照 |
+| `server.msg.passkey_removed_other_signed_in_devices_were` | P7C-66 | P7C-46 | セキュリティ・認証 | 直接キー参照 |
+| `server.msg.password_changed_other_signed_in_devices_were` | P7C-66 | P7C-82 | セキュリティ・認証 | 直接キー参照 |
+| `server.msg.real_time_notifications_are_unavailable_periodic_polling` | P7C-66 | P7C-33 | 同期・処理 | 直接キー参照 |
+| `server.msg.recovery_codes_replaced_the_previous_unused_codes` | P7C-66 | P7C-49 | セキュリティ・認証 | 直接キー参照 |
+| `server.msg.responding_requires_calendar_write_access_for_this` | P7C-66 | P7C-78 | カレンダー・予定 | 直接キー参照 |
+| `server.msg.that_account_is_no_longer_here_choose` | P7C-66 | P7C-38 | メールルール | 直接キー参照 |
+| `server.msg.that_session_is_no_longer_active` | P7C-66 | P7C-83 | セキュリティ・認証 | 直接キー参照 |
+| `server.msg.the_account_s_folders_could_not_be` | P7C-66 | P7C-84 | データ移行 | 直接キー参照 |
+| `server.msg.the_address_book_was_deleted_but_its` | P7C-66 | P7C-74 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.msg.the_identities_could_not_be_reordered` | P7C-66 | P7C-14 | アカウント接続・差出人 | 直接キー参照 |
+| `server.msg.the_identity_could_not_be_deleted` | P7C-66 | P7C-15 | アカウント接続・差出人 | 直接キー参照 |
+| `server.msg.the_sender_name_could_not_be_saved` | P7C-67 | P7C-14 | アカウント接続・差出人 | 直接キー参照 |
+| `server.msg.the_default_identity_could_not_be_saved` | P7C-66 | P7C-15 | アカウント接続・差出人 | 直接キー参照 |
+| `server.msg.the_organizer_cancelled_this_event` | P7C-66 | P7C-25 | カレンダー・予定 | 直接キー参照 |
+| `server.msg.the_provider_could_not_be_asked_for` | P7C-67 | P7C-14 | アカウント接続・差出人 | 直接キー参照 |
+| `server.msg.the_rule_could_not_be_deleted` | P7C-67 | P7C-38 | メールルール | 直接キー参照 |
+| `server.msg.the_rule_could_not_be_made_active` | P7C-67 | P7C-38 | メールルール | 直接キー参照 |
+| `server.msg.the_rule_could_not_be_saved` | P7C-67 | P7C-38 | メールルール | 直接キー参照 |
+| `server.msg.these_emails_are_already_in_that_account` | P7C-67 | P7C-84 | データ移行 | 直接キー参照 |
+| `server.msg.this_identity_can_t_send_through_its` | P7C-67 | P7C-15 | アカウント接続・差出人 | 直接キー参照 |
+| `server.msg.this_invitation_could_not_be_matched_to` | P7C-67 | P7C-25 | カレンダー・予定 | 直接キー参照 |
+| `server.msg.this_invitation_has_changes_that_aren_t` | P7C-67 | P7C-25 | カレンダー・予定 | 直接キー参照 |
+| `server.msg.this_invitation_is_missing_organizer_details` | P7C-67 | P7C-25 | カレンダー・予定 | 直接キー参照 |
+| `server.msg.this_provider_does_not_list_the_addresses` | P7C-67 | P7C-14 | アカウント接続・差出人 | 直接キー参照 |
+| `server.msg.this_server_is_on_a_private_network` | P7C-67 | P7C-16 | アカウント接続・差出人 | 直接キー参照 |
+| `server.msg.verify_this_session_before_changing_the_password` | P7C-67 | P7C-83 | セキュリティ・認証 | 直接キー参照 |
+| `server.msg.you_organize_this_event` | P7C-67 | P7C-78 | カレンダー・予定 | 直接キー参照 |
+| `server.passkey.security_key` | P7C-67 | P7C-83 | セキュリティ・認証 | 直接キー参照 |
+| `server.passkey.sync_capable` | P7C-67 | P7C-83 | セキュリティ・認証 | 直接キー参照 |
+| `server.passkey.synced` | P7C-67 | P7C-83 | セキュリティ・認証 | 直接キー参照 |
+| `server.passkey.this_device` | P7C-67 | P7C-83 | セキュリティ・認証 | 直接キー参照 |
+| `server.pattern.allowlist_domain` | P7C-67 | P7C-16 | アカウント接続・差出人 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.allowlist_provider` | P7C-67 | P7C-16 | アカウント接続・差出人 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.allowlist_server` | P7C-67 | P7C-16 | アカウント接続・差出人 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.avatar_too_large` | P7C-67 | P7C-75 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.caldav_no_calendars` | P7C-67 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.caldav_no_home` | P7C-67 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.calendar_created` | P7C-67 | P7C-29 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.calendar_refused_http` | P7C-67 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.carddav_connect_failed` | P7C-67 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.carddav_discover_many` | P7C-67 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.carddav_discover_one` | P7C-67 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.carddav_discover_two` | P7C-67 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.connect_to` | P7C-67 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `server.pattern.contacts_import_stopped.one` | P7C-67 | P7C-05 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.contacts_import_stopped.other` | P7C-67 | P7C-05 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.contacts_synced_accounts.one` | P7C-67 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.contacts_synced_accounts.other` | P7C-67 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.contacts_synced_one_account.one` | P7C-67 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.contacts_synced_one_account.other` | P7C-67 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.create_calendar_denied` | P7C-67 | P7C-29 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.create_calendar_failed` | P7C-67 | P7C-29 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.dav_delete_address_book` | P7C-67 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.dav_delete_calendar` | P7C-67 | P7C-27 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.dav_rename_address_book` | P7C-67 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.dav_rename_calendar` | P7C-67 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.dav_rename_unconfirmed_address_book` | P7C-68 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.dav_rename_unconfirmed_calendar` | P7C-68 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.delivery_managed` | P7C-68 | P7C-25 | カレンダー・予定 | 直接キー参照 |
+| `server.pattern.discovered.caldav.one` | P7C-68 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.discovered.caldav.other` | P7C-68 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.discovered.google.one` | P7C-68 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.discovered.google.other` | P7C-68 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.discovered.jmap.one` | P7C-68 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.discovered.jmap.other` | P7C-68 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.discovered.microsoft.one` | P7C-68 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.discovered.microsoft.other` | P7C-68 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.duplicate_contacts_choose` | P7C-68 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.duplicate_contacts_resolve` | P7C-68 | P7C-75 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.folder_exists` | P7C-68 | P7C-09 | メール関連 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.folder_in_trash` | P7C-68 | P7C-09 | メール関連 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.folder_name_char` | P7C-68 | P7C-76 | メール関連 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.folder_not_in_trash` | P7C-68 | P7C-76 | メール関連 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.folder_trash_failed` | P7C-68 | P7C-76 | メール関連 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.forward_limit` | P7C-68 | P7C-25 | カレンダー・予定 | 生成元・使用元を追加確認 |
+| `server.pattern.google_calendar_unauthorized` | P7C-68 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.http_plaintext_refused` | P7C-68 | P7C-16 | アカウント接続・差出人 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.ics_partial` | P7C-68 | P7C-30 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.ics_too_many` | P7C-68 | P7C-30 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.import_reason` | P7C-68 | P7C-30 | カレンダー・予定 | 変換パターンと原文の機能、発生元未特定 |
+| `server.pattern.import_reason_unnamed` | P7C-68 | P7C-30 | カレンダー・予定 | 変換パターンと原文の機能、発生元未特定 |
+| `server.pattern.invitation_refused` | P7C-68 | P7C-25 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.jmap_connected` | P7C-68 | P7C-14 | アカウント接続・差出人 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.jmap_not_found` | P7C-68 | P7C-14 | アカウント接続・差出人 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.jmap_plaintext_refused` | P7C-68 | P7C-16 | アカウント接続・差出人 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.jmap_rejected` | P7C-68 | P7C-14 | アカウント接続・差出人 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.label_exists` | P7C-68 | P7C-76 | メール関連 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.mail_sync_started.one` | P7C-68 | P7C-81 | 同期・処理 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.mail_sync_started.other` | P7C-68 | P7C-81 | 同期・処理 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.message_large` | P7C-68 | P7C-76 | メール関連 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.message_larger_than` | P7C-68 | P7C-76 | メール関連 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.message_over_limit` | P7C-68 | P7C-76 | メール関連 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.message_oversize` | P7C-68 | P7C-76 | メール関連 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.microsoft_no_repeat` | P7C-68 | P7C-78 | カレンダー・予定 | 変換パターンと原文の機能、発生元未特定 |
+| `server.pattern.name_limit` | P7C-68 | P7C-64 | 診断・共有サーバー文言 | 共用関数と変換経路を確認 |
+| `server.pattern.no_refresh_token` | P7C-68 | P7C-14 | アカウント接続・差出人 | 生成元・使用元を追加確認 |
+| `server.pattern.no_trash_for` | P7C-68 | P7C-76 | メール関連 | 変換パターンと原文の機能、発生元未特定 |
+| `server.pattern.not_an_address` | P7C-68 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `server.pattern.own_child_deleted` | P7C-68 | P7C-76 | メール関連 | 変換パターンと原文の機能、発生元未特定 |
+| `server.pattern.own_child_moved` | P7C-68 | P7C-76 | メール関連 | 変換パターンと原文の機能、発生元未特定 |
+| `server.pattern.own_folder_deleted` | P7C-68 | P7C-76 | メール関連 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.own_folder_moved` | P7C-68 | P7C-76 | メール関連 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.own_folder_renamed` | P7C-69 | P7C-76 | メール関連 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.plaintext_needs_exception` | P7C-69 | P7C-16 | アカウント接続・差出人 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.private_network` | P7C-69 | P7C-16 | アカウント接続・差出人 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.reconnect_reason` | P7C-69 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `server.pattern.refresh_reopen` | P7C-69 | P7C-27 | カレンダー・予定 | 変換パターンと原文の機能、発生元未特定 |
+| `server.pattern.rule_bad_pattern` | P7C-69 | P7C-38 | メールルール | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.selected_contact_from_failed` | P7C-69 | P7C-75 | 連絡先・アドレス帳 | 直接キー参照 |
+| `server.pattern.send_as_denied` | P7C-69 | P7C-15 | アカウント接続・差出人 | 直接キー参照 |
+| `server.pattern.smtp_connected` | P7C-69 | P7C-15 | アカウント接続・差出人 | 直接キー参照 |
+| `server.pattern.transfer_already_in` | P7C-69 | P7C-84 | データ移行 | 直接キー参照 |
+| `server.prefix.account_cleanup_failed` | P7C-69 | P7C-12 | アカウント接続・差出人 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.account_create_failed` | P7C-69 | P7C-14 | アカウント接続・差出人 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.account_update_failed` | P7C-69 | P7C-14 | アカウント接続・差出人 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.address_book_refused` | P7C-69 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.authenticate` | P7C-69 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `server.prefix.caldav_autodiscover_failed` | P7C-69 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.caldav_signin_failed` | P7C-69 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.calendar_cache_failed` | P7C-69 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.calendar_creation_failed` | P7C-69 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.calendar_discovery_failed` | P7C-69 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.calendar_refresh_failed` | P7C-69 | P7C-78 | カレンダー・予定 | 直接キー参照 |
+| `server.prefix.carddav_save_failed` | P7C-69 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.carddav_signin_failed` | P7C-69 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.carddav_test_failed` | P7C-69 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.contact_sync_delete_failed` | P7C-69 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.contact_sync_failed` | P7C-69 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.contact_values_failed` | P7C-69 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.decrypt_smtp_password` | P7C-69 | P7C-15 | アカウント接続・差出人 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.folder_create_failed` | P7C-69 | P7C-76 | メール関連 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.get_account` | P7C-69 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `server.prefix.get_config` | P7C-69 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `server.prefix.get_credentials` | P7C-69 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `server.prefix.github_unreachable` | P7C-69 | P7C-85 | その他・共有 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.github_unreadable` | P7C-69 | P7C-85 | その他・共有 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.jmap_contacts_save_failed` | P7C-69 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.mark_account_deleting` | P7C-69 | P7C-12 | アカウント接続・差出人 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.reconnect_account` | P7C-69 | P7C-77 | アカウント接続・差出人 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.selected_contact_failed` | P7C-69 | P7C-75 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.server_said` | P7C-69 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `server.prefix.teams_credentials_unconfirmed` | P7C-69 | P7C-25 | カレンダー・予定 | 変換パターンと原文の機能、発生元未特定 |
+| `server.prefix.teams_event_unconfirmed` | P7C-69 | P7C-79 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.prefix.test_notification_failed` | P7C-69 | P7C-85 | その他・共有 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.session.browser_on_platform` | P7C-70 | P7C-83 | セキュリティ・認証 | 直接キー参照 |
+| `server.session.go_http_client` | P7C-70 | P7C-83 | セキュリティ・認証 | 直接キー参照 |
+| `server.text.a_condition_can_be_at_most_500_characters` | P7C-70 | P7C-38 | メールルール | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.a_folder_condition_can_only_be_is_or` | P7C-70 | P7C-38 | メールルール | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.a_rule_can_have_at_most_10_actions` | P7C-70 | P7C-38 | メールルール | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.a_rule_can_have_at_most_20_conditions` | P7C-70 | P7C-38 | メールルール | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.a_rule_can_only_move_mail_to_one` | P7C-70 | P7C-38 | メールルール | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.add_another_usable_sign_in_method_or_required` | P7C-70 | P7C-82 | セキュリティ・認証 | 英語原文一致・呼出し経路未確定 |
+| `server.text.add_another_usable_sign_in_method_or_required_x` | P7C-70 | P7C-82 | セキュリティ・認証 | 英語原文一致・呼出し経路未確定 |
+| `server.text.add_another_usable_sign_in_method_or_required_x_x` | P7C-70 | P7C-82 | セキュリティ・認証 | 英語原文一致・呼出し経路未確定 |
+| `server.text.completed_successfully` | P7C-70 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `server.text.could_not_check_for_updates_try_again_later` | P7C-70 | P7C-85 | その他・共有 | 英語原文一致・呼出し経路未確定 |
+| `server.text.a_rule_can_have_at_most_10_categories` | P7C-70 | P7C-38 | メールルール | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.events_with_guests_can_only_be_deleted_by` | P7C-70 | P7C-27 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.events_with_hidden_guest_details_cannot_be_deleted` | P7C-70 | P7C-27 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.github_is_limiting_requests_right_now_try_again` | P7C-70 | P7C-85 | その他・共有 | 英語原文一致・呼出し経路未確定 |
+| `server.text.github_is_limiting_requests_right_now_try_again_2` | P7C-70 | P7C-85 | その他・共有 | 英語原文一致・呼出し経路未確定 |
+| `server.text.gofer_could_not_check_the_allowed_mail_servers` | P7C-70 | P7C-77 | アカウント接続・差出人 | 英語原文一致・呼出し経路未確定 |
+| `server.text.gofer_could_not_sign_in_to_the_account` | P7C-70 | P7C-82 | セキュリティ・認証 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.gofer_could_not_sign_in_to_the_account_x` | P7C-70 | P7C-82 | セキュリティ・認証 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.gofer_won_t_connect_to_this_server_without` | P7C-70 | P7C-77 | アカウント接続・差出人 | 変換パターンと原文の機能、発生元未特定 |
+| `server.text.google_sign_in_could_not_be_connected_disconnect` | P7C-70 | P7C-82 | セキュリティ・認証 | 英語原文一致・呼出し経路未確定 |
+| `server.text.invitations_and_events_with_guests_cannot_be_deleted` | P7C-70 | P7C-27 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.mail_cant_be_moved_to_sent_or_drafts` | P7C-70 | P7C-76 | メール関連 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.microsoft_sign_in_could_not_be_connected_disconnect` | P7C-70 | P7C-82 | セキュリティ・認証 | 英語原文一致・呼出し経路未確定 |
+| `server.text.one_of_the_accounts_is_no_longer_available` | P7C-70 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `server.text.online_meetings_cannot_be_deleted_in_gofer_yet` | P7C-70 | P7C-27 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.only_calendar_resources_containing_one_appointment_can_be_2` | P7C-70 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.only_regular_appointments_can_be_deleted_in_gofer` | P7C-70 | P7C-27 | カレンダー・予定 | 変換パターンと原文の機能、発生元未特定 |
+| `server.text.password_is_required_for_plain_auth` | P7C-70 | P7C-77 | アカウント接続・差出人 | 英語原文一致・呼出し経路未確定 |
+| `server.text.recurring_events_and_individual_occurrences_cannot_be_deleted` | P7C-70 | P7C-27 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.refresh_this_calendar_before_deleting_the_events_version` | P7C-70 | P7C-27 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.scheduling_messages_and_invitations_cannot_be_deleted_in` | P7C-70 | P7C-80 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.series_with_exceptions_invitations_or_online_meetings_must_2` | P7C-70 | P7C-80 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.signed_in_there_are_no_calendars_here_yet` | P7C-70 | P7C-78 | カレンダー・予定 | 英語原文一致・呼出し経路未確定 |
+| `server.text.that_account_is_not_available_for_mail_repair` | P7C-70 | P7C-77 | アカウント接続・差出人 | 参照元を再調査 |
+| `server.text.that_account_is_not_available_for_mail_sync` | P7C-70 | P7C-81 | 同期・処理 | 英語原文一致・呼出し経路未確定 |
+| `server.text.the_account_is_no_longer_available` | P7C-70 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `server.text.the_account_was_not_active` | P7C-70 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `server.text.the_attempt_did_not_complete` | P7C-70 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `server.text.the_copies_are_saved_but_the_originals_could` | P7C-70 | P7C-84 | データ移行 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.the_name_can_be_at_most_120_characters` | P7C-70 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `server.text.the_name_can_t_have_line_breaks_or` | P7C-70 | P7C-64 | 診断・共有サーバー文言 | 共用関数と変換経路を確認 |
+| `server.text.the_oauth_client_configuration_was_rejected_by_the` | P7C-71 | P7C-82 | セキュリティ・認証 | 英語原文一致・呼出し経路未確定 |
+| `server.text.the_oauth_client_configuration_was_rejected_by_the_2` | P7C-71 | P7C-82 | セキュリティ・認証 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.the_organizer_cancelled_this_event` | P7C-71 | P7C-79 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.the_provider_authorization_is_no_longer_valid` | P7C-71 | P7C-82 | セキュリティ・認証 | 英語原文一致・呼出し経路未確定 |
+| `server.text.the_provider_authorization_is_no_longer_valid_2` | P7C-71 | P7C-82 | セキュリティ・認証 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.the_provider_requires_consent_again` | P7C-71 | P7C-82 | セキュリティ・認証 | 英語原文一致・呼出し経路未確定 |
+| `server.text.the_provider_requires_consent_again_2` | P7C-71 | P7C-82 | セキュリティ・認証 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.the_rule_has_the_same_action_twice` | P7C-71 | P7C-38 | メールルール | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.the_security_request_expired` | P7C-71 | P7C-82 | セキュリティ・認証 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.the_submitted_verification_was_not_accepted` | P7C-71 | P7C-82 | セキュリティ・認証 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.this_event_cannot_be_deleted_in_gofer` | P7C-71 | P7C-80 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.this_event_cannot_be_deleted_in_gofer_refresh` | P7C-71 | P7C-80 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.this_event_cannot_be_edited_in_gofer_events` | P7C-71 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.this_event_cannot_be_edited_in_gofer_refresh` | P7C-71 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.this_event_has_changed_refresh_the_calendar_before_2` | P7C-71 | P7C-78 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.this_invitation_has_changes_that_aren_t_in` | P7C-71 | P7C-79 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.this_provider_must_supply_a_strong_event_version_2` | P7C-71 | P7C-80 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.this_series_cannot_be_safely_deleted_in_gofer` | P7C-71 | P7C-80 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.this_series_timezone_is_not_supported_delete_it` | P7C-71 | P7C-80 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.this_series_uses_floating_times_delete_it_in` | P7C-71 | P7C-80 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.this_series_uses_repeat_settings_that_gofer_cannot_2` | P7C-71 | P7C-80 | カレンダー・予定 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.this_server_is_on_a_private_network_so` | P7C-71 | P7C-16 | アカウント接続・差出人 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.text.too_many_attempts_were_made` | P7C-71 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
+| `server.text.unable_to_connect_external_sign_in_right_now` | P7C-71 | P7C-82 | セキュリティ・認証 | 英語原文一致・呼出し経路未確定 |
+| `server.text.unable_to_connect_google_sign_in_right_now` | P7C-71 | P7C-82 | セキュリティ・認証 | 英語原文一致・呼出し経路未確定 |
+| `server.text.unable_to_connect_microsoft_sign_in_right_now` | P7C-71 | P7C-82 | セキュリティ・認証 | 英語原文一致・呼出し経路未確定 |
+| `server.text.unable_to_read_the_external_sign_in_removal` | P7C-71 | P7C-82 | セキュリティ・認証 | 英語原文一致・呼出し経路未確定 |
+| `server.text.unable_to_read_the_external_sign_in_request` | P7C-71 | P7C-82 | セキュリティ・認証 | 英語原文一致・呼出し経路未確定 |
+| `server.text.unable_to_read_the_google_sign_in_removal` | P7C-71 | P7C-82 | セキュリティ・認証 | 英語原文一致・呼出し経路未確定 |
+| `server.text.unable_to_read_the_google_sign_in_request` | P7C-71 | P7C-82 | セキュリティ・認証 | 英語原文一致・呼出し経路未確定 |
+| `server.text.unable_to_read_the_microsoft_sign_in_removal` | P7C-71 | P7C-82 | セキュリティ・認証 | 英語原文一致・呼出し経路未確定 |
+| `server.text.unable_to_read_the_microsoft_sign_in_request` | P7C-71 | P7C-82 | セキュリティ・認証 | 英語原文一致・呼出し経路未確定 |
 
 ## translatedの別枠レビュー
 
@@ -128,4 +529,4 @@ translated 116キーは初回翻訳対象・維持率から除外。JSON `transl
 - 自動照合：英語辞書・進捗の未翻訳2,986と台帳の一致、由来の重複・漏れ0、C/Dの完全分割、Cグループおよびバッチの重複・漏れ0、one／otherと確認済み連結文の同一グループを検査。
 - 正規 `node scripts/translation-progress.cjs validate`：7,660キー、プレースホルダー、基準版、登録済みハッシュの一致を確認。
 - JSONの参照・動的生成候補は静的調査であり、全経路・値・表示条件の完全特定、実機やブラウザでの動作は未確認。個別の未確認事項は各キーの `unresolved` を参照する。
-- 翻訳実施・対象正式固定は独立監査とユーザー承認後。
+- 翻訳実施・対象正式固定は独立再監査とユーザー承認後。
