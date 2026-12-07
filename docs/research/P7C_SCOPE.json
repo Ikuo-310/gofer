@@ -102602,7 +102602,7 @@
         "count"
       ],
       "decision": "C",
-      "context": "serverTextは英語から変換表・正規表現・接頭辞を順に照合し、未知の外部文言はそのまま返す（internal/handler/server_text.go:17-39）。変換表登録だけでは発生経路の証明にならない。 複数形基底の呼出し: internal/handler/server_text.go:232。 再調査: サーバー側のパターン・動的文言の対象が原文と変換経路上連絡先・アドレス帳に特定できるため機能候補とした。実際の生成元は未特定であり使用の証明ではない。",
+      "context": "serverTextは英語から変換表・正規表現・接頭辞を順に照合し、未知の外部文言はそのまま返す（internal/handler/server_text.go:17-39）。変換表登録だけでは発生経路の証明にならない。 複数形基底の呼出し: internal/handler/server_text.go:232。 再調査: サーバー側のパターン・動的文言の対象が原文と変換経路上連絡先・アドレス帳に特定できるため機能候補とした。生成元はcontactImportStoppedと確認。部分結果の整合性はI18N-060を参照。",
       "group_id": "P7C-G2471",
       "batch": "P7C-05",
       "dynamic_refs": [
@@ -102614,7 +102614,7 @@
       ],
       "dynamic_candidates": [],
       "classification_reason": "文脈・表示条件・文章の組み立てを関連フローと併せて確認するC候補。",
-      "unresolved": "参照先の全分岐と引数の具体値は未確認。",
+      "unresolved": "生成元はcontactImportStoppedと確認。保存後の処理登録失敗時の部分結果はI18N-060参照。実機・全経路未確認。",
       "reviewed_examples": [],
       "evidence_class": [],
       "placeholder_note": "名前付き引数 {count}。具体的な値・型・整形は直接参照の引数式と動的呼出しを照合し、未特定の場合は保留する。",
@@ -102660,7 +102660,7 @@
         "count"
       ],
       "decision": "C",
-      "context": "serverTextは英語から変換表・正規表現・接頭辞を順に照合し、未知の外部文言はそのまま返す（internal/handler/server_text.go:17-39）。変換表登録だけでは発生経路の証明にならない。 複数形基底の呼出し: internal/handler/server_text.go:232。 再調査: サーバー側のパターン・動的文言の対象が原文と変換経路上連絡先・アドレス帳に特定できるため機能候補とした。実際の生成元は未特定であり使用の証明ではない。",
+      "context": "serverTextは英語から変換表・正規表現・接頭辞を順に照合し、未知の外部文言はそのまま返す（internal/handler/server_text.go:17-39）。変換表登録だけでは発生経路の証明にならない。 複数形基底の呼出し: internal/handler/server_text.go:232。 再調査: サーバー側のパターン・動的文言の対象が原文と変換経路上連絡先・アドレス帳に特定できるため機能候補とした。生成元はcontactImportStoppedと確認。部分結果の整合性はI18N-060を参照。",
       "group_id": "P7C-G2471",
       "batch": "P7C-05",
       "dynamic_refs": [
@@ -102672,7 +102672,7 @@
       ],
       "dynamic_candidates": [],
       "classification_reason": "文脈・表示条件・文章の組み立てを関連フローと併せて確認するC候補。",
-      "unresolved": "参照先の全分岐と引数の具体値は未確認。",
+      "unresolved": "生成元はcontactImportStoppedと確認。保存後の処理登録失敗時の部分結果はI18N-060参照。実機・全経路未確認。",
       "reviewed_examples": [],
       "evidence_class": [],
       "placeholder_note": "名前付き引数 {count}。具体的な値・型・整形は直接参照の引数式と動的呼出しを照合し、未特定の場合は保留する。",

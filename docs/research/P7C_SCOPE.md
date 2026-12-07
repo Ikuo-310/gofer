@@ -344,8 +344,8 @@ ChatGPT独立再監査はALL PASS、ユーザーは対象調査案を承認し�
 | `server.pattern.carddav_discover_one` | P7C-67 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
 | `server.pattern.carddav_discover_two` | P7C-67 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
 | `server.pattern.connect_to` | P7C-67 | P7C-64 | 診断・共有サーバー文言 | 未特定 |
-| `server.pattern.contacts_import_stopped.one` | P7C-67 | P7C-05 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
-| `server.pattern.contacts_import_stopped.other` | P7C-67 | P7C-05 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
+| `server.pattern.contacts_import_stopped.one` | P7C-67 | P7C-05 | 連絡先・アドレス帳 | contactImportStoppedから生成、部分結果はI18N-060参照 |
+| `server.pattern.contacts_import_stopped.other` | P7C-67 | P7C-05 | 連絡先・アドレス帳 | contactImportStoppedから生成、部分結果はI18N-060参照 |
 | `server.pattern.contacts_synced_accounts.one` | P7C-67 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
 | `server.pattern.contacts_synced_accounts.other` | P7C-67 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
 | `server.pattern.contacts_synced_one_account.one` | P7C-67 | P7C-74 | 連絡先・アドレス帳 | 文言・変換パターン上の対象、発生元未確認 |
@@ -581,3 +581,10 @@ ChatGPT最終独立監査はALL PASSとユーザーが報告した。承認済�
 G0117はCardDAVのアドレス帳ホームURLの取得条件、G0124・G0125は認証情報を扱う機能が利用できない条件、G0134はメール受信側の認証情報の共用を静的に確認。G0137・G0145の同期条件をI18N-049に追記し、G2353の設定保存後の処理開始失敗をI18N-054、G2339の接続前を含む一覧取得失敗をI18N-055、G2331の共用エラーと再試行操作の不一致をI18N-056に登録した。実機再現、各問題の全影響範囲、最新上流、上流Issue重複は未確認。英語辞書・製品コードは変更しない。
 
 P7-C累積は179／2859キー・162／2663グループ、残り2680キー／2501グループ。初回訳からの最終変更62キー／56グループ、維持117キー／106グループ。全体はuntranslated 2807、translated 116、reviewed 4709、intentional_english 28、context_needed 0。対象50キーの原文・訳文SHA-256を各50件登録し、全登録済み計9,706件の独立再計算は不一致0。正規validate・reportと進捗スクリプトのテストを実施。ブラウザー・実機検証は未実施。P7C-05には着手せず、ChatGPTの最終独立監査を待つ。
+
+
+## P7C-05 機能的整合性監査・レビュー待ち
+
+承認済み辞書HEAD 6bf6cf0724f5b8babc03b1f6754a0dd21b483bd2を同期し、固定48キー／37グループ全体を静的に監査。G0150は未振り分けへの戻し、G0152・G0156はピル全文を動的値に渡す。既存判定は指定保存場所に限る。書き込み結果はoperation ID単位で、再試行待ちと初回実行待ち等が同じ結果に含まれる。G2471の生成元はcontactImportStoppedと確認。
+
+I18N-057〜060を問題候補として登録。G0179・G0181・G2471に承認済み訳の機能的整合性上の判断候補があり、ユーザー・ChatGPTレビュー待ち。進捗・確定ハッシュ・辞書は変更せず、最終確定しない。実機再現・最新上流・上流Issue重複は未確認。
