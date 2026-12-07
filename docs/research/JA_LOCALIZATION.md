@@ -295,7 +295,7 @@ Actions 実行 [46571126714](https://github.com/Ikuo-310/gofer/actions/runs/4657
 
 ## 10. 翻訳開始基準の変更（P3）
 
-次期正式リリースを待たず、v0.26.0を日本語翻訳の開始基準とし、翻訳用ブランチ `i18n/japanese` は同タグから作成済み。翻訳実装に先立つ表記規則と用語集は [日本語翻訳ガイドライン](JA_TRANSLATION_GUIDELINES.md) と [日本語用語集](GLOSSARY-ja.md) に記載する。
+次期正式リリースを待たず、v0.26.0を日本語翻訳の開始基準とし、翻訳用ブランチ `i18n/japanese` は同タグから作成済み。翻訳実装に先立つ表記規則と用語集は [日本語翻訳ガイドライン](JA_TRANSLATION_GUIDELINES.md) と [日本語用語集（当時の履歴）](https://github.com/Ikuo-310/gofer/blob/96b212789d6ae375726912302ab23d36ee9c4c4b/docs/research/GLOSSARY-ja.md) に記載する。
 
 新しい正式版が公開された場合は、その英語辞書、キーの使用箇所、i18n処理の差分を確認する。既存の日本語翻訳資産は維持し、キー追加・削除・意味変更を分類して追随する。
 
