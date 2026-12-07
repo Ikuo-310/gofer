@@ -2,7 +2,85 @@
 
 These are the standard Japanese terms for Gofer's interface. Keep new messages consistent with them. Check the source key and its use when a term has more than one meaning.
 
-## Mail
+## 共通・日時・表記
+
+### About, build information and shared controls
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| About | Goferについて | About settings page. |
+| Branch / Commit / Commit date | ブランチ / コミット / コミット日 | Git build metadata; commit date is neither build nor release date. |
+| Built with (Go build information) | Goのバージョン | Label for info.GoVersion on About; do not apply mechanically to other languages or build tools. |
+| Release / Version / Development build | リリース / バージョン / 開発ビルド | Development build is a non-release source build, not necessarily a beta or release candidate. |
+| Release notes / Open-source software | リリースノート / オープンソースソフトウェア | About section headings. |
+| Check for updates / Check again (updates) | 更新を確認 / 再確認 | Check for updates, not download or install; judge other uses of Check again separately. |
+| See all changes / Updates (About) | すべての変更を表示 / 更新情報 | The former opens the GitHub comparison after the source-build commit count; the latter is a section heading. |
+| Gofer on GitHub | GitHubでGoferを見る | Link to the Gofer repository. |
+| Choose the month / Choose the year | 月を選択 / 年を選択 | Accessible names in the shared calendar. |
+| Clear selection | 選択を解除 | Clear a single or multiple selection in a shared selectbox, not the selected items themselves; consistent with shortcuts and mail rules. |
+| Hour / Minute (time picker) | 時 / 分 | Time-of-day selection labels; do not mechanically use for elapsed time or duration. |
+| Select a date / Select time | 日付を選択 / 時刻を選択 | Default placeholders in shared date and time pickers. |
+| Browser tab (notification method) | ブラウザーのタブ | Use consistently for the notification choice and active method. |
+| New mail (notification fallback) | 新着メール | Fallback when a new mail notification has no sender name or address. |
+| Tomorrow's meeting (notification preview) | 明日の会議 | Fictional sample email subject. |
+| Open Mail operations | メールの処理を開く | Open the existing「メールの処理」screen, not execute or retry an operation. |
+
+Shared calendar, date and time pickers and selectboxes appear in events, scheduled mail, mail search, general settings, contacts, rules and administration; retain wording that fits each use. Web Push is the established English technical name listed below and is used consistently for the notification setting and active method.
+
+### Activity and history
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Activity (recorded history) | 履歴 | Default for a record or history; identify its subject or kind when useful. |
+| Last activity / Recent activity (history) | 最新履歴 | Default when referring to history. Date fields such as Last active must be judged by their displayed value and context. |
+| View activity / Clear activity | 履歴を表示 / 履歴を消去 | General history actions; use the feature-specific wording when the subject is known. |
+| Contact activity | メール履歴 | Mail history associated with a contact. |
+| Rule activity / Clear activity (mail rules) | ルールの実行履歴 / 実行履歴を消去 | Rule execution history and its clear action. |
+| Security activity / View activity (security) | セキュリティの履歴 / セキュリティの履歴を開く | Security event history and the action to open it. |
+
+Distinguish recorded history from activity, work, actions and state: use「処理」or「活動」for ongoing work and「操作」or「編集」for user actions or compose edits when appropriate. The word「アクティビティ」is not prohibited, but is not the default for recorded history. Judge date labels using the displayed value, sorting behavior and screen context. In contacts,「最新履歴」also covers the date moved to Trash when displayed there; the sort uses last-seen mail time.
+
+### Dates, time, and counts
+
+| English | 日本語 | Usage |
+|---|---|---|
+| Time of day | 時刻 | Point in time, e.g. 15:04. |
+| Duration | 時間 / 所要時間 | Elapsed length. Include「分間」where natural and needed. |
+| Elapsed time | 経過時間 | Time since event; relative display uses「5分前」. |
+| Validity period | 有効期間 | How long a token/invitation remains valid. |
+| Expiration / expires | 有効期限 / 期限切れ | Deadline/state. |
+| Retry in | N分後に再試行 | Delay before another attempt. |
+| Every N minutes | N分ごと | Repeating cadence, not a clock time. |
+| Date / date range | 日付 / 日付範囲 | Calendar dates. |
+| Time range | 時刻範囲 | Clock times; distinguish from duration. |
+| Count | 件数 / 通 / 人 / 個 | Choose counter by the actual entity being counted. |
+| One / other plural forms | Same Japanese wording by default | Keep both catalog keys and test counts and grammar in context. |
+| 12-hour / 24-hour clock | 12時間制 / 24時間制 | Honor the saved user setting. Use 午前・午後 naturally for 12-hour display. |
+| Relative date | 相対日付 | Today/yesterday and user-local date display. |
+
+### Keep in English
+
+Product, protocol, and standard names: Gofer, Gmail, Outlook, iCloud, IMAP, SMTP, JMAP, CalDAV, CardDAV, OAuth, Web Push, Passkey when used as a branded feature name. Do not translate code, URLs, host names, protocol identifiers, account/provider names, or external setting labels when exact matching is needed. User-facing visual style names use the Japanese terms above; keep internal identifiers, CSS classes, setting values and theme IDs unchanged.
+
+### Updates and shared controls
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Not checked / No releases / Up to date / newer commits | 未確認 / リリースはまだ公開されていません。 / Gofer最新版を利用中です。 / 新しいコミットが{count}件あります。 | 確認前、公開リリースなし、リリース版の更新なし、ソース版の比較結果を区別する。新しいコミット数は比較先の説明に続く。 |
+| Search / Select | 検索… / 選択… | 共用選択欄の検索入力と未選択時の既定表示。個別指定があればそちらを優先する。 |
+| Request blocked | リクエストがブロックされました | HTTPガードがHTMXリクエストを拒否した通知のタイトル。理由は別の本文で示す。 |
+
+### Manual synchronization and UI notation
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Manual sync: mail | すべてのアカウントを手動同期 / 選択したアカウントを手動同期 / {account}を手動同期 / すべてのメールを手動同期 | 一括・個別・アカウント名付き・メール全体の各表示。IDLE対象を含む手動同期と定期同期の処理上の違いは維持する。 |
+| Manual sync: address books / calendars | すべてのアドレス帳を手動同期 / すべてのカレンダーを手動同期 / 選択したアカウント内のアドレス帳を手動同期 / 選択したアカウント内のカレンダーを手動同期 | 同期対象としてのアドレス帳・カレンダー。個別メニューは実装上アカウント単位であり、複数のアドレス帳・カレンダーを含み得る。 |
+| UI name / literal input example | 「項目名」 / 『入力例』 | ボタン・メニュー・画面の項目名は「」、入力する文字列・具体例は『』。既存訳は最終品質管理で文脈別に確認する。 |
+
+## メール・フォルダー・ラベル
+
+### Mail
 
 | English | 日本語 | Usage |
 |---|---|---|
@@ -55,43 +133,35 @@ These are the standard Japanese terms for Gofer's interface. Keep new messages c
 | Use for new messages | 新規メールに使用 | Action that selects the sender identity for new messages; distinguish from its current state and sender selection for replies. |
 | Reply-To | Reply-To | Preserve the RFC mail header name in English. |
 
-## About, build information and shared controls
+### folder assignments and icon styles
 
 | English / context | 日本語 | Usage |
 |---|---|---|
-| About | Goferについて | About settings page. |
-| Branch / Commit / Commit date | ブランチ / コミット / コミット日 | Git build metadata; commit date is neither build nor release date. |
-| Built with (Go build information) | Goのバージョン | Label for info.GoVersion on About; do not apply mechanically to other languages or build tools. |
-| Release / Version / Development build | リリース / バージョン / 開発ビルド | Development build is a non-release source build, not necessarily a beta or release candidate. |
-| Release notes / Open-source software | リリースノート / オープンソースソフトウェア | About section headings. |
-| Check for updates / Check again (updates) | 更新を確認 / 再確認 | Check for updates, not download or install; judge other uses of Check again separately. |
-| See all changes / Updates (About) | すべての変更を表示 / 更新情報 | The former opens the GitHub comparison after the source-build commit count; the latter is a section heading. |
-| Gofer on GitHub | GitHubでGoferを見る | Link to the Gofer repository. |
-| Choose the month / Choose the year | 月を選択 / 年を選択 | Accessible names in the shared calendar. |
-| Clear selection | 選択を解除 | Clear a single or multiple selection in a shared selectbox, not the selected items themselves; consistent with shortcuts and mail rules. |
-| Hour / Minute (time picker) | 時 / 分 | Time-of-day selection labels; do not mechanically use for elapsed time or duration. |
-| Select a date / Select time | 日付を選択 / 時刻を選択 | Default placeholders in shared date and time pickers. |
-| Browser tab (notification method) | ブラウザーのタブ | Use consistently for the notification choice and active method. |
-| New mail (notification fallback) | 新着メール | Fallback when a new mail notification has no sender name or address. |
-| Tomorrow's meeting (notification preview) | 明日の会議 | Fictional sample email subject. |
-| Open Mail operations | メールの処理を開く | Open the existing「メールの処理」screen, not execute or retry an operation. |
+| Folder roles | フォルダーの割り当て | IMAPアカウントで送信済み・下書き・ゴミ箱・迷惑メール・アーカイブ等に使用するフォルダーを指定する設定画面。 |
+| Folder role errors / individual role | フォルダーへの割り当て / 用途 | エラーでは「フォルダーへの割り当て」を使い、個々のroleは文脈に応じて「用途」と表現する。 |
+| Chosen by you. | 手動で指定済み | 自動検出との対比を示す状態表示。 |
+| Always the server's INBOX. | サーバーのINBOXに固定されています。 | IMAPの変更できない受信トレイの設定。 |
+| Outlined / Filled | 縁取り / 塗りつぶし | アイコンスタイルの選択肢と関連エラーに適用し、Outlinedに「輪郭線」を使わない。フォルダーおよびビューの外観設定で共用される。 |
 
-Shared calendar, date and time pickers and selectboxes appear in events, scheduled mail, mail search, general settings, contacts, rules and administration; retain wording that fits each use. Web Push is the established English technical name listed below and is used consistently for the notification setting and active method.
+`internal/views/folder_appearance.templ:58` は `appearance.outlined` と `appearance.filled` を直接参照する。未翻訳の `server.error.choose_an_outlined_or_filled_icon_style_2` にも後続翻訳時に同じ用語を適用する。
 
-## Activity and history
+### mail error messages
 
 | English / context | 日本語 | Usage |
 |---|---|---|
-| Activity (recorded history) | 履歴 | Default for a record or history; identify its subject or kind when useful. |
-| Last activity / Recent activity (history) | 最新履歴 | Default when referring to history. Date fields such as Last active must be judged by their displayed value and context. |
-| View activity / Clear activity | 履歴を表示 / 履歴を消去 | General history actions; use the feature-specific wording when the subject is known. |
-| Contact activity | メール履歴 | Mail history associated with a contact. |
-| Rule activity / Clear activity (mail rules) | ルールの実行履歴 / 実行履歴を消去 | Rule execution history and its clear action. |
-| Security activity / View activity (security) | セキュリティの履歴 / セキュリティの履歴を開く | Security event history and the action to open it. |
+| message body is empty | メールの本文がありません | 本文翻訳の元になるテキストを取得できない場合にも発生する。画像のみのHTML等では本文データが存在しても発生し得るが、実際の発生は未確認。原文の意味を保持してこの訳を維持する。 |
+| message body unavailable | メールの本文を取得できません | 本文の取得・利用ができないエラー。本文がない状態と区別する。 |
+| failed to load message | メールを読み込めませんでした | メール情報の取得失敗。使用先を特定の操作に限定しない。 |
+| gmail message not found / outlook message not found | Gmailでメールが見つかりません / Outlookでメールが見つかりません | 各プロバイダーでのメール検索結果が空、または結果のIDがない場合等に使う。 |
+| missing message / no messages selected | メールが指定されていません / メールが選択されていません | 必要なメール指定の不足と操作対象の未選択を区別し、不存在を推測しない。 |
+| missing id | IDが指定されていません | 必須IDの指定不足。共用文言のためIDの種類を限定しない。 |
+| store failed / update failed | 保存できませんでした / 更新できませんでした | 保存と更新を区別し、共用文言の対象・失敗原因を特定操作に限定しない。 |
 
-Distinguish recorded history from activity, work, actions and state: use「処理」or「活動」for ongoing work and「操作」or「編集」for user actions or compose edits when appropriate. The word「アクティビティ」is not prohibited, but is not the default for recorded history. Judge date labels using the displayed value, sorting behavior and screen context. In contacts,「最新履歴」also covers the date moved to Trash when displayed there; the sort uses last-seen mail time.
+「メールの本文」は今回の利用者向けエラーで採用した表現であり、見出し・設定項目等の既存「メール本文」を一律に変更しない。後続の `server.error.message_html_has_no_translatable_text` はHTMLに翻訳可能なテキストがないことを表し、本文がない／取得できない状態と区別する。既存確定訳への遡及変更は行わない。
 
-## Mail rules
+## メールルール
+
+### Mail rules
 
 These terms apply to Gofer's mail rules in the indicated contexts, not to every use of the English word.
 
@@ -116,73 +186,47 @@ Comparison field, operator and value are separate controls in that order. Operat
 
 In rule management, Turn on / Turn off are「有効にする／無効にする」and the status filter's Turned on / Turned off are「有効／無効」. All accounts sets rule scope; Any account / Any action / Any category leave the corresponding list filter unrestricted. Export applies either to all rules or the selection, with the same「エクスポート」label where context makes the scope clear. Import adds rules after existing ones after preview and confirmation; it does not replace them.
 
-## Data import, export and migration
+### メールルールの結果と件数
 
-| English / context | 日本語 | Usage |
-|---|---|---|
-| Import / Export | インポート / エクスポート | Actions for mail, rules or environment migration data. |
-| Imports / Exports | インポート一覧 / エクスポート一覧 | Mail import and export job list headings. |
-| Start import / Start export | インポートを開始 / エクスポートを開始 | Begin the selected operation. |
-| Upload and review / Review import | アップロードして内容を確認 / インポート内容を確認 | Distinguish upload, review, start and completion. |
-| Into account / Where the messages go | インポート先のアカウント / インポート先フォルダー | Distinguish destination account and folder. |
-| Don't import | インポートしない | Exclude a selected mail import source. |
-| Copy or move | コピーまたは移動 | Cross-account mail operation or mode. |
-| Folders and where they go | 移行元と移行先 | Folder mapping heading for both copy and move. |
-| Transfers (job list) / Could not list transfers | コピー・移動一覧 / コピー・移動の一覧を取得できませんでした | Cross-account job list heading and its retrieval error. |
-| Transfer (between accounts) | コピー・移動 / 移行 | Choose according to the operation; distinguish mail Forward「転送」. |
-| Keep both / Replace / Replace settings | 両方を残す / 置き換える / 設定を置き換える | Distinguish contact replacement from account settings replacement. |
-| Skip (import) | スキップ | Exclude an item during import; do not apply mechanically to skipping connection tests. |
-| In Gofer, same email / In Gofer, same name | Gofer内の同一メールアドレス / Gofer内の同じ名前 | Existing contact matched by email or name. |
-| In the profile (contact conflict) | インポート元のデータ | The import side of a contact comparison only. |
-| Already connected / Needs reconnecting | 接続済み / 再接続が必要 | Account connection states. |
-| Not available here | この環境では利用不可 | Provider sign-in unavailable in this Gofer environment; not a general translation. |
-| Go to Accounts | アカウント設定を開く | Open account settings after import. |
+| English / context | 日本語 | 適用条件 |
+| --- | --- | --- |
+| Accounts / conditions / rules / messages | アカウント・条件・ルールは「件」 / 個々のメールは「通」 | 対象アカウント数、条件数、ルール数と個々のメール数を区別する。 |
+| Rule deleted / turned on / turned off | ルールを{count}件削除しました。 / ルールを{count}件有効にしました。 / ルールを{count}件無効にしました。 | 一括操作の対象はルール自体。削除はメールや実行履歴の削除ではない。有効化・無効化も区別する。 |
+| Rule imported / skipped | ルールを{count}件インポートしました。 / {count}件のルールをスキップしました。 | インポートされた数とスキップされた数を区別する。 |
+| No matching activity / rules | 該当する実行履歴はありません。 / 該当するルールはありません。 | 検索・絞り込み結果が空の場合。メールルール自体の一致条件と混同しない。 |
+| New-mail notifications leave the message out. | このメールは新着通知の対象外です。 | ルールの「既読にする」操作による新着通知への効果。 |
+| would change so far. | 通のメールが変更対象です（集計途中）。 | G0596は手動実行前に数値と訳文を別々に描画して連結する。集計途中の変更対象数であり、実際の処理数・変更完了数ではない。間隔・折り返し等は実機確認する。 |
+| Stopped / Stops later rules | 停止しました。変更はありません。 / 一致時に後続ルールを適用しない | 前者は手動実行を停止し処理済み・変更済み件数がない場合。後者は一致したメールに現在のルールを処理した後、後続ルールを適用しない設定。 |
 
-Environment migration data includes preferences, accounts, signatures, mail rules and contacts. It excludes passwords and sign-in information and is distinct from mail content import and export. Explain the included data when「ユーザー設定」alone is insufficient. Profile means personal information「プロフィール」, the Gofer sign-in account「ユーザーアカウント」or environment migration data「ユーザー設定」according to context.
+カテゴリを外す操作は、選択したルールとの関連付けを外すものであり、カテゴリ自体の削除ではない。
 
-Copy retains source messages. Distinguish ordinary move from moving with permanent source deletion, as specified in the mail terms. Keep both and Skip are shared conflict choices and must not be restricted to one item type. Contacts sharing an email address cannot both be kept. Align account settings replacement descriptions with the conditions for retaining credentials and existing mail. Importing settings does not complete account authentication or connection. Distinguish list headings from action buttons. Mail rule import and export follow the rules section above.
+## 連絡先・アドレス帳・カレンダー
 
-### P7B-21: profile import and mail migration results
+### Accounts, contacts, calendar
 
-Profile／Profile fileは環境移行データの「ユーザー設定／ユーザー設定ファイル」とし、個人情報の「プロフィール」と区別する。プレビューの連絡先・署名・メールルール件数はファイル内の対象数であり、実行結果では連絡先の追加・置き換え・スキップ、署名の追加を別々に示す。署名名は先頭4件と「ほか{count}件」をリストとして連結する。
-
-コピー・移動の移行元と移行先、メールファイルのインポート先を区別し、Forwardの「転送」と混同しない。コピー済み・インポート済み・失敗・重複は個々のメールを「通」で数える。重複は移行先フォルダーのMessage-IDとの一致で判定し、処理中に保存したIDも対象となる。移動では重複も移行先に保存済みとして元メールの削除対象になり得る。一覧は「重複メール：{count}通」、通知は「移行先に同じメールが{count}通ありました。」とする。
-
-中止要求中は「中止処理中…」、中止済みは「コピーを中止しました／移動を中止しました」、エラーによる再開可能な未完了は「メールのコピーを完了できませんでした／メールの移動を完了できませんでした」と区別する。
-
-G0903「メールファイル{count}件」は独立したインポート元名とZIP内フォルダー名に続く名称に用いる。G1093「インポート元{count}件」は物理フォルダー数ではなく `len(data.Sources)` によるmbox、eml群、ZIP内フォルダー等のインポート元単位の数で、英語原文より実際の集計対象を優先する。後続の `transfer.import.summary` 翻訳時はこの句との自然な連結を構成する。
-
-### P7B-22: mail export and shared counts
-
-メールのエクスポートでは、一覧取得失敗を「エクスポート一覧を取得できませんでした」、ダウンロード時のジョブ情報読み込み失敗を「エクスポート情報を読み込めませんでした」、機能利用不可を「メールのエクスポートを利用できません」とする。対象未選択時は「エクスポートするフォルダーを1つ以上選択してください。」と案内する。一覧取得エラーのアカウント一覧取得失敗との共用はI18N-036を参照。
-
-結果の「エクスポート済み：{count}通」「エクスポート失敗：{count}通」は書き出し成功数と個別失敗数を表し、本文がGoferに未保存のため除外された数とは区別する。共用メール件数「{count}通」は独立表示と進捗・概要・中止結果などの連結文言で使用する。エクスポートの中止済み状態は「中止済み」、エクスポート・インポート・コピー／移動の共用開始状態は「開始中…」、ダイアログ内容の読込中は「読み込み中…」とする。
-
-## Accounts, contacts, calendar
-
-### P7C-06: contact resolution and card layout
+#### contact resolution and card layout
 
 同期先で削除された連絡先を残すか削除するか選ぶ文脈のKeepは「残す」とする。保存期間など別の文脈の「保持」には一律適用しない。要対応状態の解除と同期対象の変更、同期処理の登録・再開・成功を区別する。連絡先を残した通知は残った同期対象を示し、同期処理の登録や成功を断定しない。I18N-062参照。
 
 カード配置の項目名と説明は共用テンプレートで別々に描画され、間に半角空白が入る。連絡先用の説明は全角コロンで始め、連結後の区切りと意味を確認する。メール用の説明は別キーであり変更しない。
 
-### P7C-05: contact lists and import results
+#### contact lists and import results
 
 連絡先一覧の選択では、読み込み済み、現在の一覧全体、上限による先頭部分を区別する。フィルターの取得元とメインの保存場所は「取得元」「保存先」、解除名はフィルター表示全体に「フィルターを解除」を付ける。同期停止時の振り分けを元に戻す操作は、確定前に未振り分けへ戻す。
 
 連絡先インポートの既存判定は指定した保存場所に同じメールアドレスの連絡先があるかで行う。ファイル内件数、新規追加・更新・スキップを区別する。保存段階は連絡先、アカウント書き込み段階は書き込み処理を数える。未完了には初回実行待ちや再試行待ちを含み「バックグラウンドで処理を続けます」とする。失敗・結果未確認・途中中断と部分保存は区別し、部分保存数は「少なくとも」とする。I18N-057〜060を参照。
 
-### P7C-04: contact sync and choosing a new home
+#### contact sync and choosing a new home
 
 アドレス帳との同期停止時の振り分けは、新しいメインの保存場所の指定であり、確定前の画面操作と停止処理を区別する。未振り分け全体、検索結果、選択中、および各保存先に移動可能な件数は別に扱う。Gofer Localは全対象に選べ、他の場所は有効な同期登録に対応するカードがある場合に選べる。対象のGofer Sync有効状態と英語説明の不一致候補はI18N-049を参照。
 
 アドレス帳一覧の取得失敗は接続前の設定・認証情報の失敗も含み、接続失敗と断定しない。アカウント設定変更の共用エラーは接続テスト・検出以外の操作でも使われるため、操作の再試行を案内する。英語原文との不一致はI18N-055・056を参照。
 
-### P7C-03: contact sync and DAV accounts
+#### contact sync and DAV accounts
 
 Gofer Syncが有効な連絡先は移動できない。同期先への書き込みが実行待ち・失敗の場合もあるため、移動できない理由は同期対象であることと無効化の必要性を示し、すべての同期先への保存完了を断定しない。英語原文との不整合はI18N-053で管理する。アドレス帳専用・カレンダー専用アカウントはメール接続を後から追加できる。連結文は実装が挿入する固定空白も含めて確認する。
 
-### P7C-02: contact deletion, restoration and stopping address book sync
+#### contact deletion, restoration and stopping address book sync
 
 アドレス帳の同期停止は「アドレス帳との同期を停止」とし、サーバー上のアドレス帳や連絡先の削除と区別する。メインの保存場所を停止対象とする連絡先は、Gofer Localで保持するか、Goferから削除するかを選ぶ。他の保存場所にもある場合は新しいメインの保存場所を指定する。停止対象がメインでない連絡先はメインを維持する。サーバー上のデータは同期停止では削除されない。
 
@@ -278,7 +322,340 @@ P7B-07以降は以下を現行方針とし、英語の単数・複数だけで�
 
 In the contacts activity filter, use「メール履歴」for Activity,「すべて」for the unfiltered state, and「メール履歴あり／メール履歴なし」for contacts with or without related messages. These meanings do not apply automatically to other features.
 
-## Settings, security, administration
+### contacts, Trash and import
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Observed contacts / Suppressed contacts | 自動検出した連絡先 / 自動登録を禁止した連絡先 | メール等からの検出・登録と、削除後の自動登録の禁止を区別する。 |
+| Clear suppressed contact | 自動登録の禁止を解除 | 禁止記録を解除する操作。連絡先本体の削除や即時復元ではない。 |
+| In the Trash | ゴミ箱内 | 連絡先がゴミ箱にある状態。 |
+| Deleting contacts…（完全削除） / Moving contacts to the Trash… | 連絡先を完全削除中… / 連絡先をゴミ箱に移動中… | 完全削除とゴミ箱への移動の処理中表示。 |
+| Couldn't empty the Trash / Empty the Trash? / Couldn't restore | ゴミ箱を空にできませんでした / ゴミ箱を空にしますか？ / 復元できませんでした | ゴミ箱を空にする失敗・事前確認・復元失敗を区別する。 |
+| Choose another place for the contact. | 連絡先を保存する場所を選び直してください。 | 保存場所はGofer Local、接続したサービスのアカウント、アドレス帳を含み、特定の接続先に限定しない。「連絡先の保存先」という語感上の重複を避ける。 |
+| Checking the file… / Saving contacts… / Writing to the accounts… / Importing… | ファイルを確認中… / 連絡先を保存中… / アカウントに保存中… / インポート中… | ファイル検証、Goferへの保存、接続先アカウントへの保存、インポート実行中を区別する。 |
+| No new contacts to import | 新規インポート対象の連絡先はありません | 既存項目をスキップし、新規追加・更新がない結果。 |
+| failed to render vCard | vCardを生成できませんでした | エクスポートするvCardの生成失敗。 |
+| Invalid vCard import / invalid vCard import | vCardのインポート要求が不正です | 前者はmultipartフォームの解析失敗。ファイル形式自体の不正とは限らない。後者は別表記として統一し、直接生成元は未確認。 |
+| Missing vCard file / missing vCard file | vCardファイルが指定されていません | vCardファイル未指定の別表記。 |
+| {count} contacts deleted forever / moved to Trash / restored | 連絡先を{count}件完全に削除しました / 連絡先を{count}件ゴミ箱に移動しました / 連絡先を{count}件復元しました | 件数と操作結果を区別。単数・複数キーとも同じ日本語で{count}を保持する。 |
+| {count} contacts imported / updated | 連絡先を{count}件インポートしました / 連絡先を{count}件更新しました | 新規追加と既存連絡先の更新を区別し、単数・複数キーで{count}を保持する。 |
+
+機能名称・見出し・操作名には「自動登録の禁止」を使用する。メール等から連絡先を自動検出・登録する機能で、削除した連絡先が同じアドレスからの後続メールによって再び自動登録されることを防ぐ。自動検出自体を停止する意味ではない。機能説明では「削除した連絡先が再び自動登録されることを防ぐ」と説明し、「自動再登録」は用語として採用しない。後続の settings.contacts.no_recreate_*、settings.contacts.suppressed_*、禁止解除の説明文にも適用する。
+
+ゴミ箱への移動、完全削除、復元と各処理中・成功・失敗を区別する。ゴミ箱移動では接続先のコピーも削除対象となり、復元時は接続先への書き戻しが行われ得る。復元表示をすべての接続先への保存完了と同一視しない。インポートの新規追加・既存連絡先の更新・スキップ・接続先への保存失敗も区別し、インポート件数を全接続先への保存成功と同一視しない。
+
+### contact synchronization and candidates
+
+以下は当時の確定訳の記録。Contactsの機能・サービス名には上記の新方針を適用し、既存辞書の見直しは最終段階の横断監査で行う。
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Multiple values found / No conflicting values found | 複数の候補が見つかりました / 競合する候補は見つかりませんでした | 連絡先の項目について複数の候補がある情報表示／同期設定で選択が必要な相違がない状態。複数候補を必須の競合解決と同一視しない。 |
+| Conflict review | 競合する候補の確認 | 選択した連絡先の各項目の候補を比較・選択する画面。連絡先そのものの検索候補とは区別する。一般利用者向けの項目比較・選択では文脈に応じて「候補」を使い、技術的なデータ値を含むすべてのValueに機械的に適用しない。 |
+| Sync target / Searching sync locations / Could not search sync locations. | 同期先 / 同期する場所で連絡先を検索中 / 同期する場所で連絡先を検索できませんでした。 | 既存の「同期先」を維持する。「同期先」と「連絡先」の併記で語感上の重複が生じる場合は文脈に応じ「同期する場所」とする。P7B-04・05の重複を避ける判断に従う。 |
+| Account search failed | アカウント内の連絡先検索に失敗しました | 同期する場所そのものでなく、そこに登録された連絡先候補の検索失敗。検索対象はアカウント単位・アドレス帳単位を含み、今回の検索ではGofer Localとメイン保存場所を除外する。 |
+| Queued / Pending（連絡先同期状態） | 同期の実行待ち | 今回の連絡先同期の状態表示。サーバー描画とJavaScript描画で統一する。 |
+| Idle / Syncing / Synced / Sync failed | 待機中 / 同期中 / 同期済み / 同期失敗 | 個々の連絡先の同期処理状態。設定の有効・無効とは区別する。 |
+| Sync updated | 同期状態の更新日時 | 最新の同期処理の更新日時であり、最終同期成功日時とは限らない。 |
+| Enabled · Paused | 有効・一時停止中 | Gofer Sync設定は有効だが、同期先で削除された連絡先の対応を待っている状態。 |
+| Remove from these places? | これらの同期先から連絡先を削除しますか？ | 同期先から外す場所のコピーを保存時に削除する確認。破壊的操作のため、語感上の重複より削除対象の明示を優先する。メイン保存場所は保持され、削除は失敗し得る。 |
+| Configure contact sync before enabling Contacts. / Could not load enabled contact | 連絡先機能を有効にする前に同期を設定してください。 / Gofer Syncを有効にした連絡先を読み込めませんでした | アカウントの連絡先機能と個々の連絡先のGofer Sync有効化を区別する。 |
+| Gofer Sync enabled / Gofer Sync complete | Gofer Syncを有効にしました / Gofer Syncが完了しました | 設定の有効化と、同期処理の完了は別の段階。 |
+| Contact sync queued / running | 同期を実行待ちに登録しました / 同期を処理中です | 登録の受付時点と実際の処理開始・完了を区別する。 |
+
+通常の連絡先同期は接続したサービスとの同期、Gofer Syncは個々の連絡先を選択した複数の場所で同期する機能。アドレス帳の同期停止ではサーバー上の連絡先を削除しない。Gofer Syncの無効化は同期先の選択を保持し、一時停止や同期先からのコピー削除と区別する。CardDAVは技術名称のまま維持する。
+
+### address book setup and contact storage
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| CardDAV base URL is required / CardDAV URL is required | CardDAVのベースURLを指定してください / CardDAVのURLを指定してください | 必須項目の入力不足。文脈に応じ利用者が行うべき操作を示す。 |
+| Invalid contact sync settings. / Invalid contact sync test. | アドレス帳の同期設定を処理できませんでした。 / アドレス帳の同期テストを実行できませんでした。 | フォーム解析失敗時の表示。設定の無効化や実行後の接続テスト失敗とは区別する。 |
+| Contacts already sync / CardDAV connection succeeded. | アドレス帳の同期は設定済み / CardDAVへの接続に成功しました。 | 設定済み、接続テスト成功、同期処理成功を区別する。 |
+| Every contact has a new main location. | すべての連絡先の新しいメインの保存場所を指定しました。 | 同期停止前の振り分け画面。件数付きの単数・複数形も「メインの保存場所を指定」とする。他の同期場所、実際の保存・移動・同期停止の完了とは区別し、「連絡先」と「保存先」の語感上の重複を避ける。 |
+| Observed from mail / Found in mail / Observed | メールから自動検出 / メールから自動検出 / 自動検出 | メール由来の連絡先カード・項目の取得元と、連絡先の自動検出を示す。 |
+| Created / Edited / Updated（連絡先の日時） | 作成日時 / 更新日時 / 更新日時 | 一覧・並べ替え・カード項目で、EditedおよびUpdatedがUpdatedAtを表示・使用する場合に適用する。 |
+| Duplicate（連絡先） | 複製 | 同じ情報を持つ独立した連絡先データを別の場所に作る操作。移動や同期とは区別する。 |
+| New picture ready / Picture will be removed | 新しい画像を選択済み / 画像は保存時に削除されます | プロフィール画像の選択・準備、保存、削除予定を区別する。 |
+| Remote data is being shown（連絡先候補） | 同期または自動検出したデータを表示中 | 手動の値がなく、synced:またはobservedの値があると候補が生成される。表示側には自動検出由来プロフィールの候補を除外する処理があり、実画面の表示範囲は未確定。Remote一般には適用しない。 |
+
+アドレス帳の検出・設定・接続テストの各段階、連絡先の読み込み・検索・複製、および接続したサービス由来・メールから自動検出・Goferに保存されたデータを区別する。
+
+### contact operations and provider checks
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Gmail contact preflight is unavailable / Outlook contact preflight is unavailable | Gmailに同じメールアドレスの連絡先があるか確認できません / Outlookに同じメールアドレスの連絡先があるか確認できません | 新しく追加する同期先で同じメールアドレスの既存連絡先を検索する処理で、認証情報を扱う機能が利用できず検索を開始できない。確認対象を示し、Preflightを機械的に「事前確認」と訳さない。同じアドレスを必ずしも重複登録とみなさない。 |
+| It is being written there now. | 指定した場所への書き込みを処理中です。 | 外部サービスへの複製で書き込み操作がキューに登録された段階でも表示され、実際の書き込み開始・完了は保証しない。Gofer内の保存完了と外部への書き込み完了を区別する。 |
+| Contact saved / Could not move the contact | 連絡先を保存しました / 連絡先を移動できませんでした | Gofer内の保存成功／移動失敗。移動では外部への書き込み完了を待ってから元の連絡先を削除する処理へ進む。複製時の書き込み通知とは区別する。 |
+| failed to unify contact | 連絡先を統合できませんでした | 連絡先の統合処理で保存に失敗した場合。 |
+| {count} selected. | {count}件選択中 | P7B-07と統一し、単数・複数キーで同じ表現を使用する。 |
+| Create contacts from message From addresses. | メールの差出人アドレスから連絡先を自動作成します。 | 差出人を検出元とする自動作成の設定。自動検出と自動作成・自動登録の各処理を区別する。 |
+| {count} contact(s) kept | 連絡先を{count}件残しました | 同期先で削除された連絡先を、その場所を除いて残した件数。処理方法の選択が必要な連絡先と区別する。 |
+| invalid contact avatar / invalid contact avatar action | プロフィール画像のデータが無効です / プロフィール画像の操作指定が無効です | 画像データと、維持・削除・置換の操作指定の検証を区別する。 |
+
+Gmail／Outlookの同期先追加時の検索では、一致なし、条件を満たす1件の既存データとの関連付け、複数件による保存中断を区別する。
+
+### カレンダー予定の作成・変更
+
+| English / concept | 日本語 | 適用条件 |
+| --- | --- | --- |
+| Checking the selection… | 削除対象を確認しています… | 削除範囲の取得・確認中。 |
+| Accepted / declined / tentative / awaiting / delegated | 参加 / 不参加 / 未定 / 未回答 / 代理を指定 | 他の参加者の回答・状態。人数集計では「人」を使用し、Tentativeの空き時間における「仮の予定」と区別する。主催者は参加側に集計される。 |
+| Old time / new time notification | 参加者に元の日時が通知されます。 / 参加者に新しい日時が通知されます。 | 予定の移動を元に戻す場合と移動する場合の事前案内。 |
+| Event created / updated / deleted / moved | 予定を作成しました / 予定を更新しました / 予定を削除しました / 予定を移動しました | 作成・更新・削除・移動の成功を区別する。繰り返し全体では範囲を明示し、単発作成と繰り返し予定作成を区別する。 |
+| Deletion not confirmed / Event not moved | 削除結果を確認できませんでした / 予定の移動 | 結果未確認は明確な失敗と区別する。移動見出しは失敗と結果未確認で共用されるため断定しない。 |
+| Meeting saved. Guest notifications are being delivered. | 予定を保存しました。参加者への通知を送信中です。 | 予定の保存と通知送信を別段階として扱い、通知完了を断定しない。 |
+| Copy without Teams / Meeting replaced | Teams情報を含まない予定のコピー / 会議の置き換え | Teams情報を除いたコピーを先に作成し、元の予定を削除して置き換える。 |
+| Meeting availability | オンライン会議の利用可否 | Google Meet／Microsoft Teamsの対応状況・機能の利用可否を確認する処理。カレンダーや参加者の空き時間確認とは区別する。 |
+| Choose a calendar before checking meeting availability. | オンライン会議の利用可否を確認する前に、カレンダーを選択してください。 | handleUserCalendarMeetingOptions、readMeetingCapabilityおよび予定作成画面のオンライン会議設定経路。後続の server.error.invalid_meeting_availability_request と server.error.could_not_show_meeting_availability にも同じ条件で適用する。 |
+
+Series方針変更に伴う固定3キーと別枠11キーの修正により、現行日本語辞書から「予定シリーズ」はなくなった。既存の返答／回答／返信の方向別方針は維持する。
+
+### カレンダーの入力検証と会議設定
+
+| English / concept | 日本語 | 適用条件 |
+| --- | --- | --- |
+| Repeat frequency / repeat interval | 繰り返し周期 / 繰り返し間隔 | parseCalendarRecurrenceDraftは日・週・月・年の周期と1〜99の数値の間隔を別に管理する。「2週間ごと」では周期は週、間隔は2。既存の同期間隔等の方針は変更しない。 |
+| choose a valid repeat frequency | 正しい繰り返し周期を選択してください | 周期値の入力検証。 |
+| invalid series confirmation | 繰り返し予定の日付リセットの確認内容が正しくありません | reset_series_datesと確認チェックボックスの値の検証。個別変更した日付のリセットを確認し、日時そのものの検証と区別する。関連確認メッセージ・操作ラベルにも整合させる。 |
+| Calendar OAuth is not configured | カレンダーのOAuth認証が設定されていません | Gmail／OutlookのOAuth認証基盤が未設定の場合。CalDAV等を含む一般的なカレンダー認証とは区別し、既存のOAuth関連確定訳は維持する。 |
+| Could not load cached calendar events. | キャッシュされた予定を読み込めませんでした。 | 接続先から取得してローカルに保存されたキャッシュの読込失敗。利用者による予定の保存と区別する。 |
+| invalid Teams details setting | Teamsの会議情報を削除する設定が正しくありません | 会議置き換え時に元のTeams参加情報を説明文から除くremove_teams_detailsの検証。一般的な会議設定やリンク生成と区別する。 |
+| enter valid guest email addresses | 参加者の名前またはメールアドレスを確認してください | 不正なアドレスと表示名の長さ超過で共用。原文と条件の不一致はI18N-026。 |
+| Calendar is busy / write access could not be verified | カレンダーで別の処理を実行中です / カレンダーの書き込み権限を確認できませんでした | 処理競合と空き状況、権限確認不能と権限不足を区別する。 |
+| Meeting request / draft / setting / link not ready | オンライン会議のリクエスト / 会議の作成途中のデータ / 会議の設定 / リンクの準備ができていません | Meet／Teamsの準備要求を会議招待メールと区別し、作成途中データ・設定値・リンク未準備と失敗を区別する。 |
+| Cancelled event / configuration changed | 取り消された予定 / カレンダーの設定が変更されました | 予定の取消と操作のキャンセルを区別。設定変更後は対象に応じて予定の作成画面または予定を開き直す。 |
+| Could not show meeting availability. / Invalid meeting availability request. | オンライン会議の利用可否を表示できませんでした。 / オンライン会議の利用可否を確認するリクエストが正しくありません。 | P7B-12の方針をG0718・G0826に適用。Google Meet／Teamsの利用可否で、空き時間確認ではない。 |
+
+P7B-12までのSeries／Occurrenceおよび返答／回答／返信の方向別方針を維持する。
+
+### calendar mail, connection checks and session history
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Microsoft Teams meeting | Microsoft Teams会議 | 予定のオンライン会議の参加先がTeamsの場合の表示名。 |
+| Event / Invitation / Invitation response / Cancelled event | 予定 / 招待 / 招待への回答 / 取り消された予定 | メール内の予定カードの種類。Invitation responseはiCalendar METHOD:REPLYに基づく共用種別名で、送受信方向を判定せず通常表示・スレッド表示に使う方向別方針の例外。送信済みメールにも適用され得るが実表示は未確認。管理操作のイベントとは別。 |
+| Add to calendar / Update in calendar / Remove from calendar | カレンダーに追加 / カレンダーの予定を更新 / カレンダーから削除 | 招待メールから対象の予定をカレンダーに追加・更新・削除する操作。削除は取消通知に対応する既存予定に対する操作。 |
+| Untitled event | 無題の予定 | 予定カードの件名がない場合の代替名。 |
+| Gmail API mail access / Microsoft Graph mail | Gmail APIによるメールアクセス / Microsoft Graphによるメールアクセス | 接続確認の対象名。成功時は別の成功メッセージを表示し、この対象名だけで接続成功を意味しない。 |
+| Authenticator app / Existing sign-in | 認証アプリ / 既存のサインイン | セッション履歴のサインイン方法。後者は方法が旧形式など個別に識別されない場合の表示。 |
+| Legacy assurance | 旧形式の認証 | セッション履歴の旧形式等の認証状態。サインイン方法の「既存のサインイン」と別の項目。 |
+| Passkey with PIN or biometrics | PINまたは生体認証を使ったパスキー | PINまたは生体認証を伴うパスキーによる認証状態。 |
+| With / without authenticator app | 認証アプリ使用 / 認証アプリ不使用 | セッション履歴のTOTP使用有無に対応する認証状態。認証要素数一般やパスキーのPIN・生体認証とは区別する。 |
+| Unknown browser or device | 不明なブラウザーまたはデバイス | セッションの利用元を示す情報がない場合の代替表示。 |
+
+## 同期・接続・アカウント
+
+### Service setup and network
+
+| English | 日本語 | Usage |
+|---|---|---|
+| Client ID | クライアントID | OAuth or external service setup field. |
+| Client Secret | クライアントシークレット | OAuth client credential. |
+| Redirect URI | リダイレクトURI | Exact callback value configured at the external provider. Preserve the URI itself. |
+| Access Token | アクセストークン | Credential granting access to an API. |
+| Refresh Token | リフレッシュトークン | Credential used to renew an access token. |
+| IMAP Host | IMAPホスト | Incoming IMAP server host field. |
+| SMTP Host | SMTPホスト | Outgoing mail server host field. |
+| Connect through proxy / Connection route | 接続経路 | Selector for the default route, a direct connection, or a registered proxy. |
+| Connect through a proxy | プロキシを経由して接続 | Accessible name of the switch that enables a proxy connection. |
+| Send through | 送信方法 | Selection of the sending route for a sender identity. |
+| Another SMTP server | 別のSMTPサーバーを使用 | Option to use a sender identity's own SMTP server. |
+| Encryption | 暗号化方式 | Selection of a transport mode such as TLS, STARTTLS, or unencrypted. |
+| Connection test / Test | 接続テスト | Action that checks whether a server or account can connect. |
+| Test again | 再テスト | Runs the connection test again. |
+| Add anyway / Create anyway / Save anyway | 追加を続行 / 作成を続行 / 保存を続行 | Continue the respective action after a connection test fails. For an action proceeding despite an error or warning, prefer「続行」when appropriate. |
+| Skip test | 接続テストを省略 | Proceed without waiting for the connection test result; distinguish this from continuing after failure. |
+| Add Email / Add email | メール機能を追加 | Add the mail service to an existing account; distinguish this from adding a message or email address. |
+| Incoming Mail / Sending Mail | 受信設定 / 送信設定 | Section headings for IMAP and SMTP connection settings, respectively; apply by context. |
+| Test and create | 接続テストの後に追加 | Shared step heading for creating an account and adding mail to an existing account. |
+| Test and save | 接続テストの後に保存 | Connection wizard step heading for saving settings. |
+| Check the connection | 接続を確認 | Supporting text for a wizard step, not necessarily the action that runs a connection test. |
+| Repair and Full Resync | 修復と全再同期 | Gmail repair and full resync; do not imply that every message is fetched again. |
+| Retry | 再試行 | Use for directly rerunning an operation. |
+| Try Again | アカウント設定に戻る | For `settings.account.try_again`, which returns to account settings; describe the destination when an action navigates rather than retries. |
+| STARTTLS | STARTTLS | Protocol command/mode. Preserve capitalization. |
+| Reverse Proxy | リバースプロキシ | Proxy in front of Gofer. |
+| Rate Limit | レート制限 | Limit on request frequency. |
+| Endpoint | エンドポイント | Specific protocol/service address. Preserve URI or host value. |
+| Log Level | ログレベル | Logging verbosity setting. |
+
+When a successful connection test still requires the user to confirm adding,
+creating, or saving, do not imply that the operation happens automatically.
+Apply these terms by function and UI role, not mechanically to every key with
+the same English text.
+| Local sign-in | ローカルサインイン | Authentication to a Gofer account with its local identifier and credentials. Source keys `security.local.title`, `security.local.identifier`, `security.local.description`. |
+| Application sign-in | 外部サービスでのサインイン | External identities used to sign in to Gofer, distinct from connecting a mailbox. |
+
+“Local sign-in” and “Application sign-in” name different authentication paths. The former uses Gofer's local account identifier and password/passkey. The latter uses an external identity provider. Keep the distinction explicit in headings and descriptions.
+
+### Mail synchronization and background work
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Regular sync | 通常の同期 | Ordinary mail synchronization, distinct from Gmail repair and full resync. |
+| Background mail work | バックグラウンドメール処理 | Heading for retained background mail work. |
+| Mail operations / Mail operation | メールの処理 | 設定見出し・種別の代替名のほか、通知、エラー、状態取得、処理一覧にも適用する。一般的なユーザー操作に一律適用しない。 |
+| Mark folder as read / Mark a folder as read | フォルダー内をすべて既読にする | Bulk action on the messages in a folder. |
+| Next try | 次回再試行日時 | Next retry time in operation details. |
+| Retry now | 今すぐ再試行 | Schedule a failed operation to retry. |
+| Reconcile now | 処理結果を確認 | Check an uncertain operation's existing result on the remote server; continue with required work such as saving if needed. Not read-only, ordinary synchronization, a simple retry, resending mail, or Gmail repair. |
+| Sent copy | 送信済みメールの保存 | Filing a copy in Sent after sending, distinct from sending the message. |
+| Undo in Gofer | Gofer内で取り消す | Undo a parked local change in Gofer, not an action already performed on the remote server. |
+| Queued (sync target) | 順番待ち | A sync target awaiting its turn. |
+| Queued (background operation) | 実行待ち | Background mail work awaiting execution. |
+| Queued (operation details) | 登録日時 | Time the operation was queued; a timestamp field, not its state. |
+| Queued (outgoing mail) | 送信待ち | Existing outgoing-message status. |
+| Skipped (sync progress) | スキップ済み | 共用状態表示。同期無効や修復実行中など、スキップ理由を限定しない。I18N-030参照。 |
+| Waiting | 待機中 | A waiting status; retain the specific operation context. |
+| Account Sync Mode | アカウントの同期方式 | Account-level synchronization methods and targets; distinct from Sync interval「同期間隔」. |
+| Real-time | リアルタイム | IMAP IDLE folder synchronization area. |
+| Unified tags | 統合タグ | Aggregate and manage the display of same-named labels across accounts; does not merge or modify the account-specific labels themselves. |
+| Choose a Sent folder | 送信済み用のフォルダーを選択 | Link to choose the account's Sent folder; preserve Folder「フォルダー」. |
+
+### Outlook webhook notification status
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Not working | 動作異常 | Webhook subscription failure, including initial subscription failure, not only a previously working service stopping. |
+| Working | 正常に動作中 | Required webhook subscriptions are working. |
+| Starting | 準備中 | Webhook subscription setup is pending. |
+| Why webhook notifications aren't working | Webhook通知が動作していない理由 | Accessible name for the failure-reason control. |
+| Why webhook notifications are unavailable | Webhook通知を利用できない理由 | Accessible name for the unavailable-configuration reason control. |
+| Scheduled checks | 定期確認 | Outlook account's alternative to webhook notifications. |
+| Webhook notifications | Webhook通知 | Outlook account notification option. |
+
+Apply Working / Not working wording to webhook or similar system operating states, not indiscriminately to other contexts. Test connection remains「接続テスト」; in Outlook webhook settings it tests Microsoft's reachability to Gofer's notification URL by creating subscriptions.
+
+### account deletion, discovery and connection
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Starting… | 処理中… | 今回のアカウント削除要求の送信中。ほかのStartingに一律適用しない。 |
+| Deleting account… / Deleting… / Deleting | アカウントを削除中… / 削除中… / 削除中 | 受付後の非同期削除の通知・処理中表示・状態表示。 |
+| Account deleted / Could not delete account | アカウントを削除しました / アカウントを削除できませんでした | 削除完了の確認後／削除要求失敗時の通知。受付と完了を区別する。 |
+| IMAP capability probe succeeded. / SMTP EHLO probe succeeded. | IMAPサーバーの応答を確認しました。 / SMTPサーバーの応答を確認しました。 | 自動検出のCAPABILITY／EHLO応答確認。利用者に分かりやすくコマンド名を省略したもので、認証や送受信を含む接続テスト成功とは別。 |
+| Connection successful / Connection failed | 接続に成功しました / 接続に失敗しました | 接続テストの成功／失敗。 |
+| Test could not be completed / No result returned | 接続テストを完了できませんでした / 接続テストの結果を取得できませんでした | 結果全体を取得できない場合／対象サービスの結果がない場合。 |
+| Could not test the connection. / Testing connection… | 接続テストを実行できませんでした。 / 接続テスト中… | テスト要求の失敗／実行中。 |
+| Saved; type to replace | 保存済み。変更する場合は入力してください。 | 差出人情報の保存済みSMTPパスワード欄のプレースホルダー。 |
+| enter the SMTP server | SMTPサーバーを指定してください | SMTPホストが空の場合と独自SMTPサーバーが未指定の場合。 |
+| server host is required | サーバーのホストを指定してください | 複数の接続・セキュリティ処理でのホスト必須検証。 |
+| choose a valid hex color | 有効なカラーコードを指定してください | 16進数形式のカラーコードの検証。 |
+| invalid form | フォームデータが無効です | 共用フォーム解析エラー。`server.error.invalid_form_data` と統一。 |
+| too many accounts | アカウント数の上限を超えています | 同期設定で更新対象が256を超えた場合等。Gofer全体の登録可能数の上限と混同しない。 |
+| account saved; synchronization could not be started / restarted | アカウントは保存されましたが、同期を開始できませんでした / アカウントは保存されましたが、同期を再開できませんでした | 設定保存成功と同期開始／再開の失敗を区別する。 |
+| mailbox OAuth is not configured / mailbox OAuth is unavailable / unsupported oauth provider | メールアカウントのOAuthが設定されていません / メールアカウントのOAuthを利用できません / 対応していないOAuthプロバイダーです | 未設定、利用不可、非対応を区別し、連絡先・カレンダーを含む共用先でも成立させる。 |
+| No further identities yet. / Used for new messages / Uses the account's signature | 追加の差出人情報はありません。 / 新規メールに使用 / アカウントの署名を使用 | 追加差出人の一覧、既定状態、アカウント署名の利用状態。 |
+| No proxies are saved yet. / Saved. The account is reconnecting. | 保存済みのプロキシはありません。 / 保存しました。アカウントを再接続しています。 | 接続経路のプロキシ設定。保存後の再接続表示は実際の開始を保証するか後続確認。 |
+
+後続のSTARTTLS関連文言ではTLSハンドシェイクと暗号化後の確認という固有の意味を保持する。既存確定訳には遡及適用しない。
+
+### account services and connection tests
+
+以下は当時の確定訳の記録。Contactsの機能・サービス名には上記の新方針を適用し、既存辞書の見直しは最終段階の横断監査で行う。
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Connection successful | 接続に成功しました | 通常の接続テストの成功。P7B-03の自動検出時のサーバー応答確認とは区別する。 |
+| Gmail API mail access successful | Gmail APIによるメールアクセスに成功しました | Gmail APIによるメールアクセスの確認成功。 |
+| Microsoft Graph mail access successful | Microsoft Graphによるメールアクセスに成功しました | Microsoft Graphによるメールアクセスの確認成功。 |
+| Checking incoming mail access… / Checking outgoing mail delivery… | 受信サーバーへの接続を確認中… / 送信サーバーへの接続を確認中… | IMAP／SMTPの接続・認証確認中の表示。 |
+| Google auth is not configured / Google OAuth is not configured | Google認証が設定されていません / Google OAuthが設定されていません | 各使用箇所における認証・OAuthの未設定。 |
+| Microsoft OAuth is not configured | Microsoft OAuthが設定されていません | Microsoft OAuthの未設定。 |
+| Shows events from the selected provider calendars. | 接続したサービスのカレンダーから、選択したカレンダーの予定を表示します。 | Gofer側で選択したカレンダーの予定を表示する。 |
+| Syncs provider contacts into Gofer. | 接続したサービスの連絡先をGoferに同期します。 | 接続したサービスからGoferへの同期。 |
+| Calendar not configured. / Contacts not configured. | カレンダーは設定されていません。 / 連絡先は設定されていません。 | 各サービスの未設定。 |
+| Not used for contacts. | 連絡先には使用していません。 | 連絡先の同期が有効でない状態を未設定と区別する。 |
+| Use Edit to enable/disable services. | 「編集」からサービスを有効または無効にできます。 | サービスの編集操作の案内。 |
+| Nothing changes until you add the email. | メール機能を追加するまでは変更されません。 | 既存アカウントにメール機能を追加するウィザード。 |
+| JMAP session URL is required | JMAPセッションURLが必要です | JMAPセッションURLの必須入力。通常のホスト指定と区別する。 |
+| Leave blank to use the email address. | 空欄の場合はメールアドレスを使用します。 | JMAPユーザー名の入力案内。 |
+| webmail account is not available | 一般ユーザーのアカウントを利用できません | Gofer一般ユーザーのアカウントに関する共用エラー。接続先メールアカウントと区別する。 |
+
+Gmail APIのプロフィール取得、Microsoft Graphのメールフォルダー取得、IMAP／SMTPの接続・認証確認は、実際のメール送受信や配送完了を保証しない。Providerは技術名称やプロバイダー別診断では「プロバイダー」を維持し、接続済み外部サービスについての利用者向け説明では文脈に応じて「接続したサービス」を採用する。「接続先の連絡先」のような語感の重複は避ける。既存の「プロバイダー」「接続先」等の確定訳に一律に遡及適用しない。
+
+### メール同期とバックグラウンド処理
+
+| English / context | 日本語 | 適用条件 |
+| --- | --- | --- |
+| Conversation regroup / Regroup | スレッドの再構築 / 再構築 | 件名によるグループ化設定を既存メールに適用し、スレッドの統合・分割を行う。メールの再取得・再同期ではない。一般的なGroup／Groupingには一律適用しない。後続の関連未翻訳キーにも適用する。 |
+| Conversations regrouped / Regrouping stopped / Regrouping conversations… | スレッドを再構築しました / スレッドの再構築が中断されました / スレッドを再構築中… | 処理完了・中断・進行中を区別。確認件数はメール数で変更件数とは限らない。 |
+| Regroup / Regroup existing mail | 再構築 / 既存メールのスレッドを再構築 | 設定画面の操作ボタン・見出し。 |
+| Mail operation queued / Could not retry mail operation / failed to get mail operation status / Loading mail operations... | メールの処理を実行待ちに登録しました / メールの処理を再試行できませんでした / メールの処理状況を取得できませんでした / メールの処理一覧を読み込み中… | 既存の「メールの処理」方針を通知・エラー・状態取得・一覧に適用する。 |
+| Gofer is trying them again now. | Goferが再試行を受け付けました。 | 再試行登録とワーカー通知後の表示。接続先での実行開始・成功を保証しない。後続の一括再試行見出しも受付・登録段階とし、I18N-027を参照。 |
+| Cancel / Cancelling mail sync / Cancelling Gmail repair / Cancelling... / Sync cancelled | 中止 / メールの同期を中止しています / Gmailの修復を中止しています / 中止処理中… / 同期を中止しました | 中止要求、終了前の処理中表示、完了を区別する。他領域のCancelには一律適用しない。 |
+| Could not cancel sync | 同期の中止要求の結果を確認できませんでした | 通信例外時もサーバーへの要求到達はあり得る。明確な失敗と結果未確認を区別し、I18N-029を参照。 |
+| Mail sync already running / Mail sync is already running / Another sync is already running. | メールの同期を実行中です / メールの同期を実行中です / 別の同期を実行中です。 | 実行中と別同期との競合を区別する。 |
+| Sync finished / Sync finished with issues / Sync cancelled / Sync could not start | 同期が終了しました / 同期に問題が発生し、終了しました / 同期を中止しました / 同期を開始できませんでした | 通常終了、問題を伴う終了、中止、開始失敗を区別する。問題を伴う終了は全成功やユーザーによる中止を意味しない。 |
+| {count} cancelled. / failed. / did not finish. | {count}アカウントの処理が中止されました。 / {count}アカウントの処理に失敗しました。 / {count}アカウントの処理が完了しませんでした。 | 通常のメール同期とGmail修復・全再同期の通常経路でアカウント単位。中止・失敗・スキップはdone／completedに含まれ、not_doneは総数との差で重複しない。user_imap_manual.go、sync.goのsyncAccountsWithOperation、app.jsを確認。従来内部関数への重複ID直接入力は排除が保証されず将来経路へ一般化しない。原文にない単位を補う場合はサーバー側の集計元まで確認する。 |
+| {count} operation(s) currently retained locally | ローカルに保持されている処理一覧：{count}項目 | MailOperationsList.Totalはlen(Groups)+len(Operations)。一覧項目数、要確認項目数、個々の再試行可能処理数、対象メール数を区別する。I18N-028参照。 |
+| Not scheduled | 日時未設定 | mailOperationTimeLabelのゼロ日時の共用表示。再試行予定時刻に限定せず個別問題番号は付けない。 |
+| Updates as work changes | 処理状況に応じて自動更新 | 操作一覧が状態変更に応じて更新される。 |
+
+設定保存とWorkerの再起動・反映失敗を区別する。UndoはGofer内の変更取り消しであり接続先での取り消し完了を意味しない。同期進捗情報がない状態と対象アカウントがない状態、メールボックスとアカウント、同期とGmail修復の共用通知を区別する。
+
+### 同期結果とIDLE設定
+
+| English / context | 日本語 | 適用条件 |
+| --- | --- | --- |
+| IMAP IDLE / IDLE folders | IMAP IDLE / IDLE監視対象のフォルダー | IDLEはIMAPの技術名称として維持し、一般的な待機状態と区別する。 |
+| Force sync, including IDLE folders. | すべてのアカウントを手動同期 | サイドバーの手動同期はIDLE監視対象も含む。定期同期とは対象が異なるため、操作名では技術的補足を省いても処理の違いを維持する。 |
+| Polled folders | 定期確認するフォルダー | IDLE監視対象を除外して定期的に確認する対象。 |
+| Sync complete / Mail synced / Mail sync partly finished | 同期が終了しました / メールの同期が完了しました / メールの同期に問題が発生し、終了しました | 総数なしのモード終了、正常完了、部分失敗を区別する。 |
+| Mail sync cancellation requested. / Stopping the foreground sync... / Cancelled | メール同期の中止要求を受け付けました。 / 実行中の同期を中止しています… / 中止済み | 中止要求受付、処理中、個別状態を区別し、受付を中止完了としない。 |
+| Skipped / {count} already running. | スキップ済み / {count}アカウントの処理をスキップしました。 | 同期無効や修復実行中など理由を限定しない。G0541の集計単位はアカウント数。失敗とスキップを併記する通知など関連未翻訳キーにも適用する。I18N-030参照。 |
+| save idle folders failed / restart idle watchers failed | IDLE監視対象のフォルダー設定を保存できませんでした / 設定は保存されましたが、IDLE監視を再開できませんでした | フォルダー設定の保存失敗と、保存後の再開に必要なアカウント取得失敗を区別する。前者でも同期間隔は先に保存され得る。 |
+| Mail sync started for 1 account. | 1件のアカウントでメール同期を開始しました。 | 1アカウントを対象とする同期開始の応答。 |
+
+## インポート・エクスポート・移行
+
+### Data import, export and migration
+
+| English / context | 日本語 | Usage |
+|---|---|---|
+| Import / Export | インポート / エクスポート | Actions for mail, rules or environment migration data. |
+| Imports / Exports | インポート一覧 / エクスポート一覧 | Mail import and export job list headings. |
+| Start import / Start export | インポートを開始 / エクスポートを開始 | Begin the selected operation. |
+| Upload and review / Review import | アップロードして内容を確認 / インポート内容を確認 | Distinguish upload, review, start and completion. |
+| Into account / Where the messages go | インポート先のアカウント / インポート先フォルダー | Distinguish destination account and folder. |
+| Don't import | インポートしない | Exclude a selected mail import source. |
+| Copy or move | コピーまたは移動 | Cross-account mail operation or mode. |
+| Folders and where they go | 移行元と移行先 | Folder mapping heading for both copy and move. |
+| Transfers (job list) / Could not list transfers | コピー・移動一覧 / コピー・移動の一覧を取得できませんでした | Cross-account job list heading and its retrieval error. |
+| Transfer (between accounts) | コピー・移動 / 移行 | Choose according to the operation; distinguish mail Forward「転送」. |
+| Keep both / Replace / Replace settings | 両方を残す / 置き換える / 設定を置き換える | Distinguish contact replacement from account settings replacement. |
+| Skip (import) | スキップ | Exclude an item during import; do not apply mechanically to skipping connection tests. |
+| In Gofer, same email / In Gofer, same name | Gofer内の同一メールアドレス / Gofer内の同じ名前 | Existing contact matched by email or name. |
+| In the profile (contact conflict) | インポート元のデータ | The import side of a contact comparison only. |
+| Already connected / Needs reconnecting | 接続済み / 再接続が必要 | Account connection states. |
+| Not available here | この環境では利用不可 | Provider sign-in unavailable in this Gofer environment; not a general translation. |
+| Go to Accounts | アカウント設定を開く | Open account settings after import. |
+
+Environment migration data includes preferences, accounts, signatures, mail rules and contacts. It excludes passwords and sign-in information and is distinct from mail content import and export. Explain the included data when「ユーザー設定」alone is insufficient. Profile means personal information「プロフィール」, the Gofer sign-in account「ユーザーアカウント」or environment migration data「ユーザー設定」according to context.
+
+Copy retains source messages. Distinguish ordinary move from moving with permanent source deletion, as specified in the mail terms. Keep both and Skip are shared conflict choices and must not be restricted to one item type. Contacts sharing an email address cannot both be kept. Align account settings replacement descriptions with the conditions for retaining credentials and existing mail. Importing settings does not complete account authentication or connection. Distinguish list headings from action buttons. Mail rule import and export follow the rules section above.
+
+#### profile import and mail migration results
+
+Profile／Profile fileは環境移行データの「ユーザー設定／ユーザー設定ファイル」とし、個人情報の「プロフィール」と区別する。プレビューの連絡先・署名・メールルール件数はファイル内の対象数であり、実行結果では連絡先の追加・置き換え・スキップ、署名の追加を別々に示す。署名名は先頭4件と「ほか{count}件」をリストとして連結する。
+
+コピー・移動の移行元と移行先、メールファイルのインポート先を区別し、Forwardの「転送」と混同しない。コピー済み・インポート済み・失敗・重複は個々のメールを「通」で数える。重複は移行先フォルダーのMessage-IDとの一致で判定し、処理中に保存したIDも対象となる。移動では重複も移行先に保存済みとして元メールの削除対象になり得る。一覧は「重複メール：{count}通」、通知は「移行先に同じメールが{count}通ありました。」とする。
+
+中止要求中は「中止処理中…」、中止済みは「コピーを中止しました／移動を中止しました」、エラーによる再開可能な未完了は「メールのコピーを完了できませんでした／メールの移動を完了できませんでした」と区別する。
+
+G0903「メールファイル{count}件」は独立したインポート元名とZIP内フォルダー名に続く名称に用いる。G1093「インポート元{count}件」は物理フォルダー数ではなく `len(data.Sources)` によるmbox、eml群、ZIP内フォルダー等のインポート元単位の数で、英語原文より実際の集計対象を優先する。後続の `transfer.import.summary` 翻訳時はこの句との自然な連結を構成する。
+
+#### mail export and shared counts
+
+メールのエクスポートでは、一覧取得失敗を「エクスポート一覧を取得できませんでした」、ダウンロード時のジョブ情報読み込み失敗を「エクスポート情報を読み込めませんでした」、機能利用不可を「メールのエクスポートを利用できません」とする。対象未選択時は「エクスポートするフォルダーを1つ以上選択してください。」と案内する。一覧取得エラーのアカウント一覧取得失敗との共用はI18N-036を参照。
+
+結果の「エクスポート済み：{count}通」「エクスポート失敗：{count}通」は書き出し成功数と個別失敗数を表し、本文がGoferに未保存のため除外された数とは区別する。共用メール件数「{count}通」は独立表示と進捗・概要・中止結果などの連結文言で使用する。エクスポートの中止済み状態は「中止済み」、エクスポート・インポート・コピー／移動の共用開始状態は「開始中…」、ダイアログ内容の読込中は「読み込み中…」とする。
+
+## 設定・外観・通知
+
+### Settings, security, administration
 
 | English | 日本語 | Usage |
 |---|---|---|
@@ -331,29 +708,7 @@ In the contacts activity filter, use「メール履歴」for Activity,「すべ�
 | Server | サーバー | Host providing protocol service. |
 | Timeout | タイムアウト | Maximum wait; do not translate as expiration. |
 
-## Dates, time, and counts
-
-| English | 日本語 | Usage |
-|---|---|---|
-| Time of day | 時刻 | Point in time, e.g. 15:04. |
-| Duration | 時間 / 所要時間 | Elapsed length. Include「分間」where natural and needed. |
-| Elapsed time | 経過時間 | Time since event; relative display uses「5分前」. |
-| Validity period | 有効期間 | How long a token/invitation remains valid. |
-| Expiration / expires | 有効期限 / 期限切れ | Deadline/state. |
-| Retry in | N分後に再試行 | Delay before another attempt. |
-| Every N minutes | N分ごと | Repeating cadence, not a clock time. |
-| Date / date range | 日付 / 日付範囲 | Calendar dates. |
-| Time range | 時刻範囲 | Clock times; distinguish from duration. |
-| Count | 件数 / 通 / 人 / 個 | Choose counter by the actual entity being counted. |
-| One / other plural forms | Same Japanese wording by default | Keep both catalog keys and test counts and grammar in context. |
-| 12-hour / 24-hour clock | 12時間制 / 24時間制 | Honor the saved user setting. Use 午前・午後 naturally for 12-hour display. |
-| Relative date | 相対日付 | Today/yesterday and user-local date display. |
-
-## Keep in English
-
-Product, protocol, and standard names: Gofer, Gmail, Outlook, iCloud, IMAP, SMTP, JMAP, CalDAV, CardDAV, OAuth, Web Push, Passkey when used as a branded feature name. Do not translate code, URLs, host names, protocol identifiers, account/provider names, or external setting labels when exact matching is needed. User-facing visual style names use the Japanese terms above; keep internal identifiers, CSS classes, setting values and theme IDs unchanged.
-
-## Color names
+### Color names
 
 Use these names consistently for folder icon colors, theme presets and compose colors. Gray and Slate are distinct. Violet and Purple both use「紫」in the current UI; reconsider if they must be distinguished within the same set of choices.
 
@@ -373,50 +728,47 @@ Use these names consistently for folder icon colors, theme presets and compose c
 | Purple | 紫 | Compose color. |
 | Yellow | 黄 | Compose color. |
 
-## Service setup and network
+### 中間実機検証後の表示上の確定訳
 
-| English | 日本語 | Usage |
+| English / context | 日本語 | Usage |
 |---|---|---|
-| Client ID | クライアントID | OAuth or external service setup field. |
-| Client Secret | クライアントシークレット | OAuth client credential. |
-| Redirect URI | リダイレクトURI | Exact callback value configured at the external provider. Preserve the URI itself. |
-| Access Token | アクセストークン | Credential granting access to an API. |
-| Refresh Token | リフレッシュトークン | Credential used to renew an access token. |
-| IMAP Host | IMAPホスト | Incoming IMAP server host field. |
-| SMTP Host | SMTPホスト | Outgoing mail server host field. |
-| Connect through proxy / Connection route | 接続経路 | Selector for the default route, a direct connection, or a registered proxy. |
-| Connect through a proxy | プロキシを経由して接続 | Accessible name of the switch that enables a proxy connection. |
-| Send through | 送信方法 | Selection of the sending route for a sender identity. |
-| Another SMTP server | 別のSMTPサーバーを使用 | Option to use a sender identity's own SMTP server. |
-| Encryption | 暗号化方式 | Selection of a transport mode such as TLS, STARTTLS, or unencrypted. |
-| Connection test / Test | 接続テスト | Action that checks whether a server or account can connect. |
-| Test again | 再テスト | Runs the connection test again. |
-| Add anyway / Create anyway / Save anyway | 追加を続行 / 作成を続行 / 保存を続行 | Continue the respective action after a connection test fails. For an action proceeding despite an error or warning, prefer「続行」when appropriate. |
-| Skip test | 接続テストを省略 | Proceed without waiting for the connection test result; distinguish this from continuing after failure. |
-| Add Email / Add email | メール機能を追加 | Add the mail service to an existing account; distinguish this from adding a message or email address. |
-| Incoming Mail / Sending Mail | 受信設定 / 送信設定 | Section headings for IMAP and SMTP connection settings, respectively; apply by context. |
-| Test and create | 接続テストの後に追加 | Shared step heading for creating an account and adding mail to an existing account. |
-| Test and save | 接続テストの後に保存 | Connection wizard step heading for saving settings. |
-| Check the connection | 接続を確認 | Supporting text for a wizard step, not necessarily the action that runs a connection test. |
-| Repair and Full Resync | 修復と全再同期 | Gmail repair and full resync; do not imply that every message is fetched again. |
-| Retry | 再試行 | Use for directly rerunning an operation. |
-| Try Again | アカウント設定に戻る | For `settings.account.try_again`, which returns to account settings; describe the destination when an action navigates rather than retries. |
-| STARTTLS | STARTTLS | Protocol command/mode. Preserve capitalization. |
-| Reverse Proxy | リバースプロキシ | Proxy in front of Gofer. |
-| Rate Limit | レート制限 | Limit on request frequency. |
-| Endpoint | エンドポイント | Specific protocol/service address. Preserve URI or host value. |
-| Log Level | ログレベル | Logging verbosity setting. |
+| Selected calendars | 同期するカレンダー | 同期対象の選択。表示対象との区別を保つ。 |
+| Final status / Current run provider activity | 結果 / プロバイダー別の実行結果 | プロフィール画像診断の絞り込み項目／現在または直近の実行結果。 |
+| No reading pane / Infinite scroll | 分割なし / 自動読み込み | それぞれ画面配置とスクロール方式の選択肢。Reading pane一般の確定訳は「メール閲覧領域」を維持する。 |
+| Test and save / Test and create | 接続テストと保存 / 接続テストと追加 | 接続ウィザードの工程名。 |
 
-When a successful connection test still requires the user to confirm adding,
-creating, or saving, do not imply that the operation happens automatically.
-Apply these terms by function and UI role, not mechanically to every key with
-the same English text.
-| Local sign-in | ローカルサインイン | Authentication to a Gofer account with its local identifier and credentials. Source keys `security.local.title`, `security.local.identifier`, `security.local.description`. |
-| Application sign-in | 外部サービスでのサインイン | External identities used to sign in to Gofer, distinct from connecting a mailbox. |
+### 外観・署名・通知と接続設定
 
-“Local sign-in” and “Application sign-in” name different authentication paths. The former uses Gofer's local account identifier and password/passkey. The latter uses an external identity provider. Keep the distinction explicit in headings and descriptions.
+| English / context | 日本語 | 適用条件 |
+| --- | --- | --- |
+| Loading / saving appearance | 外観設定を読み込み中… / 外観設定を保存できませんでした。もう一度お試しください。 | フォルダー・ビュー・タグの外観設定の読み込みと保存を区別する。 |
+| Save assignments / save signature | アカウントへの署名の割り当てを保存 / 署名を保存 | アカウントへの割り当てと署名自体の保存を区別する。削除後は使用中のアカウントで自動挿入されなくなる。 |
+| Signature total | 署名：{count}件 | 共用署名一覧の件数を簡潔に表示する。 |
+| CardDAV / JMAP address books | CardDAVのアドレス帳 / JMAPのアドレス帳 | 個別のアドレス帳が対象。CardDAVの検出準備・検出失敗とJMAPの検索中を区別する。 |
+| Web Push / push subscription | Web Push通知 / プッシュ通知の購読情報 | 通知の有効化と購読情報の保存を区別する。 |
+| Test notification sent / failed | テスト通知を送信しました / テスト通知の送信失敗 | 送信と受信を区別する。送信前の設定保存失敗でも失敗見出しが共用される現状はI18N-032参照。 |
+| Passkey registration / creation / saving | パスキーの登録開始 / パスキーの作成 / パスキーの保存 | 登録開始、端末での作成、作成後の保存を処理段階に応じて区別する。 |
+| Invalid color / invalid choice | 無効な設定値 / 選択した設定が無効です | 前者は色設定の検証表示、後者は通知設定の選択値エラー。前者のアカウントID未取得時の到達は後続確認。 |
+| Finishing Microsoft sign-in | 最終処理中… | 認証完了後、リダイレクト前の表示。 |
 
-## Setup and authentication terminology
+### 外観と設定の状態表示
+
+| English / context | 日本語 | 適用条件 |
+| --- | --- | --- |
+| Failed / Save failed / Saved / Saving / Saving… / Success | 失敗 / 保存に失敗しました / 保存済み / 保存中 / 保存中… / 成功 | 複数の設定・色・署名で共用する状態表示。特定機能に限定しない。 |
+| Colors changed | 色の変更：{count}項目 | ライト・ダーク両モードの上書き項目数の合計。同一項目でも両モードにあれば2項目。 |
+| Invalid appearance / folder appearance | 外観設定が無効です。 | フォルダー・ビュー・タグの共用入力検証。対象別の読み込み・保存失敗には対象名を付ける。 |
+| Invalid JSON / invalid settings | JSONの形式が不正です / 選択した設定が無効です | JSON解析と設定値の検証を区別する。 |
+| Translation request is too large | 翻訳リクエストがサイズ制限を超えています | 翻訳要求のサイズ制限。翻訳対象のメール本文のサイズとは区別する。 |
+| Express has no dark mode | エクスプレススタイルではダークモードを利用できません | 表示スタイルとカラーモードを区別する。 |
+| Theme base | ここで選択したモードがすべての外観設定のベースになります。 | カスタムテーマのライト・ダークのベースモードと後続設定の関係。 |
+| Heading font weight | タイトルや件名に使用する見出し用フォントの文字の太さ | フォントの種類ではなく文字の太さを調整する。 |
+| Translate action / translation service | メール本文の表示領域に翻訳ボタンを表示します。 / GoogleのWeb翻訳サービス | 本文の右横や本文データ内に限定せず、内部接続先は利用者向けにサービスとする。 |
+| Email-link registration | メールリンクの登録を要求しました / メールリンクの登録を要求できませんでした | ブラウザーへの要求、ブラウザーでの承認、メールリンク経由の確認を区別する。要求だけでは登録完了を確認できない。 |
+
+## 認証・セキュリティ
+
+### Setup and authentication terminology
 
 | English / concept | 日本語 | Usage |
 |---|---|---|
@@ -444,7 +796,7 @@ the same English text.
 
 In setup and recovery flows, translate the user-visible result rather than internal implementation terminology when that preserves the same condition. Name session invalidation and one-time code limits explicitly when they affect the user.
 
-## Security history and authentication management
+### Security history and authentication management
 
 | English / context | 日本語 | Usage |
 |---|---|---|
@@ -473,46 +825,17 @@ In setup and recovery flows, translate the user-visible result rather than inter
 | Replacement authenticator manual setup key | 再設定用の2段階認証アプリの手動設定用キー | Accessible name for the replacement authenticator's key. |
 | Verify the new / replacement authenticator | 新しい2段階認証アプリを確認 | The same wording can describe verifying either new or replacement setup. Enrollment, replacement and disabling have different effects on credentials, sessions and recovery codes. |
 
-
-## Mail synchronization and background work
-
-| English / context | 日本語 | Usage |
-|---|---|---|
-| Regular sync | 通常の同期 | Ordinary mail synchronization, distinct from Gmail repair and full resync. |
-| Background mail work | バックグラウンドメール処理 | Heading for retained background mail work. |
-| Mail operations / Mail operation | メールの処理 | 設定見出し・種別の代替名のほか、通知、エラー、状態取得、処理一覧にも適用する。一般的なユーザー操作に一律適用しない。 |
-| Mark folder as read / Mark a folder as read | フォルダー内をすべて既読にする | Bulk action on the messages in a folder. |
-| Next try | 次回再試行日時 | Next retry time in operation details. |
-| Retry now | 今すぐ再試行 | Schedule a failed operation to retry. |
-| Reconcile now | 処理結果を確認 | Check an uncertain operation's existing result on the remote server; continue with required work such as saving if needed. Not read-only, ordinary synchronization, a simple retry, resending mail, or Gmail repair. |
-| Sent copy | 送信済みメールの保存 | Filing a copy in Sent after sending, distinct from sending the message. |
-| Undo in Gofer | Gofer内で取り消す | Undo a parked local change in Gofer, not an action already performed on the remote server. |
-| Queued (sync target) | 順番待ち | A sync target awaiting its turn. |
-| Queued (background operation) | 実行待ち | Background mail work awaiting execution. |
-| Queued (operation details) | 登録日時 | Time the operation was queued; a timestamp field, not its state. |
-| Queued (outgoing mail) | 送信待ち | Existing outgoing-message status. |
-| Skipped (sync progress) | スキップ済み | 共用状態表示。同期無効や修復実行中など、スキップ理由を限定しない。I18N-030参照。 |
-| Waiting | 待機中 | A waiting status; retain the specific operation context. |
-| Account Sync Mode | アカウントの同期方式 | Account-level synchronization methods and targets; distinct from Sync interval「同期間隔」. |
-| Real-time | リアルタイム | IMAP IDLE folder synchronization area. |
-| Unified tags | 統合タグ | Aggregate and manage the display of same-named labels across accounts; does not merge or modify the account-specific labels themselves. |
-| Choose a Sent folder | 送信済み用のフォルダーを選択 | Link to choose the account's Sent folder; preserve Folder「フォルダー」. |
-
-## Outlook webhook notification status
+### Security event and access wording
 
 | English / context | 日本語 | Usage |
 |---|---|---|
-| Not working | 動作異常 | Webhook subscription failure, including initial subscription failure, not only a previously working service stopping. |
-| Working | 正常に動作中 | Required webhook subscriptions are working. |
-| Starting | 準備中 | Webhook subscription setup is pending. |
-| Why webhook notifications aren't working | Webhook通知が動作していない理由 | Accessible name for the failure-reason control. |
-| Why webhook notifications are unavailable | Webhook通知を利用できない理由 | Accessible name for the unavailable-configuration reason control. |
-| Scheduled checks | 定期確認 | Outlook account's alternative to webhook notifications. |
-| Webhook notifications | Webhook通知 | Outlook account notification option. |
+| Setup token verified / Setup verification failed | セットアップトークンを確認 / セットアップトークンの確認に失敗 | 利用者向けセキュリティイベントの成功・失敗。初期設定の完了とは別。 |
+| Administrator access lost / Could not verify administrator access | 管理者権限が失われました / 管理者権限を確認できませんでした | 権限の喪失とアクセス確認の失敗を区別し、追加本人確認そのものの失敗と混同しない。 |
+| Security activity / Security activity completed or failed | セキュリティの履歴 / セキュリティに関する処理の完了・失敗 | 履歴画面と、個々のセキュリティ関連処理の成否を区別する。 |
 
-Apply Working / Not working wording to webhook or similar system operating states, not indiscriminately to other contexts. Test connection remains「接続テスト」; in Outlook webhook settings it tests Microsoft's reachability to Gofer's notification URL by creating subscriptions.
+## 管理・診断
 
-## Administration: accounts, history and diagnostics
+### Administration: accounts, history and diagnostics
 
 | English / context | 日本語 | Usage |
 |---|---|---|
@@ -536,7 +859,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Domain brand fallback / Website icon fallback | ドメインブランドによる代替 / Webサイトのアイコンによる代替 | Avatar provider roles for BIMI and the website icon. |
 | Primary hash lookup / Open hash fallback | 優先ハッシュ検索 / オープンなハッシュ検索による代替 | Avatar provider roles for Gravatar and Libravatar respectively. |
 
-## Administration: users, groups and sessions
+### Administration: users, groups and sessions
 
 | English / context | 日本語 | Usage |
 |---|---|---|
@@ -551,7 +874,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Changed / Will change / Left out | 変更済みのユーザー / 変更対象のユーザー / 対象外のユーザー | The bulk-action result, preview target and excluded people respectively. |
 | Change (user bulk actions) | 一括操作 | Opens the menu of actions on selected users. |
 
-## P7-A11-3 確定用語の補足
+### 確定用語の補足
 
 | English / context | 日本語 | Usage |
 |---|---|---|
@@ -565,7 +888,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 
 既存確定訳との一時的な不整合や個別修正候補は、承認を得るまで保持し、後続修正候補として記録する。
 
-### 承認済み確定訳の具体例
+#### 承認済み確定訳の具体例
 
 | 英語原文・用途 | 確定訳 | 用途・適用条件 |
 |---|---|---|
@@ -597,7 +920,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Require two-factor / Remove two-factor requirement（個別要件・一括操作） | 2要素認証を必須にする / 2要素認証の必須設定を解除 | 一括操作の個別要件。解除は認証情報の削除ではなく、全体要件は残り得る。 |
 | Two-factor / Still to set up two-factor（G105・G489） | 2段階認証 / 2段階認証の設定待ち | 複数の認証要件を扱う共通表示と未充足者のフィルター。現行訳維持を承認済み。 |
 
-### P7B-23: user and group administration
+#### user and group administration
 
 招待トークンの再発行は既存の未使用招待を無効化し、新しいトークンを発行する。G0059は「招待トークンを再発行しますか？」。G0060は使用可能な記号を「 . _ - 」と直接示す。実際のユーザー名は前後の空白を除いて3〜32文字の半角英数字・これらの記号で、先頭と末尾は半角英数字に限る。現行英語原文と承認済み日本語案内は位置条件を記載しないため、製品側の改善候補I18N-039として管理する。
 
@@ -607,7 +930,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 
 件数は文脈に応じて「グループ{count}件」「{count}人」（メンバー）、「ユーザー{count}人」「{count}人選択中」「パスキー{count}件」「残り{count}個」（未使用・未無効化のリカバリーコード）、「セッション{count}件を無効化」とする。単数・複数キーではそれぞれの原文の数値・プレースホルダーを維持する。
 
-### P7B-24: administration settings and history
+#### administration settings and history
 
 セキュリティの履歴はサインイン・セキュリティイベントを、管理者操作履歴は管理機能の操作・システム処理の記録を指す。機能名・見出しには「管理者操作履歴」、空状態の説明文には「管理者操作の履歴はまだありません。」を用いる。両履歴画面で共用するページ移動用アクセシブル名は「履歴のページ移動」。英語原文の共用範囲の問題と支援技術による未確認事項はI18N-010を参照。
 
@@ -619,7 +942,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 
 管理者アカウントはGofer一般ユーザーのアカウントと区別する。管理者専用画面、管理者権限が必要なエラー、管理者セッションの確認失敗も区別する。全体方針は「サインイン時の2段階認証」、個別要件は「2要素認証」の既存方針に従う。履歴へのアクセス確認失敗と履歴読込失敗は両履歴画面で共用し、保存設定取得失敗にも後者を使う実装上の制約はI18N-044を参照。
 
-## Administration: mail security
+### Administration: mail security
 
 | English / context | 日本語 | Usage |
 |---|---|---|
@@ -635,7 +958,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Security exceptions | セキュリティ例外 | 通常は禁止されている通信・接続を管理者が指定条件に限って許可する設定で、プログラム上の例外処理とは異なる。HTTP自動検出、暗号化されていない通信、プライベート接続先は別々の例外。承認は許可リストへの登録を意味しない。revokeは「取り消す」とし、許可リストへの登録・削除と区別する。 |
 | Exact host | ホスト（完全一致） | 例外と外部接続用プロキシの共用入力欄。例外ではホストの完全一致条件を保持する。 |
 
-## Administration: avatar and contact diagnostics
+### Administration: avatar and contact diagnostics
 
 | English / context | 日本語 | Usage |
 |---|---|---|
@@ -661,7 +984,7 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Contact Sync Queued | 連絡先の同期待ち | 連絡先同期の履歴イベント。他のQueued関連の既存確定訳には一律適用しない。 |
 | Observed contacts / Suppressed contacts | 自動検出した連絡先 / 自動登録を禁止した連絡先 | メール等から自動検出した連絡先と、削除後の自動登録を禁止した連絡先の数。 |
 
-## Administration: label and mail operation diagnostics
+### Administration: label and mail operation diagnostics
 
 | English / context | 日本語 | Usage |
 |---|---|---|
@@ -679,312 +1002,3 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Active（メール処理） | 待機中・処理中 | 両状態の合計を示す場合は処理中だけを表す訳にしない。 |
 | Oldest pending | 未処理操作の最長経過時間 | 対象となる未完了操作の最古のcreated_atからの経過。待機だけでなく処理中・失敗・結果不明等も含み、処理できず保留された操作は除外する。 |
 | Messages in no folder pruned | フォルダー未所属メールの削除数 | どのフォルダーにも所属しないメール自体の削除数。フォルダーや処理記録の削除ではない。Prunedは保持期間整理における削除対象を明確にする。 |
-
-## P7-A12: calendar mail, connection checks and session history
-
-| English / context | 日本語 | Usage |
-|---|---|---|
-| Microsoft Teams meeting | Microsoft Teams会議 | 予定のオンライン会議の参加先がTeamsの場合の表示名。 |
-| Event / Invitation / Invitation response / Cancelled event | 予定 / 招待 / 招待への回答 / 取り消された予定 | メール内の予定カードの種類。Invitation responseはiCalendar METHOD:REPLYに基づく共用種別名で、送受信方向を判定せず通常表示・スレッド表示に使う方向別方針の例外。送信済みメールにも適用され得るが実表示は未確認。管理操作のイベントとは別。 |
-| Add to calendar / Update in calendar / Remove from calendar | カレンダーに追加 / カレンダーの予定を更新 / カレンダーから削除 | 招待メールから対象の予定をカレンダーに追加・更新・削除する操作。削除は取消通知に対応する既存予定に対する操作。 |
-| Untitled event | 無題の予定 | 予定カードの件名がない場合の代替名。 |
-| Gmail API mail access / Microsoft Graph mail | Gmail APIによるメールアクセス / Microsoft Graphによるメールアクセス | 接続確認の対象名。成功時は別の成功メッセージを表示し、この対象名だけで接続成功を意味しない。 |
-| Authenticator app / Existing sign-in | 認証アプリ / 既存のサインイン | セッション履歴のサインイン方法。後者は方法が旧形式など個別に識別されない場合の表示。 |
-| Legacy assurance | 旧形式の認証 | セッション履歴の旧形式等の認証状態。サインイン方法の「既存のサインイン」と別の項目。 |
-| Passkey with PIN or biometrics | PINまたは生体認証を使ったパスキー | PINまたは生体認証を伴うパスキーによる認証状態。 |
-| With / without authenticator app | 認証アプリ使用 / 認証アプリ不使用 | セッション履歴のTOTP使用有無に対応する認証状態。認証要素数一般やパスキーのPIN・生体認証とは区別する。 |
-| Unknown browser or device | 不明なブラウザーまたはデバイス | セッションの利用元を示す情報がない場合の代替表示。 |
-
-## 中間実機検証後の表示上の確定訳
-
-| English / context | 日本語 | Usage |
-|---|---|---|
-| Selected calendars | 同期するカレンダー | 同期対象の選択。表示対象との区別を保つ。 |
-| Final status / Current run provider activity | 結果 / プロバイダー別の実行結果 | プロフィール画像診断の絞り込み項目／現在または直近の実行結果。 |
-| No reading pane / Infinite scroll | 分割なし / 自動読み込み | それぞれ画面配置とスクロール方式の選択肢。Reading pane一般の確定訳は「メール閲覧領域」を維持する。 |
-| Test and save / Test and create | 接続テストと保存 / 接続テストと追加 | 接続ウィザードの工程名。 |
-
-
-## P7B-01: folder assignments and icon styles
-
-| English / context | 日本語 | Usage |
-|---|---|---|
-| Folder roles | フォルダーの割り当て | IMAPアカウントで送信済み・下書き・ゴミ箱・迷惑メール・アーカイブ等に使用するフォルダーを指定する設定画面。 |
-| Folder role errors / individual role | フォルダーへの割り当て / 用途 | エラーでは「フォルダーへの割り当て」を使い、個々のroleは文脈に応じて「用途」と表現する。 |
-| Chosen by you. | 手動で指定済み | 自動検出との対比を示す状態表示。 |
-| Always the server's INBOX. | サーバーのINBOXに固定されています。 | IMAPの変更できない受信トレイの設定。 |
-| Outlined / Filled | 縁取り / 塗りつぶし | アイコンスタイルの選択肢と関連エラーに適用し、Outlinedに「輪郭線」を使わない。フォルダーおよびビューの外観設定で共用される。 |
-
-`internal/views/folder_appearance.templ:58` は `appearance.outlined` と `appearance.filled` を直接参照する。未翻訳の `server.error.choose_an_outlined_or_filled_icon_style_2` にも後続翻訳時に同じ用語を適用する。
-
-## P7B-02: mail error messages
-
-| English / context | 日本語 | Usage |
-|---|---|---|
-| message body is empty | メールの本文がありません | 本文翻訳の元になるテキストを取得できない場合にも発生する。画像のみのHTML等では本文データが存在しても発生し得るが、実際の発生は未確認。原文の意味を保持してこの訳を維持する。 |
-| message body unavailable | メールの本文を取得できません | 本文の取得・利用ができないエラー。本文がない状態と区別する。 |
-| failed to load message | メールを読み込めませんでした | メール情報の取得失敗。使用先を特定の操作に限定しない。 |
-| gmail message not found / outlook message not found | Gmailでメールが見つかりません / Outlookでメールが見つかりません | 各プロバイダーでのメール検索結果が空、または結果のIDがない場合等に使う。 |
-| missing message / no messages selected | メールが指定されていません / メールが選択されていません | 必要なメール指定の不足と操作対象の未選択を区別し、不存在を推測しない。 |
-| missing id | IDが指定されていません | 必須IDの指定不足。共用文言のためIDの種類を限定しない。 |
-| store failed / update failed | 保存できませんでした / 更新できませんでした | 保存と更新を区別し、共用文言の対象・失敗原因を特定操作に限定しない。 |
-
-「メールの本文」は今回の利用者向けエラーで採用した表現であり、見出し・設定項目等の既存「メール本文」を一律に変更しない。後続の `server.error.message_html_has_no_translatable_text` はHTMLに翻訳可能なテキストがないことを表し、本文がない／取得できない状態と区別する。既存確定訳への遡及変更は行わない。
-
-## P7B-03: account deletion, discovery and connection
-
-| English / context | 日本語 | Usage |
-|---|---|---|
-| Starting… | 処理中… | 今回のアカウント削除要求の送信中。ほかのStartingに一律適用しない。 |
-| Deleting account… / Deleting… / Deleting | アカウントを削除中… / 削除中… / 削除中 | 受付後の非同期削除の通知・処理中表示・状態表示。 |
-| Account deleted / Could not delete account | アカウントを削除しました / アカウントを削除できませんでした | 削除完了の確認後／削除要求失敗時の通知。受付と完了を区別する。 |
-| IMAP capability probe succeeded. / SMTP EHLO probe succeeded. | IMAPサーバーの応答を確認しました。 / SMTPサーバーの応答を確認しました。 | 自動検出のCAPABILITY／EHLO応答確認。利用者に分かりやすくコマンド名を省略したもので、認証や送受信を含む接続テスト成功とは別。 |
-| Connection successful / Connection failed | 接続に成功しました / 接続に失敗しました | 接続テストの成功／失敗。 |
-| Test could not be completed / No result returned | 接続テストを完了できませんでした / 接続テストの結果を取得できませんでした | 結果全体を取得できない場合／対象サービスの結果がない場合。 |
-| Could not test the connection. / Testing connection… | 接続テストを実行できませんでした。 / 接続テスト中… | テスト要求の失敗／実行中。 |
-| Saved; type to replace | 保存済み。変更する場合は入力してください。 | 差出人情報の保存済みSMTPパスワード欄のプレースホルダー。 |
-| enter the SMTP server | SMTPサーバーを指定してください | SMTPホストが空の場合と独自SMTPサーバーが未指定の場合。 |
-| server host is required | サーバーのホストを指定してください | 複数の接続・セキュリティ処理でのホスト必須検証。 |
-| choose a valid hex color | 有効なカラーコードを指定してください | 16進数形式のカラーコードの検証。 |
-| invalid form | フォームデータが無効です | 共用フォーム解析エラー。`server.error.invalid_form_data` と統一。 |
-| too many accounts | アカウント数の上限を超えています | 同期設定で更新対象が256を超えた場合等。Gofer全体の登録可能数の上限と混同しない。 |
-| account saved; synchronization could not be started / restarted | アカウントは保存されましたが、同期を開始できませんでした / アカウントは保存されましたが、同期を再開できませんでした | 設定保存成功と同期開始／再開の失敗を区別する。 |
-| mailbox OAuth is not configured / mailbox OAuth is unavailable / unsupported oauth provider | メールアカウントのOAuthが設定されていません / メールアカウントのOAuthを利用できません / 対応していないOAuthプロバイダーです | 未設定、利用不可、非対応を区別し、連絡先・カレンダーを含む共用先でも成立させる。 |
-| No further identities yet. / Used for new messages / Uses the account's signature | 追加の差出人情報はありません。 / 新規メールに使用 / アカウントの署名を使用 | 追加差出人の一覧、既定状態、アカウント署名の利用状態。 |
-| No proxies are saved yet. / Saved. The account is reconnecting. | 保存済みのプロキシはありません。 / 保存しました。アカウントを再接続しています。 | 接続経路のプロキシ設定。保存後の再接続表示は実際の開始を保証するか後続確認。 |
-
-後続のSTARTTLS関連文言ではTLSハンドシェイクと暗号化後の確認という固有の意味を保持する。既存確定訳には遡及適用しない。
-
-## P7B-04: account services and connection tests
-
-以下は当時の確定訳の記録。Contactsの機能・サービス名には上記の新方針を適用し、既存辞書の見直しは最終段階の横断監査で行う。
-
-| English / context | 日本語 | Usage |
-|---|---|---|
-| Connection successful | 接続に成功しました | 通常の接続テストの成功。P7B-03の自動検出時のサーバー応答確認とは区別する。 |
-| Gmail API mail access successful | Gmail APIによるメールアクセスに成功しました | Gmail APIによるメールアクセスの確認成功。 |
-| Microsoft Graph mail access successful | Microsoft Graphによるメールアクセスに成功しました | Microsoft Graphによるメールアクセスの確認成功。 |
-| Checking incoming mail access… / Checking outgoing mail delivery… | 受信サーバーへの接続を確認中… / 送信サーバーへの接続を確認中… | IMAP／SMTPの接続・認証確認中の表示。 |
-| Google auth is not configured / Google OAuth is not configured | Google認証が設定されていません / Google OAuthが設定されていません | 各使用箇所における認証・OAuthの未設定。 |
-| Microsoft OAuth is not configured | Microsoft OAuthが設定されていません | Microsoft OAuthの未設定。 |
-| Shows events from the selected provider calendars. | 接続したサービスのカレンダーから、選択したカレンダーの予定を表示します。 | Gofer側で選択したカレンダーの予定を表示する。 |
-| Syncs provider contacts into Gofer. | 接続したサービスの連絡先をGoferに同期します。 | 接続したサービスからGoferへの同期。 |
-| Calendar not configured. / Contacts not configured. | カレンダーは設定されていません。 / 連絡先は設定されていません。 | 各サービスの未設定。 |
-| Not used for contacts. | 連絡先には使用していません。 | 連絡先の同期が有効でない状態を未設定と区別する。 |
-| Use Edit to enable/disable services. | 「編集」からサービスを有効または無効にできます。 | サービスの編集操作の案内。 |
-| Nothing changes until you add the email. | メール機能を追加するまでは変更されません。 | 既存アカウントにメール機能を追加するウィザード。 |
-| JMAP session URL is required | JMAPセッションURLが必要です | JMAPセッションURLの必須入力。通常のホスト指定と区別する。 |
-| Leave blank to use the email address. | 空欄の場合はメールアドレスを使用します。 | JMAPユーザー名の入力案内。 |
-| webmail account is not available | 一般ユーザーのアカウントを利用できません | Gofer一般ユーザーのアカウントに関する共用エラー。接続先メールアカウントと区別する。 |
-
-Gmail APIのプロフィール取得、Microsoft Graphのメールフォルダー取得、IMAP／SMTPの接続・認証確認は、実際のメール送受信や配送完了を保証しない。Providerは技術名称やプロバイダー別診断では「プロバイダー」を維持し、接続済み外部サービスについての利用者向け説明では文脈に応じて「接続したサービス」を採用する。「接続先の連絡先」のような語感の重複は避ける。既存の「プロバイダー」「接続先」等の確定訳に一律に遡及適用しない。
-
-## P7B-05: contacts, Trash and import
-
-| English / context | 日本語 | Usage |
-|---|---|---|
-| Observed contacts / Suppressed contacts | 自動検出した連絡先 / 自動登録を禁止した連絡先 | メール等からの検出・登録と、削除後の自動登録の禁止を区別する。 |
-| Clear suppressed contact | 自動登録の禁止を解除 | 禁止記録を解除する操作。連絡先本体の削除や即時復元ではない。 |
-| In the Trash | ゴミ箱内 | 連絡先がゴミ箱にある状態。 |
-| Deleting contacts…（完全削除） / Moving contacts to the Trash… | 連絡先を完全削除中… / 連絡先をゴミ箱に移動中… | 完全削除とゴミ箱への移動の処理中表示。 |
-| Couldn't empty the Trash / Empty the Trash? / Couldn't restore | ゴミ箱を空にできませんでした / ゴミ箱を空にしますか？ / 復元できませんでした | ゴミ箱を空にする失敗・事前確認・復元失敗を区別する。 |
-| Choose another place for the contact. | 連絡先を保存する場所を選び直してください。 | 保存場所はGofer Local、接続したサービスのアカウント、アドレス帳を含み、特定の接続先に限定しない。「連絡先の保存先」という語感上の重複を避ける。 |
-| Checking the file… / Saving contacts… / Writing to the accounts… / Importing… | ファイルを確認中… / 連絡先を保存中… / アカウントに保存中… / インポート中… | ファイル検証、Goferへの保存、接続先アカウントへの保存、インポート実行中を区別する。 |
-| No new contacts to import | 新規インポート対象の連絡先はありません | 既存項目をスキップし、新規追加・更新がない結果。 |
-| failed to render vCard | vCardを生成できませんでした | エクスポートするvCardの生成失敗。 |
-| Invalid vCard import / invalid vCard import | vCardのインポート要求が不正です | 前者はmultipartフォームの解析失敗。ファイル形式自体の不正とは限らない。後者は別表記として統一し、直接生成元は未確認。 |
-| Missing vCard file / missing vCard file | vCardファイルが指定されていません | vCardファイル未指定の別表記。 |
-| {count} contacts deleted forever / moved to Trash / restored | 連絡先を{count}件完全に削除しました / 連絡先を{count}件ゴミ箱に移動しました / 連絡先を{count}件復元しました | 件数と操作結果を区別。単数・複数キーとも同じ日本語で{count}を保持する。 |
-| {count} contacts imported / updated | 連絡先を{count}件インポートしました / 連絡先を{count}件更新しました | 新規追加と既存連絡先の更新を区別し、単数・複数キーで{count}を保持する。 |
-
-機能名称・見出し・操作名には「自動登録の禁止」を使用する。メール等から連絡先を自動検出・登録する機能で、削除した連絡先が同じアドレスからの後続メールによって再び自動登録されることを防ぐ。自動検出自体を停止する意味ではない。機能説明では「削除した連絡先が再び自動登録されることを防ぐ」と説明し、「自動再登録」は用語として採用しない。後続の settings.contacts.no_recreate_*、settings.contacts.suppressed_*、禁止解除の説明文にも適用する。
-
-ゴミ箱への移動、完全削除、復元と各処理中・成功・失敗を区別する。ゴミ箱移動では接続先のコピーも削除対象となり、復元時は接続先への書き戻しが行われ得る。復元表示をすべての接続先への保存完了と同一視しない。インポートの新規追加・既存連絡先の更新・スキップ・接続先への保存失敗も区別し、インポート件数を全接続先への保存成功と同一視しない。
-
-## P7B-06: contact synchronization and candidates
-
-以下は当時の確定訳の記録。Contactsの機能・サービス名には上記の新方針を適用し、既存辞書の見直しは最終段階の横断監査で行う。
-
-| English / context | 日本語 | Usage |
-|---|---|---|
-| Multiple values found / No conflicting values found | 複数の候補が見つかりました / 競合する候補は見つかりませんでした | 連絡先の項目について複数の候補がある情報表示／同期設定で選択が必要な相違がない状態。複数候補を必須の競合解決と同一視しない。 |
-| Conflict review | 競合する候補の確認 | 選択した連絡先の各項目の候補を比較・選択する画面。連絡先そのものの検索候補とは区別する。一般利用者向けの項目比較・選択では文脈に応じて「候補」を使い、技術的なデータ値を含むすべてのValueに機械的に適用しない。 |
-| Sync target / Searching sync locations / Could not search sync locations. | 同期先 / 同期する場所で連絡先を検索中 / 同期する場所で連絡先を検索できませんでした。 | 既存の「同期先」を維持する。「同期先」と「連絡先」の併記で語感上の重複が生じる場合は文脈に応じ「同期する場所」とする。P7B-04・05の重複を避ける判断に従う。 |
-| Account search failed | アカウント内の連絡先検索に失敗しました | 同期する場所そのものでなく、そこに登録された連絡先候補の検索失敗。検索対象はアカウント単位・アドレス帳単位を含み、今回の検索ではGofer Localとメイン保存場所を除外する。 |
-| Queued / Pending（連絡先同期状態） | 同期の実行待ち | 今回の連絡先同期の状態表示。サーバー描画とJavaScript描画で統一する。 |
-| Idle / Syncing / Synced / Sync failed | 待機中 / 同期中 / 同期済み / 同期失敗 | 個々の連絡先の同期処理状態。設定の有効・無効とは区別する。 |
-| Sync updated | 同期状態の更新日時 | 最新の同期処理の更新日時であり、最終同期成功日時とは限らない。 |
-| Enabled · Paused | 有効・一時停止中 | Gofer Sync設定は有効だが、同期先で削除された連絡先の対応を待っている状態。 |
-| Remove from these places? | これらの同期先から連絡先を削除しますか？ | 同期先から外す場所のコピーを保存時に削除する確認。破壊的操作のため、語感上の重複より削除対象の明示を優先する。メイン保存場所は保持され、削除は失敗し得る。 |
-| Configure contact sync before enabling Contacts. / Could not load enabled contact | 連絡先機能を有効にする前に同期を設定してください。 / Gofer Syncを有効にした連絡先を読み込めませんでした | アカウントの連絡先機能と個々の連絡先のGofer Sync有効化を区別する。 |
-| Gofer Sync enabled / Gofer Sync complete | Gofer Syncを有効にしました / Gofer Syncが完了しました | 設定の有効化と、同期処理の完了は別の段階。 |
-| Contact sync queued / running | 同期を実行待ちに登録しました / 同期を処理中です | 登録の受付時点と実際の処理開始・完了を区別する。 |
-
-通常の連絡先同期は接続したサービスとの同期、Gofer Syncは個々の連絡先を選択した複数の場所で同期する機能。アドレス帳の同期停止ではサーバー上の連絡先を削除しない。Gofer Syncの無効化は同期先の選択を保持し、一時停止や同期先からのコピー削除と区別する。CardDAVは技術名称のまま維持する。
-
-## P7B-07: address book setup and contact storage
-
-| English / context | 日本語 | Usage |
-|---|---|---|
-| CardDAV base URL is required / CardDAV URL is required | CardDAVのベースURLを指定してください / CardDAVのURLを指定してください | 必須項目の入力不足。文脈に応じ利用者が行うべき操作を示す。 |
-| Invalid contact sync settings. / Invalid contact sync test. | アドレス帳の同期設定を処理できませんでした。 / アドレス帳の同期テストを実行できませんでした。 | フォーム解析失敗時の表示。設定の無効化や実行後の接続テスト失敗とは区別する。 |
-| Contacts already sync / CardDAV connection succeeded. | アドレス帳の同期は設定済み / CardDAVへの接続に成功しました。 | 設定済み、接続テスト成功、同期処理成功を区別する。 |
-| Every contact has a new main location. | すべての連絡先の新しいメインの保存場所を指定しました。 | 同期停止前の振り分け画面。件数付きの単数・複数形も「メインの保存場所を指定」とする。他の同期場所、実際の保存・移動・同期停止の完了とは区別し、「連絡先」と「保存先」の語感上の重複を避ける。 |
-| Observed from mail / Found in mail / Observed | メールから自動検出 / メールから自動検出 / 自動検出 | メール由来の連絡先カード・項目の取得元と、連絡先の自動検出を示す。 |
-| Created / Edited / Updated（連絡先の日時） | 作成日時 / 更新日時 / 更新日時 | 一覧・並べ替え・カード項目で、EditedおよびUpdatedがUpdatedAtを表示・使用する場合に適用する。 |
-| Duplicate（連絡先） | 複製 | 同じ情報を持つ独立した連絡先データを別の場所に作る操作。移動や同期とは区別する。 |
-| New picture ready / Picture will be removed | 新しい画像を選択済み / 画像は保存時に削除されます | プロフィール画像の選択・準備、保存、削除予定を区別する。 |
-| Remote data is being shown（連絡先候補） | 同期または自動検出したデータを表示中 | 手動の値がなく、synced:またはobservedの値があると候補が生成される。表示側には自動検出由来プロフィールの候補を除外する処理があり、実画面の表示範囲は未確定。Remote一般には適用しない。 |
-
-アドレス帳の検出・設定・接続テストの各段階、連絡先の読み込み・検索・複製、および接続したサービス由来・メールから自動検出・Goferに保存されたデータを区別する。
-
-## P7B-08: contact operations and provider checks
-
-| English / context | 日本語 | Usage |
-|---|---|---|
-| Gmail contact preflight is unavailable / Outlook contact preflight is unavailable | Gmailに同じメールアドレスの連絡先があるか確認できません / Outlookに同じメールアドレスの連絡先があるか確認できません | 新しく追加する同期先で同じメールアドレスの既存連絡先を検索する処理で、認証情報を扱う機能が利用できず検索を開始できない。確認対象を示し、Preflightを機械的に「事前確認」と訳さない。同じアドレスを必ずしも重複登録とみなさない。 |
-| It is being written there now. | 指定した場所への書き込みを処理中です。 | 外部サービスへの複製で書き込み操作がキューに登録された段階でも表示され、実際の書き込み開始・完了は保証しない。Gofer内の保存完了と外部への書き込み完了を区別する。 |
-| Contact saved / Could not move the contact | 連絡先を保存しました / 連絡先を移動できませんでした | Gofer内の保存成功／移動失敗。移動では外部への書き込み完了を待ってから元の連絡先を削除する処理へ進む。複製時の書き込み通知とは区別する。 |
-| failed to unify contact | 連絡先を統合できませんでした | 連絡先の統合処理で保存に失敗した場合。 |
-| {count} selected. | {count}件選択中 | P7B-07と統一し、単数・複数キーで同じ表現を使用する。 |
-| Create contacts from message From addresses. | メールの差出人アドレスから連絡先を自動作成します。 | 差出人を検出元とする自動作成の設定。自動検出と自動作成・自動登録の各処理を区別する。 |
-| {count} contact(s) kept | 連絡先を{count}件残しました | 同期先で削除された連絡先を、その場所を除いて残した件数。処理方法の選択が必要な連絡先と区別する。 |
-| invalid contact avatar / invalid contact avatar action | プロフィール画像のデータが無効です / プロフィール画像の操作指定が無効です | 画像データと、維持・削除・置換の操作指定の検証を区別する。 |
-
-Gmail／Outlookの同期先追加時の検索では、一致なし、条件を満たす1件の既存データとの関連付け、複数件による保存中断を区別する。
-
-## P7B-12 カレンダー予定の作成・変更
-
-| English / concept | 日本語 | 適用条件 |
-| --- | --- | --- |
-| Checking the selection… | 削除対象を確認しています… | 削除範囲の取得・確認中。 |
-| Accepted / declined / tentative / awaiting / delegated | 参加 / 不参加 / 未定 / 未回答 / 代理を指定 | 他の参加者の回答・状態。人数集計では「人」を使用し、Tentativeの空き時間における「仮の予定」と区別する。主催者は参加側に集計される。 |
-| Old time / new time notification | 参加者に元の日時が通知されます。 / 参加者に新しい日時が通知されます。 | 予定の移動を元に戻す場合と移動する場合の事前案内。 |
-| Event created / updated / deleted / moved | 予定を作成しました / 予定を更新しました / 予定を削除しました / 予定を移動しました | 作成・更新・削除・移動の成功を区別する。繰り返し全体では範囲を明示し、単発作成と繰り返し予定作成を区別する。 |
-| Deletion not confirmed / Event not moved | 削除結果を確認できませんでした / 予定の移動 | 結果未確認は明確な失敗と区別する。移動見出しは失敗と結果未確認で共用されるため断定しない。 |
-| Meeting saved. Guest notifications are being delivered. | 予定を保存しました。参加者への通知を送信中です。 | 予定の保存と通知送信を別段階として扱い、通知完了を断定しない。 |
-| Copy without Teams / Meeting replaced | Teams情報を含まない予定のコピー / 会議の置き換え | Teams情報を除いたコピーを先に作成し、元の予定を削除して置き換える。 |
-| Meeting availability | オンライン会議の利用可否 | Google Meet／Microsoft Teamsの対応状況・機能の利用可否を確認する処理。カレンダーや参加者の空き時間確認とは区別する。 |
-| Choose a calendar before checking meeting availability. | オンライン会議の利用可否を確認する前に、カレンダーを選択してください。 | handleUserCalendarMeetingOptions、readMeetingCapabilityおよび予定作成画面のオンライン会議設定経路。後続の server.error.invalid_meeting_availability_request と server.error.could_not_show_meeting_availability にも同じ条件で適用する。 |
-
-Series方針変更に伴う固定3キーと別枠11キーの修正により、現行日本語辞書から「予定シリーズ」はなくなった。既存の返答／回答／返信の方向別方針は維持する。
-
-## P7B-13 カレンダーの入力検証と会議設定
-
-| English / concept | 日本語 | 適用条件 |
-| --- | --- | --- |
-| Repeat frequency / repeat interval | 繰り返し周期 / 繰り返し間隔 | parseCalendarRecurrenceDraftは日・週・月・年の周期と1〜99の数値の間隔を別に管理する。「2週間ごと」では周期は週、間隔は2。既存の同期間隔等の方針は変更しない。 |
-| choose a valid repeat frequency | 正しい繰り返し周期を選択してください | 周期値の入力検証。 |
-| invalid series confirmation | 繰り返し予定の日付リセットの確認内容が正しくありません | reset_series_datesと確認チェックボックスの値の検証。個別変更した日付のリセットを確認し、日時そのものの検証と区別する。関連確認メッセージ・操作ラベルにも整合させる。 |
-| Calendar OAuth is not configured | カレンダーのOAuth認証が設定されていません | Gmail／OutlookのOAuth認証基盤が未設定の場合。CalDAV等を含む一般的なカレンダー認証とは区別し、既存のOAuth関連確定訳は維持する。 |
-| Could not load cached calendar events. | キャッシュされた予定を読み込めませんでした。 | 接続先から取得してローカルに保存されたキャッシュの読込失敗。利用者による予定の保存と区別する。 |
-| invalid Teams details setting | Teamsの会議情報を削除する設定が正しくありません | 会議置き換え時に元のTeams参加情報を説明文から除くremove_teams_detailsの検証。一般的な会議設定やリンク生成と区別する。 |
-| enter valid guest email addresses | 参加者の名前またはメールアドレスを確認してください | 不正なアドレスと表示名の長さ超過で共用。原文と条件の不一致はI18N-026。 |
-| Calendar is busy / write access could not be verified | カレンダーで別の処理を実行中です / カレンダーの書き込み権限を確認できませんでした | 処理競合と空き状況、権限確認不能と権限不足を区別する。 |
-| Meeting request / draft / setting / link not ready | オンライン会議のリクエスト / 会議の作成途中のデータ / 会議の設定 / リンクの準備ができていません | Meet／Teamsの準備要求を会議招待メールと区別し、作成途中データ・設定値・リンク未準備と失敗を区別する。 |
-| Cancelled event / configuration changed | 取り消された予定 / カレンダーの設定が変更されました | 予定の取消と操作のキャンセルを区別。設定変更後は対象に応じて予定の作成画面または予定を開き直す。 |
-| Could not show meeting availability. / Invalid meeting availability request. | オンライン会議の利用可否を表示できませんでした。 / オンライン会議の利用可否を確認するリクエストが正しくありません。 | P7B-12の方針をG0718・G0826に適用。Google Meet／Teamsの利用可否で、空き時間確認ではない。 |
-
-P7B-12までのSeries／Occurrenceおよび返答／回答／返信の方向別方針を維持する。
-
-## P7B-14 メール同期とバックグラウンド処理
-
-| English / context | 日本語 | 適用条件 |
-| --- | --- | --- |
-| Conversation regroup / Regroup | スレッドの再構築 / 再構築 | 件名によるグループ化設定を既存メールに適用し、スレッドの統合・分割を行う。メールの再取得・再同期ではない。一般的なGroup／Groupingには一律適用しない。後続の関連未翻訳キーにも適用する。 |
-| Conversations regrouped / Regrouping stopped / Regrouping conversations… | スレッドを再構築しました / スレッドの再構築が中断されました / スレッドを再構築中… | 処理完了・中断・進行中を区別。確認件数はメール数で変更件数とは限らない。 |
-| Regroup / Regroup existing mail | 再構築 / 既存メールのスレッドを再構築 | 設定画面の操作ボタン・見出し。 |
-| Mail operation queued / Could not retry mail operation / failed to get mail operation status / Loading mail operations... | メールの処理を実行待ちに登録しました / メールの処理を再試行できませんでした / メールの処理状況を取得できませんでした / メールの処理一覧を読み込み中… | 既存の「メールの処理」方針を通知・エラー・状態取得・一覧に適用する。 |
-| Gofer is trying them again now. | Goferが再試行を受け付けました。 | 再試行登録とワーカー通知後の表示。接続先での実行開始・成功を保証しない。後続の一括再試行見出しも受付・登録段階とし、I18N-027を参照。 |
-| Cancel / Cancelling mail sync / Cancelling Gmail repair / Cancelling... / Sync cancelled | 中止 / メールの同期を中止しています / Gmailの修復を中止しています / 中止処理中… / 同期を中止しました | 中止要求、終了前の処理中表示、完了を区別する。他領域のCancelには一律適用しない。 |
-| Could not cancel sync | 同期の中止要求の結果を確認できませんでした | 通信例外時もサーバーへの要求到達はあり得る。明確な失敗と結果未確認を区別し、I18N-029を参照。 |
-| Mail sync already running / Mail sync is already running / Another sync is already running. | メールの同期を実行中です / メールの同期を実行中です / 別の同期を実行中です。 | 実行中と別同期との競合を区別する。 |
-| Sync finished / Sync finished with issues / Sync cancelled / Sync could not start | 同期が終了しました / 同期に問題が発生し、終了しました / 同期を中止しました / 同期を開始できませんでした | 通常終了、問題を伴う終了、中止、開始失敗を区別する。問題を伴う終了は全成功やユーザーによる中止を意味しない。 |
-| {count} cancelled. / failed. / did not finish. | {count}アカウントの処理が中止されました。 / {count}アカウントの処理に失敗しました。 / {count}アカウントの処理が完了しませんでした。 | 通常のメール同期とGmail修復・全再同期の通常経路でアカウント単位。中止・失敗・スキップはdone／completedに含まれ、not_doneは総数との差で重複しない。user_imap_manual.go、sync.goのsyncAccountsWithOperation、app.jsを確認。従来内部関数への重複ID直接入力は排除が保証されず将来経路へ一般化しない。原文にない単位を補う場合はサーバー側の集計元まで確認する。 |
-| {count} operation(s) currently retained locally | ローカルに保持されている処理一覧：{count}項目 | MailOperationsList.Totalはlen(Groups)+len(Operations)。一覧項目数、要確認項目数、個々の再試行可能処理数、対象メール数を区別する。I18N-028参照。 |
-| Not scheduled | 日時未設定 | mailOperationTimeLabelのゼロ日時の共用表示。再試行予定時刻に限定せず個別問題番号は付けない。 |
-| Updates as work changes | 処理状況に応じて自動更新 | 操作一覧が状態変更に応じて更新される。 |
-
-設定保存とWorkerの再起動・反映失敗を区別する。UndoはGofer内の変更取り消しであり接続先での取り消し完了を意味しない。同期進捗情報がない状態と対象アカウントがない状態、メールボックスとアカウント、同期とGmail修復の共用通知を区別する。
-
-
-## P7B-15 同期結果とIDLE設定
-
-| English / context | 日本語 | 適用条件 |
-| --- | --- | --- |
-| IMAP IDLE / IDLE folders | IMAP IDLE / IDLE監視対象のフォルダー | IDLEはIMAPの技術名称として維持し、一般的な待機状態と区別する。 |
-| Force sync, including IDLE folders. | すべてのアカウントを手動同期 | サイドバーの手動同期はIDLE監視対象も含む。定期同期とは対象が異なるため、操作名では技術的補足を省いても処理の違いを維持する。 |
-| Polled folders | 定期確認するフォルダー | IDLE監視対象を除外して定期的に確認する対象。 |
-| Sync complete / Mail synced / Mail sync partly finished | 同期が終了しました / メールの同期が完了しました / メールの同期に問題が発生し、終了しました | 総数なしのモード終了、正常完了、部分失敗を区別する。 |
-| Mail sync cancellation requested. / Stopping the foreground sync... / Cancelled | メール同期の中止要求を受け付けました。 / 実行中の同期を中止しています… / 中止済み | 中止要求受付、処理中、個別状態を区別し、受付を中止完了としない。 |
-| Skipped / {count} already running. | スキップ済み / {count}アカウントの処理をスキップしました。 | 同期無効や修復実行中など理由を限定しない。G0541の集計単位はアカウント数。失敗とスキップを併記する通知など関連未翻訳キーにも適用する。I18N-030参照。 |
-| save idle folders failed / restart idle watchers failed | IDLE監視対象のフォルダー設定を保存できませんでした / 設定は保存されましたが、IDLE監視を再開できませんでした | フォルダー設定の保存失敗と、保存後の再開に必要なアカウント取得失敗を区別する。前者でも同期間隔は先に保存され得る。 |
-| Mail sync started for 1 account. | 1件のアカウントでメール同期を開始しました。 | 1アカウントを対象とする同期開始の応答。 |
-
-
-## P7B-16 メールルールの結果と件数
-
-| English / context | 日本語 | 適用条件 |
-| --- | --- | --- |
-| Accounts / conditions / rules / messages | アカウント・条件・ルールは「件」 / 個々のメールは「通」 | 対象アカウント数、条件数、ルール数と個々のメール数を区別する。 |
-| Rule deleted / turned on / turned off | ルールを{count}件削除しました。 / ルールを{count}件有効にしました。 / ルールを{count}件無効にしました。 | 一括操作の対象はルール自体。削除はメールや実行履歴の削除ではない。有効化・無効化も区別する。 |
-| Rule imported / skipped | ルールを{count}件インポートしました。 / {count}件のルールをスキップしました。 | インポートされた数とスキップされた数を区別する。 |
-| No matching activity / rules | 該当する実行履歴はありません。 / 該当するルールはありません。 | 検索・絞り込み結果が空の場合。メールルール自体の一致条件と混同しない。 |
-| New-mail notifications leave the message out. | このメールは新着通知の対象外です。 | ルールの「既読にする」操作による新着通知への効果。 |
-| would change so far. | 通のメールが変更対象です（集計途中）。 | G0596は手動実行前に数値と訳文を別々に描画して連結する。集計途中の変更対象数であり、実際の処理数・変更完了数ではない。間隔・折り返し等は実機確認する。 |
-| Stopped / Stops later rules | 停止しました。変更はありません。 / 一致時に後続ルールを適用しない | 前者は手動実行を停止し処理済み・変更済み件数がない場合。後者は一致したメールに現在のルールを処理した後、後続ルールを適用しない設定。 |
-
-カテゴリを外す操作は、選択したルールとの関連付けを外すものであり、カテゴリ自体の削除ではない。
-
-## P7B-17 外観・署名・通知と接続設定
-
-| English / context | 日本語 | 適用条件 |
-| --- | --- | --- |
-| Loading / saving appearance | 外観設定を読み込み中… / 外観設定を保存できませんでした。もう一度お試しください。 | フォルダー・ビュー・タグの外観設定の読み込みと保存を区別する。 |
-| Save assignments / save signature | アカウントへの署名の割り当てを保存 / 署名を保存 | アカウントへの割り当てと署名自体の保存を区別する。削除後は使用中のアカウントで自動挿入されなくなる。 |
-| Signature total | 署名：{count}件 | 共用署名一覧の件数を簡潔に表示する。 |
-| CardDAV / JMAP address books | CardDAVのアドレス帳 / JMAPのアドレス帳 | 個別のアドレス帳が対象。CardDAVの検出準備・検出失敗とJMAPの検索中を区別する。 |
-| Web Push / push subscription | Web Push通知 / プッシュ通知の購読情報 | 通知の有効化と購読情報の保存を区別する。 |
-| Test notification sent / failed | テスト通知を送信しました / テスト通知の送信失敗 | 送信と受信を区別する。送信前の設定保存失敗でも失敗見出しが共用される現状はI18N-032参照。 |
-| Passkey registration / creation / saving | パスキーの登録開始 / パスキーの作成 / パスキーの保存 | 登録開始、端末での作成、作成後の保存を処理段階に応じて区別する。 |
-| Invalid color / invalid choice | 無効な設定値 / 選択した設定が無効です | 前者は色設定の検証表示、後者は通知設定の選択値エラー。前者のアカウントID未取得時の到達は後続確認。 |
-| Finishing Microsoft sign-in | 最終処理中… | 認証完了後、リダイレクト前の表示。 |
-
-## P7B-18 外観と設定の状態表示
-
-| English / context | 日本語 | 適用条件 |
-| --- | --- | --- |
-| Failed / Save failed / Saved / Saving / Saving… / Success | 失敗 / 保存に失敗しました / 保存済み / 保存中 / 保存中… / 成功 | 複数の設定・色・署名で共用する状態表示。特定機能に限定しない。 |
-| Colors changed | 色の変更：{count}項目 | ライト・ダーク両モードの上書き項目数の合計。同一項目でも両モードにあれば2項目。 |
-| Invalid appearance / folder appearance | 外観設定が無効です。 | フォルダー・ビュー・タグの共用入力検証。対象別の読み込み・保存失敗には対象名を付ける。 |
-| Invalid JSON / invalid settings | JSONの形式が不正です / 選択した設定が無効です | JSON解析と設定値の検証を区別する。 |
-| Translation request is too large | 翻訳リクエストがサイズ制限を超えています | 翻訳要求のサイズ制限。翻訳対象のメール本文のサイズとは区別する。 |
-| Express has no dark mode | エクスプレススタイルではダークモードを利用できません | 表示スタイルとカラーモードを区別する。 |
-| Theme base | ここで選択したモードがすべての外観設定のベースになります。 | カスタムテーマのライト・ダークのベースモードと後続設定の関係。 |
-| Heading font weight | タイトルや件名に使用する見出し用フォントの文字の太さ | フォントの種類ではなく文字の太さを調整する。 |
-| Translate action / translation service | メール本文の表示領域に翻訳ボタンを表示します。 / GoogleのWeb翻訳サービス | 本文の右横や本文データ内に限定せず、内部接続先は利用者向けにサービスとする。 |
-| Email-link registration | メールリンクの登録を要求しました / メールリンクの登録を要求できませんでした | ブラウザーへの要求、ブラウザーでの承認、メールリンク経由の確認を区別する。要求だけでは登録完了を確認できない。 |
-
-## Security event and access wording
-
-| English / context | 日本語 | Usage |
-|---|---|---|
-| Setup token verified / Setup verification failed | セットアップトークンを確認 / セットアップトークンの確認に失敗 | 利用者向けセキュリティイベントの成功・失敗。初期設定の完了とは別。 |
-| Administrator access lost / Could not verify administrator access | 管理者権限が失われました / 管理者権限を確認できませんでした | 権限の喪失とアクセス確認の失敗を区別し、追加本人確認そのものの失敗と混同しない。 |
-| Security activity / Security activity completed or failed | セキュリティの履歴 / セキュリティに関する処理の完了・失敗 | 履歴画面と、個々のセキュリティ関連処理の成否を区別する。 |
-
-## Updates and shared controls
-
-| English / context | 日本語 | Usage |
-|---|---|---|
-| Not checked / No releases / Up to date / newer commits | 未確認 / リリースはまだ公開されていません。 / Gofer最新版を利用中です。 / 新しいコミットが{count}件あります。 | 確認前、公開リリースなし、リリース版の更新なし、ソース版の比較結果を区別する。新しいコミット数は比較先の説明に続く。 |
-| Search / Select | 検索… / 選択… | 共用選択欄の検索入力と未選択時の既定表示。個別指定があればそちらを優先する。 |
-| Request blocked | リクエストがブロックされました | HTTPガードがHTMXリクエストを拒否した通知のタイトル。理由は別の本文で示す。 |
-
-## Manual synchronization and UI notation
-
-| English / context | 日本語 | Usage |
-|---|---|---|
-| Manual sync: mail | すべてのアカウントを手動同期 / 選択したアカウントを手動同期 / {account}を手動同期 / すべてのメールを手動同期 | 一括・個別・アカウント名付き・メール全体の各表示。IDLE対象を含む手動同期と定期同期の処理上の違いは維持する。 |
-| Manual sync: address books / calendars | すべてのアドレス帳を手動同期 / すべてのカレンダーを手動同期 / 選択したアカウント内のアドレス帳を手動同期 / 選択したアカウント内のカレンダーを手動同期 | 同期対象としてのアドレス帳・カレンダー。個別メニューは実装上アカウント単位であり、複数のアドレス帳・カレンダーを含み得る。 |
-| UI name / literal input example | 「項目名」 / 『入力例』 | ボタン・メニュー・画面の項目名は「」、入力する文字列・具体例は『』。既存訳は最終品質管理で文脈別に確認する。 |
