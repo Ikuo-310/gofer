@@ -25973,7 +25973,7 @@
     "discovery.note.http_fallback": {
       "status": "translated",
       "source_sha256": "3dca65a76cfa141ba2de762b3d4f3b8d791d3062e6376bd73aea56535568565a",
-      "translation_sha256": "77f214e11687e1759fb471727515e6322457c54f5c2f49eecb23889f533d305c"
+      "translation_sha256": "c5ae1689c6183a27a094bca3d58e9b62596e51d47d670f0bf1e91b503fd0dae3"
     },
     "discovery.note.icloud_custom_domain": {
       "status": "translated",
