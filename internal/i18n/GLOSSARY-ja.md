@@ -249,7 +249,7 @@ P7B-07以降は以下を現行方針とし、英語の単数・複数だけで�
 | Profile / Profile file (environment migration) | ユーザー設定 / ユーザー設定ファイル | Environment migration data, distinct from personal information and the Gofer user account. |
 | Profile picture | プロフィール画像 | A person's profile image. |
 | Preferences | 設定 | Preferences within the environment migration data. |
-| Contacts（機能名・サービス名・ページ名・ナビゲーション） | アドレス帳 | 氏名・住所・電話番号・メールアドレス等を管理する機能。設定カテゴリ・ページ見出し・アカウントのサービス名にも使用する。Local contactsがローカルの管理機能を指す場合は「ローカルアドレス帳」。 |
+| Contacts（機能名・サービス名・ページ名・ナビゲーション） | アドレス帳 | 氏名・住所・電話番号・メールアドレス等を管理する機能。設定カテゴリ・ページ見出し・アカウントのサービス名にも使用する。Local contactsがローカルの管理機能を指す場合は「ローカルのアドレス帳」。既存確定訳を含むアドレス帳・連絡先の表記は最終段階の横断的な用語統一監査でまとめて調査し、レビュー・承認後に整合させる。 |
 | Contact / Contacts（個々の登録データ） | 連絡先 | 個々の人物・組織の登録データ。追加・編集・削除・移動などの操作対象や、自動検出・自動登録禁止の対象にも使用する。 |
 | Address book（個別の保存・管理単位） | アドレス帳 | 個別のアドレス帳。機能名称と複数の個別単位を区別する必要がある場合は対象を補足する。 |
 | Contact card | 連絡先カード | 個々の連絡先に関するカード。 |
