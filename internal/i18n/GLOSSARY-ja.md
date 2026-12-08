@@ -143,7 +143,9 @@ Product, protocol, and standard names: Gofer, Gmail, Outlook, iCloud, IMAP, SMTP
 | Always the server's INBOX. | サーバーのINBOXに固定されています。 | IMAPの変更できない受信トレイの設定。 |
 | Outlined / Filled | 縁取り / 塗りつぶし | アイコンスタイルの選択肢と関連エラーに適用し、Outlinedに「輪郭線」を使わない。フォルダーおよびビューの外観設定で共用される。 |
 
-`internal/views/folder_appearance.templ:58` は `appearance.outlined` と `appearance.filled` を直接参照する。未翻訳の `server.error.choose_an_outlined_or_filled_icon_style_2` にも後続翻訳時に同じ用語を適用する。
+フォルダーの割り当てでは、自動検出されたフォルダー名と手動指定を区別する。用途名を挿入する作成・不足案内は「{folder}用のフォルダー」、検出済みの実際の名前は「{folder}を自動検出」とする。設定保存はGofer内の変更で、サーバー上の不足フォルダーの作成とは別。保存・作成後はアカウントを「同期します」と案内し、同期開始や完了を断定しない。Gmailのラベル作成案内は既存操作名「新しいラベル」と揃える。
+
+`internal/views/folder_appearance.templ:58` は `appearance.outlined` と `appearance.filled` を直接参照する。`server.error.choose_an_outlined_or_filled_icon_style_2` にも同じ用語を適用する。
 
 ### mail error messages
 
@@ -648,6 +650,8 @@ Copy retains source messages. Distinguish ordinary move from moving with permane
 Profile／Profile fileは環境移行データの「ユーザー設定／ユーザー設定ファイル」とし、個人情報の「プロフィール」と区別する。プレビューの連絡先・署名・メールルール件数はファイル内の対象数であり、実行結果では連絡先の追加・置き換え・スキップ、署名の追加を別々に示す。署名名は先頭4件と「ほか{count}件」をリストとして連結する。
 
 コピー・移動の移行元と移行先、メールファイルのインポート先を区別し、Forwardの「転送」と混同しない。コピー済み・インポート済み・失敗・重複は個々のメールを「通」で数える。重複は移行先フォルダーのMessage-IDとの一致で判定し、処理中に保存したIDも対象となる。移動では重複も移行先に保存済みとして元メールの削除対象になり得る。一覧は「重複メール：{count}通」、通知は「移行先に同じメールが{count}通ありました。」とする。
+
+アカウント間のコピーでは元のメールを残し、移動では移行先への保存後に元をゴミ箱へ移す。完全削除を伴う移動は元をゴミ箱に残さない。進行表示のフォルダー名は処理中の移行元であり、フォルダー自体ではなく「内のメール」をコピー・移動する。中止時のコピー済み数は新たにコピーした数で、移行先の重複数を含まない。完了通知に表示する開始時の対象件数と実際の成功数の不一致候補はI18N-067を参照。
 
 中止要求中は「中止処理中…」、中止済みは「コピーを中止しました／移動を中止しました」、エラーによる再開可能な未完了は「メールのコピーを完了できませんでした／メールの移動を完了できませんでした」と区別する。
 
