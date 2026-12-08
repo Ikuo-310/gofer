@@ -133,6 +133,12 @@ Product, protocol, and standard names: Gofer, Gmail, Outlook, iCloud, IMAP, SMTP
 | Use for new messages | 新規メールに使用 | Action that selects the sender identity for new messages; distinguish from its current state and sender selection for replies. |
 | Reply-To | Reply-To | Preserve the RFC mail header name in English. |
 
+メールリンクの設定はブラウザーにGoferを処理先として登録するよう要求する。ブラウザーの承認と、リンクを開いて確認済みになる段階は別。既存の通知見出し「メールリンクの登録を要求しました／メールリンクの登録を要求できませんでした」は維持し、詳細な状態表示ではGoferの登録要求と明示する。
+
+下書きの自動保存は選択した文字数・添付ファイル・宛先のいずれかの条件を満たす編集を対象とし、既存の下書きも更新する。メールの作成形式と閲覧時の本文の配色は別設定。「テーマに合わせる」は現在のカラーモードに従い、個々のメールでも表示を切り替えられる。
+
+共通署名はアカウントごとに新規メール・返信・転送への割り当てを設定する。差出人情報に専用署名がある場合はアカウントの設定に優先する。HTMLソースから「ビジュアル編集」へ切り替えるとサニタイズされた内容を表示し、その画面でも編集できる。安全でないタグはプレビュー時と保存時に除去される。
+
 ### folder assignments and icon styles
 
 | English / context | 日本語 | Usage |
