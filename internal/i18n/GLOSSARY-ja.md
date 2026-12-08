@@ -552,6 +552,8 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Starting… | 処理中… | 今回のアカウント削除要求の送信中。ほかのStartingに一律適用しない。 |
 | Deleting account… / Deleting… / Deleting | アカウントを削除中… / 削除中… / 削除中 | 受付後の非同期削除の通知・処理中表示・状態表示。 |
 | Account deleted / Could not delete account | アカウントを削除しました / アカウントを削除できませんでした | 削除完了の確認後／削除要求失敗時の通知。受付と完了を区別する。 |
+| Removing {email} / removed from Gofer | {email}を削除中です。このページを離れても削除処理はバックグラウンドで継続します。 / {email}とそのローカルデータをGoferから削除しました。 | 外部接続アカウントの削除受付後と完了確認後を区別する。Goferユーザー自体、個別サービスの無効化、外部サービス側のデータ削除とは別。失敗時の状態と通知の差はI18N-070・071を参照。 |
+| Account cleanup busy / cleanup failed | アカウントの削除処理が混み合っています。削除を再試行してください / アカウントの削除に伴うクリーンアップに失敗しました：{detail} | 削除処理の同時実行上限と削除中アカウントのクリーンアップ失敗を区別する。詳細は変換可能なら翻訳され、未知のエラーは原文のまま残る。 |
 | IMAP capability probe succeeded. / SMTP EHLO probe succeeded. | IMAPサーバーの応答を確認しました。 / SMTPサーバーの応答を確認しました。 | 自動検出のCAPABILITY／EHLO応答確認。利用者に分かりやすくコマンド名を省略したもので、認証や送受信を含む接続テスト成功とは別。 |
 | Connection successful / Connection failed | 接続に成功しました / 接続に失敗しました | 接続テストの成功／失敗。 |
 | Test could not be completed / No result returned | 接続テストを完了できませんでした / 接続テストの結果を取得できませんでした | 結果全体を取得できない場合／対象サービスの結果がない場合。 |
@@ -587,6 +589,11 @@ Apply Working / Not working wording to webhook or similar system operating state
 | Not used for contacts. | 連絡先には使用していません。 | 連絡先の同期が有効でない状態を未設定と区別する。 |
 | Use Edit to enable/disable services. | 「編集」からサービスを有効または無効にできます。 | サービスの編集操作の案内。 |
 | Nothing changes until you add the email. | メール機能を追加するまでは変更されません。 | 既存アカウントにメール機能を追加するウィザード。 |
+| Account created / Email added | アカウントを追加しました。 / メール機能を追加しました。 | 新規アカウントの追加と既存アカウントへのメール機能追加を区別する。アドレス帳・カレンダーは続けて設定でき、メール設定の変更はメールデータの変更と区別する。 |
+| Connection test incomplete / no service result | もう一度試すか、アカウントの認証情報を確認してください / サービスへの接続確認の結果が返ってきません | テスト結果全体が取得できない場合と、特定サービスの結果が欠落した場合の補足。接続テストの成功と設定の保存成功は別。 |
+| Test typed / saved settings | 入力した設定で両方のサーバーにサインインします。保存するまでは変更されません。 / 入力した設定でJMAPサーバーを探してサインインします。保存するまでは変更されません。 / このアカウントの接続を確認します。保存するまでは変更されません。 | パスワード認証のIMAP・JMAPは編集中の設定、Gmail・Outlook等は保存済み接続をテストする。 |
+| Personal outbound proxies | 自分の外部接続用プロキシ | 自分のアカウントだけが接続に使用できるプロキシ。管理者が個人による追加を禁止でき、管理者がローカルネットワーク上のプロキシを承認した場合を除き公開アドレスが必要。 |
+| Gmail repair confirmation | Gmail「{メールアドレス}」のフォルダー一覧を再取得し、メタデータを再確認します。メールボックスが大きい場合は時間がかかることがあります。 | 前半 `Gmail「` と後半 `」のフォルダー一覧を再取得し、メタデータを再確認します。メールボックスが大きい場合は時間がかかることがあります。` の間にstrong要素でメールアドレスを挿入する。英語とは異なりGmailを前半に移し、空文字列・キー統合・実装変更なしで自然に連結する。 |
 | JMAP session URL is required | JMAPセッションURLが必要です | JMAPセッションURLの必須入力。通常のホスト指定と区別する。 |
 | Leave blank to use the email address. | 空欄の場合はメールアドレスを使用します。 | JMAPユーザー名の入力案内。 |
 | webmail account is not available | 一般ユーザーのアカウントを利用できません | Gofer一般ユーザーのアカウントに関する共用エラー。接続先メールアカウントと区別する。 |
