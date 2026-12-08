@@ -450,6 +450,9 @@ P7B-12までのSeries／Occurrenceおよび返答／回答／返信の方向別�
 |---|---|---|
 | Microsoft Teams meeting | Microsoft Teams会議 | 予定のオンライン会議の参加先がTeamsの場合の表示名。 |
 | Event / Invitation / Invitation response / Cancelled event | 予定 / 招待 / 招待への回答 / 取り消された予定 | メール内の予定カードの種類。Invitation responseはiCalendar METHOD:REPLYに基づく共用種別名で、送受信方向を判定せず通常表示・スレッド表示に使う方向別方針の例外。送信済みメールにも適用され得るが実表示は未確認。管理操作のイベントとは別。 |
+| Outgoing invitation response | この招待への回答：参加します。 / この招待への回答：欠席します。 / この招待への回答：未定です。 | 参加者の意思を受信者である主催者へ伝える送信メール本文では「回答」を使う。本人の操作・送信状態に使う「返答」と、他の参加者の状態表示「参加／不参加／未定」を区別し、既存の返答／回答／返信の方向別方針を維持する。 |
+| Invitation / cancellation email | 予定への招待：{summary} / 取り消し：{summary} | 件名と本文で共用。取消通知は予定全体の取消と招待対象からの除外の双方を含み得る。 |
+| Empty event title in outgoing calendar email | 予定 | 招待・取消・転送・回答のメールに挿入する予定名が空の場合の代替文字列。予定カードの「無題の予定」と用途を区別する。 |
 | Add to calendar / Update in calendar / Remove from calendar | カレンダーに追加 / カレンダーの予定を更新 / カレンダーから削除 | 招待メールから対象の予定をカレンダーに追加・更新・削除する操作。削除は取消通知に対応する既存予定に対する操作。 |
 | Untitled event | 無題の予定 | 予定カードの件名がない場合の代替名。 |
 | Gmail API mail access / Microsoft Graph mail | Gmail APIによるメールアクセス / Microsoft Graphによるメールアクセス | 接続確認の対象名。成功時は別の成功メッセージを表示し、この対象名だけで接続成功を意味しない。 |
