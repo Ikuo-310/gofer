@@ -2326,7 +2326,7 @@
   "dav.type_imap": "サーバー設定を手動で入力するメールサービス",
   "dav.type_jmap": "Stalwartなどの新しい方式に対応したメールサーバー",
   "discovery.note.guessed": "一般的なメールサーバー名から推定しました。保存前に確認してください",
-  "discovery.note.http_fallback": "プロバイダーのXMLをHTTPで取得しました。保存前に確認してください",
+  "discovery.note.http_fallback": "プロバイダーのXMLをHTTPに切り替えて取得しました。保存前に確認してください",
   "discovery.note.icloud_custom_domain": "独自ドメインの場合は、Apple Accountの@icloud.comアドレスでサインインしてください",
   "discovery.note.icloud_password": "iCloud needs an app-specific password, created at {url}.",
   "discovery.note.imap_probe": "IMAPサーバーの応答を確認しました。",
