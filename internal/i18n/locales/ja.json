@@ -2331,7 +2331,7 @@
   "discovery.note.icloud_password": "iCloud needs an app-specific password, created at {url}.",
   "discovery.note.imap_probe": "IMAPサーバーの応答を確認しました。",
   "discovery.note.imap_starttls": "STARTTLSによるIMAPの暗号化接続と接続後のサーバー応答を確認しました",
-  "discovery.note.provider_oauth": "プロバイダーはOAuth2に対応しています。利用できる場合はプロバイダーのサインイン機能を使用してください",
+  "discovery.note.provider_oauth": "プロバイダーの設定情報にOAuth2対応が示されています。利用できる場合はプロバイダーのサインイン機能を使用してください",
   "discovery.note.server_oauth": "{protocol}サーバーからOAuth2対応の応答がありました",
   "discovery.note.server_password": "{protocol} server advertises password auth.",
   "discovery.note.smtp_probe": "SMTPサーバーの応答を確認しました。",
