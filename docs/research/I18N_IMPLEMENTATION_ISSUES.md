@@ -56,6 +56,8 @@
 | I18N-070 | 削除意図保存後の起動失敗通知と残存状態 | Codex静的確認、実機・到達条件未確認 |
 | I18N-071 | 旧アカウント削除時のblob削除失敗と完了通知 | Codex静的確認、実機・到達条件未確認 |
 | I18N-072 | アドレス帳サービスの表示条件と説明 | Codex静的確認、実機表示・意味範囲未確認 |
+| I18N-073 | Gmailカレンダー権限の説明と要求scope | Codex静的確認、認可画面・付与結果未確認 |
+| I18N-074 | Microsoft権限説明と追加要求scope | Codex静的確認、認可画面・付与結果未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -551,3 +553,13 @@ I18N-040〜044はCodex静的調査・ChatGPT独立コード確認済み。実機
 
 - **対象・静的根拠**：P7C-G0441。`settings.accounts.description` の原文はプロバイダー同期が有効な場合にcontactsが表示されると説明する。一方 `SettingsAccountCard` の通常の分岐は `ContactSyncEnabled` の値にかかわらず `AccountServiceIndicator` を描画し、有効／無効を表示する。原文のcontactsが個々の連絡先かサービス表示かの意味範囲は要確認。
 - **確認状況・候補**：実画面での表示、全アカウント種別、原文の意図、最新上流と上流Issue／PR重複は未確認。説明と表示条件の整合を検討する。I18N-063の連絡先カード集計とは別で、台帳内に同一問題は確認していない。承認済み訳は維持する。
+
+## I18N-073 Gmailカレンダー権限の説明と要求scope
+
+- **対象・静的確認**：P7C-G0477 `settings.add_account.gmail_note` はカレンダーデータを読み取り専用と説明する。`internal/mailauth/oauth.go` の `googleAccountScopes` は `calendar.readonly` に加え `calendar.events` と `calendar.app.created` を要求し、全カレンダー管理を選んだ場合は `calendar` も要求する。認可要求の説明とscopeの不一致候補。
+- **未確認・候補**：実際のGoogle認可画面、付与結果、既存の同意状態、全影響範囲、最新上流、上流Issue／PR重複は未確認。説明と要求権限の整合を検討する。既存台帳のI18N-004・072とは経路と対象が異なる。
+
+## I18N-074 Microsoft権限説明と追加要求scope
+
+- **対象・静的確認**：P7C-G0483 `settings.add_account.outlook_note` はMicrosoft Graphによるメールの読み取り・整理・送信を説明する。`internal/mailauth/oauth.go` の `microsoftAccountTokenScopes` はメールの読み書き・送信に加え `Contacts.ReadWrite`、`Calendars.ReadWrite`、`MailboxSettings.ReadWrite` を要求し、通常認可とデバイス認証の設定に使用される。説明の範囲と要求scopeの不一致候補。
+- **未確認・候補**：実際のMicrosoft認可画面、付与結果、全影響範囲、最新上流、上流Issue／PR重複は未確認。追加権限の説明と要求時期の整合を検討する。I18N-004・072とは経路と対象が異なる。
