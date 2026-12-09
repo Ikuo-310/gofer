@@ -61,6 +61,7 @@
 | I18N-075 | Gmail標準送信の説明と差出人情報の独自SMTP | Codex静的確認、独自SMTP送信はユーザー実機報告 |
 | I18N-076 | 初期セットアップの既存ユーザー選択分岐 | Codex静的確認、実機・全到達条件未確認 |
 | I18N-077 | JMAP検出失敗詳細の内部定型文 | Codex静的確認、実表示・全到達条件未確認 |
+| I18N-078 | 差出人の追加不可案内と追加可否判定の不整合 | Codex静的確認、実機・全到達条件未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -176,6 +177,8 @@ P7C-09のG2362（外部処理中の内容変更）・G2393（HTML構造を保持
 - **上流追随・出典**：最新上流で該当経路、実機表示、影響範囲、エラー・警告・JMAP結果を再確認する。既存上流Issue／PRとの重複調査は未実施。[P7B_SCOPE.md](P7B_SCOPE.md)、[JA_LOCALIZATION.md](JA_LOCALIZATION.md) のP7B-04を参照。
 
 P7C-14追加確認：`account_new_connection.go` のJMAP接続成功結果は `Connected to ...` を作成して `ConnectionTestResults` に渡し、`server.pattern.jmap_connected` の変換を通さない。保存済み接続の `JMAPConnectionTestResult` および `UserIMAP.TestAccount` の結果も、成功文・エラー・警告を生成し、共用描画経路はそのまま渡す。登録された変換パターンがあることは表示時の適用を保証しない。内部定型文の翻訳漏れとして本件に統合し、実機表示・全経路は未確認。外部サーバー由来の自由文を一律翻訳する対象とはしない。
+
+P7C-15追加確認：差出人専用SMTPの接続テストでは `internal/handler/account_identities.go` の `handleTestIdentitySMTP` と `handleUserTestIdentitySMTP` が `prepareIdentitySMTPTest` のエラーをそれぞれ `err.Error()`／`prepareErr.Error()` のまま `AccountIdentitySMTPTestResult` に渡す。SMTPポート形式・範囲、パスワード不足等の内部定型エラーは対応辞書があってもこの準備段階では翻訳を通らない。実際の接続テスト時のエラーは別途 `serverText` を通る。実機表示・全到達条件は未確認。
 
 ## I18N-016 連絡先の一括ゴミ箱移動時の個別失敗理由が翻訳を経由しない
 
@@ -583,3 +586,11 @@ I18N-040〜044はCodex静的調査・ChatGPT独立コード確認済み。実機
 
 - **対象・静的確認**：`internal/mail/jmap_discover.go` の `JMAPDiscoveryError` は候補URLと失敗理由を連結する。`server_text.go` のG2503変換は外側の文を翻訳するが、`{detail}` を再帰変換せず渡すため、Gofer生成の試行しなかった理由など内部定型文が英語のまま残り得る。G2505のサーバー応答 `{reason}` は外部由来の自由文として区別し、一律翻訳を求めない。
 - **範囲・未確認**：保存済みJMAPテストで内部の成功・エラー・警告が翻訳を通らない経路はI18N-015に統合する。本件は検出結果の詳細内部の定型文を対象とする。実表示、全生成理由・到達条件、最新上流、上流Issue／PR重複は未確認。
+
+
+## I18N-078 差出人の追加不可案内と追加可否判定
+
+- **対象・静的確認**：P7C-15の `identities.gmail_cannot_add`（G0524）と `identities.jmap_cannot_add`（G0525）。`loadAccountIdentitiesData` は `CanUseOwnSMTP` をOutlook以外で真とし、`CanAddIdentities` をアカウントの送信許可または別SMTP利用可で判定する。このため現行のGmail・JMAPでは通常、追加不可案内の分岐に到達しない。手動追加時に別SMTPを利用できることと、プロバイダー自身が登録アドレスのみを許可することは区別する。
+- **分岐の範囲**：`accountIdentityAddingUnavailable` はGmail以外を一律にJMAPの案内として扱う。追加不可となる他のプロバイダーでこの分岐に入る場合、JMAPの説明が表示され得る。実機表示・全到達条件は未確認。
+- **外部仕様の変更予定**：Googleは2027年1月からGmailでサードパーティのメールアドレスを差出人として送信する機能のサポート終了を予定し、Gmail間エイリアスとGoogle Workspaceのエイリアスは引き続き利用可能と案内している。[Googleの案内](https://support.google.com/mail/answer/17101213?hl=ja)。これはGofer側の上記表示分岐とは別の外部仕様変更であり、GoferのGmail APIによる実際の影響は未確認。
+- **確認・候補**：CodexがGofer v0.26.0のコードを静的確認。表示条件とプロバイダーごとの案内を見直す候補がある。製品コード変更、実機再現、最新上流、上流Issue／PR重複確認は未実施。

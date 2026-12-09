@@ -26439,6 +26439,221 @@
       "status": "reviewed",
       "source_sha256": "3ce8cd464c55e7fe400b4865d9148ee4ddf13cd4083e11c1f1a10e6a68e0f0e3",
       "translation_sha256": "22bae2bffc57ad49bc2eeb2732452723749fe3cce6411fd497e7a4a8fb64e2ec"
+    },
+    "js.accounts.connect_error.oauth_identity_mismatch": {
+      "status": "reviewed",
+      "source_sha256": "47754150c7aa30f011c98af080c36fa386dd36beb5ffe6630b5d84b3b2007b54",
+      "translation_sha256": "336a66ea9d2bd3e8c64ca54eafdb54ca2c9d323b1e744003efb2f0db2aeb0ff4"
+    },
+    "identities.account_server": {
+      "status": "reviewed",
+      "source_sha256": "df03e3c202863cd1eb30a24e3166746cafaaa69c680598006a4b352a9c3fa381",
+      "translation_sha256": "28c29455d2e52d8630cc9a3f288043c8144ced892c0a276354cc643e140bc01d"
+    },
+    "identities.catch_all.one": {
+      "status": "reviewed",
+      "source_sha256": "9938d9e3515ae2c9b285f475a4009b37813286d9798be96f361e2044a625bbb6",
+      "translation_sha256": "3025708fdb4effe88a04eee6e454840136fd954f92ef5a5653fb9d4efca2e2bd"
+    },
+    "identities.catch_all.other": {
+      "status": "reviewed",
+      "source_sha256": "ec172a4df1cb6377d7be55851a3b0ca181c46e31e517cd3728aa7a77cb70e473",
+      "translation_sha256": "3025708fdb4effe88a04eee6e454840136fd954f92ef5a5653fb9d4efca2e2bd"
+    },
+    "identities.default": {
+      "status": "reviewed",
+      "source_sha256": "21b111cbfe6e8fca2d181c43f53ad548b22e38aca955b9824706a504b0a07a2d",
+      "translation_sha256": "3f0577f9b1e5732369bf3ca3825f553a60aced47776607b5c2ca43fff72b7c29"
+    },
+    "identities.delete_named": {
+      "status": "reviewed",
+      "source_sha256": "058a32c42077013a820022a76a027740f591d55b32329a5f0ed860bebff1dc9b",
+      "translation_sha256": "893ce0c3d7d1aa813b60e4f4bcd216bcf486bf4c3b0e7397d2c03ae07b334ba2"
+    },
+    "identities.description": {
+      "status": "reviewed",
+      "source_sha256": "044b5422efd499dbc9bdea398a1e79df20677e333e13989281997cf675e72a28",
+      "translation_sha256": "aa5a9b9c7d104224d893143fa0a5a9cb27076c66cdbea4a7e85e8bfdfdf963ad"
+    },
+    "identities.edit_named": {
+      "status": "reviewed",
+      "source_sha256": "68a726599ff165925ca810ddea3495eeb1bad167885ccd93f206356464b4dca4",
+      "translation_sha256": "6e8a6ab03fb2d986ca9230bfb3ccc4d915fbf5c475b38b495ce3050e344890b1"
+    },
+    "identities.from_provider": {
+      "status": "reviewed",
+      "source_sha256": "c675786fcf7ce52792b88229a34b1b680f3cb17f719dda64bcad8f1635ecaa05",
+      "translation_sha256": "8825730ed6052d2bc79ace1bae843ee126a9689ca67b5f84f6c8201c717bd048"
+    },
+    "identities.from_provider_note": {
+      "status": "reviewed",
+      "source_sha256": "1b767981e2ba3f6b29276971d9af82528091f058d4999b1c000ed87148642272",
+      "translation_sha256": "46984ad5c2c84f1c2e483a5cf35662d7c54bd9e8e66f74b56f8578129195ace4"
+    },
+    "identities.gmail_cannot_add": {
+      "status": "reviewed",
+      "source_sha256": "2a3c22462fddc5c5f42e82a08cafed6c6b8e5eeb40dc9f9ae277daf6f7b970ee",
+      "translation_sha256": "1c23e87f2216522b92f1009a1c8e74301168fcbcff0a41e9e99ce20bd109424c"
+    },
+    "identities.jmap_cannot_add": {
+      "status": "reviewed",
+      "source_sha256": "187c5d11874c2cb7da754aa99fa0c3d6134df16b0cafdbf8b86cf083e587a4c5",
+      "translation_sha256": "9639f5dc16bd6a6977af60d2049a0eb156d44ff20611ba469e2ee94f28d5d9c9"
+    },
+    "identities.make_default_named": {
+      "status": "reviewed",
+      "source_sha256": "1d253ce05e145bed122753636ef28420b264cfee6db869a582d600ce8c8f6126",
+      "translation_sha256": "a2f550d828f567b066936821b6e073d873846002ee0b1191cb16863ec14650d2"
+    },
+    "identities.move_down": {
+      "status": "reviewed",
+      "source_sha256": "c61b884f6d630384d8f93bd5cc69367ef1c11dce58c7dcbe3bbd18c867db20a6",
+      "translation_sha256": "b67cdc32103afb0ab58d71c655e8552645b6fd5814be3fe245fce30e53c50d70"
+    },
+    "identities.move_up": {
+      "status": "reviewed",
+      "source_sha256": "ef9d82bccd251a381ef6b57d7bd4b0760e2a552c06247e8c4afba0a957ea121f",
+      "translation_sha256": "f40d84ac9de24b19f7dbc39f084743704422d27404be7f605b9be6c0a96852b2"
+    },
+    "identities.needs_password": {
+      "status": "reviewed",
+      "source_sha256": "3c19a8a12de04f6769d8762b896d67750ce551748322347d20099592c97356aa",
+      "translation_sha256": "9f8b5bffe0e9ab1f998dc3273e588e011a9c8abc09a9c439d3d446c7c83fb7f7"
+    },
+    "identities.own_address": {
+      "status": "reviewed",
+      "source_sha256": "150ceccd782aa53b7f62015b0599c33c8c6fb19f059aa54c93af9c1977bef87d",
+      "translation_sha256": "f487d42578f36a53ca14aec859eeb94b5cd0f53a32b7340fe01c72f9aa14db51"
+    },
+    "identities.provider_send_through": {
+      "status": "reviewed",
+      "source_sha256": "6eddf406e55da85e13d758abcec171dadc13fb2c923a59ce1cf5bf1cfb8bf596",
+      "translation_sha256": "64e73578fde7e707c81aef90bea80d638d16773bfdde3dd5be6130dec21dd703"
+    },
+    "identities.refresh_from": {
+      "status": "reviewed",
+      "source_sha256": "17cc806f159431063b42823e2d053796cf89d93af692b93db892791aa32473d1",
+      "translation_sha256": "50c7b91521209c502c9194f999e0123773cdc41f464b60873c235ea9dae5ed3c"
+    },
+    "identities.replies_to": {
+      "status": "reviewed",
+      "source_sha256": "d7ffefea63ed48b01dbd4c64e030af5129945872cd231e6ee81a2dba825d85cd",
+      "translation_sha256": "e06058ff3e18e4c4678e1abf5978d712e9e5d7bfb3962b23e27545f86ec85f92"
+    },
+    "identities.reply_to_placeholder": {
+      "status": "reviewed",
+      "source_sha256": "148e731ce25ccf108b6d7938f07007b890da81d0ad0510694d18bde0d618f8ac",
+      "translation_sha256": "51e68fca4e166c7182ab54ef7dbdefe1bfba6257f7065f30b5b187759942da2c"
+    },
+    "identities.send_as_note": {
+      "status": "reviewed",
+      "source_sha256": "3be6620aa0df6b18b601d3d4ffd2baf9e24a5676f5f8a0c97f89880867af43b9",
+      "translation_sha256": "2c2afd09ed47447797e58a93b371a95f8e4b827c277aaec77979e1599f49832d"
+    },
+    "identities.sender_name_hint": {
+      "status": "reviewed",
+      "source_sha256": "1081a7de95e65c9eaf7b7db04259351ccc89dafceb478c61c0911c043c444dcd",
+      "translation_sha256": "41c0b61fa2efeb00bf068f91dfc43dbb99e0e900ff0677710c6029c2264d2347"
+    },
+    "identities.sends_through": {
+      "status": "reviewed",
+      "source_sha256": "62f850521096030834387e9385a8e443ee041ee5f3b26f357bda091ca8879c5e",
+      "translation_sha256": "c101fc003d2e635133825584dcd08a7c42bee9d5f4ebf730af0249aed4b236c8"
+    },
+    "identities.signature_named": {
+      "status": "reviewed",
+      "source_sha256": "31c6d4e43a9ed6b44057f026db03f47df723505077a241b58afe0bf77879f2dc",
+      "translation_sha256": "0d8e2bc5597f94fbdf0974df7ee63a7f50b2d043200398bfb05420bc96d3be41"
+    },
+    "identities.unusable_gmail": {
+      "status": "reviewed",
+      "source_sha256": "d4e6ef1139bb2942f12ab578328f0b096d1f4cb88b05ce4c042a718d45a9c9e1",
+      "translation_sha256": "2f5d7f99abb4802e6d2a3c258b76669a7d8400938a05532ce22fffefe4fc3c08"
+    },
+    "identities.unusable_server": {
+      "status": "reviewed",
+      "source_sha256": "4fb1820fb7164a057f72583fd58416cd900fc910de26ab3dd5876b7a6c5760d2",
+      "translation_sha256": "ccfc68a9fec611356d8ce7815c3e547abde15037abe7e073df6742790f68182c"
+    },
+    "identities.username_placeholder": {
+      "status": "reviewed",
+      "source_sha256": "ff0c806aafaba390a242e32df26428b7760661bf942c5cf5b52ac73f428abbbd",
+      "translation_sha256": "90384fd6fee51b874518e498883b06dd473a3aad118c71df0d812f0db4553485"
+    },
+    "server.error.enter_the_password_for_the_smtp_server": {
+      "status": "reviewed",
+      "source_sha256": "6fda30108feb8e6c3fa907203b40b4c358e30bc3f16e752dbb594f4fcdf5da12",
+      "translation_sha256": "6ece0fef1b362d56841836d2f8fe693cd4993c4c3bf4741fb101191b2e79bc16"
+    },
+    "server.error.identity_order_must_name_each_identity_once": {
+      "status": "reviewed",
+      "source_sha256": "0fed04ceb63d8cbb97f75fd2db4be3e50bf0396e60928ae7bc77778030670d18",
+      "translation_sha256": "510fa3595d3232d26c1078eb92da5b85224b0acdbf1de981c7bf0ae3693deb21"
+    },
+    "server.error.the_smtp_port_must_be_a_number": {
+      "status": "reviewed",
+      "source_sha256": "16fb0b14318589fadd8e4887ea43e0df76c71817ae82764b06c0d4c85783043b",
+      "translation_sha256": "72d2af07b9036cbd5ebb9f2468efdedb0e640e186641732a029b419ac446bfdd"
+    },
+    "setup.review.identities.one": {
+      "status": "reviewed",
+      "source_sha256": "04452d042a6f61268c27ca1a414b901242947744f3da539fbaceb1b3427bb2ea",
+      "translation_sha256": "1adf05a264d478813ae051bfa13d179c1703752894eb8dd643ea715376a9d18c"
+    },
+    "setup.review.identities.other": {
+      "status": "reviewed",
+      "source_sha256": "205470da60fa0650edb914e925090e434dac18a2e150d723a76ce6d789fb1e70",
+      "translation_sha256": "1adf05a264d478813ae051bfa13d179c1703752894eb8dd643ea715376a9d18c"
+    },
+    "server.error.the_smtp_port_must_be_between_1_and": {
+      "status": "reviewed",
+      "source_sha256": "e8266eed3a5dd2de946dd2f842fb22762ee4a42796ad0c2e7cea843aeab1dad4",
+      "translation_sha256": "756732af5fc0620143a8b20508471d159de24e76348ed62abf8b9df137fdd594"
+    },
+    "server.error.this_identity_cant_send_through_its_own_server": {
+      "status": "reviewed",
+      "source_sha256": "803f6003d9e03806557fa018fd3e0e80588f09eaa7acc0b8460c8bba03259fae",
+      "translation_sha256": "ab4733d2fc1d8c6eee633e6a42bb3defba54bc6f0afb5ffe342b0f1154e07576"
+    },
+    "server.msg.an_identity_from_the_provider_can_only": {
+      "status": "reviewed",
+      "source_sha256": "bfd5921bbd94a79f2c635f42addbc6fcea3164fb70bbf1d40638caf380229ee4",
+      "translation_sha256": "37c9376fdc1058f808bfe7aba478a89d69d10fdf693ec2c39893fd1d005ffd75"
+    },
+    "server.msg.only_the_signature_of_an_identity_from": {
+      "status": "reviewed",
+      "source_sha256": "b6bc025dae28fd00ba0ace6662171235201bd2486a76a742a830373b88729f90",
+      "translation_sha256": "6e3c55d0eb6f639912ebb89cdcd7c228ae893336dd3f616b70abdb8fe476a887"
+    },
+    "server.msg.the_default_identity_could_not_be_saved": {
+      "status": "reviewed",
+      "source_sha256": "337af8bf0a5f9424235db5915ffc475ea6c7c1fc7dfb2461c10503d83108efd8",
+      "translation_sha256": "db09b4736c35b2f3ee3524b74c907ea2afa80f39d495641a40d482f353f91f00"
+    },
+    "server.msg.the_identity_could_not_be_deleted": {
+      "status": "reviewed",
+      "source_sha256": "68b52fb37c74f206146403bd7383d4dd2d5e474c26c94c50217398755a3cd235",
+      "translation_sha256": "299d013e7b5cb551ccd52e360266355c1bcc781c60f058d994673de7fed517fa"
+    },
+    "server.msg.this_identity_can_t_send_through_its": {
+      "status": "reviewed",
+      "source_sha256": "1a54c0bfd8ed481bc5623fe20554f904d8be8eec28214692e6eb86a63dc4214c",
+      "translation_sha256": "ab4733d2fc1d8c6eee633e6a42bb3defba54bc6f0afb5ffe342b0f1154e07576"
+    },
+    "server.pattern.send_as_denied": {
+      "status": "reviewed",
+      "source_sha256": "1a23c4e16b101024d7849a08c2beb2476cde216d5f55b7fbf7f0dbc58896dbb3",
+      "translation_sha256": "1125221a97bb1b997d5096a01791eb0fdab65ad7d0eff998725c717e023f0143"
+    },
+    "server.pattern.smtp_connected": {
+      "status": "reviewed",
+      "source_sha256": "89343f54b6ed1dd435b734422161490e6b4c76db8995a62dfcf3d64c8bb2f491",
+      "translation_sha256": "bb1dfb45aa29cbac2aeea1f5268b422a48143f7a9a5f842a400e99ad4939c2e9"
+    },
+    "server.prefix.decrypt_smtp_password": {
+      "status": "reviewed",
+      "source_sha256": "2c4d3235def5db7a44d5d5aebf41036afc00936329e98d2bf95c2f3cec542151",
+      "translation_sha256": "cac43aa330a0ce6ab978b986b1c2d0b9f0e0c72c69c07e395cf3eff8376816c5"
     }
   }
 }
