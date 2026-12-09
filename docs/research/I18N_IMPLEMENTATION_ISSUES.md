@@ -58,6 +58,9 @@
 | I18N-072 | アドレス帳サービスの表示条件と説明 | Codex静的確認、実機表示・意味範囲未確認 |
 | I18N-073 | Gmailカレンダー権限の説明と要求scope | Codex静的確認、認可画面・付与結果未確認 |
 | I18N-074 | Microsoft権限説明と追加要求scope | Codex静的確認、認可画面・付与結果未確認 |
+| I18N-075 | Gmail標準送信の説明と差出人情報の独自SMTP | Codex静的確認、独自SMTP送信はユーザー実機報告 |
+| I18N-076 | 初期セットアップの既存ユーザー選択分岐 | Codex静的確認、実機・全到達条件未確認 |
+| I18N-077 | JMAP検出失敗詳細の内部定型文 | Codex静的確認、実表示・全到達条件未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -171,6 +174,8 @@ P7C-09のG2362（外部処理中の内容変更）・G2393（HTML構造を保持
 - **箇所・条件・原文**：`internal/mail/user_account_connection.go:93–102` の `UserIMAP.TestAccount` が英語の成功メッセージを直接生成し、`internal/handler/user_account_connection.go:13–22` と `internal/handler/handler.go` の `writeConnectionTestResults` を経由して翻訳せず結果を渡す経路がある。`assets/js/settings.js:86` は非空の `result.message` を辞書の代替文言より優先するため、関連キーを翻訳しても英語表示の可能性がある。別の接続テスト経路では `i18n.T` 等で翻訳しており、両経路を区別する。I18N-001〜014とは異なる経路で重複しない。
 - **確認・暫定・候補**：Codex静的調査とChatGPTによるGitHub上の独立コード確認は実施済み。実機表示・全影響範囲は未確認で、エラー・警告・JMAP接続結果の同様の問題は後続調査とする。製品コード変更・上流Issue／PR提出は未実施。既知の定型メッセージを翻訳キーまたは構造化結果コードで扱い、利用者のロケールに応じて表示する方法を検討する。外部サービス由来の自由文エラーを一律に翻訳することは前提としない。
 - **上流追随・出典**：最新上流で該当経路、実機表示、影響範囲、エラー・警告・JMAP結果を再確認する。既存上流Issue／PRとの重複調査は未実施。[P7B_SCOPE.md](P7B_SCOPE.md)、[JA_LOCALIZATION.md](JA_LOCALIZATION.md) のP7B-04を参照。
+
+P7C-14追加確認：`account_new_connection.go` のJMAP接続成功結果は `Connected to ...` を作成して `ConnectionTestResults` に渡し、`server.pattern.jmap_connected` の変換を通さない。保存済み接続の `JMAPConnectionTestResult` および `UserIMAP.TestAccount` の結果も、成功文・エラー・警告を生成し、共用描画経路はそのまま渡す。登録された変換パターンがあることは表示時の適用を保証しない。内部定型文の翻訳漏れとして本件に統合し、実機表示・全経路は未確認。外部サーバー由来の自由文を一律翻訳する対象とはしない。
 
 ## I18N-016 連絡先の一括ゴミ箱移動時の個別失敗理由が翻訳を経由しない
 
@@ -563,3 +568,18 @@ I18N-040〜044はCodex静的調査・ChatGPT独立コード確認済み。実機
 
 - **対象・静的確認**：P7C-G0483 `settings.add_account.outlook_note` はMicrosoft Graphによるメールの読み取り・整理・送信を説明する。`internal/mailauth/oauth.go` の `microsoftAccountTokenScopes` はメールの読み書き・送信に加え `Contacts.ReadWrite`、`Calendars.ReadWrite`、`MailboxSettings.ReadWrite` を要求し、通常認可とデバイス認証の設定に使用される。説明の範囲と要求scopeの不一致候補。
 - **未確認・候補**：実際のMicrosoft認可画面、付与結果、全影響範囲、最新上流、上流Issue／PR重複は未確認。追加権限の説明と要求時期の整合を検討する。I18N-004・072とは経路と対象が異なる。
+
+## I18N-075 Gmail標準送信の説明と差出人情報の独自SMTP
+
+- **対象・静的確認**：P7C-G0492の英語原文はGmailアカウントの送信をGmail APIと説明するが、`internal/storage/account_identities.go` と `identity_smtp.go` は手動の差出人情報に独自SMTPを設定できる。アカウント標準の接続・送信設定と差出人情報別の送信経路を区別する必要がある。G0499のOutlookは独自SMTPが拒否されるため同じ問題として扱わない。
+- **確認・候補**：ユーザー報告ではGmailの差出人情報にSMTP2GO・CloudflareのSMTPを設定して送信できた。Codexによる実機再現、全送信経路、最新上流と上流Issue／PR重複は未確認。原文で標準送信の範囲を明確にすることを検討する。承認済み日本語訳は標準送信と接続設定を明示する。
+
+## I18N-076 初期セットアップの既存ユーザー選択分岐
+
+- **対象・静的確認**：P7C-G0509・G0511〜G0513に対応する既存ユーザーの集計・表示分岐が残るが、`internal/auth/setup_owner.go` の `validateSetupOwnerTarget` と `setup_completion.go` は新規管理者の作成のみを許す。選択ユーザーに関する表示の通常到達条件や、不要になった分岐・原文の整理を検討する。
+- **未確認**：実機画面、特殊な状態からの全到達条件、最新上流、上流Issue／PR重複は未確認。セッション全体の無効化と所有者不明による阻止は別の現行処理である。
+
+## I18N-077 JMAP検出失敗詳細の内部定型文
+
+- **対象・静的確認**：`internal/mail/jmap_discover.go` の `JMAPDiscoveryError` は候補URLと失敗理由を連結する。`server_text.go` のG2503変換は外側の文を翻訳するが、`{detail}` を再帰変換せず渡すため、Gofer生成の試行しなかった理由など内部定型文が英語のまま残り得る。G2505のサーバー応答 `{reason}` は外部由来の自由文として区別し、一律翻訳を求めない。
+- **範囲・未確認**：保存済みJMAPテストで内部の成功・エラー・警告が翻訳を通らない経路はI18N-015に統合する。本件は検出結果の詳細内部の定型文を対象とする。実表示、全生成理由・到達条件、最新上流、上流Issue／PR重複は未確認。
