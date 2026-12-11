@@ -304,6 +304,8 @@ P7B-07以降は以下を現行方針とし、英語の単数・複数だけで�
 | Show / hide a calendar | カレンダーを表示 / 非表示 | Display preference only; distinct from selecting or stopping synchronization. |
 | Waiting for first refresh / Calendar sync pending | 初回同期待ち / カレンダーの同期待ち | No completed sync information is available; neither label guarantees that preparation or synchronization has started. Initial rendering and JavaScript updates distinguish these from syncing, completed and failed states. |
 | Refreshing calendars / Calendar synchronized / Calendar sync needs attention | カレンダーを同期中 / カレンダーの同期が完了しました / カレンダーの同期を確認してください | Calendar event synchronization status, distinct from refreshing the available calendar list. |
+| Empty displayed month / week | 表示中の月に予定はありません。 / 表示中の週に予定はありません。 | The displayed period may be in the past or future; keep server and JavaScript wording aligned. |
+| Read-only (event details) | 読み取り専用。 | Followed by an editing restriction or reason in the same paragraph; retain the sentence boundary. |
 | Refreshing… (shared status) | 更新中… | Shared by calendar-list discovery refresh and the mail operations list; keep neutral for both. |
 | Loading actions… (calendar) | 操作メニューを読み込み中… | The event context menu is waiting for available actions. |
 | Uses the last day in shorter months | 指定した日付がその月にない場合は、月末に予定が設定されます。 | Monthly and yearly recurring events fall back to the last day when the date is absent. |
