@@ -310,6 +310,9 @@ P7B-07以降は以下を現行方針とし、英語の単数・複数だけで�
 | Loading actions… (calendar) | 操作メニューを読み込み中… | The event context menu is waiting for available actions. |
 | Uses the last day in shorter months | 指定した日付がその月にない場合は、月末に予定が設定されます。 | Monthly and yearly recurring events fall back to the last day when the date is absent. |
 | Empty hours condensed | 予定のない時間帯を縮小表示しています。拡大すると元に戻ります。 | The timeline reduces space for empty hours; zoom restores the expanded display. |
+| Fit / Zoom level | 全体表示 / 表示倍率・1時間あたり{size}px | 全体表示は予定のない時間帯を縮小する。均等な時間軸の倍率には1日全体が収まる段階も含む。 |
+| None of the calendar's events could be read. | カレンダーの予定を1件も読み込めませんでした。 | 購読フィードに予定があるが、読み取れた予定がない場合。予定がない正常なフィードとは区別する。 |
+| The calendar's server refused to send it. | カレンダーのサーバーが送信を拒否しました。非公開キーなど、URLに必要な情報がすべて含まれているか確認してください。 | 購読フィードへの認証・アクセス拒否。非公開キーはURLに含まれる場合の例。 |
 | Move undone / Move not undone / Guest notifications are being delivered | 予定の移動を元に戻しました / 予定の移動を元に戻せませんでした / 参加者への通知を送信中です。 | Event movement, undo, and guest notification are separate stages; notification is not described as completed. |
 | Calendar response / Incoming guest response / Mail reply | 返答 / 回答 / 返信 | Use「返答」for one's own response to an invitation, its intent, sending and state;「回答」for another participant's response, state and incoming processing;「返信」for an ordinary email reply. Judge Answer, Response and Reply by context and direction rather than mapping words mechanically. |
 | Awaiting response / Reply / Not answered | 返答待ち / 要返答 / 未返答 | The first two describe the same pending invitation state in full and compact indicators; the last is the person's unanswered response field. |
