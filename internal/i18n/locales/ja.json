@@ -6798,7 +6798,7 @@
   "settings.reconnect.calendar": "カレンダー",
   "settings.reconnect.contacts": "連絡先",
   "settings.reconnect.edit_note_many": "ユーザー設定からインポートしたアカウントですが、パスワードは含まれていません。「!」の付いた項目（{steps}）にパスワードを入力してください。入力する順番は問いません。各サービスの同期は対応するパスワードを保存すると始まります。",
-  "settings.reconnect.edit_note_one": "ユーザー設定からインポートしたアカウントですが、パスワードは含まれていません。「!」の付いた{step}にパスワードを入力し、接続テストを行ってから保存すると同期が始まります。",
+  "settings.reconnect.edit_note_one": "ユーザー設定からインポートしたアカウントですが、パスワードは含まれていません。「!」の付いた{step}にパスワードを入力し、必要に応じて接続テストを行ってください。保存すると同期が始まります。",
   "settings.reconnect.enter_password": "パスワードを入力",
   "settings.reconnect.enter_passwords": "パスワードを入力",
   "settings.reconnect.mail": "メール",
