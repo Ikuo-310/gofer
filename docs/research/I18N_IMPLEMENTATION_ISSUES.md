@@ -65,6 +65,7 @@
 | I18N-079 | インポート後の接続テスト案内と省略可能な保存 | Codex静的確認、実機未確認 |
 | I18N-080 | OAuth再接続の成功通知と認証情報・サービス復帰の失敗 | Codex静的確認、実機・全到達条件未確認 |
 | I18N-081 | 招待転送の失敗と結果未確認の混同 | Codex静的確認、実機・全到達条件未確認 |
+| I18N-082 | カレンダー検出結果の初期選択案内と実際の選択状態 | Codex静的確認、最終的な表示条件・実機再現未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -208,6 +209,7 @@ P7C-15追加確認：差出人専用SMTPの接続テストでは `internal/handl
 
 - **発見・分類・基準**：P7B-11／辞書を経由しない再試行メッセージ。Gofer v0.26.0、翻訳HEAD `e1175a3102de37f7252524f4378d7b31b8330c97`。Codex静的調査とChatGPT独立コード確認済み。
 - **箇所・条件・原文**：`internal/handler/user_calendar_notification_retry.go:60–81` は、送信状態が失敗以外の場合に `This delivery cannot be retried safely in its current state. No new email was queued.`、再試行登録に失敗した場合に `Delivery changed or retry could not be queued. No additional email was queued by this request.`、再試行登録後にワーカーへ通知できない場合に `Retry was queued. Delivery will resume when this account's worker is available.` を翻訳せず表示データに渡し、`internal/views/calendar_delivery.templ:52` が直接表示する。対応キーは順に `server.text.this_delivery_cannot_be_retried_safely_in_its`、`server.text.delivery_changed_or_retry_could_not_be_queued`、`server.text.retry_was_queued_delivery_will_resume_when_this`。共有ストア側の最初の2文は `internal/handler/calendar_delivery.go:145` でserverTextを経由する。3文は同一原因・表示経路の1件とし、I18N-018とは操作・経路が異なりI18N-001〜018と重複しない。
+- **P7C-18との関連**：対応するG0657・G0643・G0648の日本語訳を確定。Codexが上記の翻訳経路を静的確認した。今回のChatGPT工程4ではこの翻訳経路の独立照合は未完了。辞書確定だけではユーザー別経路の英語表示は解消しない。
 - **未確認・候補**：実機再現、全影響範囲、最新上流、上流Issue／PRとの重複は未確認。既知の定型文を利用者のロケールで翻訳する方法を検討する。製品コード修正・上流提出は未実施。
 
 ## I18N-020 メール詳細のカレンダーカードに表示される参加者の回答状態が翻訳されない
@@ -613,3 +615,8 @@ I18N-040〜044はCodex静的調査・ChatGPT独立コード確認済み。実機
 
 - **対象・静的確認**：P7C-G0597 `js.calendar.forward.offline`。`assets/js/app.js` の招待転送はfetchの通信例外と応答JSONの解析失敗を同じcatchで扱い、「招待を転送できませんでした」と表示する。要求処理後に応答を確認できない場合もあり、処理失敗と結果未確認を区別できない可能性がある。再試行で重複送信される可能性もある。
 - **確認状況・候補**：処理結果に応じた表示・再試行の扱いを検討する。承認済み訳文は維持する。Codexによる静的確認であり、実機再現、全到達条件、最新上流、既存Issue／PRの重複は未確認。I18N-019は招待通知の送信再試行文言の翻訳経路であり別件。
+
+## I18N-082 カレンダー検出結果の初期選択案内と実際の選択状態
+
+- **対象・静的確認**：P7C-G0655 `server.text.the_primary_calendar_is_selected_by_default`。`internal/handler/user_calendar_discovery.go` はカレンダーの検出結果にメインカレンダーが既定で選択される旨を含める。検出件数0の場合もあり、`internal/storage/calendar.go` の `ReplaceCalendarSources` は既存の選択状態を保持する。新規選択の既定と、検出後の実際の選択状態を一律に同一視できない。
+- **対応・未確認**：現行の承認訳「メインカレンダーが既定で選択されています。」を維持する。Codexによる静的確認であり、最終的な表示条件と実機再現、全到達条件、最新上流、既存Issue／PRとの重複は未確認。製品コード変更・上流提出は未実施。

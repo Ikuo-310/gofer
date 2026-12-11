@@ -27131,187 +27131,187 @@
       "translation_sha256": "725f2948ba291921f42f86c95c6b0c5d82ca45d7fd123d4a68b08028ae3b43a3"
     },
     "calendar.this_event": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "29aa5bb9140e791bee1dc42611f47742a712cf9cb54710b4828e30dfe30ef210",
       "translation_sha256": "149a554adcba57c020b773bd3412538569759076c581b4dc51d31f316af3fb57"
     },
     "calendar.undeletable.primary": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "5bb4b000fffbc59e8722e4b15adb39177205850d274ed41d01533109d42c76fe",
       "translation_sha256": "a8afa83e2d113237adfdad04d7952042d576cf6e1460dd39c1b927c6816d9c8f"
     },
     "js.calendar.visibility.restored": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "9d8508d0bd37d8d79afa36921c234df684e81c7c9249eb0a645cbd98a729883c",
       "translation_sha256": "a219a644a9ec736fe054bef0e72c581867ce4d502da6bb2bec37b042939f5b8f"
     },
     "js.calendar.visibility.show_only": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "a9a5b57021300e8dc9b38d1827c1ad89c3e17f15d532d388edda026f4772ad94",
       "translation_sha256": "34a846e9aadcfb39989f2f2dc6f6dd9a31e7dc1f000b6b916ccc90f666212f73"
     },
     "js.calendar.visibility.show_only_named": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "49895117237e2b62c7f2f28a9a13cc62b9ddefdcd1e8f7a48c5c8bd24bef185c",
       "translation_sha256": "598b660fb86197fd6db6f5ea85caa566fab15d24c8c584887a56e7f7140d30de"
     },
     "calendar.week.fit": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "9f872ed43d00d8bdb372b1c05bd345b22f2ad5f7f41e06656d05625602e065b1",
       "translation_sha256": "b786b491243b641e77d203e50ee5515a8d4c2764592de1fec05630a568282e4d"
     },
     "calendar.week.scale_fit_condensed": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "784dcb8cfcc32be2ce50124f9c1c1f4b8d36b93e179548c634772b02e3e02b6c",
       "translation_sha256": "3246a959c9c542947db14e0b091261c281bf6a38cde24dbfbfaf043f9d8718de"
     },
     "calendar.week.timed_events": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "642a415dbc05e4bf579ed65d38e24f73453fa2092fa7449c31d81da4078f0e65",
-      "translation_sha256": "14fd389b47960df116d494a13464cd446b381abb5d6e18618dd8f10f53c2ddfe"
+      "translation_sha256": "c4e2cb62d3e39e1b5abe7787e3811cc65e81e78208201f37d14ad8cc1488d2c2"
     },
     "js.calendar.week.zoom_fit": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "784dcb8cfcc32be2ce50124f9c1c1f4b8d36b93e179548c634772b02e3e02b6c",
       "translation_sha256": "3246a959c9c542947db14e0b091261c281bf6a38cde24dbfbfaf043f9d8718de"
     },
     "js.calendar.week.zoom_level": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "64a2b57aab36b519324e9058125cebd570881b290dee87d6e6ce7fbc35690ad2",
-      "translation_sha256": "32042b6479f2d0c6970c4bb211e5da1cb659c2f957f684beae0473219972973c"
+      "translation_sha256": "e5b03839fd15943dce6433314f9a371936ac7560571a4c2b79228bf47a8fd024"
     },
     "server.error.calendar_feed_events": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "a4e4d35d00f5388a5379bd257e21b8be0f698030f874fe00846eec96e131964f",
-      "translation_sha256": "3eb67c531b808ef4f0c77d739a3c43ab7fedbd9c9d797dd6fc317be12f40b8c9"
+      "translation_sha256": "ef9b7dd6b293d7747815762a4ddd1a86b126c9ed34eda45c7222e144083a8b5a"
     },
     "server.error.calendar_feed_gone": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "8ab253a715f4b67ead8ec72ab48f63fcf78d821cec36dd15410d4153a0ffc3cd",
       "translation_sha256": "ceb9e3bb751b69923a6fea9db11c197c3a9cc0f42e3ef4b3c74c96c5d11d52a7"
     },
     "server.error.calendar_feed_refused": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "16cd1f768593254ee6f73e4b9935c599d7479c256cbe7c9028f159248c76c626",
-      "translation_sha256": "e44e59b4b0e210e9ee4a331613567fd60e02d1aed953ee5a937ea02e866ad8b6"
+      "translation_sha256": "5b584a9f32c1d7c6d19f7ac38898567a3dee6465ac8860ac6d2ad9cadfa742c1"
     },
     "server.error.calendar_feed_too_large": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "1b90c90409a728340e0074515474df345ee1b508c278c46611cfc16f4c797bb3",
       "translation_sha256": "b7a44832003a6b3e7995118a04736f125919f2987a952c107706f45c7c5a446d"
     },
     "server.error.calendar_feed_url": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "9a8b5ede03d24ef02ee325a35dfdfc12f128982b89f0ad80b1fb62634c349fef",
       "translation_sha256": "eaddc8b7e9597b92db6eb148b28db762d9f8915d7e7fa6577b024643167e1ef1"
     },
     "server.error.calendar_subscription_exists": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "82595c4fb1fbc66f78b08bb0be6916cb30ab8323ecdb91ea27c9631409a179a8",
       "translation_sha256": "89bb1865ebec3245191ec15ff21b4de4059a435fefc7bde8a15ce6da0de8e361"
     },
     "server.error.calendar_subscription_gone": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "6ce459a9a6a881b370b6c6999936c127ddcd0c69cc040c2028a3453b29cabeb3",
       "translation_sha256": "ac6253b4558a27440004d089cc76b67d32c644d6271c3ef7d4be66cfd6add76a"
     },
     "server.error.calendar_subscription_unreadable": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "ba3a93fae66c16daa8e1d7741ca1a8fbeb2386d246af7486f4e61080a5990182",
       "translation_sha256": "4ab54f1804ae3a9aa58f45c150f56e270305d1e9010eb6dccd681142634e6d80"
     },
     "server.error.the_jmap_server_cant_read_icalendar_data_so": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "ce32ec038ef6d72abd74c9a6c909c40ccfd455d050207c8f9852a6c95a677358",
       "translation_sha256": "ec16fd5e478d4849ef7dd242befdd99d4e019990f01427c65e075814922f3410"
     },
     "server.error.this_calendars_jmap_id_cant_be_read": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "aae9ab08045ff0f89880a61244c339fde215df7898f39e00040d50e9144fbcd6",
       "translation_sha256": "ea15c39fff335e9da21df4ae23b8ef85022c1b55b277354ae08b737cea9f0db2"
     },
     "server.text.could_not_retain_the_meet_link_retry_this": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "07808f9a6624379601f8c4fff957ae834666ce9d93a47c276531ff4152830899",
       "translation_sha256": "4d3f48f907ee84c4216c53c67dceef2ffe888f57c586f3fda911536068cb4095"
     },
     "server.text.delivery_changed_or_retry_could_not_be_queued": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "56ced31539dc221f4f1d7db15a1a7f394c67d05b3621fa1e80bd217ed5f4cab2",
       "translation_sha256": "8c104b037ed519cac4717423a1c4339500a0d46063033744f1e45ebd2de16db4"
     },
     "server.text.forwarding_is_unavailable_for_this_event": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "3a42ea065f2e1ae4bbc6b4352521b455f34e4afe91f62d3f9cb5a983d92549ef",
       "translation_sha256": "d8a88fc08dd936c0150435c4f24561173fbecfb966a70ccd0e8a1cc10ef349cf"
     },
     "server.text.google_could_not_generate_this_meet_link_toggle": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "762058d73f782a4408f795f3afb36db08d9b9f902224285c1e993a1f63c5cd1a",
       "translation_sha256": "22e778d92729ccda83810558a83ce964471c24ef97d4229845ddc0f744b137b4"
     },
     "server.text.google_meet_creation_is_not_available_for_this": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "30c235e9c7be3fdbb78529de49633a5a9bd41e4a11f8be8e639bf169a44af45a",
       "translation_sha256": "4bbc1e0d0cb2966a9e34d858906a7f17475803322124e287834175815372ea72"
     },
     "server.text.microsoft_didn_t_allow_this_change_reconnect_the": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "60811a48c772b741f1a24612f72dae5d8af8c52e038ae8ab8a7715ef00c1177a",
       "translation_sha256": "892931b718c7ccefd59755a813f1e518a4c6402f7c118d00c681848e7d9b0cd8"
     },
     "server.text.retry_was_queued_delivery_will_resume_when_this": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "07a948832d781f6a7aa2c6831d8e4d6b09dbcc93a26d1797c09c47eb31682c15",
       "translation_sha256": "304cd2853e07bb67308f0b1bfb79acd49168c0afb1d24eafdb0d29ccc2499479"
     },
     "server.text.the_calendar_could_not_be_read_try_again": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "dcd46dc23a5da7540694f2a7e04bf09f4d586efdaa0727e0b32617e993f43570",
       "translation_sha256": "89dfaffc0fdc02c4c32fea88c56eb1a6f6e92b2ab67a540924690c71fcb290d2"
     },
     "server.text.the_calendar_didn_t_accept_the_change_try": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "f1610b3735910e87d51afc9fe9d80e63125f6774f8d7914b8a8315c110051751",
       "translation_sha256": "c9e2178afbdc1ff4c4f32f9721c604dbc9fa20231baeea30615ef7ba7e784d96"
     },
     "server.text.the_calendars_from_your_profile_are_selected": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "295bddbbee5a4049f2611a96d8bc15196126a142a04fa78c8ec88279a18066bc",
       "translation_sha256": "506e30471ff2bad36f14a9b567ac9d1e79420165a397516d566c719d5636643a"
     },
     "server.text.the_event_changed_in_your_calendar_refresh_and": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "7d8d4e1c531e168fca041e6cc0fdfaad7663e7fd9102618e809b39eeb3e0a967",
       "translation_sha256": "9355bc04b86a70b4b00288d67d145fde645cfe34bff2f52f01f44c62cc0f639c"
     },
     "server.text.the_forward_could_not_be_confirmed_check_your": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "d7a0623e9816ff6affc979e77285e2095d4d923ac595b10417361828bbbd5406",
       "translation_sha256": "e42b175bcd8ad4c81d1d1069d9df2d19ac86d9c9c923bc733b16ff6f6b1e4a25"
     },
     "server.text.the_new_name_could_not_be_read": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "b9c4279751455e3f964ff91adf31a544332d000b5679fdd418e22b49d4ad0bb1",
       "translation_sha256": "14d53ab1c7e57ad61d960889b53213c663088d50a0b045ae0eea2d8507a59bb4"
     },
     "server.text.the_primary_calendar_is_selected_by_default": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "631729ab966cdf6122a3b1dd6621bed0b3b86bb0d8c23125bd671cf9255dd3b6",
       "translation_sha256": "1959395df83411a34528ad77cd3895e5fa411745e0ccc24cbaf69403e00182c7"
     },
     "server.text.this_calendar_is_no_longer_in_your_google": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "e96c42db66f34d7d40a98e663df460c69dbd4ddeb7bfecdc3df3b476691400c8",
       "translation_sha256": "b64b37ce323aa4c44686773bf65988a27e5e77b85b6d6d9cc9ab16494b5c8afc"
     },
     "server.text.this_delivery_cannot_be_retried_safely_in_its": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "0a04a1d322d9eeb12b45b2e609b50b89c7162df4e722de9c44f1da6ba7387189",
       "translation_sha256": "a8d994e0c420c825ec8c92998a842d5f91d4e9af83d6eca7bfff1d876fcbf24d"
     },
     "server.text.this_google_calendar_is_unavailable": {
-      "status": "translated",
+      "status": "reviewed",
       "source_sha256": "67c7ee0804422093d883d7fe4cfc340d562ca9c45dfc3d39a42c25def0b65547",
       "translation_sha256": "07857206cde7ac13feb5fd6993ff41bd5592f75dcf75bedd9bc733f40abe71c5"
     }
