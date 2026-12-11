@@ -26693,12 +26693,12 @@
     "account_proxy.gone": {
       "status": "translated",
       "source_sha256": "74a19d7a00f930374119c3235864bb9da2deb9491eed958c73847bbac4402777",
-      "translation_sha256": "f3471d374376cd109955e1a8b0e8a0d1f3a28aab172e9f53c034886487bcb1ea"
+      "translation_sha256": "b68a7c112ca4d6a8527af79a0faaf1c268370a6fe9e517d156eeb636736e2fd2"
     },
     "account_proxy.help": {
       "status": "translated",
       "source_sha256": "6ef8ea8a9a146d465cb2baa6ac720edd77553cb391b0153aeaf319ecfbc94550",
-      "translation_sha256": "9d1aaf659f128103757579b369563f227834f8154906c3512b27943c93c34cd2"
+      "translation_sha256": "99a855723f364e74311cc7983810250c2e48247bf3fd14ed8ffceae7a4cbe9c9"
     },
     "account_proxy.none_admin": {
       "status": "translated",
@@ -26708,7 +26708,7 @@
     "js.accounts.connect_error.mail_allowlist_domain": {
       "status": "translated",
       "source_sha256": "b161816c761ab4e2f641247fe03809193d268809a24a3dc92ed0d67eeeb9e2a3",
-      "translation_sha256": "fe072c0b52420ae345bedb9abe89161c2b8ae9678c692a4299b7f0d702b5ea7b"
+      "translation_sha256": "113e7969361a0336eec01ac8e8a1f729b0a36d58464daa648b3b7543f5f5b350"
     },
     "js.accounts.connect_error.mail_allowlist_provider": {
       "status": "translated",
@@ -26718,7 +26718,7 @@
     "js.accounts.connect_error.proxy_unavailable": {
       "status": "translated",
       "source_sha256": "55710cfc32e2826df2cd394356fbaf62c866586f2815e328455492e231544b06",
-      "translation_sha256": "a35ddd7fbf3155d6ef61fe54adf471e994ef8c5ac49aeceb1ab5436e7e661002"
+      "translation_sha256": "080180044ce10a186e9ad978905d6728646f0261ef7a09e5c63fef446819ae83"
     },
     "js.accounts.reconnected": {
       "status": "translated",
@@ -26733,12 +26733,12 @@
     "discovery.note.server_password": {
       "status": "translated",
       "source_sha256": "9d082d39631cd1800c007891431e0c483053adf38d55eac2ead0492c87e69523",
-      "translation_sha256": "22b325ebb3986108af1bde812f12523d32b297fc4305a5e3ed15d3245eca185a"
+      "translation_sha256": "23485c3ff15e22db2e8f8ee36951083433916329ca5721a0d56f12ed674f67af"
     },
     "server.error.the_jmap_server_rejected_the_username_or_password": {
       "status": "translated",
       "source_sha256": "7cdb533936ae25e041ed0601674e1514fea338946630e4af1e3f92def099d24b",
-      "translation_sha256": "7d517c2e05a070bab1587e0eee6f4b4c186f20de957509e478a1db8e404cc939"
+      "translation_sha256": "db39bfe1b859a6badc2d4f6258d64cbb075f70ac6a200bf9b7f110cb122e2f3f"
     },
     "server.text.enter_the_server_url_username_and_password": {
       "status": "translated",
@@ -26748,32 +26748,32 @@
     "settings.account.password.keep": {
       "status": "translated",
       "source_sha256": "25a1ae17f01bb6a9ad0f8286ff3869a00ce7c33c4411e19518001e92294fe19e",
-      "translation_sha256": "d42cc6660d5d27f981a008001909e71b9117bc3261e0e62456dce75706f12097"
+      "translation_sha256": "009c277cdc90b31e29c034dc0ba1eed0893e9c9c34ba27a10fd82a99628d7566"
     },
     "settings.edit_account.reconnect_sign_in": {
       "status": "translated",
       "source_sha256": "a66990a80c83fe96d7c9f4a052f1a5e1efdaa7ece42b95d249a14f36e14c8bce",
-      "translation_sha256": "e62e9be8bff93a9b79fc99e906a2d5ca842f0cd25f22f14fb380f45ed90ac37d"
+      "translation_sha256": "578775b2e2d5908d0f08458b667590c4b4f01105987b73415c7ab99f3e7bcc13"
     },
     "settings.reconnect.edit_note_many": {
       "status": "translated",
       "source_sha256": "97a5bc771f437e5352f90259fc25f63b034a9c957c2b0973282f0085cc9938b2",
-      "translation_sha256": "349b4f22d96a4c54dc77fe3de5b1160908f404ac4ed1bf5c81b73e5f399a4de3"
+      "translation_sha256": "cfbd77b558bb901e5c1e0702b4e233df75837590a676f6de2d183ad160c6096f"
     },
     "settings.reconnect.edit_note_one": {
       "status": "translated",
       "source_sha256": "570ae819903b3aa416fe32b857cb66be13504cb6f54a04feaaec6442fa7c9fa2",
-      "translation_sha256": "87d634a3da26cb680ef060d916ac11a8b05eb49faf7aa61589ea3fc62035e523"
+      "translation_sha256": "eeaee24970306a74c43a126896eea4eab48569628d543e8a47ecbb2dd460e49f"
     },
     "js.settings.reconnect.password_before_test": {
       "status": "translated",
       "source_sha256": "3cda2cd40d078d25c163cd7b718a152e27a4a7d0ffe66404cab4a321e7ed4f46",
-      "translation_sha256": "d0232f998ab741eb3c53ecef79d17a0a6d3fe440cc76c29aba0ec5abc2aec4f1"
+      "translation_sha256": "a45e1970c3c796c465bc0715dd6edfd5441a4ccd1e87e13d3f6a4f11396cc594"
     },
     "js.settings.reconnect.password_first": {
       "status": "translated",
       "source_sha256": "b8c2752c0f3f8f77fde8a57994032d0794bce759f728106f815913598f764d6b",
-      "translation_sha256": "5c689fb5de1853d77d1c8463dfc7f3cf7f230188ce25554aa10ef31a5f0977d7"
+      "translation_sha256": "bbbd89f88f9424b066b0e29969347a8bced09f641af3a68dba28eb9d0914d4b5"
     },
     "settings.reconnect.pending_password": {
       "status": "translated",
@@ -26793,12 +26793,12 @@
     "js.settings.reconnect.saved.one": {
       "status": "translated",
       "source_sha256": "f58f1a4fc2fff34b73378cf7c0a382f859ea6de7fddf900722dcc3a9f06ed1f3",
-      "translation_sha256": "b1365af2ae3d7b3a4dbf0d540d15e47429540fe5a785ddaf7b5cb30b40f15ddb"
+      "translation_sha256": "ef24f810289791ee215d076db483c2984d13966ef5901e219e6974ea78407a4d"
     },
     "js.settings.reconnect.saved.other": {
       "status": "translated",
       "source_sha256": "7b82103df89b45db2ae7e0ee9bbff996e148a4fc05099557421bb32ffb6f4585",
-      "translation_sha256": "b1365af2ae3d7b3a4dbf0d540d15e47429540fe5a785ddaf7b5cb30b40f15ddb"
+      "translation_sha256": "ef24f810289791ee215d076db483c2984d13966ef5901e219e6974ea78407a4d"
     },
     "settings.reconnect.still_needs_many": {
       "status": "translated",
@@ -26813,22 +26813,22 @@
     "server.check.add_plaintext": {
       "status": "translated",
       "source_sha256": "04d7ed8a519dc96733f4088135dac8cc4bcf7f3dbc286cece071736ee1e39711",
-      "translation_sha256": "97961c748623f854ebc59d7ebdd61657330990511c232b826940a129e247aee0"
+      "translation_sha256": "8b7ae8612e5119f3a7235c2047f60a31bba58624e982047f4074e926d7ace210"
     },
     "server.check.add_private": {
       "status": "translated",
       "source_sha256": "ff3452c98472175ae1f08e453097a7fd4916da8fcd3e8ba399a643ebe32f7cf6",
-      "translation_sha256": "a963495d7bddd1d3db694bedded9a64a41d1c00a215595aa8528a5b9dd63e08a"
+      "translation_sha256": "387e25d7d2735d3a4e9eab80a8eb739feacd18f06aea56095e6d7d6587b8b2c8"
     },
     "server.check.ask_plaintext": {
       "status": "translated",
       "source_sha256": "f3c5e14141a4acc9c8d6ec4da17af1988afbd62a22badc4b4f5e203b7b913a61",
-      "translation_sha256": "a7e24406e4defd26df9588be6bdab3f9793c99d93938baa061a99b351a7211ff"
+      "translation_sha256": "eda094940a6ccaed16a82147a9cc6e01fdcf86d7199bb23250ec4079398b31cf"
     },
     "server.check.ask_private": {
       "status": "translated",
       "source_sha256": "46b185465d6aed2ca7eab92d3294fc3a63fd46a917405360dbdfb5d24d9946e9",
-      "translation_sha256": "c30983f3acb55a98a6e4eb590afdf271a3d098a0b6d2dc81ff4e8d09c440a558"
+      "translation_sha256": "ded10618bbd106a185d9d46ab3c911f0400a4324bef4da9b39508e0f1f9472e5"
     },
     "server.check.plaintext_approved": {
       "status": "translated",
@@ -26853,7 +26853,7 @@
     "server.pattern.allowlist_domain": {
       "status": "translated",
       "source_sha256": "2ec1a1f371f4065de5e4e3f0acb884909e21e26dee26505bc978b3b095d31405",
-      "translation_sha256": "56525d6149f4f3c3199239f2e3f30abd085282f231aadffa1266ecc9fecf423e"
+      "translation_sha256": "3fe5d57f244386a4bdf0e63ef60d794c21d2984d8b9a57af282da38d9a0f7eb2"
     },
     "server.pattern.allowlist_provider": {
       "status": "translated",
@@ -26868,17 +26868,17 @@
     "server.pattern.http_plaintext_refused": {
       "status": "translated",
       "source_sha256": "7546b9564b00bc004890119680e3761d04e33bc74f54db539a370ff16366f2df",
-      "translation_sha256": "d3482a5fd5ce942fc54c0610ad346b8859cea3ef3db2c9021988d2e1ad954407"
+      "translation_sha256": "70e57e65ad95f6ec3e3b6936299dba91582cbb849590533d9cf12a3ba5f0e090"
     },
     "server.pattern.jmap_plaintext_refused": {
       "status": "translated",
       "source_sha256": "577493e0326ec6251f8cda82a7c941d6cac271fa467c8db0a60dda266e04bebd",
-      "translation_sha256": "563a335ff9aa903f9fe2bbf070c9e293ccb116c2d85d010f31802d7b755dbda6"
+      "translation_sha256": "edacf2481e9e27047e1c380d758bee94f7b517b0126ac556aeb7b7465a1c851d"
     },
     "server.pattern.plaintext_needs_exception": {
       "status": "translated",
       "source_sha256": "1c49842c0566de5082385e475870850ffca5e118a840abf86c7625672953e3ed",
-      "translation_sha256": "769cd36d4c8c7680668a7a4353f62b02996a5d4304a41f6278549575e272f1a8"
+      "translation_sha256": "58ce1e9dc318c136ef1461afff6133e9afbc3d5054f3aa19ea793b47a6772060"
     },
     "server.pattern.private_network": {
       "status": "translated",
