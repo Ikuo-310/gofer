@@ -81,7 +81,7 @@ Gofer、Gmail、Outlook、iCloud、IMAP、SMTP、JMAP、CalDAV、CardDAV、OAuth
 | Unified folders | 統合フォルダー | アカウント横断表示 |
 | Label | ラベル | メールに付けるプロバイダーまたはGoferの分類 |
 | Tag | タグ | ラベルと区別されるルール・カテゴリの概念 |
-| Thread / conversation | スレッド | Group of related messages. Candidate「会話」is natural in some screens, but consistent with common Japanese mail UI and search wording needs review. |
+| Thread / conversation | スレッド | |
 | Message | メール / メッセージ | 利用者向けのメール1通／MIME・サーバーの技術用語 |
 | Mailbox | メールボックス | アカウントやサーバーのメールボックス。Goferのアカウント設定と区別 |
 | On server / On this device（メールボックス容量） | サーバーでの保存容量 / Goferでの保存容量 | 接続先サーバー／Gofer側の容量。使用量詳細と共用。ブラウザー端末の容量や `mail.size.where_server` の所在説明と区別 |
@@ -102,7 +102,7 @@ Gofer、Gmail、Outlook、iCloud、IMAP、SMTP、JMAP、CalDAV、CardDAV、OAuth
 | Reply / Reply all | 返信 / 全員に返信 | |
 | Forward | 転送 | |
 | Attachment | 添付ファイル | |
-| Mark as read / unread | 既読にする / 未読にする | Use「既読にする」for the action label. |
+| Mark as read / unread | 既読にする / 未読にする | |
 | Move to | 移動 | ダイアログ・操作。必要に応じて移動先を明示 |
 | Inline, expanded / Inline, one pane | 一覧を隠して表示 / 一覧と並べて表示 | メール一覧を隠す／編集画面と併記。狭い画面ではダイアログ |
 | Message format | メール形式 | 作成時の既定形式（HTML／プレーンテキスト） |
@@ -139,7 +139,7 @@ Gofer、Gmail、Outlook、iCloud、IMAP、SMTP、JMAP、CalDAV、CardDAV、OAuth
 | Always the server's INBOX. | サーバーのINBOXに固定されています。 | IMAPの固定受信トレイ |
 | Outlined / Filled | 縁取り / 塗りつぶし | フォルダー・ビューの外観選択肢と関連エラーで共用。「輪郭線」は使わない |
 
-作成・不足案内の用途は「{folder}用のフォルダー」、検出された実名は「{folder}を自動検出」。Goferの割り当て保存とサーバーでの作成を区別。保存・作成後は「同期します」。ラベル作成は「新しいラベル」に統一。
+作成・不足案内の用途は「{folder}用のフォルダー」、検出された実名は「{folder}を自動検出」。Goferの割り当て保存とサーバーでの作成を区別。保存・作成後は「同期します」。Gmailのラベル作成案内は「新しいラベル」に統一。
 
 | 英語 | 日本語 | 適用条件 |
 |---|---|---|
@@ -243,7 +243,7 @@ Gofer、Gmail、Outlook、iCloud、IMAP、SMTP、JMAP、CalDAV、CardDAV、OAuth
 | Contact saved / Could not move the contact | 連絡先を保存しました / 連絡先を移動できませんでした | Gofer保存の成功／移動失敗。外部へ移動する場合は書き込み成功後に元を削除。複製は登録段階の通知もあり |
 | {count} selected. | {count}件選択中 | 単複で共用 |
 | Create contacts from message From addresses. | メールの差出人アドレスから連絡先を自動作成します。 | 差出人を検出元とする設定。自動検出・自動作成・自動登録を区別 |
-| {count} contact(s) kept | 連絡先を{count}件残しました | 削除した同期先を外して残した数。要対応の数と区別 |
+| {count} contact(s) kept | 連絡先を{count}件残しました | 同期先で削除された連絡先を、その場所を除いて残した数。要対応の数と区別 |
 | Duplicate | 複製 | 別の保存場所に独立データを作る。移動・同期と区別 |
 
 候補確定と同期先への反映完了を区別。非選択のメール・電話は追加項目、氏名・組織・役職・メモは取得元履歴としてGoferに保持。
@@ -278,7 +278,7 @@ Gofer、Gmail、Outlook、iCloud、IMAP、SMTP、JMAP、CalDAV、CardDAV、OAuth
 
 振り分けは停止確定前の新しいメインの保存場所の指定。未振り分け全体・検索結果・選択中・保存先ごとの移動可能件数を区別。Gofer Localは全件、他は有効な同期登録に対応するカードがある場合に選べる。Gofer Syncの集計条件はI18N-049参照。
 
-「アドレス帳との同期を停止」はサーバーのデータを削除しない。停止先がメインの場合はGofer Localで保持、Goferから削除、または別の保存場所をメインに指定。停止先がメインでなければメインを維持。
+「アドレス帳との同期を停止」はサーバーのデータを削除しない。停止先がメインで、他の場所にも保存されていれば新しいメインの保存場所を指定。他の場所に保存されていなければGofer Localで保持するかGoferから削除するかを選択。停止先がメインでなければメインを維持。
 
 ### 自動登録の禁止・ゴミ箱とインポート
 
@@ -440,7 +440,7 @@ STARTTLSは暗号化の確立とその後の応答確認。OAuth2は公開設定
 | Account created / Email added | アカウントを追加しました。 / メール機能を追加しました。 | 新規アカウント／既存へのメール追加。次にアドレス帳・カレンダーを設定可。メール設定変更はメールデータの変更と別 |
 | webmail account is not available | 一般ユーザーのアカウントを利用できません | Gofer一般ユーザーの共用エラー。接続先メールアカウントと区別 |
 
-一覧取得失敗には接続前の設定・認証情報の失敗も含む。共用のアカウント設定変更エラーは操作の再試行を案内。
+アドレス帳一覧の取得失敗には接続前の設定・認証情報の失敗も含む。共用のアカウント設定変更エラーは操作の再試行を案内。
 
 Gofer Syncの対象は移動前に無効化が必要。全同期先への保存完了を断定しない。アドレス帳／カレンダー専用アカウントはメールを後から追加可。連結時の固定空白を確認。
 
@@ -480,7 +480,7 @@ JMAPテストは候補探索と指定セッションURLの両方で「JMAPサー
 | Test again | 再テスト | |
 | Add anyway / Create anyway / Save anyway | 追加を続行 / 作成を続行 / 保存を続行 | テスト失敗後も追加／作成／保存を行う操作。エラーや警告を越えて進むときは文脈に応じ「続行」 |
 | Skip test | 接続テストを省略 | テスト結果を待たずに進む操作。失敗後の続行とは別 |
-| Test and save / Test and create | 接続テストと保存 / 接続テストと追加 | 接続ウィザードの工程名。確認が必要ならテスト後の保存・追加を自動としない |
+| Test and save / Test and create | 接続テストと保存 / 接続テストと追加 | 接続ウィザードの工程名。「接続テストと追加」はアカウントの新規作成と既存アカウントへのメール機能追加で共用。確認が必要ならテスト後の保存・追加を自動としない |
 | IMAP capability probe succeeded. / SMTP EHLO probe succeeded. | IMAPサーバーの応答を確認しました。 / SMTPサーバーの応答を確認しました。 | 自動検出でのCAPABILITY／EHLO応答。認証や送受信を含むテストの成功と区別 |
 | Connection successful / Connection failed | 接続に成功しました / 接続に失敗しました | 接続テストの成功／失敗。自動検出での応答確認とは別 |
 | Test could not be completed / No result returned | 接続テストを完了できませんでした / 接続テストの結果を取得できませんでした | 結果全体を取得不能／対象サービスのみ結果なし |
@@ -504,7 +504,7 @@ JMAPテストは候補探索と指定セッションURLの両方で「JMAPサー
 | enter the SMTP server | SMTPサーバーを指定してください | SMTPホストの空欄・独自SMTPの未指定 |
 | server host is required | サーバーのホストを指定してください | 接続・セキュリティで共用する必須検証 |
 
-Gmail／Outlookの標準送信と手動の差出人用SMTPは別。独自SMTPはGmailのみ可。OAuthのメールアドレス・接続方法の変更には再度のアクセス許可。
+Gmail／Outlookの標準送信と手動の差出人用SMTPは別。独自SMTPはGmailのみ可。接続設定の説明ではアカウントの標準送信を示す。OAuthのメールアドレス・接続方法の変更には再度のアクセス許可。
 
 独自SMTPでも送信済みへのコピーは別処理。SMTPテストは接続・認証の確認。JMAPのドメイン単位の送信許可はそのドメイン内（I18N-078・015）。
 
@@ -545,7 +545,7 @@ Gmail／Outlookの標準送信と手動の差出人用SMTPは別。独自SMTPは
 | Mail sync cancellation requested. / Stopping the foreground sync... / Cancelled | メール同期の中止要求を受け付けました。 / 実行中の同期を中止しています… / 中止済み | 中止要求受付／前面処理の停止中／個別状態。受付と完了は別 |
 | Skipped / {count} already running. | スキップ済み / {count}アカウントの処理をスキップしました。 | 進捗・通知で理由を限定しないスキップ表示／アカウント数（I18N-030） |
 | save idle folders failed / restart idle watchers failed | IDLE監視対象のフォルダー設定を保存できませんでした / 設定は保存されましたが、IDLE監視を再開できませんでした | フォルダー設定の保存失敗／保存後の再開用アカウントの取得失敗。前者でも間隔だけ先に保存され得る |
-| Manual sync: mail | すべてのアカウントを手動同期 / 選択したアカウントを手動同期 / {account}を手動同期 / すべてのメールを手動同期 | 一括／個別／アカウント名付き／メール全体。手動同期はIDLE対象も含む。定期同期と区別 |
+| Manual sync: mail | すべてのアカウントを手動同期 / 選択したアカウントを手動同期 / {account}を手動同期 / すべてのメールを手動同期 | 一括（サイドバーの全アカウント操作「Force sync, including IDLE folders.」）／個別／アカウント名付き／メール全体。手動同期はIDLE対象も含む。定期同期と区別 |
 | Manual sync: address books / calendars | すべてのアドレス帳を手動同期 / すべてのカレンダーを手動同期 / 選択したアカウント内のアドレス帳を手動同期 / 選択したアカウント内のカレンダーを手動同期 | アドレス帳・カレンダーの一括／アカウント単位の個別操作。1アカウントに複数含む場合あり |
 | Regular sync | 通常の同期 | 通常のメール同期。Gmailの修復・全再同期と区別 |
 | Repair and Full Resync | 修復と全再同期 | Gmailの修復・全再同期。全メールの再取得を断定しない |
@@ -557,7 +557,7 @@ Gmail／Outlookの標準送信と手動の差出人用SMTPは別。独自SMTPは
 | Sync finished / Sync finished with issues / Sync cancelled / Sync could not start | 同期が終了しました / 同期に問題が発生し、終了しました / 同期を中止しました / 同期を開始できませんでした | 通常終了／問題を伴う終了／中止／開始失敗。問題付き終了は全成功・利用者による中止と区別 |
 | {count} cancelled. / failed. / did not finish. | {count}アカウントの処理が中止されました。 / {count}アカウントの処理に失敗しました。 / {count}アカウントの処理が完了しませんでした。 | 通常のメール同期・Gmail修復／全再同期でアカウント単位。中止・失敗・スキップは完了集計の内訳。未完了は総数との差 |
 
-同期進捗の情報がない場合と、対象アカウントがない場合を区別。メールボックスとアカウントも区別。
+同期進捗の情報がない場合と、対象アカウントがない場合を区別。メールボックスとアカウントも区別。通常同期とGmail修復で共用する結果通知の追記は両方に通じる表現とし、処理別の本文と区別。
 
 ### メールの処理・実行待ち・再試行
 
@@ -597,7 +597,7 @@ Gmail／Outlookの標準送信と手動の差出人用SMTPは別。独自SMTPは
 | Profile / Profile file (environment migration) | ユーザー設定 / ユーザー設定ファイル | 環境移行データ。設定・アカウント・署名・メールルール・連絡先を含む。パスワード・サインイン情報・メール本体は対象外。必要に応じて内訳を説明 |
 | Profile picture | プロフィール画像 | |
 | Preferences | 設定 | 環境移行データ内 |
-| Keep both / Replace / Replace settings | 両方を残す / 置き換える / 設定を置き換える | 併存／連絡先の置き換え／アカウント設定の置き換え。同一アドレスの連絡先は併存不可。設定置き換え時は認証情報・既存メールの保持条件を確認し、取込完了を認証・接続完了と区別 |
+| Keep both / Replace / Replace settings | 両方を残す / 置き換える / 設定を置き換える | 併存／連絡先の置き換え／アカウント設定の置き換え。「両方を残す」と「スキップ」は連絡先とメールルールの競合時に共用。同一アドレスの連絡先は併存不可。設定置き換え時は認証情報・既存メールの保持条件を確認し、取込完了を認証・接続完了と区別 |
 | Skip (import) | スキップ | 取込項目の除外。項目の種類を限定せず、接続テストのスキップとは区別 |
 | In Gofer, same email / In Gofer, same name | Gofer内の同一メールアドレス / Gofer内の同じ名前 | 既存の連絡先をメールアドレス／名前で照合 |
 | In the profile (contact conflict) | インポート元のデータ | 連絡先比較のインポート側 |
@@ -633,7 +633,7 @@ Gmail／Outlookの標準送信と手動の差出人用SMTPは別。独自SMTPは
 
 一覧取得失敗は「エクスポート一覧を取得できませんでした」、ダウンロード時のジョブ情報は「エクスポート情報を読み込めませんでした」、利用不可は「メールのエクスポートを利用できません」。一覧取得エラーはアカウント一覧でも共用（I18N-036）。
 
-「エクスポート済み：{count}通」「エクスポート失敗：{count}通」は書き出し成功・個別失敗。本文未保存による除外は別。「{count}通」は独立表示と連結に共用。エクスポートの中止後は「中止済み」、移行の共用開始状態は「開始中…」、ダイアログの取得中は「読み込み中…」。
+「エクスポート済み：{count}通」「エクスポート失敗：{count}通」は書き出し成功・個別失敗。本文未保存による除外は別。「{count}通」は独立表示と連結に共用。エクスポートの中止後は「中止済み」、エクスポート・インポート・コピー／移動の共用開始状態は「開始中…」、ダイアログの取得中は「読み込み中…」。
 
 ## 設定・外観・通知
 
@@ -895,7 +895,7 @@ Gmail／Outlookの標準送信と手動の差出人用SMTPは別。独自SMTPは
 
 | 英語 | 日本語 | 適用条件 |
 |---|---|---|
-| Allowlist | 許可リスト | ホスト・ネットワークの方針。メール接続の通知・エラーで対象を明示する場合は「リスト」まで使用 |
+| Allowlist | 許可リスト | ホスト・ネットワークの方針。メール接続の通知・エラーで対象を明示するときは「許可リスト」と書く |
 | Exception | 例外 | 明示的に承認したセキュリティの例外 |
 | Plaintext | 平文 | ネットワークの非暗号化通信 |
 | Private network | プライベートネットワーク | 技術説明。利用者向けでは正確な場合に「ローカルネットワーク」 |
@@ -909,7 +909,7 @@ Gmail／Outlookの標準送信と手動の差出人用SMTPは別。独自SMTPは
 | HTTP discovery | HTTPによる自動検出 | HTTPSの検出元がすべて失敗した後、指定ドメインでHTTP自動検出を許可。非暗号化通信と別の例外 |
 | Plaintext transport / Plaintext mail transport | 暗号化されていない通信 / 暗号化されていないメール通信 | 指定のHTTP・IMAP・SMTP接続先でTLSなしの通信を許可。HTTP自動検出・プライベート接続先とは別 |
 | Private target / Private discovery or mail target | プライベート接続先 / 自動検出・メール接続のプライベート接続先 | 非公開の接続先。プライベートIP・ループバック・リンクローカル等。プロキシ接続先も対象 |
-| Security exceptions | セキュリティの例外 | 条件を限定した接続許可。HTTP自動検出・非暗号化・プライベート接続先を分ける。revokeは「取り消す」。許可リスト登録・削除、プログラムの例外と区別 |
+| Security exceptions | セキュリティの例外 | 通常は禁止されている通信・接続を管理者が指定条件で許可。HTTP自動検出・非暗号化・プライベート接続先を分ける。revokeは「取り消す」。許可リスト登録・削除、プログラムの例外と区別 |
 | Exact host | ホスト（完全一致） | 例外・外部接続用プロキシの共用欄。例外はホストの完全一致 |
 
 「制限なし」と「拒否対象なし」を区別。適用除外ユーザーは拒否一覧の検査対象外（I18N-041）。
