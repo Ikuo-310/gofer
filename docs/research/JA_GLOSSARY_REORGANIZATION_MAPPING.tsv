@@ -281,7 +281,7 @@
 410	410	d12c8e58d1d0615643de7e3c11ac707cb337f84ab54c9a7bfb4924f3e5648d0c	簡潔化	正本に保持	候補の選択・コピー・関連付け（L241）	Gmail contact preflight is unavailable / Outlook contact preflight is unavailable → Gmailに同じメールアドレスの連絡先があるか確認できません / Outlookに同じメールアドレスの連絡先があるか確認できません	必要な判断条件を日本語で記載
 411	411	adfa636b4bde06c2fac2bc5ba7a9a8f88baec70b3699eb3701f9c61b3e880f27	簡潔化	正本に保持	候補の選択・コピー・関連付け（L242）	It is being written there now. → 指定した場所への書き込みを処理中です。	必要な判断条件を日本語で記載
 412	412	bd564bf0fb9c206bc90205edecc11ca050ebfafcd09de467cc5be84406308da8	簡潔化	正本に保持	候補の選択・コピー・関連付け（L243）	Contact saved / Could not move the contact → 連絡先を保存しました / 連絡先を移動できませんでした	必要な判断条件を日本語で記載
-413	413	f1d26bea4a12d235a418ad7f634fd21cd1e49c2e404580a77da804e5dc671e25	削除	正本から除外	ja:server.error.failed_to_unify_contact; B:P7B-09の機能的整合性監査	failed to unify contact → 連絡先を統合できませんでした	個別保存失敗は辞書 server.error.failed_to_unify_contact とB354に残る。「統合」の再利用要否を承認時確認
+413	413	f1d26bea4a12d235a418ad7f634fd21cd1e49c2e404580a77da804e5dc671e25	削除	正本から除外	ja:server.error.failed_to_unify_contact; B:P7B-08のG0791	failed to unify contact → 連絡先を統合できませんでした	個別保存失敗は辞書 server.error.failed_to_unify_contact とP7B-08のG0791に残る。「統合」の再利用要否を承認時確認
 414	414	c6ef92026525a974702214f8bb4d46cd7834849509a0b6e4554c13222bab240f	簡潔化	正本に保持	候補の選択・コピー・関連付け（L244）	{count} selected. → {count}件選択中	必要な判断条件を日本語で記載
 415	415	8d6d1810c2401a0e3f183db8d032f1865853367baf29308585fbedc1ccd4e770	簡潔化	正本に保持	候補の選択・コピー・関連付け（L245）	Create contacts from message From addresses. → メールの差出人アドレスから連絡先を自動作成します。	必要な判断条件を日本語で記載
 416	416	a8de252bff1c7da65f0dc58605da3dd243f4f08b08e1bdd2ba34e0cca259eda2	簡潔化	正本に保持	候補の選択・コピー・関連付け（L246）	{count} contact(s) kept → 連絡先を{count}件残しました	必要な判断条件を日本語で記載
@@ -340,8 +340,8 @@
 494	494	1f828edc3efa3304e0561419a49fa00433951727b10964a614b5e25415cd4cfe	簡潔化	正本に保持	接続テスト（L482）	Skip test → 接続テストを省略	必要な判断条件を日本語で記載
 495	495	f4c29600191a26c074f9ad84536148deb6898cc0c96cc7a118ba667085c37280	簡潔化	正本に保持	アカウントとサービスの設定・検出（L420）	Add Email / Add email → メール機能を追加	必要な判断条件を日本語で記載
 496	496	8e0670d3fbe11680fe098a7c9e5e816f32bba96854f6a9f42b7c9404aec26e01	簡潔化	正本に保持	アカウントとサービスの設定・検出（L421）	Incoming Mail / Sending Mail → 受信設定 / 送信設定	必要な判断条件を日本語で記載
-497	497	0c652e8f4758f562e988f46d6104945b3ec57e6a2c6ccc12b1580b24fb4c4020	統合	関連項目へ統合	接続テスト（L483）／接続テスト（L495）; J:G0002の中間実機検証前後の工程名	Test and create → 接続テストの後に追加	L786と照合。旧工程名としてJ913に保持、現行はJ1616。確認後の実行条件はL509
-498	498	0bc3e3d8c6af0565cab1f2576092633ddf276b04c99acd54c422b85fd36435cd	統合	関連項目へ統合	接続テスト（L483）／接続テスト（L495）; J:G0002の中間実機検証前後の工程名	Test and save → 接続テストの後に保存	L786と照合。旧工程名としてJ913に保持、現行はJ1616。確認後の実行条件はL509
+497	497	0c652e8f4758f562e988f46d6104945b3ec57e6a2c6ccc12b1580b24fb4c4020	統合	関連項目へ統合	接続テスト（L483）／接続テスト（L495）; J:G121・G122／中間実機検証項目010	Test and create → 接続テストの後に追加	L786と照合。旧工程名としてJ913に保持、現行はJ1616。確認後の実行条件はL509
+498	498	0bc3e3d8c6af0565cab1f2576092633ddf276b04c99acd54c422b85fd36435cd	統合	関連項目へ統合	接続テスト（L483）／接続テスト（L495）; J:G121・G122／中間実機検証項目010	Test and save → 接続テストの後に保存	L786と照合。旧工程名としてJ913に保持、現行はJ1616。確認後の実行条件はL509
 499	499	8009f10d114a5ea88009883f5f7a36b85c8e7fee2116a2a3312f21392090a5bb	簡潔化	正本に保持	アカウントとサービスの設定・検出（L422）	Check the connection → 接続を確認	必要な判断条件を日本語で記載
 500	500	1355663c08e771574a77cf5aeca54d8f0fb7f61e6335da48cb60c2b2534c4a16	簡潔化	正本に保持	メール同期とIDLE（L551）	Repair and Full Resync → 修復と全再同期	必要な判断条件を日本語で記載
 501	501	598fc84937075043404b830914cc149f13f68827436854f5a0a23d4e71f88e90	簡潔化	正本に保持	メールの処理・実行待ち・再試行（L580）	Retry → 再試行	必要な判断条件を日本語で記載
@@ -590,7 +590,7 @@
 852	852	d24cd26fa34035d1ee0d5177e0f46ed02023d1ba787dd3e4765ded7bd8fee80e	簡潔化	正本に保持	サインイン・認証手段（L746）	Learn what application sign-in authorizes → 外部サービスでのサインインに伴うアクセス権限を確認	必要な判断条件を日本語で記載
 853	853	555748bce316984346c589e0c16ae74c7c93a605da6595e5b01de0950abf6423	簡潔化	正本に保持	サインイン・認証手段（L747）	Sign-in identity connected / disconnected → サインインIDを関連付け / サインインIDの関連付けを解除	必要な判断条件を日本語で記載
 854	854	d442624f4259d35fff97d5e6b4c9944a6b6ab5674a39b70fa71bed0c8af617d6	保持	正本に保持	セットアップと認証アプリ（L767）	Enrollment invitation revoked → 登録用の招待を無効化	対訳と適用範囲を維持
-855	855	575b7c20e0438738b0b6625b6861854ffcc42ae4b67fbe75490af6e55977281a	簡潔化	正本に保持し一部を別記録	セットアップと認証アプリ（L768）／B:P7B-18のセットアップイベント修正	Setup access issued / rotated / verified → セットアップトークンを発行 / セットアップトークンを再発行 / セットアップトークンを検証	発行・再発行を維持。旧イベント訳を外し、確認は現行のセキュリティイベントに適用
+855	855	575b7c20e0438738b0b6625b6861854ffcc42ae4b67fbe75490af6e55977281a	簡潔化	正本に保持し一部を別記録	セットアップと認証アプリ（L768）／B:P7B-19のセットアップイベント修正	Setup access issued / rotated / verified → セットアップトークンを発行 / セットアップトークンを再発行 / セットアップトークンを検証	発行・再発行を維持。旧イベント訳を外し、確認は現行のセキュリティイベントに適用
 856	856	cf7fa8c89ee90a8a5cf86e21747b310e987a4531448b3fb8a4763af2f380ddbf	簡潔化	正本に保持	リカバリーコード（L782）	Generate a different batch → リカバリーコードを再生成	必要な判断条件を日本語で記載
 857	857	4f3e1884c31c05ccfa9c35a92329f2f270217286f3586f5d62cc2a33d56b83e1	簡潔化	正本に保持	リカバリーコード（L783）	Generate new recovery codes → 新しいリカバリーコードを生成	必要な判断条件を日本語で記載
 858	858	1dae3c428989ec12d5560968205c465a26d78195c80cf2724d3faf20b2be9832	簡潔化	正本に保持	リカバリーコード（L784）	Replace old recovery codes → リカバリーコードを置き換える	必要な判断条件を日本語で記載
