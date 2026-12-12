@@ -66,6 +66,8 @@
 | I18N-080 | OAuth再接続の成功通知と認証情報・サービス復帰の失敗 | Codex静的確認、実機・全到達条件未確認 |
 | I18N-081 | 招待転送の失敗と結果未確認の混同 | Codex静的確認、実機・全到達条件未確認 |
 | I18N-082 | カレンダー検出結果の初期選択案内と実際の選択状態 | Codex静的確認、最終的な表示条件・実機再現未確認 |
+| I18N-083 | 同期エラー詳細の翻訳経路の不統一 | Codex静的確認、実機・全影響範囲未確認 |
+| I18N-084 | 同期対象の保存結果と失敗通知の不一致 | Codex静的確認、実機・全到達条件未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -620,3 +622,13 @@ I18N-040〜044はCodex静的調査・ChatGPT独立コード確認済み。実機
 
 - **対象・静的確認**：P7C-G0655 `server.text.the_primary_calendar_is_selected_by_default`。`internal/handler/user_calendar_discovery.go` はカレンダーの検出結果にメインカレンダーが既定で選択される旨を含める。検出件数0の場合もあり、`internal/storage/calendar.go` の `ReplaceCalendarSources` は既存の選択状態を保持する。新規選択の既定と、検出後の実際の選択状態を一律に同一視できない。
 - **対応・未確認**：現行の承認訳「メインカレンダーが既定で選択されています。」を維持する。Codexによる静的確認であり、最終的な表示条件と実機再現、全到達条件、最新上流、既存Issue／PRとの重複は未確認。製品コード変更・上流提出は未実施。
+
+## I18N-083 同期エラー詳細の翻訳経路の不統一
+
+- **対象・静的確認**：P7C-G0693。`internal/views/calendar.go` の `calendarSourceSyncTitle` は初期表示のエラー詳細を `i18n.ServerText` で翻訳する。一方、`internal/views/calendar.templ` の `data-calendar-source-error` と `internal/handler/calendar_worker.go` の `calendarSyncPayload` は保存済みの `SyncError` をそのまま渡し、`assets/js/app.js` の `updateCalendarSyncPresentation` はそれを `js.calendar.sync.source_failed` の `{error}` に挿入する。このため辞書に対応するGofer内部の定型エラーでもJavaScript更新後は英語で表示され得る。外部サービス由来の自由文とは区別する。
+- **確認状況・候補**：Codexによる静的確認。既知の定型エラーを利用者のロケールに応じて扱う方法を検討する。実機表示、全影響範囲、最新上流、既存Issue／PRとの重複は未確認。製品コード変更・上流提出は未実施。
+
+## I18N-084 同期対象の保存結果と失敗通知の不一致
+
+- **対象・静的確認**：P7C-G0679。`internal/handler/calendar_source_sync.go` の共有ストア経路では `SetCalendarSourceSelection` が成功した後、追加対象の `ScheduleCalendarSync` が失敗するとエラーを返す。選択が保存された場合でも `assets/js/app.js` は追加失敗の通知を表示し得る。通信例外では要求が処理済みか判別できない場合もある。承認済み訳は「カレンダーの同期設定を確認してください」とし、追加失敗を断定しない。
+- **確認状況・候補**：Codexによる静的確認。選択保存と同期予約の結果を区別した応答・通知を検討する。実機再現、全到達条件、ユーザー別ストア経路の同様の発生、最新上流、既存Issue／PRとの重複は未確認。製品コード変更・上流提出は未実施。
