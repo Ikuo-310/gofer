@@ -1,0 +1,731 @@
+旧開始行	旧終了行	原文SHA256	主分類	処理結果	整理後の所在・根拠	対象	処理の要点
+3	3	caf576a317cef1338e2f06578e2a31bb9fd70c7e83045ba9600efc602d893afa	簡潔化	正本に保持	日本語用語集（L3）	These are the standard Japanese ter…	必要な判断条件を日本語で記載
+11	11	b81268795c1d7fc22306f4eef82d879098eb207d589e28cb5c378c1e34c65ad3	簡潔化	正本に保持	Goferについて・更新（L11）	About → Goferについて	対訳と節で用途を判断できるため条件欄を空欄化
+12	12	90169e78226b53f566b0488e1549cb3a81cab0058662ee1649fed531fc287d13	簡潔化	正本に保持	Goferについて・更新（L12）	Branch / Commit / Commit date → ブランチ / コミット / コミット日	必要な判断条件を日本語で記載
+13	13	9af1456a61e85d97a2ecfbdf45d6a0866d9bdcc99202b4256ca9b86502c51743	簡潔化	正本に保持	Goferについて・更新（L13）	Built with (Go build information) → Goのバージョン	必要な判断条件を日本語で記載
+14	14	bb5c1d873f9fa683cf956ae9545047fcdd560bf00adf0a9beeb66d4041169f03	簡潔化	正本に保持	Goferについて・更新（L14）	Release / Version / Development build → リリース / バージョン / 開発ビルド	必要な判断条件を日本語で記載
+15	15	fae32e2d0d1bd0e1cf28674007f4bec71385d5b76aac1db3021580af3fcdda67	簡潔化	正本に保持	Goferについて・更新（L15）	Release notes / Open-source software → リリースノート / オープンソースソフトウェア	対訳と節で用途を判断できるため条件欄を空欄化
+16	16	0f7cbc5c734f7cabdf7296445cc5a804d74047000f566f7dd9f0fc2f64185f71	簡潔化	正本に保持	Goferについて・更新（L16）	Check for updates / Check again (updates) → 更新を確認 / 再確認	必要な判断条件を日本語で記載
+17	17	716401f119577b448609bc8a7a3e57cb38363e0008d3f2e0401a997d431eef88	簡潔化	正本に保持	Goferについて・更新（L17）	See all changes / Updates (About) → すべての変更を表示 / 更新情報	必要な判断条件を日本語で記載
+18	18	39d356d4e0a1bbfa3a271649927de54eabbd829561c184a31c2f7cc0337982c7	簡潔化	正本に保持	Goferについて・更新（L18）	Gofer on GitHub → GitHubでGoferを見る	対訳と節で用途を判断できるため条件欄を空欄化
+19	19	706f0cc78704cce35d57ad075586f5a7738ea323183c348ec0f43078238d73f2	簡潔化	正本に保持	共用画面・操作（L25）	Choose the month / Choose the year → 月を選択 / 年を選択	必要な判断条件を日本語で記載
+20	20	9e11b67c3d29ddbf9b71c7c3337391b9f981686a0710e9befa0afef5a90a7a86	簡潔化	正本に保持	共用画面・操作（L26）	Clear selection → 選択を解除	必要な判断条件を日本語で記載
+21	21	9ea2c128af8255d5129b19e8c1411df25455790f7331e25914b2c5497e981926	簡潔化	正本に保持	共用画面・操作（L27）	Hour / Minute (time picker) → 時 / 分	必要な判断条件を日本語で記載
+22	22	6730b6641ce2f4b7f978bbc6e41fedadf79a998f5ded63cf949e2493b06356b1	簡潔化	正本に保持	共用画面・操作（L28）	Select a date / Select time → 日付を選択 / 時刻を選択	必要な判断条件を日本語で記載
+23	23	916074e7341ce61aa84c880b92c8553d8173e1c9b9e5b35aa46291ff16eeb417	簡潔化	正本に保持	通知・メールリンク（L698）	Browser tab (notification method) → ブラウザーのタブ	必要な判断条件を日本語で記載
+24	24	fa9d9e43b5a0ee0a09ef4dd9a0a5f46f1288ca5fae19b42f856a8e3f26815683	簡潔化	正本に保持	通知・メールリンク（L699）	New mail (notification fallback) → 新着メール	必要な判断条件を日本語で記載
+25	25	bd32af0a6bf4322c5805c1f3a4da0b8a1321096c82a7d5f6bb06a3ee79732899	削除	正本から除外	ja:js.notify.example_subject	Tomorrow's meeting (notification preview) → 明日の会議	通知見本の架空件名。辞書 js.notify.example_subject にあり、表示サンプル原則はG191
+26	26	cc19da95456afc4df245dbd02f945e10977e33da29a6a1fbe3109f8d9efce97d	簡潔化	正本に保持	共用画面・操作（L29）	Open Mail operations → メールの処理を開く	必要な判断条件を日本語で記載
+28	28	9c2ac21dc7aa38a6190fbb399d8a2954945baad8c0887dc19ae09aa015412ca6	統合	関連項目へ統合	共用画面・操作（L25）／共用画面・操作（L28）／固有名・識別子の表記（L63）／通知・メールリンク（L700）	Shared calendar, date and time pick…	L19–22に共用先に依存しない表現、L63・796にWeb Pushの表記と通知方式を集約。画面列挙を省く
+34	34	b032d0faf6dffcdeaa855b2b0dcb753dbcdec2c1fafc7d75923d14bc7b2a6ace	簡潔化	正本に保持	履歴（L38）	Activity (recorded history) → 履歴	必要な判断条件を日本語で記載
+35	35	f6152e4293dcddf1f69409a3cd8b73b3d17f4f97bda36cd13d3d42ed06880fa9	簡潔化	正本に保持	履歴（L39）	Last activity / Recent activity (history) → 最新履歴	必要な判断条件を日本語で記載
+36	36	e4ac1ff32189f99a625de56b18fa01d07b412478e4562af849fc44a2e3c258ef	簡潔化	正本に保持	履歴（L40）	View activity / Clear activity → 履歴を表示 / 履歴を消去	必要な判断条件を日本語で記載
+37	37	e1356f77dcdd300b06166e195593d3ba9e7771c4697c7b007e850bf6c548903e	簡潔化	正本に保持	履歴（L41）	Contact activity → メール履歴	必要な判断条件を日本語で記載
+38	38	9e541df966c0b7f80e08dfe3733ffb62fe6e68da544eb43791c536888a7676f5	統合	関連項目へ統合	操作と比較条件（L169）	Rule activity / Clear activity (mail rules) → ルールの実行履歴 / 実行履歴を消去	ルール節の履歴名・消去・確認に集約
+39	39	f6cc8505d61224fb4270942260fe4971096740c7ca5e6aeb798a9fcfc84fd03a	統合	関連項目へ統合	セッション・履歴（L805）	Security activity / View activity (security) → セキュリティの履歴 / セキュリティの履歴を開く	認証節の履歴名・開く操作に集約
+41	41	0e8bac46465b8b585290b00013d08bd2dcbab1a0da085fed72009164c29152dc	統合	関連項目へ統合	履歴（L38）／履歴（L39）／履歴（L40）／アドレス帳・連絡先・保存場所（L211）／履歴（L42）	Distinguish recorded history from a…	L34–36・268・715へ。履歴／進行中の処理・活動／操作・編集、カナ許容、ゴミ箱日時とソート基準の差を残す。G220
+47	47	d284bf114b7785748c34bdeca1e5a4216dd0be7d6134078382b7e602d0bf28be	簡潔化	正本に保持	日時・件数（L48）	Time of day → 時刻	対訳と節で用途を判断できるため条件欄を空欄化
+48	48	a9d2f3dab7cd5fcb79f7621f4b08a8fc006fbb4eebb18084bcff5785b8039b0d	簡潔化	正本に保持	日時・件数（L49）	Duration → 時間 / 所要時間	必要な判断条件を日本語で記載
+49	49	32c8339dba72fa1c8896cf2b6e51b4e5bb04de260a6ef354125fbd79b70e5fdf	簡潔化	正本に保持	日時・件数（L50）	Elapsed time → 経過時間	必要な判断条件を日本語で記載
+50	50	c5d10887005bfe8bd4f0b9cc8357c6ed1a14914cd299424f03c2b0cb734aee57	簡潔化	正本に保持	日時・件数（L51）	Validity period → 有効期間	必要な判断条件を日本語で記載
+51	51	78d0d11e0ef2710c3399b857f4b54182f4906fa525804bcd8370d17c8ce7749e	簡潔化	正本に保持	日時・件数（L52）	Expiration / expires → 有効期限 / 期限切れ	必要な判断条件を日本語で記載
+52	52	242bc3ebf41414e79b976ca60e87dadf32d3e49e3b0199c8c92807c4703b5af4	簡潔化	正本に保持	日時・件数（L53）	Retry in → N分後に再試行	対訳と節で用途を判断できるため条件欄を空欄化
+53	53	48ece9bf19955cfc821d9d9e631be0a0330e9507eabf94a2893e59aa9cae0b50	簡潔化	正本に保持	日時・件数（L54）	Every N minutes → N分ごと	必要な判断条件を日本語で記載
+54	54	06251fe60ffc32722837e005eb2d980748f171d2d9fc3f2405a2767e841631d7	簡潔化	正本に保持	日時・件数（L55）	Date / date range → 日付 / 日付範囲	対訳と節で用途を判断できるため条件欄を空欄化
+55	55	f7ab81344237253ce4ac5032833f1b7ae0f1d71d6907291ade0c231c2aea83f8	簡潔化	正本に保持	日時・件数（L56）	Time range → 時刻範囲	必要な判断条件を日本語で記載
+56	56	88642850f844158f36ba6f479e2dc376761a39ce89ccf00fa66fbba1b72ca4d7	簡潔化	正本に保持	日時・件数（L57）	Count → 件数 / 通 / 人 / 個	必要な判断条件を日本語で記載
+57	57	69138fc3072910abe779874eafb6ad0f82c7639cf71aac4e2bc333edfbb4f6cb	削除	正本から除外	G:文脈と機能上の区別／日時・数値・文章組み立て	One / other plural forms → Same Japanese wording by default	訳語欄が英語の運用規則。単複同文・両キー・件数と連結確認はG49–50・58–60・67
+58	58	cbc65e8aa931b39b71c4ea653546e4bcc6484d52938411b7217493f150c1d31d	簡潔化	正本に保持	日時・件数（L58）	12-hour / 24-hour clock → 12時間制 / 24時間制	必要な判断条件を日本語で記載
+59	59	e863e62acf3c7c1022c5f3bc3a17fe38a12f6eff613db75b92483c0e17880cc9	簡潔化	正本に保持	日時・件数（L59）	Relative date → 相対日付	必要な判断条件を日本語で記載
+63	63	e2cbb61cf776eba344f5c11ef58de9a9fdba8ece7e4355cdcbb72ff95cd6a4a8	簡潔化	正本に保持	固有名・識別子の表記（L63）	Product, protocol, and standard nam…	必要な判断条件を日本語で記載
+69	69	20e7a86e5954d8377cd7fddd2934d389eddc941ab67b867ac7824e8b105b4f12	簡潔化	正本に保持	Goferについて・更新（L19）	Not checked / No releases / Up to date / newer commits → 未確認 / リリースはまだ公開されていません。 / Gofer最新版を利用中です。 / 新しいコミットが{count}件あります。	必要な判断条件を日本語で記載
+70	70	92a0bc8e5ec5631f536b45049b394c9887abb6fb5de124aebe61085b055037fc	簡潔化	正本に保持	共用画面・操作（L30）	Search / Select → 検索… / 選択…	必要な判断条件を日本語で記載
+71	71	7316626807b162c154c15b7d67f6b2df7cce45fd37d947d4bb350df13108dd52	簡潔化	正本に保持	共用画面・操作（L31）	Request blocked → リクエストがブロックされました	必要な判断条件を日本語で記載
+77	77	4029add6d45c667c9e852690dff165a534fe8c794e5aee7fc009bd8edec9f879	保持	正本に保持	メール同期とIDLE（L548）	Manual sync: mail → すべてのアカウントを手動同期 / 選択したアカウントを手動同期 / {account}を手動同期 / すべてのメールを手動同期	対訳と適用範囲を維持
+78	78	436a37f81d995cb18c8195693bb4d29ec76f5ccbf12e20145edd3dbb7d1aaf3d	保持	正本に保持	メール同期とIDLE（L549）	Manual sync: address books / calendars → すべてのアドレス帳を手動同期 / すべてのカレンダーを手動同期 / 選択したアカウント内のアドレス帳を手動同期 / 選択したアカウント内のカレンダーを手動同期	対訳と適用範囲を維持
+79	79	b76e4479cc1f2bba96b6e3e121b1a58fb1d05e8fb738cae7ffb491bc81a08bc2	削除	正本から除外	G:表記	UI name / literal input example → 「項目名」 / 『入力例』	表記規則はG30に同条件で収録済み。括弧の使い分けと最終確認は継続
+87	87	80810192f85a117e5307fc649628ad1bca61870cd8a7e7d71ba7fa7886813ffa	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L71）	Inbox → 受信トレイ	必要な判断条件を日本語で記載
+88	88	f3f6c7169fb70c5c1845e26710e18e121230044e7cf459f5d4bf6ff837792546	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L72）	Sent → 送信済み	必要な判断条件を日本語で記載
+89	89	3e9fa2cd3d74d1cde179cefd340434178452f89a8240d672df78b7e965ce92a8	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L73）	Drafts → 下書き	必要な判断条件を日本語で記載
+90	90	bcb621fd030ec05ead79eb5cd7c587ff290e4ac9d708e8bcdbb1e0d399777f5e	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L74）	Spam → 迷惑メール	必要な判断条件を日本語で記載
+91	91	034431fd1bbb8bea33f72ffcc6186467d4d268538267257f05e64258b13551c3	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L75）	Trash → ゴミ箱	必要な判断条件を日本語で記載
+92	92	74a6d6b95117e79cfe8b9380ae67a8521acd557706d52992f9646cca20acf68b	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L76）	Archive → アーカイブ	必要な判断条件を日本語で記載
+93	93	5e28de3eb259984085ecb69ce8dc6b82cf957e7778d84e0d020c1104baf36cc2	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L77）	Starred / star → スター付き / スターを付ける	必要な判断条件を日本語で記載
+94	94	3f5fa92f22dc3b65d48aeeb4b2c3bbd84fbb7226c8be861d8063b8477ca12373	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L78）	Scheduled → 送信予約	対訳と節で用途を判断できるため条件欄を空欄化
+95	95	cce751b951a8089d9c01e3b3bf40a0dfe32c7b88015e8ae17399a4ef5c10c441	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L79）	Folder → フォルダー	対訳と節で用途を判断できるため条件欄を空欄化
+96	96	4ddc4da8c4f7e6f0423ee6fafa96c894fb0d7278ddb01df18b5cecbc31e06bd1	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L80）	Local folders → ローカルフォルダー	必要な判断条件を日本語で記載
+97	97	99970bbd74903e89ba71c1121e138912b01b1f13a326a451b8f4931d9642ca14	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L81）	Unified folders → 統合フォルダー	必要な判断条件を日本語で記載
+98	98	84d3ad11472f6c313ec54c693b9370684256be9195696dd86f436c587da7685c	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L82）	Label → ラベル	必要な判断条件を日本語で記載
+99	99	db4749d684d64f6e934d366f63ec204e95278166a4795862445d1be83e15e841	簡潔化	正本に保持し一部を別記録	フォルダー・ラベルとメール一覧（L83）／R3:未確定候補の研究記録	Tag → タグ	必要な判断条件を日本語で記載
+100	100	f34c7189999ea7c00edd87ac4df18f9427e38e29c99e16ca245467af8bb72833	簡潔化	正本に保持し一部を別記録	フォルダー・ラベルとメール一覧（L84）／R3:未確定候補の研究記録	Thread / conversation → スレッド	必要な判断条件を日本語で記載
+101	101	bfbe034a2061e0e29bef1c20fc5d91a3d7d6f0f4790729529087597ec9183ac3	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L85）	Message → メール / メッセージ	必要な判断条件を日本語で記載
+102	102	089f30223d81568d6bf8ae4a809f35e8c520785adfdadb2677c7c89b7de6fb9e	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L86）	Mailbox → メールボックス	必要な判断条件を日本語で記載
+103	103	d055673c03b4bafeb6f9b718f35df811315e570ee98f8110201f80fb640db7e5	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L87）	On server / On this device（メールボックス容量） → サーバーでの保存容量 / Goferでの保存容量	必要な判断条件を日本語で記載
+104	104	dd846781ba5d47638bb0be64c19b67daeda235257e9e977b75cdada12a21caee	簡潔化	正本に保持	作成・閲覧・下書き（L100）	Compose → 新規メール作成	必要な判断条件を日本語で記載
+105	105	bff16ea7f20c653a47808d0e193c7c57df0107bf015e52eed4ac0e56ed6fffd8	簡潔化	正本に保持	作成・閲覧・下書き（L101）	Compose window / Compose windows → メール作成画面	必要な判断条件を日本語で記載
+106	106	740f23d38eef0a2a9826c9b8eb068cfc347d7762c970176234110946009bb015	簡潔化	正本に保持	作成・閲覧・下書き（L102）	Reply / Reply all → 返信 / 全員に返信	対訳と節で用途を判断できるため条件欄を空欄化
+107	107	1f75db88520fb6014bf9382b4899ec11d7cbc9c58c55d904a553ae5886e7e4c2	簡潔化	正本に保持	作成・閲覧・下書き（L103）	Forward → 転送	対訳と節で用途を判断できるため条件欄を空欄化
+108	108	8630ef0972e7bfee0e79170fd630ae6289f66edf8311dada5f847c6b41dbfe7f	簡潔化	正本に保持	作成・閲覧・下書き（L104）	Attachment → 添付ファイル	対訳と節で用途を判断できるため条件欄を空欄化
+109	109	5b1c4c52bc334e7b5fd48769b8a0f06f40bb1d493f5e91925ec8181d6204a534	簡潔化	正本に保持	作成・閲覧・下書き（L105）	Mark as read / unread → 既読にする / 未読にする	必要な判断条件を日本語で記載
+110	110	f383b05dedfd202fbb8102754236b0ab61404c9af8967f4119886b0610e3da64	簡潔化	正本に保持	作成・閲覧・下書き（L106）	Move to → 移動	必要な判断条件を日本語で記載
+111	111	2a48593358cf95d1089d4668b2057138b6c7ccb257a6ff046df1be71bff36e1b	簡潔化	正本に保持	取込・移行・エクスポート（L624）	Move and delete / Move and delete permanently → 移動後に元のメールを完全削除	必要な判断条件を日本語で記載
+112	112	bb7eb5df7ebbd900d6a7789f77542104c22e3e69cf1866a21f52e276d30463af	簡潔化	正本に保持	作成・閲覧・下書き（L107）	Inline, expanded / Inline, one pane → 一覧を隠して表示 / 一覧と並べて表示	必要な判断条件を日本語で記載
+113	113	d3fabc8cf41307ea056aba718ba18957071f1635925ee771cc763a41c806c1fe	簡潔化	正本に保持	作成・閲覧・下書き（L108）	Message format → メール形式	必要な判断条件を日本語で記載
+114	114	bf691405f3cee85c7e5de8417ea178f5a3a9ff1bc3ed3ce3e3bdd4cd528325dd	簡潔化	正本に保持	作成・閲覧・下書き（L109）	Message style → メール本文の配色	必要な判断条件を日本語で記載
+115	115	52b2d491c2feeaf1795d48d94f597524338548135f244832541d7e239a1d8aef	簡潔化	正本に保持	作成・閲覧・下書き（L110）	Follow theme → テーマに合わせる	必要な判断条件を日本語で記載
+116	116	29369efffcd7080a85a220141ec80f96becbc9550b82c44bd50c1eee791a33fd	簡潔化	正本に保持	通知・メールリンク（L703）	Email links → メールリンク	必要な判断条件を日本語で記載
+117	117	3b5749afec89b2c611545f73aebc478793cb4c0561a0c7a7a8fd16b1d857b427	簡潔化	正本に保持	通知・メールリンク（L704）	Use Gofer → Goferで開く	必要な判断条件を日本語で記載
+118	118	4d7d8176517055ec9a81794eda9f0a7e92857bdccb3fbb7cfb7eab3207c3f968	簡潔化	正本に保持	作成・閲覧・下書き（L111）	Has recipient / Min characters → 宛先（To）あり / 最低文字数	必要な判断条件を日本語で記載
+119	119	9d07961122d7022647d2701b0716ffda4d635d0875331443420811f1717daedd	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L88）	Schedule send → 送信予約	対訳と節で用途を判断できるため条件欄を空欄化
+120	120	2685dad26ed87a44c8e46d0895dd72df2c8f8c6158e26bd120bdd59fdb594367	簡潔化	正本に保持	作成・閲覧・下書き（L112）	From / To / Cc / Bcc → 差出人 / 宛先 / Cc / Bcc	必要な判断条件を日本語で記載
+121	121	c0492e1baf8c6153387071f28be57bcc56b28804eca5b3b3dd26fb82268c1806	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L89）	Subject → 件名	対訳と節で用途を判断できるため条件欄を空欄化
+122	122	d277186eceb3d47591752e75b1787ab557ec025632810567165488752cd03518	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L90）	Search → 検索	対訳と節で用途を判断できるため条件欄を空欄化
+123	123	e33449038ac29d66ac18b25eed84a1617276d14dbcdd0574bb376bd2ad437434	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L91）	Filter → フィルター	必要な判断条件を日本語で記載
+124	124	0931e9a5f0fc6090a8385da8571ac432567e428906aa2500d055e103432de969	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L92）	Rule / mail rule → ルール / メールルール	必要な判断条件を日本語で記載
+125	125	3e7210c92a88587b1b22d9f2d3c8d6d3d3cecd9b14e871dbc627607833d8bfad	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L93）	Newsletter → ニュースレター	対訳と節で用途を判断できるため条件欄を空欄化
+126	126	0bc24673c318bdaea14b6f8ef2b6eeb2ac6a2ebb80854b540121a9de8a90bf06	簡潔化	正本に保持	作成・閲覧・下書き（L113）	Remote images → 外部画像	必要な判断条件を日本語で記載
+127	127	94cbed951a84e4d7a05b1bfa5a1adc48b991a9025df291477d1c7f56e2483bca	簡潔化	正本に保持	差出人・署名（L120）	Signature → 署名	対訳と節で用途を判断できるため条件欄を空欄化
+128	128	6a5845fee86bbcae8672a22331d3e7066e9601659c98650deb4137d429de718d	簡潔化	正本に保持	差出人・署名（L121）	Rendered → ビジュアル編集	必要な判断条件を日本語で記載
+129	129	9f825c7893f9d8f0fe27611256d9915ea058afc8dcc1fd71cc6f42ff85322015	簡潔化	正本に保持	差出人・署名（L122）	After / Before quoted content → 引用の後に署名を配置 / 引用の前に署名を配置	必要な判断条件を日本語で記載
+130	130	9514ccef5228b1128b743a026be7fc6342c3388aa55830a661132111f279069e	簡潔化	正本に保持	差出人・署名（L123）	Place signature → 署名の配置位置	必要な判断条件を日本語で記載
+131	131	8e5fb573c1c39bcc0f71642e6761043883c80a392f189ff1b90178d9d5e28e70	簡潔化	正本に保持	差出人・署名（L124）	Signature sections → 署名管理タブ	必要な判断条件を日本語で記載
+132	132	3040b07ec9188e28fb395ebc4dae85640aeb29673384630f502bccac0e5bf764	簡潔化	正本に保持し一部を別記録	差出人・署名（L125）／R3:未確定候補の研究記録	Identity → 差出人情報	必要な判断条件を日本語で記載
+133	133	5dcde6c7385bde174ebd685f8cf3c4f021d2934dd1032afe652fdd9bd74d20d7	簡潔化	正本に保持	差出人・署名（L126）	Use for new messages → 新規メールに使用	必要な判断条件を日本語で記載
+134	134	82857914d118d4ef5395c58f8b5143a1258fa84d7347cac00f1385ebb8e89001	簡潔化	正本に保持	差出人・署名（L127）	Reply-To → Reply-To	必要な判断条件を日本語で記載
+136	136	452f99cb6749692c51d7969790e8ad569f53bb0ded71446ef6498e8268f45cf5	統合	関連項目へ統合	通知・メールリンク（L704）／通知・メールリンク（L705）	メールリンクの設定はブラウザーにGoferを処理先として登録するよう要…	L117・815に要求／承認／リンク確認と詳細表示の主体を集約。通知見出し維持。実装はC681
+138	138	e2fc59ba31da85ddda3ea0547b91d01fb02357d12c98bcc4c3938f9a4d9c9ea1	統合	関連項目へ統合	作成・閲覧・下書き（L108）／作成・閲覧・下書き（L109）／作成・閲覧・下書き（L110）／作成・閲覧・下書き（L111）	下書きの自動保存は選択した文字数・添付ファイル・宛先のいずれかの条件を…	L113–115・118へ。自動保存は条件のいずれか・既存更新も含む。作成形式と閲覧配色、個別切替を区別。C681
+140	140	9160d8909fb50e38264e5989f66cf5e54f7a5c978175f66bc2f43e55b763d9de	移管	研究・規範に記録	差出人・署名（L121）／差出人・署名（L129）; C:P7C-10	共通署名はアカウントごとに新規メール・返信・転送への割り当てを設定する…	署名の編集と優先条件を正本、プレビュー時の無害化を研究記録に保持
+146	146	48618393478b3cad408f0a6c155e466437aa79379edc26342a940059c573a9dd	簡潔化	正本に保持	フォルダーの割り当て・アイコン（L136）	Folder roles → フォルダーの割り当て	必要な判断条件を日本語で記載
+147	147	e3cc3858e2bce7b6cfb94561242f1e7a7b123a484a4d4170fb01d7c00b280aef	簡潔化	正本に保持	フォルダーの割り当て・アイコン（L137）	Folder role errors / individual role → フォルダーへの割り当て / 用途	必要な判断条件を日本語で記載
+148	148	2c7d16504b45dd71ccfaec23bfcd58b429a59a45415083a5493db5fe2b633548	保持	正本に保持	フォルダーの割り当て・アイコン（L138）	Chosen by you. → 手動で指定済み	対訳と適用範囲を維持
+149	149	6083a1d07ae6a92b592c67835ede1f6834bbb324d98f37c06d5515089946fb46	保持	正本に保持	フォルダーの割り当て・アイコン（L139）	Always the server's INBOX. → サーバーのINBOXに固定されています。	対訳と適用範囲を維持
+150	150	73810ec913a01d5004b1b6a57a06ac3bee7e35b89eb68b68d4e670b85447e38d	簡潔化	正本に保持	フォルダーの割り当て・アイコン（L140）	Outlined / Filled → 縁取り / 塗りつぶし	必要な判断条件を日本語で記載
+152	152	805c8ade2f9d01eaea937929bdc0770c1372bbcc31e53063cee3b7fa072eab4d	簡潔化	正本に保持	フォルダーの割り当て・アイコン（L142）	フォルダーの割り当てでは、自動検出されたフォルダー名と手動指定を区別す…	必要な判断条件を日本語で記載
+154	154	039b7c1f1aaad14c13efd448eb424a344fcc6b3c95ecf525ce1b8a86065e960f	削除	正本から除外	フォルダーの割り当て・アイコン（L140）; J:appearance.outlined	`internal/views/folder_appearance.t…	直接参照とエラーへの適用はJ1682に既記録。選択肢・エラー共用はL150で維持
+160	160	10f6fd6757a4b93ecee7908ee16a2bb342a9346550f3a739432c0914f4efddbc	簡潔化	正本に保持	メールの取得・エラー（L152）	message body is empty → メールの本文がありません	必要な判断条件を日本語で記載
+161	161	03da01a29a26981cd657d508545a4e316e1cc78a4aec0b02a450880525570bde	保持	正本に保持	メールの取得・エラー（L153）	message body unavailable → メールの本文を取得できません	対訳と適用範囲を維持
+162	162	6bc6ee77f64e54757ee2cf409f5ee9a2934de6b6c03db2f3372912ea802e2eeb	保持	正本に保持	メールの取得・エラー（L154）	failed to load message → メールを読み込めませんでした	対訳と適用範囲を維持
+163	163	43bc6019143ced8a32ec10a9f23307ee1282e237f073136154483d0799ddeadb	簡潔化	正本に保持	メールの取得・エラー（L155）	gmail message not found / outlook message not found → Gmailでメールが見つかりません / Outlookでメールが見つかりません	必要な判断条件を日本語で記載
+164	164	82da94926b000d9a8187caf9dc969323d87ff55422218bd6a2926ae0512b2dac	保持	正本に保持	メールの取得・エラー（L156）	missing message / no messages selected → メールが指定されていません / メールが選択されていません	対訳と適用範囲を維持
+165	165	6445a193b4f1623c4f9ff069db11469eaae5a6357212768644796dd7aa5a3bae	保持	正本に保持	メールの取得・エラー（L157）	missing id → IDが指定されていません	対訳と適用範囲を維持
+166	166	7e38ebf092b1f9dfebb5600b8bbee9a3b189a641b93d0592529728c1c9a03087	保持	正本に保持	メールの取得・エラー（L158）	store failed / update failed → 保存できませんでした / 更新できませんでした	対訳と適用範囲を維持
+168	168	9831b1372cfd997d5ea9bd36203d6c26a5792556663b6199898b5936ee3be28a	簡潔化	正本に保持	メールの取得・エラー（L160）	「メールの本文」は今回の利用者向けエラーで採用した表現であり、見出し・…	必要な判断条件を日本語で記載
+174	174	c8b17e83b6eaa7690dd90496e119c272fb0f8e6418c3c9110e1ba6c438ce2ae8	統合	関連項目へ統合	日本語用語集（L3）／操作と比較条件（L168）	These terms apply to Gofer's mail r…	L3とルール節見出しに適用範囲を集約。他領域への機械適用を避ける
+178	178	9a82b87f2ec716d8b4f34c6174f295c46ab03905f59542c64820e6639570dcfe	簡潔化	正本に保持	操作と比較条件（L168）	Active → ルールを有効にする	必要な判断条件を日本語で記載
+179	179	35e32c1e37862faa4e72b83754fad644606af4a1c69d3ffb1edd1ee9105dcc98	簡潔化	正本に保持	操作と比較条件（L169）	Activity / Clear activity / Rule activity → 実行履歴 / 実行履歴を消去 / ルールの実行履歴	必要な判断条件を日本語で記載
+180	180	ca9654cecca32069ea82024d71e49ab4f44b3d3b5d9d757477cf6f6903e81a9e	簡潔化	正本に保持	操作と比較条件（L170）	Action / Actions → 操作	必要な判断条件を日本語で記載
+181	181	ee449383c9ce88a1745e8f1528c05711f4c5ed25fdbdd9357fa054bb74d2c1ed	簡潔化	正本に保持	操作と比較条件（L171）	Change → 一括操作	必要な判断条件を日本語で記載
+182	182	7025f6e78289d883fd3a9cd03e9c91fd09385c5d2afed733a24da953681338a0	簡潔化	正本に保持	操作と比較条件（L172）	Add categories / Remove categories → カテゴリを追加 / カテゴリを外す	必要な判断条件を日本語で記載
+183	183	e06160fbd4d3ed3282fb76ef2874f2df77aecf184ebcb027c24fda05beeace5b	簡潔化	正本に保持	操作と比較条件（L173）	Text to compare with / What to test / How to compare → 比較する文字列 / 比較する項目 / 比較方法	必要な判断条件を日本語で記載
+184	184	8c0f34613eee8a748171a8bc514cd970b2f0e28a9d612d2b7b467d0f2160c18b	簡潔化	正本に保持	操作と比較条件（L174）	contains / doesn't contain → 含む / 含まない	必要な判断条件を日本語で記載
+185	185	188a9ab487e637bcc8509975ceb64e79bcb5d26ad095efeb338ca3e38f3c7b5c	簡潔化	正本に保持	操作と比較条件（L175）	starts with / ends with → 先頭が一致する / 末尾が一致する	必要な判断条件を日本語で記載
+186	186	ec8346cdd950e945721ba85e5a0c9596a508d74a7b12edc287a667e4ac744038	簡潔化	正本に保持	操作と比較条件（L176）	is / isn't → 一致する / 一致しない	必要な判断条件を日本語で記載
+187	187	39b9d12e1cc81fd3454fa0f02460999644744bdd8a686dc717f60fbc5b947140	簡潔化	正本に保持	操作と比較条件（L177）	matches pattern → 正規表現に一致する	必要な判断条件を日本語で記載
+188	188	32348c363fcf451750cf6ca75c712250c74ce26224939b84c45fdf065083964a	簡潔化	正本に保持	操作と比較条件（L178）	In the message's account → メールと同じアカウント	必要な判断条件を日本語で記載
+189	189	b69513232e85d894e874c6b1a98f839cf45c1d0c36b3b3e16120d63695930993	簡潔化	正本に保持	操作と比較条件（L179）	New rule → ルールの新規作成	対訳と節で用途を判断できるため条件欄を空欄化
+190	190	72343f0f4a4d93664854111d3515c36cefcf722e0d79b9e06be7b220088ecb00	簡潔化	正本に保持	操作と比較条件（L180）	Progress → 進捗状況	必要な判断条件を日本語で記載
+191	191	7122956503f6377d955858dc374c6b5866f613e0914604ef66ed7aef3f8c59c6	簡潔化	正本に保持	操作と比較条件（L181）	Stop here → 一致時に後続ルールを適用しない	必要な判断条件を日本語で記載
+193	193	778e8dfde56b21d6e6608140e4fe1bba36acab7ea7b437d0b8bd0270f5dfec46	簡潔化	正本に保持	操作と比較条件（L183）	Comparison field, operator and valu…	必要な判断条件を日本語で記載
+195	195	c2d54826c452792b02432601c61f3ef88fafb00a93cd97f55fedee8c591899d4	簡潔化	正本に保持	操作と比較条件（L185）	In rule management, Turn on / Turn …	必要な判断条件を日本語で記載
+201	201	403facec6014dc9e4a11e05417cd8f1f7c44439cb3593c842e51599e4325be13	保持	正本に保持	結果と件数（L191）	Accounts / conditions / rules / messages → アカウント・条件・ルールは「件」 / 個々のメールは「通」	対訳と適用範囲を維持
+202	202	fd3d330eb6bf04869e560a9834f7c87f0e79e62e9f8ff82e59e8cd48ff09742b	簡潔化	正本に保持	結果と件数（L192）	Rule deleted / turned on / turned off → ルールを{count}件削除しました。 / ルールを{count}件有効にしました。 / ルールを{count}件無効にしました。	必要な判断条件を日本語で記載
+203	203	3bdc2d03bc24f302a32a9446a3fe779150dad29466310ffd451da29d5207bd1b	簡潔化	正本に保持	結果と件数（L193）	Rule imported / skipped → ルールを{count}件インポートしました。 / {count}件のルールをスキップしました。	必要な判断条件を日本語で記載
+204	204	6fb661c85a836965080cf2b8b3379a1e1eeecbeb65ec6916b99681142d0702ac	保持	正本に保持	結果と件数（L194）	No matching activity / rules → 該当する実行履歴はありません。 / 該当するルールはありません。	対訳と適用範囲を維持
+205	205	e344a3f41190f3296d9ecf62be18e84fed3e80aa1c530f7d7e89fb31cb71ffec	保持	正本に保持	結果と件数（L195）	New-mail notifications leave the message out. → このメールは新着通知の対象外です。	対訳と適用範囲を維持
+206	206	402817bc0ad1fbb799e900f7556f70bafae3abfe667237324b85c309c2127493	簡潔化	正本に保持	結果と件数（L196）	would change so far. → 通のメールが変更対象です（集計途中）。	必要な判断条件を日本語で記載
+207	207	fa049e00b821ff6aa36eae335ca7ea3fba5789182166a45f53783e9df8ab3162	簡潔化	正本に保持	結果と件数（L197）	Stopped / Stops later rules → 停止しました。変更はありません。 / 一致時に後続ルールを適用しない	必要な判断条件を日本語で記載
+209	209	974195fd7e1fc95f5a9b98141c3e4e079d0aac8c4e178fb96c5b03a95da348df	統合	関連項目へ統合	操作と比較条件（L172）	カテゴリを外す操作は、選択したルールとの関連付けを外すものであり、カテ…	L182へ。削除対象は関連付けのみ。B479
+217	217	88f78c097c09d55f81c4c89d709a186366d829bda594e03512ff158fcc444bc1	統合	関連項目へ統合	アドレス帳・連絡先・保存場所（L229）	連絡先の編集・保存では、メインの保存場所と追加の同期先、保存後の同期処…	対訳を維持し、同じ用途の関連項目に隣接
+219	219	fe94ca48dfc966bf6b5738140a833589032d539b8c3e4fa09ecbff05a47067ab	統合	関連項目へ統合	候補の選択・コピー・関連付け（L249）	Gofer Syncの候補選択では、メールアドレスと電話番号は選択値を…	対訳を維持し、同じ用途の関連項目に隣接
+221	221	adaa97cb5d52d4a0f351f712413a4e8a90e8674f0f764aa9cfa2d0a9646119a2	簡潔化	正本に保持	候補の選択・コピー・関連付け（L251）	候補値の「取得元」は同じ値に紐づく手動・自動検出・同期由来の表示ラベル…	必要な判断条件を日本語で記載
+223	223	99eeef5b413395fea9f5f273aa8aca5f81ccd04c15f25855988ec49c814277cf	統合	関連項目へ統合	同期状態・選択と停止（L267）	同期先で削除された連絡先を残すか削除するか選ぶ文脈のKeepは「残す」…	対訳を維持し、同じ用途の関連項目に隣接
+225	225	b06860d0e1bb3a5708f1745f96013be5b5519a98fdd78d09c8c9c8118ed5be1e	移管	研究・規範に記録	G:日時・数値・文章組み立て; C:P7C-06（カード配置の連結）	カード配置の項目名と説明は共用テンプレートで別々に描画され、間に半角空…	連絡先カード説明の全角コロンの限定はガイドライン、空白・別キーの根拠はバッチ記録
+229	229	aae8f06ed87aa8a831f95229194bb17f412a8a976fd4e94f0109b4f160b188e5	簡潔化	正本に保持	同期状態・選択と停止（L277）	連絡先一覧の選択では、読み込み済み、現在の一覧全体、上限による先頭部分…	必要な判断条件を日本語で記載
+231	231	d5c7574fd81f0b9ed85186b5ae5fccb6fe5f9a2c544a5f628fcdbbd94107512b	簡潔化	正本に保持	自動登録の禁止・ゴミ箱とインポート（L302）	連絡先インポートの既存判定は指定した保存場所に同じメールアドレスの連絡…	必要な判断条件を日本語で記載
+235	235	8ef4766f7bd8f1ea3c7cfc30ddda1efe223e02977d3bbca2019330352506189b	簡潔化	正本に保持	同期状態・選択と停止（L279）	アドレス帳との同期停止時の振り分けは、新しいメインの保存場所の指定であ…	必要な判断条件を日本語で記載
+237	237	767abee0fc15f03cd81eda17df6bb316c5d920bd7cff922fc4a7d1e6d7befec2	簡潔化	正本に保持	アカウントとサービスの設定・検出（L443）	アドレス帳一覧の取得失敗は接続前の設定・認証情報の失敗も含み、接続失敗…	必要な判断条件を日本語で記載
+241	241	e43203994abc3202eb2e0b24fe7e721bb933e8fb7a8bac4988eec433b90e8556	簡潔化	正本に保持	アカウントとサービスの設定・検出（L445）	Gofer Syncが有効な連絡先は移動できない。同期先への書き込みが…	必要な判断条件を日本語で記載
+245	245	34f5d1c86ec1bd42384df4f46033564c4cd3e2c28c645196cea6701799a9cd3e	簡潔化	正本に保持	同期状態・選択と停止（L281）	アドレス帳の同期停止は「アドレス帳との同期を停止」とし、サーバー上のア…	必要な判断条件を日本語で記載
+247	247	49ab9f6db95bc189053139215906aa2926f462e762ca388aea31be48e759ce13	簡潔化	正本に保持	自動登録の禁止・ゴミ箱とインポート（L300）	ゴミ箱への移動では接続先のコピーを先に削除し、成功後にGofer内をゴ…	必要な判断条件を日本語で記載
+249	249	f87365c075b7a583d26fcf12768939b09dbdd54fa0155ae5c73ad249399d4022	削除	正本から除外	同期状態・選択と停止（L279）／自動登録の禁止・ゴミ箱とインポート（L300）; I:I18N-049／I18N-050	同期停止対象以外をメインとする件数と、新しいメインの保存場所を指定する…	集計の不一致と部分結果の混在はI049/050・C549/581。L235・247に注意を付し承認訳を変えない
+251	251	4058aed0e060a0da7f1e2b88e86fc0c2f75824e7d4cc9ee12d79fc7c9a97c50e	統合	関連項目へ統合	アドレス帳・連絡先・保存場所（L205）／アドレス帳・連絡先・保存場所（L206）／アドレス帳・連絡先・保存場所（L207）／アドレス帳・連絡先・保存場所（L209）／アドレス帳・連絡先・保存場所（L210）; G:Contacts／Contact方針の適用	P7B-07以降は以下を現行方針とし、英語の単数・複数だけでなく機能名…	L262–267にP7B-07以降の用途優先を明示。旧例の扱い・最終監査・非遡及はG267–269、B330
+255	255	a12a92249c5e90dc18e39233196ca2fbe9aa72d1a4388cfb429244f499b3d3e2	簡潔化	正本に保持	アカウントとサービスの設定・検出（L418）	Account (mail provider connection) → アカウント	必要な判断条件を日本語で記載
+256	256	db612c9dc959eb595d32b53d9662c4cff3caac7fe3382faf5e7967ee982465d2	簡潔化	正本に保持	アカウントとサービスの設定・検出（L419）	Gofer user account → ユーザーアカウント	必要な判断条件を日本語で記載
+257	257	1f3837d345d44a24b1ce47a46688fc0c5527dacf5ed0ef94e753dee76e052a4d	簡潔化	正本に保持	ユーザー設定・プロフィール（L595）	Profile (personal information) → プロフィール	必要な判断条件を日本語で記載
+258	258	ec7e600bc252755448d906232a54769412effdb0ba421a19afc4311bb4ba7f9c	簡潔化	正本に保持	ユーザー設定・プロフィール（L596）	Profile (Gofer user account) → ユーザーアカウント	必要な判断条件を日本語で記載
+259	259	116417e400040529ff72f3d98d3315ee88dc87403434792ab93917e88904966e	簡潔化	正本に保持	ユーザー設定・プロフィール（L597）	Profile / Profile file (environment migration) → ユーザー設定 / ユーザー設定ファイル	必要な判断条件を日本語で記載
+260	260	917916d28d31704e1699f77026097cd634832289f68cbf57ceb25c8aa30e9307	簡潔化	正本に保持	ユーザー設定・プロフィール（L598）	Profile picture → プロフィール画像	対訳と節で用途を判断できるため条件欄を空欄化
+261	261	f6b316ef8a68aa4b87ecfd448524d89e0489e6a32c142ee381aad8c29105de6f	簡潔化	正本に保持	ユーザー設定・プロフィール（L599）	Preferences → 設定	必要な判断条件を日本語で記載
+262	262	93e634df8000d883a1b42fcb43ba1f53a52873d78d837a858613221689521e87	簡潔化	正本に保持	アドレス帳・連絡先・保存場所（L205）	Contacts（機能名・サービス名・ページ名・ナビゲーション） → アドレス帳	必要な判断条件を日本語で記載
+263	263	70fba1141d12fa5933996edfeb6f734352c315ced6d52bf9012b8f45d99256ff	保持	正本に保持	アドレス帳・連絡先・保存場所（L206）	Contact / Contacts（個々の登録データ） → 連絡先	対訳と適用範囲を維持
+264	264	ac6999ecdda1b6431341449961fc229a6e4105c3342b39865da0fe814720aa1e	保持	正本に保持	アドレス帳・連絡先・保存場所（L207）	Address book（個別の保存・管理単位） → アドレス帳	対訳と適用範囲を維持
+265	265	9132f36fefd2e1dfc75da1eceeb8add4ac52242ec3bd04bbc225c6e880ca0e90	簡潔化	正本に保持	アドレス帳・連絡先・保存場所（L208）	Contact card → 連絡先カード	必要な判断条件を日本語で記載
+266	266	3b9e67d6bf3bda30c635173d32ace3239572212ba2d9a90c70d029aab435f43f	簡潔化	正本に保持	アドレス帳・連絡先・保存場所（L209）	Contact sync → アドレス帳の同期 / 連絡先の同期	必要な判断条件を日本語で記載
+267	267	2bcf7edae5ccb1f397714d397dc51c2028f01c7af19649be0d80305c4cfb2a10	簡潔化	正本に保持	アドレス帳・連絡先・保存場所（L210）	Main location (contacts) → 保存先 / メインの保存場所	必要な判断条件を日本語で記載
+268	268	85117be092688824b55fa27ff61c35b516b40e0b1fc838895ec529af00c8c114	簡潔化	正本に保持	アドレス帳・連絡先・保存場所（L211）	Interaction (contacts) → 最新履歴	必要な判断条件を日本語で記載
+269	269	ee0fd800d8b821fd9c517a7bcb3efd53569b61241f1bccfcab73e22415953252	簡潔化	正本に保持	アドレス帳・連絡先・保存場所（L212）	Local card (contacts) → ローカルカード	必要な判断条件を日本語で記載
+270	270	382f02fc9bac8b14b0a2a170438a65d3e3f003e7a4bdb073d7791f22e757eefe	簡潔化	正本に保持	アドレス帳・連絡先・保存場所（L213）	Provider card (contacts) → プロバイダーのカード	必要な判断条件を日本語で記載
+271	271	83eea18c6706da66721b8baa38f4df3d9c771d04f1ae06198b1d51d2a78f93bf	簡潔化	正本に保持	アドレス帳・連絡先・保存場所（L214）	Sync target (contacts) → 同期先	必要な判断条件を日本語で記載
+272	272	b3432649d0a45b4607916775597021be37ac00b25e39d908277f5fe6ef75fbab	簡潔化	正本に保持	アドレス帳・連絡先・保存場所（L215）	Origin (contacts) → 取得元	必要な判断条件を日本語で記載
+273	273	1c7c48926959f935ae4ac3b73de3060ed0c50eeb4553c8ee7f3567dc3b01682e	簡潔化	正本に保持	アドレス帳・連絡先・保存場所（L216）	Alternate (contact field label) → 予備	必要な判断条件を日本語で記載
+274	274	6f42703ccef228c82986914f7060ee9e47741137e3b53e8173be152516976f2f	簡潔化	正本に保持	候補の選択・コピー・関連付け（L239）	Primary (contact sync setup) → メインの／すべての同期先で使用する	必要な判断条件を日本語で記載
+275	275	dc819882af4636dbe27f0deb51061c114a1eb4a3b936c08d30d43f45225cbcdf	簡潔化	正本に保持	同期状態・選択と停止（L265）	Resolve (contact deletion during sync) → 処理方法を選択	必要な判断条件を日本語で記載
+276	276	155318afbfa2923c539c6858d9188d10f8484ca08351d20ac798a7462c6152f1	簡潔化	正本に保持	アドレス帳・連絡先・保存場所（L217）	Avatar (contacts) → プロフィール画像	対訳と節で用途を判断できるため条件欄を空欄化
+277	277	5cb39a01b967c0b9b2d8dcdf6c0cbeff356403065700e9bf70d2c75e3982a73b	簡潔化	正本に保持	アドレス帳・連絡先・保存場所（L218）	Discovery sources (contacts) → 検出元	必要な判断条件を日本語で記載
+278	278	1340a3297979ee37b8fdb303588351607845955e10d1a56a0285abee003bb979	簡潔化	正本に保持	アドレス帳・連絡先・保存場所（L219）	Provider sync (contacts) → プロバイダーとの同期	必要な判断条件を日本語で記載
+279	279	1675846ff0c4841b80747dcfcaa4ad6a4aeff1c0d9f4813a8ece3dfcbc810a54	簡潔化	正本に保持	アドレス帳・連絡先・保存場所（L220）	Google Contacts → Google コンタクト	対訳と節で用途を判断できるため条件欄を空欄化
+280	280	9b185cc6f3156dbfa16831f43316f5de5be60316e1c6add39e96878ae3eed253	簡潔化	正本に保持	アドレス帳・連絡先・保存場所（L221）	Gofer Sync → Gofer Sync	必要な判断条件を日本語で記載
+281	281	4a0ee72504a77fc237c7253193b7abb8b8638a6c1ebbe9af03d9399bff5bd569	簡潔化	正本に保持	アドレス帳・連絡先・保存場所（L222）	Gofer Local → Gofer Local	必要な判断条件を日本語で記載
+282	282	742b6cd96249c0bab4bf231acd2bac55036b24679df3b734aa3c6f98d79b1d89	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L308）	Calendar → カレンダー	対訳と節で用途を判断できるため条件欄を空欄化
+283	283	c930d14cb878293f1b50e526e2e91b102d85b7a3a2cebb4e13b9c5bbe01f60e1	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L309）	Event → 予定	必要な判断条件を日本語で記載
+284	284	a80c6f52ad67c3ddc58c536d321df590af3c0ff0589b35137ef654c34a0b8728	簡潔化	正本に保持	予定の編集・繰り返し・オンライン会議（L338）	Series / entire series / occurrence / series ends → 繰り返しの予定 / 繰り返しの予定すべて / 繰り返しの中の個々の予定 / 繰り返しの終了	必要な判断条件を日本語で記載
+285	285	52894c4f45019c782d70ff902e34317dc0eac6278d5cea5bbb69bb49b0ba289d	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L310）	Guest / organizer → 参加者 / 主催者	対訳と節で用途を判断できるため条件欄を空欄化
+286	286	b4b6cd671214f3afe29f42fee942685943a88facef2c08e53560054ccacf8233	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L311）	Reminder → リマインダー	必要な判断条件を日本語で記載
+287	287	253953f2bc9331ad09f0b124d4eef5e2afd98d3d25854a1cdb4c1e5bbb683195	簡潔化	正本に保持	購読・同期対象・インポート（L387）	Subscription → 購読	必要な判断条件を日本語で記載
+288	288	fbbd93223c1a87441fd96d2c119cfb0e5955792364d98286cbb7a4b686b65990	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L312）	Visibility (calendar event) → 予定の公開範囲	必要な判断条件を日本語で記載
+289	289	8c2f4a441b8e43f63fe86b28a6f6807bdc8ea7a1db72f75979efff8ed4d88fd1	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L313）	Default visibility (calendar event) → 既定の公開範囲	必要な判断条件を日本語で記載
+290	290	956f208740546279f70a763bd473e107e8ab2e20be03d7a8b4ce0d93254f6abe	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L314）	Calendar view → カレンダーの表示形式	対訳と節で用途を判断できるため条件欄を空欄化
+291	291	b7a676b6bc0a7d2b7df59cde9377da83e3333a8c252208092f40ce6e357eb7ff	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L315）	Day (calendar view) → 1日表示	対訳と節で用途を判断できるため条件欄を空欄化
+292	292	5d83164d9219549d54b9732c34d4a7649b0b0ae4aeb36bc72ba603823e6ee9c9	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L316）	3 days (calendar view) → 3日間表示	対訳と節で用途を判断できるため条件欄を空欄化
+293	293	4abc72125b1e4f9242bac1d06c5f199d1e46721ce238e8150a14774d259b4865	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L317）	Week (calendar view) → 週間表示	対訳と節で用途を判断できるため条件欄を空欄化
+294	294	97dcb48b8c52cc3a3e06761cbccc8fee40b29e4d22e4e92586a0c962acb2205a	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L318）	Work week (calendar view) → 平日表示	必要な判断条件を日本語で記載
+295	295	43a046ab3c7e05c809042b03eb7c29d7268207bc2a3d165ae4fdb83470adfc1d	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L319）	Month (calendar view) → 月間表示	対訳と節で用途を判断できるため条件欄を空欄化
+296	296	4ccc08aa1cf6e8baec80400820061c957203892d3493f3fa31b03700cdef2883	簡潔化	正本に保持	購読・同期対象・インポート（L388）	Subscriptions (calendar list) → 購読カレンダー	必要な判断条件を日本語で記載
+297	297	14d8e61d928e1aa300877d8f47cdd662668fea936a2005458ebc6ea2cb771a65	簡潔化	正本に保持	購読・同期対象・インポート（L389）	Remove subscription (calendar) → 購読を解除	必要な判断条件を日本語で記載
+298	298	71869ad9388d926a7c4ec36a3faaaa92cf29897b90324d272a24c7314c758dc7	簡潔化	正本に保持	購読・同期対象・インポート（L390）	Refresh (calendar subscription interval) → 更新間隔	必要な判断条件を日本語で記載
+299	299	050b634d20b6bc7aa1fc62295bc4e8e59a00520afc911abd77d30669fd477327	簡潔化	正本に保持	購読・同期対象・インポート（L391）	Calendar address (subscription) → カレンダーのURL	必要な判断条件を日本語で記載
+300	300	df1cddb7dbfc34e5ed09f0014f615332221eae02df6a8b89c5af1173d985a2b6	簡潔化	正本に保持	購読・同期対象・インポート（L392）	Stop syncing (calendar) → カレンダーの同期を停止	必要な判断条件を日本語で記載
+301	301	4e2dafccbb0a69623ab4126c8688d9bf414ef29bb4eeb43036fad1be1780b8a2	簡潔化	正本に保持	購読・同期対象・インポート（L393）	Delete calendar / Remove from your list → カレンダーを削除 / カレンダーを一覧から削除	必要な判断条件を日本語で記載
+302	302	727b2932bc1ef8924166c93c87861333360454510a5fdefb7f1eddc35ea5a18c	簡潔化	正本に保持	購読・同期対象・インポート（L394）	Save subscription / Reading the calendar → 購読設定を保存 / カレンダーを読み込んでいます…	必要な判断条件を日本語で記載
+303	303	d55814abb32df79c5a27d27f8cd828188583139ce3e0a3bc5887e6ad83a740ec	簡潔化	正本に保持	購読・同期対象・インポート（L395）	Calendar source selection → 同期対象のカレンダーの選択	必要な判断条件を日本語で記載
+304	304	1bbaf304267b30058f5869f341a528ce02bf69bb19f90b8ad05d2a4f88d68a15	簡潔化	正本に保持	購読・同期対象・インポート（L396）	Forwarded invitation by email / calendar sync selection error → このアカウントから送信します。 / カレンダーの同期設定を確認してください	必要な判断条件を日本語で記載
+305	305	7ea56a929bce8e7e52a81de653ea813c38340d098b1447b6c5a69f3392965847	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L320）	Show / hide a calendar → カレンダーを表示 / 非表示	必要な判断条件を日本語で記載
+306	306	35cc47274f8c5d467d83bc0a52e5433200e08ab8a5e1791bae4293f091dc5e32	簡潔化	正本に保持	購読・同期対象・インポート（L398）	Waiting for first refresh / Calendar sync pending → 初回同期待ち / カレンダーの同期待ち	必要な判断条件を日本語で記載
+307	307	be44914fa3d1b907d747884a70f89a73c785c674a2563d73ef1ac9b38a879338	簡潔化	正本に保持	購読・同期対象・インポート（L399）	Refreshing calendars / Calendar synchronized / Calendar sync needs attention → カレンダーを同期中 / カレンダーの同期が完了しました / カレンダーの同期を確認してください	必要な判断条件を日本語で記載
+308	308	bd49e16e01addd05943d5005fe0ad3e7d3fc2c730784c8a28378bfa9b8f87cc8	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L321）	Empty displayed month / week → 表示中の月に予定はありません。 / 表示中の週に予定はありません。	必要な判断条件を日本語で記載
+309	309	320f1a1ab7e961f37ebd97b2558bcea44f52a485d9529ae8aba114bc5dcec170	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L322）	Read-only (event details) → 読み取り専用。	必要な判断条件を日本語で記載
+310	310	af55f4c77b86eed4720ae2448929c67f85a7e125a62b77b1b3bb13abade7dd89	簡潔化	正本に保持	購読・同期対象・インポート（L400）	Refreshing… (shared status) → 更新中…	必要な判断条件を日本語で記載
+311	311	b811ee8066f17c28ce281a03a57a8773c3b2791219ca6e4c764ab82ef4402db6	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L323）	Loading actions… (calendar) → 操作メニューを読み込み中…	対訳と節で用途を判断できるため条件欄を空欄化
+312	312	ac28fe3af57459db3d21df146528ccc6011f7b151d164adbf17322bcc2bfd6e0	簡潔化	正本に保持	予定の編集・繰り返し・オンライン会議（L339）	Uses the last day in shorter months → 指定した日付がその月にない場合は、月末に予定が設定されます。	必要な判断条件を日本語で記載
+313	313	9d753a7f8dc5116ae903e65c8363092ac35be5f96c0fa5b6a3d5ea995a97b437	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L324）	Empty hours condensed → 予定のない時間帯を縮小表示しています。拡大すると元に戻ります。	対訳と節で用途を判断できるため条件欄を空欄化
+314	314	feb891b7097d88bb5633454fa52b236fdfb5cb120082d5f2aea4e0cf48541eb4	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L325）	Fit / Zoom level → 全体表示 / 表示倍率・1時間あたり{size}px	必要な判断条件を日本語で記載
+315	315	44c762aeb265548da59c14d2a0d400c8d5c7c42ca8b6b1be81dd9ccfd4a8e103	簡潔化	正本に保持	購読・同期対象・インポート（L401）	None of the calendar's events could be read. → カレンダーの予定を1件も読み込めませんでした。	必要な判断条件を日本語で記載
+316	316	faa4bb2124b5820e0c2c6ddad4fd7180ff82044c64ce398f23ff044f57836e73	簡潔化	正本に保持	購読・同期対象・インポート（L402）	The calendar's server refused to send it. → カレンダーのサーバーが送信を拒否しました。非公開キーなど、URLに必要な情報がすべて含まれているか確認してください。	必要な判断条件を日本語で記載
+317	317	db7a2522ac0553871801644c56652c0bc92c62f2b9267bc5c82acf34897f895d	簡潔化	正本に保持	招待・返答・回答・通知（L373）	Move undone / Move not undone / Guest notifications are being delivered → 予定の移動を元に戻しました / 予定の移動を元に戻せませんでした / 参加者への通知を送信中です。	必要な判断条件を日本語で記載
+318	318	6e1d78fe6b0b03fec81e9b325108646f42b865783fdae4f0333484b6dfce2e6b	簡潔化	正本に保持	招待・返答・回答・通知（L365）	Calendar response / Incoming guest response / Mail reply → 返答 / 回答 / 返信	必要な判断条件を日本語で記載
+319	319	1da8d6dd646c185f85b93ddfebc26e52e2791b8be524695d4f6bb5e73506e9cb	簡潔化	正本に保持	招待・返答・回答・通知（L368）	Awaiting response / Reply / Not answered → 返答待ち / 要返答 / 未返答	必要な判断条件を日本語で記載
+320	320	131dd2ea5c33e9e53015d91896863ecd48ceddeecff769506de2db4389602ae4	簡潔化	正本に保持	招待・返答・回答・通知（L369）	Reply queued / Response saved / Response submitted / Response not confirmed → 返答の送信待ち / 返答を保存しました / 返答を送信しました / 返答の結果を確認できませんでした	必要な判断条件を日本語で記載
+321	321	60eaf6f354c2bedd56d20ae3f07144728e50f47a7f358c6d6f48c026352f8381	簡潔化	正本に保持	招待・返答・回答・通知（L370）	Invitation/update / Guest cancellation → 招待・変更通知 / 予定の取消通知	必要な判断条件を日本語で記載
+322	322	b0b9bfe840171134ae304d71e634d47b71048531fc234820ce628aa1d7c65fed	簡潔化	正本に保持	招待・返答・回答・通知（L371）	Delivery queued / sending / sent / failed / uncertain / canceled → 送信待ち / 送信中 / 送信済み / 送信失敗 / 送信結果不明 / 送信中止	必要な判断条件を日本語で記載
+323	323	a07a4fd69d0d24936e7d3365cacb883cc4e44a1aa2f61c662095f4fbda3fd694	簡潔化	正本に保持	招待・返答・回答・通知（L372）	Guest reply processing → 参加者の回答の確認・反映・再試行	必要な判断条件を日本語で記載
+324	324	087a071e95b51457d8eeca42ea0fefa866d0817da8f200389df32c471c1c8294	簡潔化	正本に保持	購読・同期対象・インポート（L403）	Calendar is busy → カレンダーで別の処理を実行中です。	必要な判断条件を日本語で記載
+325	325	eb9858897e98e4a46b8bb6f646daee426e7da9d8b608b011ee309ee0208cfdc9	簡潔化	正本に保持	購読・同期対象・インポート（L404）	Calendar write access could not be verified → このアカウントのカレンダーへの書き込み権限を確認できません。	必要な判断条件を日本語で記載
+326	326	06ba70aa1b36fe55c0b64f4ec93527f845993ae355edd9ba536c9530d1ad5efb	簡潔化	正本に保持	購読・同期対象・インポート（L405）	Calendar no longer synced → このカレンダーは現在同期されていません。ページを更新してください。	必要な判断条件を日本語で記載
+327	327	5a08123d8aee20c71454f40a868fa6e7cb26a569cf3e05b67520af6af4e6d688	簡潔化	正本に保持	アカウントとサービスの設定・検出（L423）	Choose calendars or contacts (DAV service) → カレンダーまたはアドレス帳を選択してください。	必要な判断条件を日本語で記載
+328	328	7268b00f69fa53ad96416a848f7adaab84c23122ec7c98b851d1c521e7baa8d8	簡潔化	正本に保持	購読・同期対象・インポート（L406）	Import events / Create calendar → 予定をインポート / カレンダーを作成	必要な判断条件を日本語で記載
+329	329	20a6dde1ed3716a26747ddf24ec8da8942cf2a41cef08f82a7c99cfa785e5291	簡潔化	正本に保持	購読・同期対象・インポート（L407）	Preparing / Signing in / Creating / Adding events / Imported → 準備中… / カレンダーにサインインしています… / カレンダーを作成しています… / カレンダーに予定を追加しています… / 予定をインポートしました	必要な判断条件を日本語で記載
+330	330	05a07a9a88394e003414f9f9e1f4ebae6599a7c6b3f21ef9b64b6ef67b6c9735	簡潔化	正本に保持	購読・同期対象・インポート（L408）	Discover calendars → カレンダーを探す	必要な判断条件を日本語で記載
+331	331	ec95e7891b970cc774c368601b60dccab80aab09e104230fe359c2f792ec9c5d	簡潔化	正本に保持	購読・同期対象・インポート（L409）	Refresh calendars (event synchronization) → カレンダーを同期	必要な判断条件を日本語で記載
+332	332	3f8f56393af7726e3f6d88f19996edf35dcc44f00ac473e98112d37b7b25154d	簡潔化	正本に保持	購読・同期対象・インポート（L410）	Refresh calendars (account settings discovery) → カレンダー一覧を更新	必要な判断条件を日本語で記載
+333	333	f0b1119bfb930fc2034c4862f98e80ec98d08ca9e7d4369dc427fc4be661f434	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L326）	Show as (calendar availability) → 空き状況	必要な判断条件を日本語で記載
+334	334	890f135793e4dc7515c31670472b32acb88dd9d50cd27373a7fc6d5ef71193fb	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L327）	Busy (calendar availability) → 予定あり	必要な判断条件を日本語で記載
+335	335	7edaa34524e367dafd583211e666371aa6176d983e95ce91dacdaa845352f372	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L328）	Free (calendar availability) → 空き時間	必要な判断条件を日本語で記載
+336	336	0cb8a86f00b853992741531cf6cf937fbd7536fc77e566f06d06e96fe32c55bf	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L329）	Away (calendar availability) → 不在	対訳と節で用途を判断できるため条件欄を空欄化
+337	337	f75c40a26dfcf46b1916de832cc9b471fc97d6c213abeb384a8d96dee3f76e8e	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L330）	Tentative (calendar availability) → 仮の予定	必要な判断条件を日本語で記載
+338	338	bd620dfaceff66ab575d35b2bb0ea0cbe925547e7b9f78ac3ad9054005662361	簡潔化	正本に保持	カレンダーの表示・公開と空き状況（L331）	Working elsewhere (calendar availability) → 別の場所で勤務	対訳と節で用途を判断できるため条件欄を空欄化
+339	339	3ae8946e23882d160079d84c5a024b5c9d7ec787bf85adf0689ecf3a40f454d9	簡潔化	正本に保持	招待・返答・回答・通知（L374）	Accept (invitation response) → 参加	対訳と節で用途を判断できるため条件欄を空欄化
+340	340	b53116149893828a2daef29fb7f750dd126644405321f0e247b1304c0fc1eed6	簡潔化	正本に保持	招待・返答・回答・通知（L375）	Decline / Reject (invitation response) → 欠席	対訳と節で用途を判断できるため条件欄を空欄化
+341	341	2212266110dd009a5ce45e31ea75af88a7aa1cfa685d698aada35b5e4597288e	簡潔化	正本に保持	招待・返答・回答・通知（L376）	Maybe (invitation response) → 未定	対訳と節で用途を判断できるため条件欄を空欄化
+342	342	875c67635f72a577b0ec5ade39b681f0ce99f38de5f416e5abd825106aaccb75	簡潔化	正本に保持	招待・返答・回答・通知（L377）	Optional (calendar attendee) → 参加は任意	対訳と節で用途を判断できるため条件欄を空欄化
+343	343	b0ed1679ff60baa9cdf3f311cfb72a6e31bcae305e794373872601ef7dd72bef	統合	関連項目へ統合	招待・返答・回答・通知（L368）	Reply (pending calendar invitation indicator) → 要返答	L319へ。本人の未応答の短い表示、通常返信と区別。B406
+345	345	76dcbecec680d913b294b7b28659127e1feddafea5a0a4b99d29323c92222e9d	統合	関連項目へ統合	履歴（L41）	In the contacts activity filter, us…	L37に連絡先限定の「すべて」「メール履歴あり／なし」を追加。他機能に一般化しない
+351	351	188c9ca50408246fad8c589dc7dd112f320c0591c10e531362d69af1f3e88703	保持	正本に保持	自動登録の禁止・ゴミ箱とインポート（L287）	Observed contacts / Suppressed contacts → 自動検出した連絡先 / 自動登録を禁止した連絡先	対訳と適用範囲を維持
+352	352	1b5d2ba49c63e1bb614e28c564a8d0ade0a932b85cfaf24f81d96038627631b4	保持	正本に保持	自動登録の禁止・ゴミ箱とインポート（L288）	Clear suppressed contact → 自動登録の禁止を解除	対訳と適用範囲を維持
+353	353	789b8c49c1c6b509b137d57601abae06c2cf2044cf5cc764234bd06a2ce82407	簡潔化	正本に保持	自動登録の禁止・ゴミ箱とインポート（L289）	In the Trash → ゴミ箱内	必要な判断条件を日本語で記載
+354	354	a24a13de4161a817c6c70c02520738fae4a3b9a406a29691831ce6a704e64120	保持	正本に保持	自動登録の禁止・ゴミ箱とインポート（L290）	Deleting contacts…（完全削除） / Moving contacts to the Trash… → 連絡先を完全削除中… / 連絡先をゴミ箱に移動中…	対訳と適用範囲を維持
+355	355	3617927680fbe2848cab57d03bf55021049eeab9017e7eb9cf1a3b080d017928	簡潔化	正本に保持	自動登録の禁止・ゴミ箱とインポート（L291）	Couldn't empty the Trash / Empty the Trash? / Couldn't restore → ゴミ箱を空にできませんでした / ゴミ箱を空にしますか？ / 復元できませんでした	必要な判断条件を日本語で記載
+356	356	1de6b73498101541563004ded4b39a420fdf4f60cc714c6294308a579e173797	簡潔化	正本に保持	アドレス帳・連絡先・保存場所（L225）	Choose another place for the contact. → 連絡先を保存する場所を選び直してください。	必要な判断条件を日本語で記載
+357	357	2e5dec0186e6f394a158d8f362253a7422fa9aebf2f619d74f4c4fb6ca79eba4	保持	正本に保持	自動登録の禁止・ゴミ箱とインポート（L293）	Checking the file… / Saving contacts… / Writing to the accounts… / Importing… → ファイルを確認中… / 連絡先を保存中… / アカウントに保存中… / インポート中…	対訳と適用範囲を維持
+358	358	1332d6738ab278105b87e84b6bd7e2cbade4a81f1882f19633031b2d19fa83ae	保持	正本に保持	自動登録の禁止・ゴミ箱とインポート（L294）	No new contacts to import → 新規インポート対象の連絡先はありません	対訳と適用範囲を維持
+359	359	a5383d4a789a70ee30083c5a04952cf5b925d1838da9714849766479c4c5220c	簡潔化	正本に保持	自動登録の禁止・ゴミ箱とインポート（L295）	failed to render vCard → vCardを生成できませんでした	必要な判断条件を日本語で記載
+360	360	1174fd6e5b744213d87cc9f64ac38a4f62fc960afac057c92400960dc2029a3b	簡潔化	正本に保持	自動登録の禁止・ゴミ箱とインポート（L296）	Invalid vCard import / invalid vCard import → vCardのインポート要求が不正です	必要な判断条件を日本語で記載
+361	361	063357cd3e4f65f27399475e019dc7e64e401d0d634d0a6e62de7550d668b80a	簡潔化	正本に保持	自動登録の禁止・ゴミ箱とインポート（L297）	Missing vCard file / missing vCard file → vCardファイルが指定されていません	必要な判断条件を日本語で記載
+362	362	08e54431d7275eb189c5553d47c573c1e48f75ea097343bd563290b412ee18cf	簡潔化	正本に保持	自動登録の禁止・ゴミ箱とインポート（L292）	{count} contacts deleted forever / moved to Trash / restored → 連絡先を{count}件完全に削除しました / 連絡先を{count}件ゴミ箱に移動しました / 連絡先を{count}件復元しました	必要な判断条件を日本語で記載
+363	363	0cba3e389639a27d60502722753b6ad375d24fd842aa5fa6f3a118f5d1e2e1f3	簡潔化	正本に保持	自動登録の禁止・ゴミ箱とインポート（L298）	{count} contacts imported / updated → 連絡先を{count}件インポートしました / 連絡先を{count}件更新しました	必要な判断条件を日本語で記載
+365	365	6a1c39128a53e25e57eee7e80c222aaa0e204a3b74e5888566fd828163d821f8	統合	関連項目へ統合	自動登録の禁止・ゴミ箱とインポート（L287）／自動登録の禁止・ゴミ箱とインポート（L288）	機能名称・見出し・操作名には「自動登録の禁止」を使用する。メール等から…	L351–352に名称／説明、検出停止・即時復元との違い、「自動再登録」不採用と設定への適用を残す。B292
+367	367	0aa2042c6c75eaa1599ce703954a95f9f227244b52b5035775e24d82d5a8fd68	統合	関連項目へ統合	自動登録の禁止・ゴミ箱とインポート（L302）／自動登録の禁止・ゴミ箱とインポート（L300）／自動登録の禁止・ゴミ箱とインポート（L290）／自動登録の禁止・ゴミ箱とインポート（L293）／自動登録の禁止・ゴミ箱とインポート（L292）／自動登録の禁止・ゴミ箱とインポート（L298）	ゴミ箱への移動、完全削除、復元と各処理中・成功・失敗を区別する。ゴミ箱…	L231・247・354–363へ。処理中／成否と外部書込完了の非保証を保持。I058–060
+371	371	42e66841b21821a2324fbd8d23c8fe0bb663a8bc6e411ac8b7afc866043cd3b2	統合	関連項目へ統合	アドレス帳・連絡先・保存場所（L205）／同期状態・選択と停止（L262）; B:P7B-07の旧方針例	以下は当時の確定訳の記録。Contactsの機能・サービス名には上記の…	L251の現行優先注をL262に一本化。旧例L384には履歴表示を残す。G267–269
+375	375	b398d3daad3a30a98454af0406f294a307b3e6565b19aa82ca733d6832057c67	簡潔化	正本に保持	候補の選択・コピー・関連付け（L235）	Multiple values found / No conflicting values found → 複数の候補が見つかりました / 競合する候補は見つかりませんでした	必要な判断条件を日本語で記載
+376	376	f23c30810e81afd2d12321e6945c33212636c44679a565864ef86b874f206dc5	簡潔化	正本に保持	候補の選択・コピー・関連付け（L236）	Conflict review → 競合する候補の確認	必要な判断条件を日本語で記載
+377	377	d28c1ea96154de36cb4aecc415c3c96646cceafd86d53b31d6bf9b1292922e11	簡潔化	正本に保持	候補の選択・コピー・関連付け（L237）	Sync target / Searching sync locations / Could not search sync locations. → 同期先 / 同期する場所で連絡先を検索中 / 同期する場所で連絡先を検索できませんでした。	必要な判断条件を日本語で記載
+378	378	41a8d37c1209091c2bdfcfe394ffdd220aba845b527f6dbb4c20b09216a5e3a8	簡潔化	正本に保持	候補の選択・コピー・関連付け（L238）	Account search failed → アカウント内の連絡先検索に失敗しました	必要な判断条件を日本語で記載
+379	379	494c612d04ea98cb3bd51799c6eb62794770654bbee6942761a400bc6c80845d	簡潔化	正本に保持	同期状態・選択と停止（L257）	Queued / Pending（連絡先同期状態） → 同期の実行待ち	必要な判断条件を日本語で記載
+380	380	9a6b6c4f2a87a842c2ab6241127f00972e8dcb6e319127d79db3b4b3258eb84c	保持	正本に保持	同期状態・選択と停止（L258）	Idle / Syncing / Synced / Sync failed → 待機中 / 同期中 / 同期済み / 同期失敗	対訳と適用範囲を維持
+381	381	e0e816a881136bb303b11bedfa7c617b2ba2a3c608c3644c1389745e6c2d2c56	保持	正本に保持	同期状態・選択と停止（L259）	Sync updated → 同期状態の更新日時	対訳と適用範囲を維持
+382	382	3e734f48a6a106c16eb545c076e970043121c5afa4e4c71fb85da6032769e3cb	保持	正本に保持	同期状態・選択と停止（L260）	Enabled · Paused → 有効・一時停止中	対訳と適用範囲を維持
+383	383	9678bea2abbb540e9440d6dda107497fc9a138d710c8e6e15a94bff2b52a7d61	簡潔化	正本に保持	同期状態・選択と停止（L261）	Remove from these places? → これらの同期先から連絡先を削除しますか？	必要な判断条件を日本語で記載
+384	384	c71a58ba7bafd3aa4faa7216ebf04270502cefa4fc75816c51999b543da980b4	簡潔化	正本に保持し一部を別記録	同期状態・選択と停止（L262）／B:P7B-07の旧方針例	Configure contact sync before enabling Contacts. / Could not load enabled contact → 連絡先機能を有効にする前に同期を設定してください。 / Gofer Syncを有効にした連絡先を読み込めませんでした	個々のGofer Syncの読込失敗を正本、旧機能名を既存方針の履歴に補足
+385	385	fee743153ce3aee9a71dd9cccd3b06c29eee7186d73f02ab033557368733d23c	保持	正本に保持	同期状態・選択と停止（L263）	Gofer Sync enabled / Gofer Sync complete → Gofer Syncを有効にしました / Gofer Syncが完了しました	対訳と適用範囲を維持
+386	386	e2776d71c221685fc63425531911d9819c6d84b6ea7a73e3e89d50b2cc9484d2	保持	正本に保持	同期状態・選択と停止（L264）	Contact sync queued / running → 同期を実行待ちに登録しました / 同期を処理中です	対訳と適用範囲を維持
+388	388	8d34f0730853b8a58517471ba752fe8e1b7f62be554e86d5b9d407f953afa421	統合	関連項目へ統合	アドレス帳・連絡先・保存場所（L209）／アドレス帳・連絡先・保存場所（L219）／アドレス帳・連絡先・保存場所（L221）／同期状態・選択と停止（L260）／同期状態・選択と停止（L281）／固有名・識別子の表記（L63）	通常の連絡先同期は接続したサービスとの同期、Gofer Syncは個々…	L266・278・280・382へ。通常同期／Gofer Sync、無効化でも選択維持、停止／一時停止／コピー削除を保持。CardDAVはL63。B314
+394	394	b08128738271c7b6b0a4f455c8553f9f881bd72f47e9ab07923c4f2301f1602f	簡潔化	正本に保持	同期状態・選択と停止（L271）	CardDAV base URL is required / CardDAV URL is required → CardDAVのベースURLを指定してください / CardDAVのURLを指定してください	必要な判断条件を日本語で記載
+395	395	df7c746fe87166009ddfcf6515ccbf23e646a21ea5394c4453378488e4e12341	保持	正本に保持	同期状態・選択と停止（L272）	Invalid contact sync settings. / Invalid contact sync test. → アドレス帳の同期設定を処理できませんでした。 / アドレス帳の同期テストを実行できませんでした。	対訳と適用範囲を維持
+396	396	385745dd9e858be19e399a1e3f424c83e3b01ba7510784072686cd6cbbf5ecb5	保持	正本に保持	同期状態・選択と停止（L273）	Contacts already sync / CardDAV connection succeeded. → アドレス帳の同期は設定済み / CardDAVへの接続に成功しました。	対訳と適用範囲を維持
+397	397	d5f89e106d7525cb91d874e2481a922d7ca42bfad568e210596f28204daaa2ff	簡潔化	正本に保持	同期状態・選択と停止（L274）	Every contact has a new main location. → すべての連絡先の新しいメインの保存場所を指定しました。	必要な判断条件を日本語で記載
+398	398	174789f46bf5add7ffaf81bf72e591a79262f46ed0a09a39ea0ed672564fe037	保持	正本に保持	アドレス帳・連絡先・保存場所（L223）	Observed from mail / Found in mail / Observed → メールから自動検出 / メールから自動検出 / 自動検出	対訳と適用範囲を維持
+399	399	66412d9c5fc9e2d79c02e7c433d05531accda21a7ff8738ce408c6d0f48cc172	保持	正本に保持	アドレス帳・連絡先・保存場所（L224）	Created / Edited / Updated（連絡先の日時） → 作成日時 / 更新日時 / 更新日時	対訳と適用範囲を維持
+400	400	d9e483862ea753ed231157dc5c5948cab757fd8d39618cb916ae39c860d27724	保持	正本に保持	候補の選択・コピー・関連付け（L247）	Duplicate（連絡先） → 複製	対訳と適用範囲を維持
+401	401	fa327a79ada71e2cabede681463c05d4ce7d97cb965e1d706d514c497b98dac1	保持	正本に保持	アドレス帳・連絡先・保存場所（L226）	New picture ready / Picture will be removed → 新しい画像を選択済み / 画像は保存時に削除されます	対訳と適用範囲を維持
+402	402	1b5d8cd3be28380e853ca061c590cf473b5566a5a5074a98c3701ee1252b7572	簡潔化	正本に保持	候補の選択・コピー・関連付け（L240）	Remote data is being shown（連絡先候補） → 同期または自動検出したデータを表示中	必要な判断条件を日本語で記載
+404	404	bed1a523564ba0df110bdaf593794ed8a8ea637ef2fafb1f16fadf0124a829b5	統合	関連項目へ統合	同期状態・選択と停止（L271）／同期状態・選択と停止（L272）／同期状態・選択と停止（L273）／アドレス帳・連絡先・保存場所（L223）／候補の選択・コピー・関連付け（L247）／候補の選択・コピー・関連付け（L240）／候補の選択・コピー・関連付け（L241）	アドレス帳の検出・設定・接続テストの各段階、連絡先の読み込み・検索・複…	L394–402・410に検出／設定／テスト、読込／検索／複製、サービス／メール／Gofer由来の判別を集約
+410	410	d12c8e58d1d0615643de7e3c11ac707cb337f84ab54c9a7bfb4924f3e5648d0c	簡潔化	正本に保持	候補の選択・コピー・関連付け（L241）	Gmail contact preflight is unavailable / Outlook contact preflight is unavailable → Gmailに同じメールアドレスの連絡先があるか確認できません / Outlookに同じメールアドレスの連絡先があるか確認できません	必要な判断条件を日本語で記載
+411	411	adfa636b4bde06c2fac2bc5ba7a9a8f88baec70b3699eb3701f9c61b3e880f27	簡潔化	正本に保持	候補の選択・コピー・関連付け（L242）	It is being written there now. → 指定した場所への書き込みを処理中です。	必要な判断条件を日本語で記載
+412	412	bd564bf0fb9c206bc90205edecc11ca050ebfafcd09de467cc5be84406308da8	簡潔化	正本に保持	候補の選択・コピー・関連付け（L243）	Contact saved / Could not move the contact → 連絡先を保存しました / 連絡先を移動できませんでした	必要な判断条件を日本語で記載
+413	413	f1d26bea4a12d235a418ad7f634fd21cd1e49c2e404580a77da804e5dc671e25	削除	正本から除外	ja:server.error.failed_to_unify_contact; B:P7B-09の機能的整合性監査	failed to unify contact → 連絡先を統合できませんでした	個別保存失敗は辞書 server.error.failed_to_unify_contact とB354に残る。「統合」の再利用要否を承認時確認
+414	414	c6ef92026525a974702214f8bb4d46cd7834849509a0b6e4554c13222bab240f	簡潔化	正本に保持	候補の選択・コピー・関連付け（L244）	{count} selected. → {count}件選択中	必要な判断条件を日本語で記載
+415	415	8d6d1810c2401a0e3f183db8d032f1865853367baf29308585fbedc1ccd4e770	簡潔化	正本に保持	候補の選択・コピー・関連付け（L245）	Create contacts from message From addresses. → メールの差出人アドレスから連絡先を自動作成します。	必要な判断条件を日本語で記載
+416	416	a8de252bff1c7da65f0dc58605da3dd243f4f08b08e1bdd2ba34e0cca259eda2	簡潔化	正本に保持	候補の選択・コピー・関連付け（L246）	{count} contact(s) kept → 連絡先を{count}件残しました	必要な判断条件を日本語で記載
+417	417	0acca28ef023b1c206ae21b75eda8a5158111871947bf909f2003d2f6ce0d803	保持	正本に保持	アドレス帳・連絡先・保存場所（L227）	invalid contact avatar / invalid contact avatar action → プロフィール画像のデータが無効です / プロフィール画像の操作指定が無効です	対訳と適用範囲を維持
+419	419	1510a85691005da1406d412f795e07e08cf5f2e198601c645fc885405ce5e27b	統合	関連項目へ統合	候補の選択・コピー・関連付け（L241）	Gmail／Outlookの同期先追加時の検索では、一致なし、条件を満…	L410へ。一致なし／条件を満たす1件との関連付け／複数で中断を残し一律重複扱いを防ぐ
+425	425	b944267b49cb74b776b8fdf1a4eaf7ee4298509b8ac7dc6bc1f68ada30be23e3	保持	正本に保持	予定の編集・繰り返し・オンライン会議（L340）	Checking the selection… → 削除対象を確認しています…	対訳と適用範囲を維持
+426	426	fe9759fd5d0f2f08db5d6e41af85829323825d8e123daff2948aabebd86b237d	簡潔化	正本に保持	招待・返答・回答・通知（L378）	Accepted / declined / tentative / awaiting / delegated → 参加 / 不参加 / 未定 / 未回答 / 代理を指定	必要な判断条件を日本語で記載
+427	427	c650f32709000333edf9e6f9f54143b608eacb02f9aabb508eb0ea07c42a6332	保持	正本に保持	予定の編集・繰り返し・オンライン会議（L341）	Old time / new time notification → 参加者に元の日時が通知されます。 / 参加者に新しい日時が通知されます。	対訳と適用範囲を維持
+428	428	f99916f3efe4291756a0d8bc68f067ded8fcf1b12e802ff4fbfbc4a19eb4ac46	簡潔化	正本に保持	予定の編集・繰り返し・オンライン会議（L342）	Event created / updated / deleted / moved → 予定を作成しました / 予定を更新しました / 予定を削除しました / 予定を移動しました	必要な判断条件を日本語で記載
+429	429	afe3397cb4524bc7ffa8eb6609f9df281f65302580941caceb21ccd204339d17	保持	正本に保持	予定の編集・繰り返し・オンライン会議（L343）	Deletion not confirmed / Event not moved → 削除結果を確認できませんでした / 予定の移動	対訳と適用範囲を維持
+430	430	3e710ddf8c679654d264f63b5bdc7acb9e241f692d777c967441399d51d28913	保持	正本に保持	予定の編集・繰り返し・オンライン会議（L344）	Meeting saved. Guest notifications are being delivered. → 予定を保存しました。参加者への通知を送信中です。	対訳と適用範囲を維持
+431	431	6d8771d3c2f21cfab72249cf67b043c9a21690dd0832d6edb12540d1527ca4db	保持	正本に保持	予定の編集・繰り返し・オンライン会議（L345）	Copy without Teams / Meeting replaced → Teams情報を含まない予定のコピー / 会議の置き換え	対訳と適用範囲を維持
+432	432	d465747f2666d1a1801587217d83c7a49b38b6df8bf228e3b9279cf842c6cc97	保持	正本に保持	予定の編集・繰り返し・オンライン会議（L346）	Meeting availability → オンライン会議の利用可否	対訳と適用範囲を維持
+433	433	37a2834c30c3a6265a41793d43d0bb71e9dd1c81c7f473a2de5b7b9f376beff3	統合	関連項目へ統合	予定の編集・繰り返し・オンライン会議（L347）	Choose a calendar before checking meeting availability. → オンライン会議の利用可否を確認する前に、カレンダーを選択してください。	対訳を維持し、同じ用途の関連項目に隣接
+435	435	81f37adce2c8829ab9b155515185c03872ee7ea06e4d3f5f8b823504dc6dc3f6	削除	正本から除外	予定の編集・繰り返し・オンライン会議（L338）／招待・返答・回答・通知（L365）／招待・返答・回答・通知（L366）／招待・返答・回答・通知（L367）; B:P7B-12	Series方針変更に伴う固定3キーと別枠11キーの修正により、現行日…	固定3・別枠11の経緯はB415、方向はB398。現行条件L284・318・460–461は保持
+441	441	43cbfb8b87f5e882fc0128c8b80c2eda510bbc121826e0121c9142168c0b9ff9	簡潔化	正本に保持	予定の編集・繰り返し・オンライン会議（L349）	Repeat frequency / repeat interval → 繰り返し周期 / 繰り返し間隔	必要な判断条件を日本語で記載
+442	442	8861268cf1d4df1300f60705efee676d0e0f6815462520169c82f9c52e8cf514	統合	関連項目へ統合	予定の編集・繰り返し・オンライン会議（L350）	choose a valid repeat frequency → 正しい繰り返し周期を選択してください	対訳を維持し、同じ用途の関連項目に隣接
+443	443	76541d9472133fe887b4ca33ba8a955cbd4dd0beb9977fe917ffb2945d7fbba4	簡潔化	正本に保持	予定の編集・繰り返し・オンライン会議（L351）	invalid series confirmation → 繰り返し予定の日付リセットの確認内容が正しくありません	必要な判断条件を日本語で記載
+444	444	466e2524fec95bf9d5e0d2d5cfab39d7de9340703fc27044f841daf4f4d63f6e	簡潔化	正本に保持	予定の編集・繰り返し・オンライン会議（L352）	Calendar OAuth is not configured → カレンダーのOAuth認証が設定されていません	必要な判断条件を日本語で記載
+445	445	b99e5ac0a333e1f24d4929003ed00bcd9f9240821149f974a4e0b4f4093a8ff2	簡潔化	正本に保持	予定の編集・繰り返し・オンライン会議（L353）	Could not load cached calendar events. → キャッシュされた予定を読み込めませんでした。	必要な判断条件を日本語で記載
+446	446	600ab3ad174dff485fc21881a64806a1f003bcd3a9643e74230c3439735baeee	簡潔化	正本に保持	予定の編集・繰り返し・オンライン会議（L354）	invalid Teams details setting → Teamsの会議情報を削除する設定が正しくありません	必要な判断条件を日本語で記載
+447	447	f69b65bef39055ffe9e2a347c1b71e059d761191a153cf4caa37386f8aefdf63	保持	正本に保持	予定の編集・繰り返し・オンライン会議（L355）	enter valid guest email addresses → 参加者の名前またはメールアドレスを確認してください	対訳と適用範囲を維持
+448	448	dc15214136fcae0d091d51823bd9aaf664aa5aae0e98fd0e9374600eb7208ec3	保持	正本に保持	予定の編集・繰り返し・オンライン会議（L356）	Calendar is busy / write access could not be verified → カレンダーで別の処理を実行中です / カレンダーの書き込み権限を確認できませんでした	対訳と適用範囲を維持
+449	449	31a6409ab34701dfa72426f1c73bb955ff405211e922331ac3a0d4bb3f6e79dd	簡潔化	正本に保持	予定の編集・繰り返し・オンライン会議（L357）	Meeting request / draft / setting / link not ready → オンライン会議のリクエスト / 会議の作成途中のデータ / 会議の設定 / リンクの準備ができていません	必要な判断条件を日本語で記載
+450	450	befa7eb706926f36bd0d0929eeebb5d86a42f4d3e3ffb570218ac6a97f3c416b	簡潔化	正本に保持	予定の編集・繰り返し・オンライン会議（L358）	Cancelled event / configuration changed → 取り消された予定 / カレンダーの設定が変更されました	必要な判断条件を日本語で記載
+451	451	7adefa6a80bf12785ac186dec8677a347d53e2e2c86d92915dbfd3a488dff0a5	統合	関連項目へ統合	予定の編集・繰り返し・オンライン会議（L359）	Could not show meeting availability. / Invalid meeting availability request. → オンライン会議の利用可否を表示できませんでした。 / オンライン会議の利用可否を確認するリクエストが正しくありません。	対訳を維持し、同じ用途の関連項目に隣接
+453	453	88194c88c0fc2a28d79a1a77129f3dd81db1897e6ecdc8051d1700c43f705899	削除	正本から除外	予定の編集・繰り返し・オンライン会議（L338）／招待・返答・回答・通知（L365）; B:P7B-12／P7B-13	P7B-12までのSeries／Occurrenceおよび返答／回答／…	継続宣言がL284・318・435と重複。B398/415の適用を維持
+459	459	063587127eaa6e54057dfed56a2575f90ab95e1750245e5c1ca353471a7f1e0c	保持	正本に保持	予定の編集・繰り返し・オンライン会議（L348）	Microsoft Teams meeting → Microsoft Teams会議	対訳と適用範囲を維持
+460	460	0df9e9af9df52aed113da3a25944347251d4ecfbb2abeeb2352ea94bc4a7554a	簡潔化	正本に保持	招待・返答・回答・通知（L366）	Event / Invitation / Invitation response / Cancelled event → 予定 / 招待 / 招待への回答 / 取り消された予定	必要な判断条件を日本語で記載
+461	461	324bf41e63adfb515d3537563ee669e398851f7351c95c8bc3e5d2f2fac588b6	簡潔化	正本に保持	招待・返答・回答・通知（L367）	Outgoing invitation response → この招待への回答：参加します。 / この招待への回答：欠席します。 / この招待への回答：未定です。	必要な判断条件を日本語で記載
+462	462	64954c899ba3d0e1735f1b196473a7fc19ecd54701c6f8a45ae6b892e5f30c83	保持	正本に保持	招待・返答・回答・通知（L379）	Invitation / cancellation email → 予定への招待：{summary} / 取り消し：{summary}	対訳と適用範囲を維持
+463	463	0259486b8f4cf6b3a3a9ede9b335a245c09ce1da5eea3c93686d84d26acffa25	保持	正本に保持	招待・返答・回答・通知（L380）	Empty event title in outgoing calendar email → 予定	対訳と適用範囲を維持
+464	464	54eb361a8481b7a80bc2ce19110fb36f86626c29ba6050dd068b1565ea215a81	簡潔化	正本に保持	招待・返答・回答・通知（L381）	Add to calendar / Update in calendar / Remove from calendar → カレンダーに追加 / カレンダーの予定を更新 / カレンダーから削除	必要な判断条件を日本語で記載
+465	465	2939b5b8c315833bc959666f5ac61e01337797bcbc626a1d406a82d47f1a92a1	保持	正本に保持	カレンダーの表示・公開と空き状況（L332）	Untitled event → 無題の予定	対訳と適用範囲を維持
+466	466	ac3ee5292f0637feed7de6169c0c347f248607eaadeb24cd2826585c00ebb97b	簡潔化	正本に保持	接続テスト（L488）	Gmail API mail access / Microsoft Graph mail → Gmail APIによるメールアクセス / Microsoft Graphによるメールアクセス	必要な判断条件を日本語で記載
+467	467	a551dc4337f0712070c053a6b698e76c656ce2066fbadf603bc4f21273df36b6	保持	正本に保持	セッション・履歴（L800）	Authenticator app / Existing sign-in → 認証アプリ / 既存のサインイン	対訳と適用範囲を維持
+468	468	422b50e86423ccfc7ce186b9a62bf0d3e1cdc2cc654788d874ba3854b056c71d	保持	正本に保持	セッション・履歴（L801）	Legacy assurance → 旧形式の認証	対訳と適用範囲を維持
+469	469	69dc217b9f5f4f8aceb187831040a0e9a0282d5527035ac68edce77939c2db5f	簡潔化	正本に保持	セッション・履歴（L802）	Passkey with PIN or biometrics → PINまたは生体認証を使ったパスキー	必要な判断条件を日本語で記載
+470	470	23007b559c89166b3d5c2adad9aa71588e40cf495f9b993daf1e0e195c37e666	保持	正本に保持	セッション・履歴（L803）	With / without authenticator app → 認証アプリ使用 / 認証アプリ不使用	対訳と適用範囲を維持
+471	471	541eef5cf6c7f1f053c1388cc8cb7cc787d443db3db9c241926600c191691cdf	保持	正本に保持	セッション・履歴（L804）	Unknown browser or device → 不明なブラウザーまたはデバイス	対訳と適用範囲を維持
+479	479	b836480a4556eb4180388d8c66adc077c26ad3a6c0c6b714ce486bfd28cd66b0	簡潔化	正本に保持	接続経路・通信設定（L451）	Client ID → クライアントID	必要な判断条件を日本語で記載
+480	480	c2e80b858a02204deb7d16a3f88c5efdaf9a3c1fdcb6ed7cbfed78f714e43e4c	簡潔化	正本に保持	接続経路・通信設定（L452）	Client Secret → クライアントシークレット	対訳と節で用途を判断できるため条件欄を空欄化
+481	481	eb93d1748ef0acbe6c8523bf72423dc3ffeb98033913a9a3213ce62b2f4266e9	簡潔化	正本に保持	接続経路・通信設定（L453）	Redirect URI → リダイレクトURI	必要な判断条件を日本語で記載
+482	482	dc6250987dcc60135019920714b9dcc059c556e800692304518be1deb91485c2	簡潔化	正本に保持	接続経路・通信設定（L454）	Access Token → アクセストークン	対訳と節で用途を判断できるため条件欄を空欄化
+483	483	37fd9526baf7c94309b2ae348b0c3d82a5e33842585a888f8879ce2d161f6831	簡潔化	正本に保持	接続経路・通信設定（L455）	Refresh Token → リフレッシュトークン	対訳と節で用途を判断できるため条件欄を空欄化
+484	484	9fb577f28acf196bc459e92c7c845b86f924b53b2284da557425ef74423e4c4f	簡潔化	正本に保持	接続経路・通信設定（L456）	IMAP Host → IMAPホスト	必要な判断条件を日本語で記載
+485	485	c9669542ab0c55f02d457354b84e8e2f83d574fac1983f0706b3339e8e5b334e	簡潔化	正本に保持	接続経路・通信設定（L457）	SMTP Host → SMTPホスト	必要な判断条件を日本語で記載
+486	486	823860fd67e3ba3d56fe282d3f6fd77533c5f99ad50d3e8cc7bff0f1468d7545	簡潔化	正本に保持	接続経路・通信設定（L458）	Connect through proxy / Connection route → 接続経路	必要な判断条件を日本語で記載
+487	487	1b7297bd45e4b7928836352bd347b674e529f2defa1c553084eee8d2ebf958e6	簡潔化	正本に保持	接続経路・通信設定（L459）	Connect through a proxy → プロキシを経由して接続	必要な判断条件を日本語で記載
+488	488	2f72c8b64b2ea193196723dd2c924c871d7e1fd1e28c914242f3daa64541cc50	簡潔化	正本に保持	送信経路（L501）	Send through → 送信方法	必要な判断条件を日本語で記載
+489	489	d901bc4bc5a5998671397cf74b87a521707fadc289af1d638c36351c919e45d0	簡潔化	正本に保持	送信経路（L502）	Another SMTP server → 別のSMTPサーバーを使用	必要な判断条件を日本語で記載
+490	490	c65308465def7f401d336c749d38281a28f70a83676fc44b7a5f7444080ef952	簡潔化	正本に保持	接続経路・通信設定（L460）	Encryption → 暗号化方式	必要な判断条件を日本語で記載
+491	491	38712f5e688d3cfa4034c7caa2e7b92fc1ffd0e87395319d21fe456326e245bb	簡潔化	正本に保持	接続経路・通信設定（L461）	Connection test / Test → 接続テスト	必要な判断条件を日本語で記載
+492	492	45ce24a7d21f6a04786314a43b480394b96ce30b7b2fcdf2f80bbce4b7a7e4ac	簡潔化	正本に保持	接続テスト（L480）	Test again → 再テスト	対訳と節で用途を判断できるため条件欄を空欄化
+493	493	022b315494d6c9a0eb23f5fd5ef447e2f793f340a54cce753715d106fdf3f92c	簡潔化	正本に保持	接続テスト（L481）	Add anyway / Create anyway / Save anyway → 追加を続行 / 作成を続行 / 保存を続行	必要な判断条件を日本語で記載
+494	494	1f828edc3efa3304e0561419a49fa00433951727b10964a614b5e25415cd4cfe	簡潔化	正本に保持	接続テスト（L482）	Skip test → 接続テストを省略	必要な判断条件を日本語で記載
+495	495	f4c29600191a26c074f9ad84536148deb6898cc0c96cc7a118ba667085c37280	簡潔化	正本に保持	アカウントとサービスの設定・検出（L420）	Add Email / Add email → メール機能を追加	必要な判断条件を日本語で記載
+496	496	8e0670d3fbe11680fe098a7c9e5e816f32bba96854f6a9f42b7c9404aec26e01	簡潔化	正本に保持	アカウントとサービスの設定・検出（L421）	Incoming Mail / Sending Mail → 受信設定 / 送信設定	必要な判断条件を日本語で記載
+497	497	0c652e8f4758f562e988f46d6104945b3ec57e6a2c6ccc12b1580b24fb4c4020	統合	関連項目へ統合	接続テスト（L483）／接続テスト（L495）; J:G0002の中間実機検証前後の工程名	Test and create → 接続テストの後に追加	L786と照合。旧工程名としてJ913に保持、現行はJ1616。確認後の実行条件はL509
+498	498	0bc3e3d8c6af0565cab1f2576092633ddf276b04c99acd54c422b85fd36435cd	統合	関連項目へ統合	接続テスト（L483）／接続テスト（L495）; J:G0002の中間実機検証前後の工程名	Test and save → 接続テストの後に保存	L786と照合。旧工程名としてJ913に保持、現行はJ1616。確認後の実行条件はL509
+499	499	8009f10d114a5ea88009883f5f7a36b85c8e7fee2116a2a3312f21392090a5bb	簡潔化	正本に保持	アカウントとサービスの設定・検出（L422）	Check the connection → 接続を確認	必要な判断条件を日本語で記載
+500	500	1355663c08e771574a77cf5aeca54d8f0fb7f61e6335da48cb60c2b2534c4a16	簡潔化	正本に保持	メール同期とIDLE（L551）	Repair and Full Resync → 修復と全再同期	必要な判断条件を日本語で記載
+501	501	598fc84937075043404b830914cc149f13f68827436854f5a0a23d4e71f88e90	簡潔化	正本に保持	メールの処理・実行待ち・再試行（L580）	Retry → 再試行	必要な判断条件を日本語で記載
+502	502	ec06f741a7da92d6b12badba5eac09616e202cd382bead04a3f66e1d2ede9c87	簡潔化	正本に保持	メールの処理・実行待ち・再試行（L581）	Try Again → アカウント設定に戻る	必要な判断条件を日本語で記載
+503	503	0ee6af2625487969b36bc5bb5ef577bb35c34c4b73ac1f1053ca8c80920e63d1	簡潔化	正本に保持	接続経路・通信設定（L462）	STARTTLS → STARTTLS	必要な判断条件を日本語で記載
+504	504	7fd0e71f3b32b28395ff78d9bd7c565b45e281f297c520edecc7abea87ea4011	簡潔化	正本に保持	接続経路・通信設定（L463）	Reverse Proxy → リバースプロキシ	必要な判断条件を日本語で記載
+505	505	5bf22d3a1939caab94bebf9f0d50c439405e87964faa9a7e572c5bf25759b37b	簡潔化	正本に保持	接続経路・通信設定（L464）	Rate Limit → レート制限	対訳と節で用途を判断できるため条件欄を空欄化
+506	506	b18fe8d19dc7081deb5c5e7dbdc522711b4bd93a98ac7b6cbbcf67e9914fd7db	簡潔化	正本に保持	接続経路・通信設定（L465）	Endpoint → エンドポイント	必要な判断条件を日本語で記載
+507	507	0a96508a8173697cd2deaaa4fe676558f3a45a95bce432fe9d50f69d5edc628c	簡潔化	正本に保持	プロフィール画像の診断（L929）	Log Level → ログレベル	対訳と節で用途を判断できるため条件欄を空欄化
+509	512	ae5dc1171734532ada93d3480dc374bf525e3b2cd554f29135dd3bd4667f6716	簡潔化	正本に保持	接続テスト（L495）	When a successful connection test s…	必要な判断条件を日本語で記載
+513	513	16e2aff4a1e055422328a48ebba43cde92233940963fb6c79d6702ce2f11a160	簡潔化	正本に保持	サインイン・認証手段（L732）	Local sign-in → ローカルサインイン	必要な判断条件を日本語で記載
+514	514	80de21aaa1c01903779b6cc2b1ac2faad57106195864550149659426c6585023	簡潔化	正本に保持	サインイン・認証手段（L733）	Application sign-in → 外部サービスでのサインイン	必要な判断条件を日本語で記載
+516	516	ceb2497287f14be45ec316c5f66c6e1917d1ffe5ded5850db7e13ee6f000ecbd	統合	関連項目へ統合	サインイン・認証手段（L732）／サインイン・認証手段（L733）	“Local sign-in” and “Application si…	L513–514へ。ローカルIDとパスワード／パスキー、外部ID、メール接続の差。G123
+522	522	a027fd30e7934f4c8980c82af0791b302bc65dd25811505f003203ad2d266fc8	簡潔化	正本に保持	メール同期とIDLE（L550）	Regular sync → 通常の同期	必要な判断条件を日本語で記載
+523	523	ccd6363a94b4eca4d02be4886e4b393b7ab64e2fd196881d2a84fab951c76b14	簡潔化	正本に保持	メールの処理・実行待ち・再試行（L566）	Background mail work → バックグラウンドメール処理	必要な判断条件を日本語で記載
+524	524	48b9c694949f50aa4e3dce65239050dd0341747ae0e3a5a39b492a0c1913f4bb	保持	正本に保持	メールの処理・実行待ち・再試行（L567）	Mail operations / Mail operation → メールの処理	対訳と適用範囲を維持
+525	525	f0fb1dfa50c3dc449529afb9f6b11fb0e8531dcb3a339fb5b9bc57bc633209ff	簡潔化	正本に保持	作成・閲覧・下書き（L114）	Mark folder as read / Mark a folder as read → フォルダー内をすべて既読にする	必要な判断条件を日本語で記載
+526	526	685eb23c24122ed2587d271a5321ab1ae15e72d7fb81cc8c1143aec3a98e9d04	簡潔化	正本に保持	メールの処理・実行待ち・再試行（L570）	Next try → 次回再試行日時	必要な判断条件を日本語で記載
+527	527	cc77cf822666bb6b07d39c09669675e27ef63087673226d94393319d4ac7534d	簡潔化	正本に保持	メールの処理・実行待ち・再試行（L571）	Retry now → 今すぐ再試行	必要な判断条件を日本語で記載
+528	528	0cafe0cf4be41f061e26be869b67fa6cd43b412ca0900d7d5fdc0f975758c16a	簡潔化	正本に保持	メールの処理・実行待ち・再試行（L572）	Reconcile now → 処理結果を確認	必要な判断条件を日本語で記載
+529	529	80724a5c131d3a1f7f5ce4da44307a9cac8fed95b9a2498089d46cb948d75a4a	簡潔化	正本に保持	メールの処理・実行待ち・再試行（L573）	Sent copy → 送信済みメールの保存	必要な判断条件を日本語で記載
+530	530	2a3a843e4b689f1566b0eb11439f3f7229127904824c6d7fa87aa788b45b396e	簡潔化	正本に保持	メールの処理・実行待ち・再試行（L574）	Undo in Gofer → Gofer内で取り消す	必要な判断条件を日本語で記載
+531	531	4073b948118ce0efc2c6922e7d9efecf789bdaed5c9ad877844648f2938742da	簡潔化	正本に保持	メールの処理・実行待ち・再試行（L575）	Queued (sync target) → 順番待ち	必要な判断条件を日本語で記載
+532	532	3f3258d094aff21fd4fac9693d8970556e888554cc46ce7ff285df991d1c448b	簡潔化	正本に保持	メールの処理・実行待ち・再試行（L576）	Queued (background operation) → 実行待ち	必要な判断条件を日本語で記載
+533	533	1d79202e40101a66b68711e0d8445473f89cf531157c53b742c1a331f5835896	簡潔化	正本に保持	メールの処理・実行待ち・再試行（L577）	Queued (operation details) → 登録日時	必要な判断条件を日本語で記載
+534	534	3e30bca36d64845ed54a2c6f5148dd0faba94e388d878f470cc93b82b3256523	簡潔化	正本に保持	メールの処理・実行待ち・再試行（L578）	Queued (outgoing mail) → 送信待ち	必要な判断条件を日本語で記載
+535	535	20b39939a6598d316c4fd6b76220bdff2f9d6d277943a39b8c7f32e94caad22e	統合	関連項目へ統合	メール同期とIDLE（L546）	Skipped (sync progress) → スキップ済み	L654へ。進捗と通知の両方でスキップ理由を限定しない。B464・I030
+536	536	01693a10bc10190fba5fe2beb6d61eb792d7d4167c60b608c7502d99db0b87ec	簡潔化	正本に保持	メールの処理・実行待ち・再試行（L579）	Waiting → 待機中	必要な判断条件を日本語で記載
+537	537	83102269e32e111b8b45a08fef7d472657cf5a9962193e2484e45e010cdfb153	簡潔化	正本に保持	メール同期とIDLE（L540）	Account Sync Mode → アカウントの同期方式	必要な判断条件を日本語で記載
+538	538	be7432bdce04cc2b6b233a24b59d732a6b174d6e06e7f434d1d0079998f3e72b	簡潔化	正本に保持	メール同期とIDLE（L541）	Real-time → リアルタイム	必要な判断条件を日本語で記載
+539	539	b68889dffcce19d828bdc40ba4e650cddf353d1169ba66fc67625463bbb1966c	簡潔化	正本に保持	フォルダー・ラベルとメール一覧（L94）	Unified tags → 統合タグ	必要な判断条件を日本語で記載
+540	540	d1734134e455b34f933eff4609fe653ded0d3a1f77a3965bb58d9e7d66db2a28	簡潔化	正本に保持	フォルダーの割り当て・アイコン（L146）	Choose a Sent folder → 送信済み用のフォルダーを選択	必要な判断条件を日本語で記載
+546	546	4a23f625c14154973316198bb571f6d3fb38a60e7bc7d40975c1679ef74a613f	簡潔化	正本に保持	Outlookの通知（L515）	Not working → 動作異常	必要な判断条件を日本語で記載
+547	547	bc41818d0cd095a6558f00a28b04fcba6e42a430176f53f744674cea9f4b2eb8	簡潔化	正本に保持	Outlookの通知（L516）	Working → 正常に動作中	必要な判断条件を日本語で記載
+548	548	fd188f8262ca495ab563ed1d58112d291a937e80144fb8a373dc34bca94c9807	簡潔化	正本に保持	Outlookの通知（L517）	Starting → 準備中	必要な判断条件を日本語で記載
+549	549	8ec7cfc87c72b15737121c456b5a750b03f7db9390ee981aca59f948075a24f6	簡潔化	正本に保持	Outlookの通知（L518）	Why webhook notifications aren't working → Webhook通知が動作していない理由	必要な判断条件を日本語で記載
+550	550	76268148b5928875e7138c65814459597a025f44f71264928fd03753891d1c7c	簡潔化	正本に保持	Outlookの通知（L519）	Why webhook notifications are unavailable → Webhook通知を利用できない理由	必要な判断条件を日本語で記載
+551	551	0ce45e179438bb74a16a1f415d71498e58db1546ec258ce2753b2086133df846	簡潔化	正本に保持	Outlookの通知（L520）	Scheduled checks → 定期確認	必要な判断条件を日本語で記載
+552	552	27f7758a2bd6385fcce11d774f75d1c3c0c1c7ba08aea8b4ba380b6173fa2f03	簡潔化	正本に保持	Outlookの通知（L521）	Webhook notifications → Webhook通知	必要な判断条件を日本語で記載
+554	554	2c9a239686699a4a94ebdcf515a61eca20718397d4e06d5b89e969cf6c12758f	統合	関連項目へ統合	接続経路・通信設定（L461）／Outlookの通知（L515）／Outlookの通知（L516）／Outlookの通知（L517）／Outlookの通知（L518）／Outlookの通知（L519）／Outlookの通知（L520）／Outlookの通知（L521）	Apply Working / Not working wording…	L546–552・491に稼働状態限定と通知URLへの到達性テストを集約。メール接続試験と混同しない
+560	560	8beda2d268c210193644791d91c8341140d057f59ce2def2cce8f1fa9b11678e	簡潔化	正本に保持	アカウントの削除（L527）	Starting… → 処理中…	必要な判断条件を日本語で記載
+561	561	f5c725f99b86869179392185845995339c2bc874b655baa11905df3100148414	保持	正本に保持	アカウントの削除（L528）	Deleting account… / Deleting… / Deleting → アカウントを削除中… / 削除中… / 削除中	対訳と適用範囲を維持
+562	562	182ee515331602e8541d57c76a27501346fed3bd57b987b94a1a9545494f3243	保持	正本に保持	アカウントの削除（L529）	Account deleted / Could not delete account → アカウントを削除しました / アカウントを削除できませんでした	対訳と適用範囲を維持
+563	563	104ea853477a4523db6254dc25f22458023f9a73e0aab3db6ab61f7bbaee090c	簡潔化	正本に保持	アカウントの削除（L530）	Removing {email} / removed from Gofer → {email}を削除中です。このページを離れても削除処理はバックグラウンドで継続します。 / {email}とそのローカルデータをGoferから削除しました。	必要な判断条件を日本語で記載
+564	564	d213c84bc5c21b2f88327a5557dd98f21171b5dc7d9a257294c631a5145437c3	簡潔化	正本に保持	アカウントの削除（L531）	Account cleanup busy / cleanup failed → アカウントの削除処理が混み合っています。削除を再試行してください / アカウントの削除に伴うクリーンアップに失敗しました：{detail}	必要な判断条件を日本語で記載
+565	565	3d40f157d3312d4338f09e391d02877c974ed558b00dca173fc095a4f297e4f0	保持	正本に保持	接続テスト（L484）	IMAP capability probe succeeded. / SMTP EHLO probe succeeded. → IMAPサーバーの応答を確認しました。 / SMTPサーバーの応答を確認しました。	対訳と適用範囲を維持
+566	566	2ccab9b15d96d91c007a561e95d570d55a0215a923c5b65aa15a9368ca59eb4c	保持	正本に保持	接続テスト（L485）	Connection successful / Connection failed → 接続に成功しました / 接続に失敗しました	対訳と適用範囲を維持
+567	567	ab889842463577e2e3a8a673ca6753a3acaa11773cf67103f11b22c34755bbe6	保持	正本に保持	接続テスト（L486）	Test could not be completed / No result returned → 接続テストを完了できませんでした / 接続テストの結果を取得できませんでした	対訳と適用範囲を維持
+568	568	4d818651328a3f273c01a73f97e5050464015d251e6b8a5873fbac7ad65a26f2	保持	正本に保持	接続テスト（L487）	Could not test the connection. / Testing connection… → 接続テストを実行できませんでした。 / 接続テスト中…	対訳と適用範囲を維持
+569	569	b337b7b2a1cf8d8821ad08c756413520182f7de10660f1b7b9362863da4c2f5d	保持	正本に保持	送信経路（L503）	Saved; type to replace → 保存済み。変更する場合は入力してください。	対訳と適用範囲を維持
+570	570	1c450ca7e43df191eec430b016ea62f826f55c9ef792769724da60ff7dcf9373	保持	正本に保持	送信経路（L504）	enter the SMTP server → SMTPサーバーを指定してください	対訳と適用範囲を維持
+571	571	4349106d0267a32e48b36aa44ef7eceacf4b1c24ab844193b4bf1ba4b325243b	保持	正本に保持	送信経路（L505）	server host is required → サーバーのホストを指定してください	対訳と適用範囲を維持
+572	572	f3ec9a7e973eced1f666fddbed63d67a824aab165be5775e848a779d4623fb34	保持	正本に保持	テーマ・スタイル・配色（L684）	choose a valid hex color → 有効なカラーコードを指定してください	対訳と適用範囲を維持
+573	573	9359d1cda2eb08650db97e9d95009c36902c5d399d2ea83b57eb822cba0425c0	簡潔化	正本に保持	アカウントとサービスの設定・検出（L424）	invalid form → フォームデータが無効です	必要な判断条件を日本語で記載
+574	574	989a1ab367dc3e88596af3dd20ebbc2881f333ce475e4e0eab523d98b50a95cb	保持	正本に保持	メール同期とIDLE（L552）	too many accounts → アカウント数の上限を超えています	対訳と適用範囲を維持
+575	575	65f422fc3e2754978b46a90fcbb29111f6f70eee089a09961797638b901334fa	保持	正本に保持	メール同期とIDLE（L553）	account saved; synchronization could not be started / restarted → アカウントは保存されましたが、同期を開始できませんでした / アカウントは保存されましたが、同期を再開できませんでした	対訳と適用範囲を維持
+576	576	cebc84ad678517e918215417d92a9232353fac4810e46aa65b853a8f84ccd831	簡潔化	正本に保持	アカウントとサービスの設定・検出（L425）	mailbox OAuth is not configured / mailbox OAuth is unavailable / unsupported oauth provider → メールアカウントのOAuthが設定されていません / メールアカウントのOAuthを利用できません / 対応していないOAuthプロバイダーです	必要な判断条件を日本語で記載
+577	577	c43112fabf58f84fc388b973c93b5c9b8fba9e3946c76563b219f313b4b5c223	保持	正本に保持	差出人・署名（L128）	No further identities yet. / Used for new messages / Uses the account's signature → 追加の差出人情報はありません。 / 新規メールに使用 / アカウントの署名を使用	対訳と適用範囲を維持
+578	578	9121430bc48f4ea764929414566bd720a896dd0f7a405c898f25aa679f1bd695	簡潔化	正本に保持	接続経路・通信設定（L466）	No proxies are saved yet. / Saved. The account is reconnecting. → 保存済みのプロキシはありません。 / 保存しました。アカウントを再接続しています。	必要な判断条件を日本語で記載
+580	580	511553270148dc39b6eadb0405042ac855197f2ad0d7800afdf995a7e6aa7951	統合	関連項目へ統合	アカウントとサービスの設定・検出（L431）; G:用語方針の継続的改善と既存確定訳	後続のSTARTTLS関連文言ではTLSハンドシェイクと暗号化後の確認…	L594へ。暗号化とその後の応答の双方を保持。既存訳の扱いはG275
+582	582	2ff188de054d381214fe27a935b7aacfbc6a1349cb5c03d62e08f234ec3e7046	簡潔化	正本に保持	アカウントとサービスの設定・検出（L427）	OAuthによるメールアカウント接続では、プロバイダーへのサインイン、…	必要な判断条件を日本語で記載
+584	584	c4b372494a444f62a34f0cc1e656cdb90ce04e841fc7d98887a1f496e3ea7afe	簡潔化	正本に保持	アカウントとサービスの設定・検出（L429）	ユーザー設定からインポートしたアカウントの「!」は、不足する認証情報に…	必要な判断条件を日本語で記載
+586	586	da2a3ffd8720747d6d63e5b7b3041bf91bee2a43a9f5ff4b44324e6d1b67d641	簡潔化	正本に保持	送信経路（L507）	Gmail／Outlookのアカウント標準の送信方式と、手動の差出人情…	必要な判断条件を日本語で記載
+588	588	9c6522927963dfbe5165ab3a35368abadc67967c51d51b61143c5a593198cf57	統合	関連項目へ統合	差出人・署名（L125）／差出人・署名（L126）／差出人・署名（L127）	差出人情報はメール送信用の名前・アドレス・返信先・署名・送信経路を指し…	L132・133・134へ。差出人と認証ID、既定値・空欄時の代替、取得元と署名の編集主体を残す
+590	590	69249c633f3b3fb485531956c1ffd32a9289980e55db15a66b56d6642ed4a84d	簡潔化	正本に保持	送信経路（L509）	アカウントの送信サーバーと差出人情報ごとの「別のSMTPサーバー」を区…	必要な判断条件を日本語で記載
+592	592	eec101d1579beba09de6cd02584906ace80e2f0d3e0045538a8143d844f61312	簡潔化	正本に保持	接続経路・通信設定（L468）	JMAPの接続テストは、メールアドレスやホストから候補を探す場合と指定…	必要な判断条件を日本語で記載
+594	594	df2c339301bf0ac8484a7b7d0e80578e26bdb155e5cadbf6bdf7840e72e4617f	簡潔化	正本に保持	アカウントとサービスの設定・検出（L431）	自動検出のSTARTTLS確認は暗号化接続の確立と、その後のサーバー応…	必要な判断条件を日本語で記載
+598	598	42e66841b21821a2324fbd8d23c8fe0bb663a8bc6e411ac8b7afc866043cd3b2	統合	関連項目へ統合	アドレス帳・連絡先・保存場所（L205）／アカウントとサービスの設定・検出（L438）; B:P7B-07の旧方針例	以下は当時の確定訳の記録。Contactsの機能・サービス名には上記の…	L262に原則を集約し旧例L610–611に注意を残す。G267–269・B330
+602	602	5252267c4d9136c99a43fa31a2f10cef443cf8f434f673f5864b707e06b285d9	統合	関連項目へ統合	接続テスト（L485）	Connection successful → 接続に成功しました	L566へ。自動検出の応答L565と区別する条件を加える。B280
+603	603	8c932110a82f3e1b5d8541a7ec75b0a1b598c9e6dcc39d161759b4b98b6a18d9	簡潔化	正本に保持	接続テスト（L489）	Gmail API mail access successful → Gmail APIによるメールアクセスに成功しました	必要な判断条件を日本語で記載
+604	604	c49ded8fc5014d4ec0942ed0acf09efa0c1fe5db8e6ae4e70fd3c4b5ac3d498b	簡潔化	正本に保持	接続テスト（L490）	Microsoft Graph mail access successful → Microsoft Graphによるメールアクセスに成功しました	必要な判断条件を日本語で記載
+605	605	b0cdc6916accb4b4e81936003244ec66a131a24c9066f118214bc263c50ef4ed	保持	正本に保持	接続テスト（L491）	Checking incoming mail access… / Checking outgoing mail delivery… → 受信サーバーへの接続を確認中… / 送信サーバーへの接続を確認中…	対訳と適用範囲を維持
+606	606	1cc87fb124478bf443678e7231db7642cb67b21a9df4bfe479a4aafe067c7864	簡潔化	正本に保持	アカウントとサービスの設定・検出（L435）	Google auth is not configured / Google OAuth is not configured → Google認証が設定されていません / Google OAuthが設定されていません	必要な判断条件を日本語で記載
+607	607	38d09ac4b7dfccf4ebef300fab1b31c1635fb7a0b8832d1424ae505f7159664c	簡潔化	正本に保持	アカウントとサービスの設定・検出（L436）	Microsoft OAuth is not configured → Microsoft OAuthが設定されていません	必要な判断条件を日本語で記載
+608	608	6c9f0b72ed0329216c074a1e927452290e26c153134c5efc3b6bf9ad5d425c1f	簡潔化	正本に保持	アカウントとサービスの設定・検出（L437）	Shows events from the selected provider calendars. → 接続したサービスのカレンダーから、選択したカレンダーの予定を表示します。	必要な判断条件を日本語で記載
+609	609	c1aed2749a7cab1b1ca17720e1cb023838beb8d1d1fd605916097c4bc4c064b6	簡潔化	正本に保持	アカウントとサービスの設定・検出（L438）	Syncs provider contacts into Gofer. → 接続したサービスの連絡先をGoferに同期します。	必要な判断条件を日本語で記載
+610	610	f15cf26bc26b9828f684405387aae236cb2613dc7bf90870aada7c78de6e903d	簡潔化	正本に保持	アカウントとサービスの設定・検出（L439）	Calendar not configured. / Contacts not configured. → カレンダーは設定されていません。 / 連絡先は設定されていません。	カレンダーの未設定を正本に保持。旧Contacts例を履歴に補足
+611	611	d662d36071eca968c61c1e6ddbc56dd180d6037d47bc657fe937e7b421859b1b	簡潔化	旧訳を履歴へ移動	アカウントとサービスの設定・検出（L438）; B:P7B-07の旧方針例	Not used for contacts. → 連絡先には使用していません。	未設定と同期未使用の違いは正本。旧Contacts例は履歴
+612	612	22ac08ae0fff427172b2b5e6a8c49aca2cb1c2ea1b11feb475de3a6f36ff7b76	削除	正本から除外	ja:settings.account.services_hint; G:共通操作名の既存確定訳	Use Edit to enable/disable services. → 「編集」からサービスを有効または無効にできます。	編集からの個別案内。辞書 settings.account.services_hint とG214で足りる
+613	613	7d46ada0c0e105a309302dc62b3df9c07a11a6c798456dfb8d255be7fd914d04	削除	正本から除外	アカウントとサービスの設定・検出（L420）; ja:settings.wizard.nothing_changes	Nothing changes until you add the email. → メール機能を追加するまでは変更されません。	ウィザード単独の説明。辞書 settings.wizard.nothing_changes に保持。機能名はL495
+614	614	fd47ebe4453404e962c23989337646cec6b98e32f61c18b8eed2771da3611097	簡潔化	正本に保持	アカウントとサービスの設定・検出（L440）	Account created / Email added → アカウントを追加しました。 / メール機能を追加しました。	必要な判断条件を日本語で記載
+615	615	7b4cfbbecc918e65c8c917c40de1a7f2d4e75055d4c01a6e80c3e81542960df4	保持	正本に保持	接続テスト（L492）	Connection test incomplete / no service result → もう一度試すか、アカウントの認証情報を確認してください / サービスへの接続確認の結果が返ってきません	対訳と適用範囲を維持
+616	616	edffec65905604d7ea7131dfcb3ad3907252d7f21669ff099cd08a817b17f2d6	保持	正本に保持	接続テスト（L493）	Test typed / saved settings → 入力した設定で両方のサーバーにサインインします。保存するまでは変更されません。 / 入力した設定でJMAPサーバーを探してサインインします。保存するまでは変更されません。 / このアカウントの接続を確認します。保存するまでは変更されません。	対訳と適用範囲を維持
+617	617	8a1670b5ae4e8ac28715c695b2779a3b3a38e677dc5a20fd3d3fedc02bf2386a	簡潔化	正本に保持	接続経路・通信設定（L472）	Personal outbound proxies → 自分の外部接続用プロキシ	必要な判断条件を日本語で記載
+618	618	172a43434d77b44d0ac5b8e8178da84fac0c73577ac1dbffb6d7ddee64fc13bb	移管	研究・規範に記録	メール同期とIDLE（L551）; C:P7C-12のGmail修復確認; G:日時・数値・文章組み立て	Gmail repair confirmation → Gmail「{メールアドレス}」のフォルダー一覧を再取得し、メタデータを再確認します。メールボックスが大きい場合は時間がかかることがあります。	修復の範囲は正本、連結の実例は既存バッチ記録、挿入要素の条件はガイドライン
+619	619	4533c70e794cc4b10f872b548900867777990a1033edeb78efc60b7dcb1f38c7	保持	正本に保持	接続経路・通信設定（L473）	JMAP session URL is required → JMAPセッションURLが必要です	対訳と適用範囲を維持
+620	620	1d91ce89af439ba675b36c33ff7b799c36ab5af4ce3b148f657dfaee1e949b7c	簡潔化	正本に保持	接続経路・通信設定（L474）	Leave blank to use the email address. → 空欄の場合はメールアドレスを使用します。	必要な判断条件を日本語で記載
+621	621	81e027b21ce76da92e53f4beddda7275974603676b4b91b3fc014b99f25d62f5	保持	正本に保持	アカウントとサービスの設定・検出（L441）	webmail account is not available → 一般ユーザーのアカウントを利用できません	対訳と適用範囲を維持
+623	623	16cf7c90480e30ba62706882e2c97ecaa528501c347d81d9b2191278973f47bc	統合	関連項目へ統合	接続テスト（L488）／接続テスト（L489）／接続テスト（L490）／接続テスト（L491）／プロフィール画像の診断（L926）	Gmail APIのプロフィール取得、Microsoft Graphの…	L755・466・605に技術名／接続したサービス、語感、確認対象と配送非保証を集約。B280
+629	629	e1cd403419a4b40dcf2677c6658bbc5380fa76657b653c42db192834f70e4cef	簡潔化	正本に保持	メールの処理・実行待ち・再試行（L586）	Conversation regroup / Regroup → スレッドの再構築 / 再構築	必要な判断条件を日本語で記載
+630	630	616eca10a630deae4e14fedcdfa241ae1a8b35837da3e3c5729b38408cae07fb	保持	正本に保持	メールの処理・実行待ち・再試行（L587）	Conversations regrouped / Regrouping stopped / Regrouping conversations… → スレッドを再構築しました / スレッドの再構築が中断されました / スレッドを再構築中…	対訳と適用範囲を維持
+631	631	fb874544a3605412a41d0f91ea4aed1f257f4a194d5f6e0218493fd45830cdd5	統合	関連項目へ統合	メールの処理・実行待ち・再試行（L568）	Regroup / Regroup existing mail → 再構築 / 既存メールのスレッドを再構築	対訳を維持し、同じ用途の関連項目に隣接
+632	632	8a512c6a6d50e136b1a77ecd0d0de897bf9fffdf3cb615c253a693902ae4c480	統合	関連項目へ統合	メールの処理・実行待ち・再試行（L569）	Mail operation queued / Could not retry mail operation / failed to get mail operation status / Loading mail operations... → メールの処理を実行待ちに登録しました / メールの処理を再試行できませんでした / メールの処理状況を取得できませんでした / メールの処理一覧を読み込み中…	対訳を維持し、同じ用途の関連項目に隣接
+633	633	4bc178ed4d1a0efed7cfd4a04aab88c55ddb93dbeaea642df520b0642d06d103	簡潔化	正本に保持	メールの処理・実行待ち・再試行（L582）	Gofer is trying them again now. → Goferが再試行を受け付けました。	必要な判断条件を日本語で記載
+634	634	9a508afc8ebb8d3f72ea4d4cc2683380f3fc180e9a86c33e691b9e96b311d1a5	簡潔化	正本に保持	メール同期とIDLE（L554）	Cancel / Cancelling mail sync / Cancelling Gmail repair / Cancelling... / Sync cancelled → 中止 / メールの同期を中止しています / Gmailの修復を中止しています / 中止処理中… / 同期を中止しました	必要な判断条件を日本語で記載
+635	635	cb98f61922f4a907f8a8729d28c0585eff12a1ff593f2250cbd0160faf328aa8	保持	正本に保持	メール同期とIDLE（L555）	Could not cancel sync → 同期の中止要求の結果を確認できませんでした	対訳と適用範囲を維持
+636	636	92b561d4135cfbd13d7495473c0ffd8eb32ae0fbd657907ec9f379f06ca9dcc3	保持	正本に保持	メール同期とIDLE（L556）	Mail sync already running / Mail sync is already running / Another sync is already running. → メールの同期を実行中です / メールの同期を実行中です / 別の同期を実行中です。	対訳と適用範囲を維持
+637	637	eb0d784a54e678c0936ea7560fe4e0416c914c0520f38e705cf9d8a3652be4fa	簡潔化	正本に保持	メール同期とIDLE（L557）	Sync finished / Sync finished with issues / Sync cancelled / Sync could not start → 同期が終了しました / 同期に問題が発生し、終了しました / 同期を中止しました / 同期を開始できませんでした	必要な判断条件を日本語で記載
+638	638	9717e95bd5a51edd58875f7951e6d132c92d48e6e6d0705efab9810fe800987b	簡潔化	正本に保持し一部を別記録	メール同期とIDLE（L558）／B:P7B-14の旧内部経路の留保	{count} cancelled. / failed. / did not finish. → {count}アカウントの処理が中止されました。 / {count}アカウントの処理に失敗しました。 / {count}アカウントの処理が完了しませんでした。	通常経路の集計条件を正本に保持し、旧内部経路の留保のみ移管
+639	639	5dd2c36bfdd8751824c81e1b8dfed659e7350427934b3d5f5a496064dded5e99	簡潔化	正本に保持	メールの処理・実行待ち・再試行（L583）	{count} operation(s) currently retained locally → ローカルに保持されている処理一覧：{count}項目	必要な判断条件を日本語で記載
+640	640	c9d595b44a8d06796a1eee1c52969c70c4cc82c4b8196f0f9212a7375b4be15a	簡潔化	正本に保持	メールの処理・実行待ち・再試行（L584）	Not scheduled → 日時未設定	必要な判断条件を日本語で記載
+641	641	142fefdd673945f817bf3f7817abdba1f41d31e5f09e5d84f76b4a4289b85805	保持	正本に保持	メールの処理・実行待ち・再試行（L585）	Updates as work changes → 処理状況に応じて自動更新	対訳と適用範囲を維持
+643	643	3b4454ece70f1cc6755e473c604bc81c9a51947619988b646421fb54c04ab03f	統合	関連項目へ統合	メール同期とIDLE（L560）	設定保存とWorkerの再起動・反映失敗を区別する。UndoはGofe…	対訳を維持し、同じ用途の関連項目に隣接
+649	649	133a4e79a3d53dc36ad6f621913870efc870b31a8c4edb0c6aadf046646823b7	保持	正本に保持	メール同期とIDLE（L542）	IMAP IDLE / IDLE folders → IMAP IDLE / IDLE監視対象のフォルダー	対訳と適用範囲を維持
+650	650	7437189e31b73a811b7d79c60ef6e87886f957b0dfd380cf50078d9c8fae2a87	統合	関連項目へ統合	メール同期とIDLE（L548）	Force sync, including IDLE folders. → すべてのアカウントを手動同期	L77へ。サイドバーの対象と定期同期の差を維持。G261・B464
+651	651	0a288f758ebf5238a2d42ba82c8e8b5a8bbc4a811a2643070dfc9d255d279b50	保持	正本に保持	メール同期とIDLE（L543）	Polled folders → 定期確認するフォルダー	対訳と適用範囲を維持
+652	652	2de43d0c208defe930960710eaa080de0799927ee67c3ab62138cefc2daf42e5	保持	正本に保持	メール同期とIDLE（L544）	Sync complete / Mail synced / Mail sync partly finished → 同期が終了しました / メールの同期が完了しました / メールの同期に問題が発生し、終了しました	対訳と適用範囲を維持
+653	653	1321816c5436a78b220403c4ad53e0c23f793e21c80aadae7c07dcd08afc02e1	保持	正本に保持	メール同期とIDLE（L545）	Mail sync cancellation requested. / Stopping the foreground sync... / Cancelled → メール同期の中止要求を受け付けました。 / 実行中の同期を中止しています… / 中止済み	対訳と適用範囲を維持
+654	654	39fc00b97ee422e63e16ef27594d106221a9668e0cc6e6327032f0082f54c321	簡潔化	正本に保持	メール同期とIDLE（L546）	Skipped / {count} already running. → スキップ済み / {count}アカウントの処理をスキップしました。	必要な判断条件を日本語で記載
+655	655	98c7314a519ca5d613aa0fe557898b2681d5f116b35495cf09022f173227a16a	保持	正本に保持	メール同期とIDLE（L547）	save idle folders failed / restart idle watchers failed → IDLE監視対象のフォルダー設定を保存できませんでした / 設定は保存されましたが、IDLE監視を再開できませんでした	対訳と適用範囲を維持
+656	656	de3757b9abb99e28a750bbcb7d910a91683ccfa6ed15a060c91adff898c31166	削除	正本から除外	ja:server.text.mail_sync_started_for_1_account	Mail sync started for 1 account. → 1件のアカウントでメール同期を開始しました。	1件開始の個別応答。辞書 server.text.mail_sync_started_for_1_account に保持。L638の単位へ一律置換しない
+664	664	69a52c35d8f6f8f814b0836dafc1689f814209cfbdba2cf4fc70cf73415084d6	簡潔化	正本に保持	取込・移行・エクスポート（L614）	Import / Export → インポート / エクスポート	必要な判断条件を日本語で記載
+665	665	cb8ca39d70a67980a660708f83a9db86fc04a5a758995a737dbad16c8b28aba9	簡潔化	正本に保持	取込・移行・エクスポート（L615）	Imports / Exports → インポート一覧 / エクスポート一覧	必要な判断条件を日本語で記載
+666	666	ec11c9ab1feb5372f8369eca49017d5ce5f2f876d45de8ccb67a9e7ba6afb371	簡潔化	正本に保持	取込・移行・エクスポート（L616）	Start import / Start export → インポートを開始 / エクスポートを開始	対訳と節で用途を判断できるため条件欄を空欄化
+667	667	046d1c763c5d5291beb271bda1642c0e8b74fe6fc9c19ebb17d90ba73a2a2faf	簡潔化	正本に保持	取込・移行・エクスポート（L617）	Upload and review / Review import → アップロードして内容を確認 / インポート内容を確認	必要な判断条件を日本語で記載
+668	668	541a555df56da34e08850a17523496b3336fc077b46137d903324b7619107141	簡潔化	正本に保持	取込・移行・エクスポート（L618）	Into account / Where the messages go → インポート先のアカウント / インポート先フォルダー	必要な判断条件を日本語で記載
+669	669	f515d246abb2cf29c0ce600bd5014849b7c70ced505b0d0488ceab2237ca992f	簡潔化	正本に保持	取込・移行・エクスポート（L619）	Don't import → インポートしない	必要な判断条件を日本語で記載
+670	670	23b513ec72c3d732d8aa003deab389448645ca70d19ee19cd4e0938d6c23eec6	簡潔化	正本に保持	取込・移行・エクスポート（L620）	Copy or move → コピーまたは移動	必要な判断条件を日本語で記載
+671	671	263979e449293b1fa7923ee1341a8e47eb6ea0c9eb17dbc2991573fe85ba7e1f	簡潔化	正本に保持	取込・移行・エクスポート（L621）	Folders and where they go → 移行元と移行先	必要な判断条件を日本語で記載
+672	672	70420985594cdde2c336c494ea55e4f34c578625e8c2971cba08f3c5e69dbfc8	簡潔化	正本に保持	取込・移行・エクスポート（L622）	Transfers (job list) / Could not list transfers → コピー・移動一覧 / コピー・移動の一覧を取得できませんでした	必要な判断条件を日本語で記載
+673	673	9414729b3852ad36de06e0a6ffbf6ce08c9a261f3cedea95282b21b0fc345c6a	簡潔化	正本に保持	取込・移行・エクスポート（L623）	Transfer (between accounts) → コピー・移動 / 移行	必要な判断条件を日本語で記載
+674	674	467489c8adfab0bd7a75a11552b9d55bf6b7d1d47d879f902cd0bc07c8eb836d	簡潔化	正本に保持	ユーザー設定・プロフィール（L600）	Keep both / Replace / Replace settings → 両方を残す / 置き換える / 設定を置き換える	必要な判断条件を日本語で記載
+675	675	004db13c5999c1b7a52ab2f3192c26ae8889eb5dda2800107c4c4b932537c572	簡潔化	正本に保持	ユーザー設定・プロフィール（L601）	Skip (import) → スキップ	必要な判断条件を日本語で記載
+676	676	fe24a24e6a1af12f4e9f377f62bb1971fca28e35c5b928c9aa226b9a6157e12b	簡潔化	正本に保持	ユーザー設定・プロフィール（L602）	In Gofer, same email / In Gofer, same name → Gofer内の同一メールアドレス / Gofer内の同じ名前	必要な判断条件を日本語で記載
+677	677	09dc823253b07d0d8de809e1c411a5875a89cbd060f0be763cef124d1198fca5	簡潔化	正本に保持	ユーザー設定・プロフィール（L603）	In the profile (contact conflict) → インポート元のデータ	必要な判断条件を日本語で記載
+678	678	4b85ca1150c28dc62054e34ed7321a3dcdfccc7b9a144f677ff777837ea608be	簡潔化	正本に保持	ユーザー設定・プロフィール（L604）	Already connected / Needs reconnecting → 接続済み / 再接続が必要	必要な判断条件を日本語で記載
+679	679	f30608e40b079c3f967b3e8b6478c77b00839e159194d1ea1e2a8fb7fd472847	簡潔化	正本に保持	ユーザー設定・プロフィール（L605）	Not available here → この環境では利用不可	必要な判断条件を日本語で記載
+680	680	757a3fcfecee4635774577babc8f67bdb05b07ef602f110298d2bf4f23552a72	簡潔化	正本に保持	ユーザー設定・プロフィール（L606）	Go to Accounts → アカウント設定を開く	必要な判断条件を日本語で記載
+682	682	9bf29d66f72f9795cb3ef06b0580e813ca6c82fd3cbdbe8db78f218d745dbf1f	統合	関連項目へ統合	ユーザー設定・プロフィール（L595）／ユーザー設定・プロフィール（L596）／ユーザー設定・プロフィール（L597）	Environment migration data includes…	L257–259へ。移行対象とパスワード・認証情報の除外、メール本体との区別と補足条件。B578
+684	684	2234d145891502bd103954271668f9a5270a8c3999d6ab97d2d5c2037217aca8	統合	関連項目へ統合	取込・移行・エクスポート（L624）／取込・移行・エクスポート（L615）／ユーザー設定・プロフィール（L600）／ユーザー設定・プロフィール（L601）／取込・移行・エクスポート（L628）／操作と比較条件（L185）	Copy retains source messages. Disti…	L111・670–675・692へ。同一アドレス併存不可、共用選択、認証・メール保持条件、接続未完了、一覧／操作の差を維持
+688	688	16defa379af38c2dcb0d6347556af9e84800164d7d9f4e1a8a747bd763a29d3c	簡潔化	正本に保持	ユーザー設定・プロフィール（L608）	Profile／Profile fileは環境移行データの「ユーザー設…	必要な判断条件を日本語で記載
+690	690	138683b8ced861962f0b11fe0df1b6606854a9b85d39d581ee5a4983f268cb26	簡潔化	正本に保持	取込・移行・エクスポート（L626）	コピー・移動の移行元と移行先、メールファイルのインポート先を区別し、F…	必要な判断条件を日本語で記載
+692	692	b68bc24f2839c1846277aecdbf5d53fea34e5fdd6679436fd1a3f613243843a6	簡潔化	正本に保持	取込・移行・エクスポート（L628）	アカウント間のコピーでは元のメールを残し、移動では移行先への保存後に元…	必要な判断条件を日本語で記載
+694	694	6290da5df5f23848eec569b1c0524a8acab86035ed5e6ac952b13a2e8837ec19	保持	正本に保持	取込・移行・エクスポート（L630）	中止要求中は「中止処理中…」、中止済みは「コピーを中止しました／移動を…	対訳と適用範囲を維持
+696	696	095ca980ce17fed8f1ca0b85bc2d602c432497601a73b9e89321eb2370b8df49	簡潔化	正本に保持	取込・移行・エクスポート（L632）	G0903「メールファイル{count}件」は独立したインポート元名と…	必要な判断条件を日本語で記載
+700	700	4bfb424a32068af1ca6608628f61fd1bdac89b20b6ee201f6ba7985016fc783b	簡潔化	正本に保持し一部を別記録	取込・移行・エクスポート（L634）／ja:server.text.choose_at_least_one_folder_to_export	メールのエクスポートでは、一覧取得失敗を「エクスポート一覧を取得できま…	必要な判断条件を日本語で記載
+702	702	1168e09f28dbfd8a4f672fab1a7a00b182b6b0557c958a85242be063981c04d9	簡潔化	正本に保持	取込・移行・エクスポート（L636）	結果の「エクスポート済み：{count}通」「エクスポート失敗：{co…	必要な判断条件を日本語で記載
+710	710	ace9693c58fbc39e2ad49651b2e28145b93c70b6f5b1d3f8421299291f65c978	簡潔化	正本に保持	設定と画面配置（L644）	Settings → 設定	対訳と節で用途を判断できるため条件欄を空欄化
+711	711	e6fff59a7ea26fdb4cf1ad62abf55610ad9cfe039e52bc7193a09c5582c8db37	簡潔化	正本に保持	設定と画面配置（L645）	Appearance → 外観	対訳と節で用途を判断できるため条件欄を空欄化
+712	712	1f2b7b6587e689542ffe7a7dbdeb2225bb4cfe1bc9b582e48e99507bc52c5ac3	簡潔化	正本に保持	設定と画面配置（L646）	Regional → 地域設定	必要な判断条件を日本語で記載
+713	713	b27fba6b4f1df6ed8a739872113b732dcb035548e5473844797b420e9846d20b	簡潔化	正本に保持	設定と画面配置（L647）	Infinite scroll → スクロールで自動読み込み	必要な判断条件を日本語で記載
+714	714	bfa79b706caaf38cf715da990fa5ad26716c1dc377845f86199d822ab4598335	簡潔化	正本に保持	設定と画面配置（L648）	Pagination → ページ送り	対訳と節で用途を判断できるため条件欄を空欄化
+715	715	d0f8371a735ce077604edb5072ea0865b7aa1574c08309d4821003c1da792838	簡潔化	正本に保持	履歴（L42）	Activity (katakana spelling) → アクティビティ	必要な判断条件を日本語で記載
+716	716	46edb3d0d819457cedc6ba6e46b24d402dbd1912469c929995c6cd74bc4fb391	簡潔化	正本に保持	テーマ・スタイル・配色（L658）	Theme / style → テーマ / スタイル	必要な判断条件を日本語で記載
+717	717	c92e88ed65220df6db112a6fd8848ad26fc56f8203343322fa16a0a8c84cdc27	簡潔化	正本に保持	テーマ・スタイル・配色（L659）	Visual Style → 表示スタイル	必要な判断条件を日本語で記載
+718	718	0358af22dac199c4c62e184c26dd7c748b4703b5ffbb2ab9d4af08e1530a48b0	簡潔化	正本に保持	テーマ・スタイル・配色（L660）	Color Mode → カラーモード	必要な判断条件を日本語で記載
+719	719	dfa06b4304d83d680b76d8e86ebf7682d895a7c9d71f3658464269fe29db04ae	簡潔化	正本に保持	テーマ・スタイル・配色（L661）	Text weight → 文字の太さ	必要な判断条件を日本語で記載
+720	720	e9f1230f2ecc36fc00fedf66a2847dbdd7f3bb630601a502bc0ea22ebbbf0d65	簡潔化	正本に保持	テーマ・スタイル・配色（L662）	Classic (visual style) → クラシック	対訳と節で用途を判断できるため条件欄を空欄化
+721	721	088480d6a4303019af908515651a2f923e46a24786abd2df6a705680122fc9cc	簡潔化	正本に保持	テーマ・スタイル・配色（L663）	Custom (visual style) → カスタム	対訳と節で用途を判断できるため条件欄を空欄化
+722	722	fd378a2f2379ad623d7c70473a8f06aecb7b5e04077a2893b484c0a535f8e2ad	簡潔化	正本に保持	テーマ・スタイル・配色（L664）	Express (visual style) → エクスプレス	対訳と節で用途を判断できるため条件欄を空欄化
+723	723	1bb522502904521a40d628e2d627250446a33c8ed60358c4649836d4d97c85ef	簡潔化	正本に保持	テーマ・スタイル・配色（L665）	Minimal (visual style) → ミニマル	対訳と節で用途を判断できるため条件欄を空欄化
+724	724	8cc76fd90bf221ca77317a11b2f718abc6bb48c0700b95cd7efaf6efdc7bf412	簡潔化	正本に保持	テーマ・スタイル・配色（L666）	Base (theme builder) → ベースモード	必要な判断条件を日本語で記載
+725	725	b1f9cac0338cbb6d9d907c35e9b4ef925af1caf7e977f0d8244bb14cf8455ecd	簡潔化	正本に保持	テーマ・スタイル・配色（L667）	Primary color (theme) → メインカラー	必要な判断条件を日本語で記載
+726	726	a69df7160f124b610c599683fe45d8af0231a109939231f24e927b2011d749c5	簡潔化	正本に保持	テーマ・スタイル・配色（L668）	Secondary color (theme) → サブカラー	必要な判断条件を日本語で記載
+727	727	633aab0a87969993fadc87b1407c68ed9ff7a2be1d8bae329ca12ede1a17b7e7	簡潔化	正本に保持	テーマ・スタイル・配色（L669）	Tint (theme) → 色合い	対訳と節で用途を判断できるため条件欄を空欄化
+728	728	ef1bf762bc33929508a9e7f1a1d8852527ea03dbd4417d7337dd313b92cd3e41	簡潔化	正本に保持	テーマ・スタイル・配色（L670）	Focus ring → フォーカス枠	対訳と節で用途を判断できるため条件欄を空欄化
+729	729	ffaf355c8630fb523ab5ac8eeb44792aa2f0c095a7fa71319189226c04355765	簡潔化	正本に保持	設定と画面配置（L649）	Reading pane → メール閲覧領域	対訳と節で用途を判断できるため条件欄を空欄化
+730	730	c74eadc281af9a26916f7909881645984355374d8023547d0175ce3c9fa347f2	簡潔化	正本に保持	メール同期とIDLE（L537）	Sync / synchronization → 同期 / 同期処理	対訳と節で用途を判断できるため条件欄を空欄化
+731	731	5466a10e964a5e13991870bc52b87946aaf7cd8a875320f3c1152ecd21d47441	簡潔化	正本に保持	メール同期とIDLE（L538）	Sync interval / Sync Frequency → 同期間隔	必要な判断条件を日本語で記載
+732	732	525305401483a9b47d6330efab9d6b30d1d635d370d610a8c4ae844e7c2afca3	簡潔化	正本に保持	メール同期とIDLE（L539）	Polling → ポーリング / 定期確認	必要な判断条件を日本語で記載
+733	733	1104bd6681b008649d74a610caea93b7b388b831d5455adf60b8cd0ca5b0916d	簡潔化	正本に保持	サインイン・認証手段（L720）	Sign in / sign out → サインイン / サインアウト	必要な判断条件を日本語で記載
+734	734	1e0af5f577e77f05d6f506b2b0468a1c062666862accae280eb050a254428ddc	簡潔化	正本に保持	サインイン・認証手段（L721）	Password / app password → パスワード / アプリ用パスワード	必要な判断条件を日本語で記載
+735	735	f3c91197428eb317d71fe14848f0683c478e0c5a8d040a44fa74e42ee63511f7	簡潔化	正本に保持	サインイン・認証手段（L722）	Passkey → パスキー	対訳と節で用途を判断できるため条件欄を空欄化
+736	736	e33a1b31e9e7578340f80d6eb4985268a8524d2def9ebaa1bcba359cd1493e98	簡潔化	正本に保持	サインイン・認証手段（L723）	Authenticator app → 認証アプリ / 2段階認証アプリ	必要な判断条件を日本語で記載
+737	737	cbb5f54a43cd65245ec8d0216db1706d4859a6e897c1e77ed80dfec0f1b0b80c	簡潔化	正本に保持	サインイン・認証手段（L724）	TOTP → TOTP	必要な判断条件を日本語で記載
+738	738	9013265eaa7bf16bc7917ac639c0fbaeaa58c5207af6bc49be11115c730ab365	簡潔化	正本に保持	サインイン・認証手段（L725）	Two-step verification (2SV) → 2段階認証	必要な判断条件を日本語で記載
+739	739	6854199e11269cb25ee7a605d8ad0763168a516cfd1114bb1b48a05eecf5f3cd	簡潔化	正本に保持	サインイン・認証手段（L726）	Two-factor authentication (2FA) → 2要素認証	必要な判断条件を日本語で記載
+740	740	0a6fed79a787f9a3c947ca758c9f490516360f7310aec997ecf0f3f356df277d	簡潔化	正本に保持	サインイン・認証手段（L727）	Multi-factor authentication (MFA) → 多要素認証	必要な判断条件を日本語で記載
+741	741	69fc0173fc21b7b0d4c596a98dc257665d710ef62e734c6312923c09d4c54552	簡潔化	正本に保持し一部を別記録	サインイン・認証手段（L728）／R3:未確定候補の研究記録	Recovery code → リカバリーコード	必要な判断条件を日本語で記載
+742	742	0558febc673f8d6c5abbd473ff59ae31c19fa9890f9af9c478a44ec3ddd07644	簡潔化	正本に保持	サインイン・認証手段（L729）	Session → セッション	対訳と節で用途を判断できるため条件欄を空欄化
+743	743	af9e5b94a32e4a2463696a51537fa0b1559465df35484114c055090e109ab424	簡潔化	正本に保持	セットアップと認証アプリ（L756）	Token → トークン	必要な判断条件を日本語で記載
+744	744	ef53f4c1ed0e17fe1ae67b9a721fa0e41b2612456e59d903754322e9deda7e57	簡潔化	正本に保持	サインイン・認証手段（L730）	Credential → 認証情報	必要な判断条件を日本語で記載
+745	745	ba9642f7699c041423f34889ef1918c8c97b3455b7449ed22bae4212c3ede7c4	簡潔化	正本に保持	管理者と利用者（L814）	Administrator / admin panel → 管理者 / 管理画面	必要な判断条件を日本語で記載
+746	746	3a7fabf6c7b7fe5d577c03273a1a54c927535acbe2e212c80ca572792f8629a6	簡潔化	正本に保持	管理者と利用者（L815）	User → ユーザー	必要な判断条件を日本語で記載
+747	747	4e8cd8fbb1753f6d566eba5b77591fddde1c2131df78e7f0b86a035c6d809979	簡潔化	正本に保持	管理者と利用者（L816）	Owner (initial setup role) → 所有者	必要な判断条件を日本語で記載
+748	748	fdcd244c9287d4e295ac3f7f8dd981c92ea6561265b9078b1c7e3cac121ef2ab	簡潔化	正本に保持	セットアップと認証アプリ（L757）	Setup token → セットアップトークン	必要な判断条件を日本語で記載
+749	749	1dcf85ce59a2175ab2334e7c97789411e5600e2c89e70968ae6d57fc0b43468c	簡潔化	正本に保持	サインイン・認証手段（L731）	Username → ユーザー名	必要な判断条件を日本語で記載
+750	750	60e2fade6f78bfa177dd97a3f6f622ca1086ff49e6d68c75cc2fbe17d274443e	保持	正本に保持	メール接続の制限・プロキシ（L898）	Allowlist → 許可リスト	対訳と適用範囲を維持
+751	751	60c68608915d761d280431cf95722109b2e50eaad26736d7e065620bdd067174	簡潔化	正本に保持	メール接続の制限・プロキシ（L899）	Exception → 例外	必要な判断条件を日本語で記載
+752	752	aecde8925c8beb39a2651119b36a1f73c53deaf07b435cd7d1a79022fb881687	簡潔化	正本に保持	メール接続の制限・プロキシ（L900）	Plaintext → 平文	必要な判断条件を日本語で記載
+753	753	2984c3b8b2fbcbfbfc6672011c6c1de71a37a4991f69547272f2f85dfafede6f	簡潔化	正本に保持	メール接続の制限・プロキシ（L901）	Private network → プライベートネットワーク	必要な判断条件を日本語で記載
+754	754	d6cf77acf7ae7fe15812ff42fc4788b00b5574ce98806b2813273824933e7088	簡潔化	正本に保持	プロフィール画像の診断（L925）	Diagnostics → 診断	対訳と節で用途を判断できるため条件欄を空欄化
+755	755	6ceaabebceb9717b3ccb00e335d7f3e238d4c8a703a9658b05c594e9e6df3a9e	簡潔化	正本に保持	プロフィール画像の診断（L926）	Provider → プロバイダー	必要な判断条件を日本語で記載
+756	756	20b50967835acbc3d6844ca28516ed0797f2474eec51916bf7b166ffe4376915	簡潔化	正本に保持	プロフィール画像の診断（L927）	Server → サーバー	対訳と節で用途を判断できるため条件欄を空欄化
+757	757	bc6c088dece052f8adc4d5b60b25ad5f5ab4796d25caddfff0a02979f47d6f8b	簡潔化	正本に保持	プロフィール画像の診断（L928）	Timeout → タイムアウト	必要な判断条件を日本語で記載
+761	761	91d7d4dc4e4ab70569951a765eaf55114b8267502f293221ae4e642e7aa900c3	簡潔化	正本に保持	テーマ・スタイル・配色（L692）	Use these names consistently for fo…	必要な判断条件を日本語で記載
+765	765	85b10ae664c294e15800d77f22406c5077909cc4a5db7f8b1c857e42ff1fc125	簡潔化	正本に保持	テーマ・スタイル・配色（L671）	Amber → アンバー	必要な判断条件を日本語で記載
+766	766	bf3a445ba54143a19c4ab7d4b894e792b9497cc8e061d9ea148263d55bbe5a16	簡潔化	正本に保持	テーマ・スタイル・配色（L672）	Blue → 青	必要な判断条件を日本語で記載
+767	767	96cda5de5015c390df9e9a1e4eaf6b86ec1fa76f8327ee941afcced0a1963b9c	簡潔化	正本に保持	テーマ・スタイル・配色（L673）	Green → 緑	必要な判断条件を日本語で記載
+768	768	642c8b348eda58227090ac14cb66e08875b3adc7be611fd671d409e54b1dc0bb	簡潔化	正本に保持	テーマ・スタイル・配色（L674）	Orange → オレンジ	必要な判断条件を日本語で記載
+769	769	e66fc7fca002204079d8ac1c683b3818ba9505fd974796f100c2ccc40939cd05	簡潔化	正本に保持	テーマ・スタイル・配色（L675）	Pink → ピンク	必要な判断条件を日本語で記載
+770	770	0d084b99b20eace1a62846def872a97af0602f7a1e09a130de50e89b819ed5b6	簡潔化	正本に保持	テーマ・スタイル・配色（L676）	Red → 赤	必要な判断条件を日本語で記載
+771	771	22b9059a9f44688845d4fe44604bdaf112e7f9a85b8e35b43f4887a8618e2ce7	簡潔化	正本に保持	テーマ・スタイル・配色（L677）	Slate → スレートグレー	必要な判断条件を日本語で記載
+772	772	a6d8ff90ee47aa34a689765173e75f17061740a9210a4c24fb69fa91fa6d6894	簡潔化	正本に保持	テーマ・スタイル・配色（L678）	Teal → 青緑	必要な判断条件を日本語で記載
+773	773	c03300743bd4a67d107d192f8055f7a43160c79374e323371d33a89e3a366154	簡潔化	正本に保持	テーマ・スタイル・配色（L679）	Violet → 紫	必要な判断条件を日本語で記載
+774	774	1ced2c56c0a19172ad1fd5e9aa3ed489e078e1009582d65f4586a22ffcd74d16	簡潔化	正本に保持	テーマ・スタイル・配色（L680）	Indigo → インディゴ	必要な判断条件を日本語で記載
+775	775	a638dd257c3635ac87e1e1a14a95d20c3af60ea810d36feb17f1e620e7f0bd4c	簡潔化	正本に保持	テーマ・スタイル・配色（L681）	Gray → グレー	必要な判断条件を日本語で記載
+776	776	5d1e69803751e71b470a3f37a291b363503873f9517eb3cdaf8e20266074af33	簡潔化	正本に保持	テーマ・スタイル・配色（L682）	Purple → 紫	必要な判断条件を日本語で記載
+777	777	5b16c409f71fea73ab54b7cad54e75a3b2ac8fbd7ae56690ab874fa05573c191	簡潔化	正本に保持	テーマ・スタイル・配色（L683）	Yellow → 黄	必要な判断条件を日本語で記載
+783	783	551f0c77bb973b0fe6e2403d0de458129f0e45e0ca856414d81df3364b12e348	保持	正本に保持	購読・同期対象・インポート（L397）	Selected calendars → 同期するカレンダー	対訳と適用範囲を維持
+784	784	95183fd7e8215b69769808840a8afac26ee74acd045786049242ec418801085b	保持	正本に保持	プロフィール画像の診断（L933）	Final status / Current run provider activity → 結果 / プロバイダー別の実行結果	対訳と適用範囲を維持
+785	785	25a3c8f6096fa55cd8ed37e33d1789fd5a5480e5879c7329238d505cd620c54a	簡潔化	正本に保持	設定と画面配置（L650）	No reading pane / Infinite scroll → 分割なし / 自動読み込み	必要な判断条件を日本語で記載
+786	786	389e5a94161fbc7f2137b82053cfbc65bbb6b512a293d132ccffc59b5d7a740e	保持	正本に保持	接続テスト（L483）	Test and save / Test and create → 接続テストと保存 / 接続テストと追加	対訳と適用範囲を維持
+792	792	df2b2d8c45e35715057c6eda0c7d45ba126d0b0b7f6f7a35ad2e6ff303072964	保持	正本に保持	テーマ・スタイル・配色（L685）	Loading / saving appearance → 外観設定を読み込み中… / 外観設定を保存できませんでした。もう一度お試しください。	対訳と適用範囲を維持
+793	793	beadca4f0348735774551b67eda66e1491f1ddfb6e5497b92843763f498c344e	簡潔化	正本に保持	差出人・署名（L129）	Save assignments / save signature → アカウントへの署名の割り当てを保存 / 署名を保存	必要な判断条件を日本語で記載
+794	794	1e4f13e7499a5af4a6f2cfaf6c76b21ced9f9d96afa094a3b0ef94f034ebfcf5	簡潔化	正本に保持	差出人・署名（L130）	Signature total → 署名：{count}件	必要な判断条件を日本語で記載
+795	795	45215d735e02a961c770d7e403a2daf535951007ca7879fec78b09919abcacf2	保持	正本に保持	同期状態・選択と停止（L275）	CardDAV / JMAP address books → CardDAVのアドレス帳 / JMAPのアドレス帳	対訳と適用範囲を維持
+796	796	31a2aa916e639acda59bcdc6934a882424423fc4930233b03c8201268fc298d7	保持	正本に保持	通知・メールリンク（L700）	Web Push / push subscription → Web Push通知 / プッシュ通知の購読情報	対訳と適用範囲を維持
+797	797	5966d310bcac1c8fb94db7b6d58b8182288776a8ad6face90e284ab73d44e8c9	簡潔化	正本に保持	通知・メールリンク（L701）	Test notification sent / failed → テスト通知を送信しました / テスト通知の送信失敗	必要な判断条件を日本語で記載
+798	798	a4f5cc5ea067fa274172b95d050bb1561d3baab36ea75570d302fd167b271e6d	保持	正本に保持	サインイン・認証手段（L750）	Passkey registration / creation / saving → パスキーの登録開始 / パスキーの作成 / パスキーの保存	対訳と適用範囲を維持
+799	799	024f8516066c440dd3d1be0b6c0c3f9598c779a407936993c9d9b96575f796fb	簡潔化	正本に保持	通知・メールリンク（L702）	Invalid color / invalid choice → 無効な設定値 / 選択した設定が無効です	必要な判断条件を日本語で記載
+800	800	c530b211c38af02a16996f48b11dd14ccb1fe01cb1e1975a5b6c15682d532e34	保持	正本に保持	サインイン・認証手段（L734）	Finishing Microsoft sign-in → 最終処理中…	対訳と適用範囲を維持
+806	806	a2da4dbeae72309554347980c8bb8cb899b234a81188cf25215fd61de15068d5	保持	正本に保持	共用の設定状態（L711）	Failed / Save failed / Saved / Saving / Saving… / Success → 失敗 / 保存に失敗しました / 保存済み / 保存中 / 保存中… / 成功	対訳と適用範囲を維持
+807	807	ce174797e2a1dfc947727c2c0043c2bccbead0e62dfeca00b008f5f855dd725a	保持	正本に保持	テーマ・スタイル・配色（L686）	Colors changed → 色の変更：{count}項目	対訳と適用範囲を維持
+808	808	1b8a398bbc24c400f4170ecca0074d9d01153c6551c4b3a2746ff36baa2ab93b	簡潔化	正本に保持	テーマ・スタイル・配色（L687）	Invalid appearance / folder appearance → 外観設定が無効です。	必要な判断条件を日本語で記載
+809	809	9601c911e56a4109a81ee49e48ffb8693a364b8f91fa71771ea733e14ed84977	保持	正本に保持	共用の設定状態（L712）	Invalid JSON / invalid settings → JSONの形式が不正です / 選択した設定が無効です	対訳と適用範囲を維持
+810	810	e1e9f25d596af907cf496e72e71ef29d3eac2f111c9e6b3736568f452d5dea21	保持	正本に保持	設定と画面配置（L651）	Translation request is too large → 翻訳リクエストがサイズ制限を超えています	対訳と適用範囲を維持
+811	811	c5cfa6344c62d0a9c832617acc820360c58ed28ebc5285f6ea2b54cfe8515243	保持	正本に保持	テーマ・スタイル・配色（L688）	Express has no dark mode → エクスプレススタイルではダークモードを利用できません	対訳と適用範囲を維持
+812	812	220bd50b18fa800fa325160f5e8dfec625a449328238d13349492d81e7e461b8	保持	正本に保持	テーマ・スタイル・配色（L689）	Theme base → ここで選択したモードがすべての外観設定のベースになります。	対訳と適用範囲を維持
+813	813	731d2c86c1de403d0941af285558c72b260e0257119ab128650874ce5a6b6d72	保持	正本に保持	テーマ・スタイル・配色（L690）	Heading font weight → タイトルや件名に使用する見出し用フォントの文字の太さ	対訳と適用範囲を維持
+814	814	742a38899b1952bf0a2bc765c5c49faa1fd45777cd92bb9a5df87dba6fd82933	簡潔化	正本に保持	設定と画面配置（L652）	Translate action / translation service → メール本文の表示領域に翻訳ボタンを表示します。 / GoogleのWeb翻訳サービス	必要な判断条件を日本語で記載
+815	815	6a6acd9f7d6bf7dcb81fff2b6fd8315857795d97eb6e1614f7e9ac2bb2c0e4e6	保持	正本に保持	通知・メールリンク（L705）	Email-link registration → メールリンクの登録を要求しました / メールリンクの登録を要求できませんでした	対訳と適用範囲を維持
+823	823	651de6fedf93353db3101a368119e564880d21d755dcb63ab671d1ac67778dab	簡潔化	正本に保持	サインイン・認証手段（L735）	Two-factor authenticator app → 2段階認証アプリ	必要な判断条件を日本語で記載
+824	824	2a5cca251cc98a74a2be8d74a6266d031d02467c2a639d4de605c3f6f1a335fd	簡潔化	正本に保持	セットアップと認証アプリ（L758）	Authenticator setup key → セットアップキー	必要な判断条件を日本語で記載
+825	825	9ca28f886ed3398f64c14fdb79e55227cd4815b1c882555477f3e05b109706d2	簡潔化	正本に保持	セットアップと認証アプリ（L759）	Manual authenticator setup key → 手動設定用セットアップキー	必要な判断条件を日本語で記載
+826	826	3596a8f5b03f9baf0778f02608e36c9fd5fb810b22a1a63ffcf7e54601b47d64	簡潔化	正本に保持	サインイン・認証手段（L736）	TOTP code → 認証コード	必要な判断条件を日本語で記載
+827	827	f52c3723d405172a3b9fe240b97336ea65dafe738593b95fd88737d9c72f2b5f	簡潔化	正本に保持	サインイン・認証手段（L737）	Passphrase → パスワード	必要な判断条件を日本語で記載
+828	828	f94b9c0439d410f9073dcefe686e851fb4abf71d09a9a008bf3aa17a2a9b6db5	簡潔化	正本に保持	サインイン・認証手段（L738）	Add a passkey → パスキーの登録	必要な判断条件を日本語で記載
+829	829	cba34ea7a203dbd43ddf2cab1c490d7791ee2a076e983f1013097695bbb60a5f	簡潔化	正本に保持	リカバリーコード（L777）	Recovery code acknowledgement → リカバリーコードの保存確認	必要な判断条件を日本語で記載
+830	830	fab42b317555b14ab978339db823bfc966cfdebada725734e0e00da8a25dd8db	簡潔化	正本に保持	サインイン・認証手段（L739）	Stable user ID → 固定のユーザーID	必要な判断条件を日本語で記載
+831	831	236738b1681e7122ea1c723d6d897809626a8eb1de37bc6eeba1a981a0046668	簡潔化	正本に保持	サインイン・認証手段（L740）	Mandatory authentication → Goferでのサインインを必須にする	必要な判断条件を日本語で記載
+832	832	1514e697ed580748d629f7ca64d9326f08199d0ece88dadea0bbb25b965784c8	簡潔化	正本に保持	セットアップと認証アプリ（L765）	120-bit → 120bit	対訳と節で用途を判断できるため条件欄を空欄化
+833	833	c5fc174aa678a4f50da24b4b21c998f8665a36c5f470ad0a06eede8966a84a77	簡潔化	正本に保持	サインイン・認証手段（L741）	Authenticator credential → 2段階認証情報	必要な判断条件を日本語で記載
+834	834	19c680fa56e04362c62fd37576f8bc7e703bff1bdc752f1b2ae1a793fcfeec9a	簡潔化	正本に保持	リカバリーコード（L778）	Remaining recovery codes → 未使用のリカバリーコード	必要な判断条件を日本語で記載
+835	835	50ae52654732bdabcf048d445b0cfda02ab311b29797676ff2ffdfdee4fe229f	簡潔化	正本に保持	セットアップと認証アプリ（L764）	Authenticator repair → 2段階認証アプリの再設定	必要な判断条件を日本語で記載
+836	836	6a7f4885e28fbec5a063acdd4e1aa137c4732c70eceef391a5788f645d2bc33d	簡潔化	正本に保持	セットアップと認証アプリ（L766）	Private token → 非公開トークン	必要な判断条件を日本語で記載
+837	837	d851aa9f754a6b9f60613bd2eb3922b5daae35f3a6eaa9ec23451d3030604159	簡潔化	正本に保持	サインイン・認証手段（L742）	Webmail user → Goferの一般ユーザー	必要な判断条件を日本語で記載
+838	838	5934a45c1c5dddf2d9972479ed8456d85b38bf15ad48eeaea8dac62cdf844f4d	簡潔化	正本に保持	サインイン・認証手段（L743）	Request (password reset) → リクエスト	必要な判断条件を日本語で記載
+839	839	db6e364290fbda1fa3c3f42d5b5d97e1dce9daeee85b41b1e50725f61dda2faf	簡潔化	正本に保持	サインイン・認証手段（L744）	Automatic sign-in → 自動サインイン	必要な判断条件を日本語で記載
+840	840	2c08b344592dced0e2cff38057364523ad16513fcf1197c1ab82c97fdb941dcc	簡潔化	正本に保持	サインイン・認証手段（L745）	Mailbox ownership → メールボックスの所有権	必要な判断条件を日本語で記載
+841	841	ba8e95f6c739e91d40bf1394cbf54b7a910b725a9beb144cc5e772f8e5e662db	簡潔化	正本に保持	リカバリーコード（L779）	Generate recovery codes → リカバリーコードを生成	必要な判断条件を日本語で記載
+842	842	49708a3ca8ddec3de44b0e2860e3667c039ebc2e7bf08e47385d1e8dae753d25	簡潔化	正本に保持	リカバリーコード（L780）	Save recovery codes → リカバリーコードを保存	必要な判断条件を日本語で記載
+843	843	1f4c83f932edb1fc43190e0898bee9ee25c860a9cac0e927bdbc29aa64eee1b8	簡潔化	正本に保持	リカバリーコード（L781）	Generate and save recovery codes → リカバリーコードを生成・保存	必要な判断条件を日本語で記載
+845	845	54f7f7907f9f87468549bceaa81317a74b2655ff19c3a231cf3ef03576d95a31	簡潔化	正本に保持	セットアップと認証アプリ（L771）	In setup and recovery flows, transl…	必要な判断条件を日本語で記載
+851	851	5a88803299aa0a94f0f234fa2aae0d8f0602cd652793828c9db357d96d3128e8	簡潔化	正本に保持	セッション・履歴（L805）	Security activity events / View activity → セキュリティの履歴 / セキュリティの履歴を開く	必要な判断条件を日本語で記載
+852	852	d24cd26fa34035d1ee0d5177e0f46ed02023d1ba787dd3e4765ded7bd8fee80e	簡潔化	正本に保持	サインイン・認証手段（L746）	Learn what application sign-in authorizes → 外部サービスでのサインインに伴うアクセス権限を確認	必要な判断条件を日本語で記載
+853	853	555748bce316984346c589e0c16ae74c7c93a605da6595e5b01de0950abf6423	簡潔化	正本に保持	サインイン・認証手段（L747）	Sign-in identity connected / disconnected → サインインIDを関連付け / サインインIDの関連付けを解除	必要な判断条件を日本語で記載
+854	854	d442624f4259d35fff97d5e6b4c9944a6b6ab5674a39b70fa71bed0c8af617d6	保持	正本に保持	セットアップと認証アプリ（L767）	Enrollment invitation revoked → 登録用の招待を無効化	対訳と適用範囲を維持
+855	855	575b7c20e0438738b0b6625b6861854ffcc42ae4b67fbe75490af6e55977281a	簡潔化	正本に保持し一部を別記録	セットアップと認証アプリ（L768）／B:P7B-18のセットアップイベント修正	Setup access issued / rotated / verified → セットアップトークンを発行 / セットアップトークンを再発行 / セットアップトークンを検証	発行・再発行を維持。旧イベント訳を外し、確認は現行のセキュリティイベントに適用
+856	856	cf7fa8c89ee90a8a5cf86e21747b310e987a4531448b3fb8a4763af2f380ddbf	簡潔化	正本に保持	リカバリーコード（L782）	Generate a different batch → リカバリーコードを再生成	必要な判断条件を日本語で記載
+857	857	4f3e1884c31c05ccfa9c35a92329f2f270217286f3586f5d62cc2a33d56b83e1	簡潔化	正本に保持	リカバリーコード（L783）	Generate new recovery codes → 新しいリカバリーコードを生成	必要な判断条件を日本語で記載
+858	858	1dae3c428989ec12d5560968205c465a26d78195c80cf2724d3faf20b2be9832	簡潔化	正本に保持	リカバリーコード（L784）	Replace old recovery codes → リカバリーコードを置き換える	必要な判断条件を日本語で記載
+859	859	c81f764a8d3e4bb550ce841e2b61ca7a8e38184063e7315015ff37330dd456aa	簡潔化	正本に保持	リカバリーコード（L785）	Revoke recovery codes / Revoke codes → リカバリーコードを無効にする / コードを無効にする	必要な判断条件を日本語で記載
+860	860	031b1e9b72dbc7fa7325a585401ac846d791e65393447d38c00ae33b5eb8aa0f	簡潔化	正本に保持	リカバリーコード（L786）	Save the new recovery codes → 新しいリカバリーコードを保存	必要な判断条件を日本語で記載
+861	861	a828507f8a52d021bbcd329faf7864677d1fe13c1edc0e9c6d0dba6197881f12	簡潔化	正本に保持	セッション・履歴（L793）	Active / Last active (session) → 有効 / 最終利用日時	必要な判断条件を日本語で記載
+862	862	e66b0c3593251e232379963240b9e25b04462f3d443f093a7caa7f50d38aa57c	簡潔化	正本に保持	セッション・履歴（L794）	Signed in (event / time) → サインイン / サインイン日時	必要な判断条件を日本語で記載
+863	863	fc044ef293ad7065110f5fcaa001b0408de44e83c9205dfb444b6f781240cb2a	簡潔化	正本に保持	セッション・履歴（L795）	Signed out / Session signed out → 終了 / セッションを無効化	必要な判断条件を日本語で記載
+864	864	8936495ed1a64c1f0d71c8d56d85824a18ea90813ed44f34cee2116ccce120e2	簡潔化	正本に保持	セッション・履歴（L796）	Sign out all other sessions → このセッション以外はすべてサインアウト	必要な判断条件を日本語で記載
+865	865	2c5039c60b6486db50a8116890b512560c9cff49d09877aa674ea4e10dad62b6	簡潔化	正本に保持	セッション・履歴（L797）	Show older (session history) → 過去のセッションを表示	必要な判断条件を日本語で記載
+866	866	ec82c822f1b6dad77aca603f33fdf9fe5397d6705c7a5852a202c7895d5f734c	簡潔化	正本に保持	サインイン・認証手段（L748）	Verify with a passkey → パスキーで本人確認	必要な判断条件を日本語で記載
+867	867	29c8eac4ec02db3514b2b42a11f11ca3e7224a3be75e2c2c2f9f43a923a868b0	保持	正本に保持	サインイン・認証手段（L749）	Passkey extra authentication setting → パスキー認証後の追加認証の設定	対訳と適用範囲を維持
+868	868	d2bf80c16a72371304856fa08a506250a75701eaf3327c6f2e9840632d43caef	保持	正本に保持	リカバリーコード（L787）	Registered passkeys / remaining recovery codes → {count}件登録済み / 残り{count}個	対訳と適用範囲を維持
+869	869	64b899e8a1ed91ad166282c682614090ec89275cb442342a51600525c0d249ba	保持	正本に保持	セッション・履歴（L798）	No other active sessions / other active sessions signed out → 無効化の対象となるセッションはありませんでした。 / 他の有効なセッションを無効にしました。	対訳と適用範囲を維持
+870	870	ad7cfd3828d13b9dfb0daa0a0777c5b4c08f44e6d7394bfcd60f516269fc3f43	保持	正本に保持	セッション・履歴（L799）	Loading older / no older / no session history → 過去のセッションを読み込み中… / これより前のセッションはありません。 / セッションの履歴はありません。	対訳と適用範囲を維持
+871	871	0a23f514bd2957d68d5ee9c7b17a70a7dbf40da5d68264af71b30579e0596707	簡潔化	正本に保持	セットアップと認証アプリ（L760）	Manual setup key → 手動設定用キー	必要な判断条件を日本語で記載
+872	872	7e3b5dd942beb6c5d66dd116e6b4e59057eb3ae81e7be818519a97d2cfc1f41b	簡潔化	正本に保持	セットアップと認証アプリ（L761）	New authenticator manual setup key → 新しい2段階認証アプリの手動設定用キー	必要な判断条件を日本語で記載
+873	873	2717bb98924456305938bba98f8185c29df19140c93dbc1616e372f51677380c	簡潔化	正本に保持	セットアップと認証アプリ（L762）	Replacement authenticator manual setup key → 再設定用の2段階認証アプリの手動設定用キー	必要な判断条件を日本語で記載
+874	874	25963783c75004b25bbe253c2addfc6b64f457052f46c744758cb263a58a5384	簡潔化	正本に保持	セットアップと認証アプリ（L763）	Verify the new / replacement authenticator → 新しい2段階認証アプリを確認	必要な判断条件を日本語で記載
+880	880	e44024d34677128941a1b4c42d94f80681c42ab78d9dbd5cc70eff5107cc4d4c	保持	正本に保持	セットアップと認証アプリ（L769）	Setup token verified / Setup verification failed → セットアップトークンを確認 / セットアップトークンの確認に失敗	対訳と適用範囲を維持
+881	881	5d8a27aa5f34bdd27c609e10fe9ea787eeb541952b0abc7eb85e8fd9c83f5e95	保持	正本に保持	管理者と利用者（L832）	Administrator access lost / Could not verify administrator access → 管理者権限が失われました / 管理者権限を確認できませんでした	対訳と適用範囲を維持
+882	882	6b2547a1b9a5d0be49d0e65fa25e760916d834f17599604884d8bf26647c105b	保持	正本に保持	セッション・履歴（L806）	Security activity / Security activity completed or failed → セキュリティの履歴 / セキュリティに関する処理の完了・失敗	対訳と適用範囲を維持
+890	890	9581c02f45513845d83f5c3062ea1e9e1a4cbf5781a665ca3b7d7f7ea5eaaa41	簡潔化	正本に保持	管理者と利用者（L817）	Management Owner → 管理者	必要な判断条件を日本語で記載
+891	891	23ed3e90e7ee7304ca1098e231075d3b1b95051e8774959765a1a4e19985111d	簡潔化	正本に保持	管理者と利用者（L818）	Management account → 管理者アカウント	必要な判断条件を日本語で記載
+892	892	b825bdb78f76e9f87e3fc45f9075a9035d092e73ac21d7a74e3f30dac24dbdf0	簡潔化	正本に保持	管理者と利用者（L819）	Management administrator → 管理者	必要な判断条件を日本語で記載
+893	893	8945fabd55fa28225518c4c6c7149ac0c1626e2b48fa9811a8531b63237497fc	簡潔化	正本に保持	管理者と利用者（L820）	Management user → 管理用ユーザー	必要な判断条件を日本語で記載
+894	894	f7b5a6725df08d9a3b763c18998362fc4b8b9157253aacc513342982f998823c	簡潔化	正本に保持	管理者と利用者（L821）	Webmail user → 一般ユーザー	必要な判断条件を日本語で記載
+895	895	b59cf62af3cc2afcdfce48ddc3c453f7fde6a682969381aca2a02b94cc374803	簡潔化	正本に保持	管理者と利用者（L822）	Webmail account (admin diagnostic scope) → 一般ユーザー	必要な判断条件を日本語で記載
+896	896	150f6aca915f761725e336127cbff90e3b1688c78ced4ecafc410bd0d8a94c1c	簡潔化	正本に保持し一部を別記録	管理者と利用者（L823）／R3:未確定候補の研究記録	People (admin navigation) → ユーザー管理	必要な判断条件を日本語で記載
+897	897	f6a5e841422feeca99028c51c33457997ef9fd144e9cb8d7ee2fa47cd21730f3	簡潔化	正本に保持	管理者操作履歴（L882）	Actor / Affected account → 操作者 / 対象アカウント	必要な判断条件を日本語で記載
+898	898	b458da298b55587782f1494c9e7b41b3c199499f272abee498d5546fcd556fdc	簡潔化	正本に保持	プロフィール画像の診断（L930）	Avatar checks → プロフィール画像のチェック	対訳と節で用途を判断できるため条件欄を空欄化
+899	899	6f98f4b0e0e42a7401f06631d0b37b6c15d95910b743bab9f3bb4569701e9597	簡潔化	正本に保持	ユーザー・グループの管理と認証要件（L839）	Require password change → パスワードの変更を要求	必要な判断条件を日本語で記載
+900	900	b2418154b54f3fb2977e782bb1620949c0a9b95e9a58c0af728ea73658e4d8dc	簡潔化	正本に保持	ユーザー・グループの管理と認証要件（L840）	Instance policy / Management policy → システム全体のポリシー / 管理者向けポリシー	必要な判断条件を日本語で記載
+901	901	941f87e1ae0f818231b9c7265e27805b83fa0b8dc007a56d0b0cfe1167e784b9	簡潔化	正本に保持	ユーザー・グループの管理と認証要件（L841）	Pending (user enrollment) → 登録待ち	必要な判断条件を日本語で記載
+902	902	14d0c29f35707dee3858e1e1c4431336fc564642e143b9e1397335129b84023c	簡潔化	正本に保持	ユーザー・グループの管理と認証要件（L842）	Idle / Waiting / Pending (processing) → 待機中 / 待機中 / 実行待ち	必要な判断条件を日本語で記載
+903	903	20c227d41ac49e36e4303e209f9fed1deb52bd6ce3276ab4bf0ea7325693dbe8	簡潔化	正本に保持	管理者と利用者（L833）	Verifying… → 本人確認中…	必要な判断条件を日本語で記載
+904	904	68b29b5d9740c27f250cff2ac9af88cf4d8e2d38e0881b32fade699d0d6cbd03	簡潔化	正本に保持	管理者操作履歴（L883）	Latest administrative changes → 最新の管理者操作履歴	必要な判断条件を日本語で記載
+905	905	36fdc2362a260b32119f6f37d03277dac871b5364a9f63f1623de6a49594b90c	簡潔化	正本に保持	管理者操作履歴（L884）	Save retention → 保存	必要な判断条件を日本語で記載
+906	906	ef4d050a79a7af57c462e7c7f35ebd4f85abbb68d107001228ca148bf9346e5e	簡潔化	正本に保持	管理者操作履歴（L885）	Security activity settings → セキュリティの履歴設定	必要な判断条件を日本語で記載
+907	907	0992b6d50ff0d510da70bd22e33281786f047046f5d78cbebfb2910e10b58183	簡潔化	正本に保持	プロフィール画像の診断（L931）	Domain brand fallback / Website icon fallback → ドメインブランドによる代替 / Webサイトのアイコンによる代替	必要な判断条件を日本語で記載
+908	908	45e99a74330ec2fa6e93ee93275ba5a7a6273af26c3fa69d88bad7a527737db9	簡潔化	正本に保持	プロフィール画像の診断（L932）	Primary hash lookup / Open hash fallback → 優先ハッシュ検索 / オープンなハッシュ検索による代替	必要な判断条件を日本語で記載
+914	914	efc2961734ca1ccc63ca56b3b2ec57d89f0f765b3cfb6111d3ecb0ec338938ce	簡潔化	正本に保持	ユーザー・グループの管理と認証要件（L843）	Sign out / Sign out everywhere (admin action) → セッションを無効化 / すべてのセッションを無効化	必要な判断条件を日本語で記載
+915	915	c8ddd5eea9dd2ae367fa3bc15ae84ca62f38b94ef37f67f7a226b122bd3fcf31	簡潔化	正本に保持	ユーザー・グループの管理と認証要件（L844）	Remove from group / Remove selected → グループから外す / 選択したメンバーを外す	必要な判断条件を日本語で記載
+916	916	793f79a50c831249fd3b34c316861dc877cda7d85a3c41f6b2e12532a8390ddb	簡潔化	正本に保持	ユーザー・グループの管理と認証要件（L845）	Remove two-factor requirement / Require two-factor → 2要素認証の必須設定を解除 / 2要素認証を必須にする	必要な判断条件を日本語で記載
+917	917	d39aae95c1ff25fcfa560a4a337ccb483576ee0dbfe643cbb0cf51eb7f85750b	簡潔化	正本に保持	ユーザー・グループの管理と認証要件（L846）	Still to set up two-factor → 2段階認証の設定待ち	必要な判断条件を日本語で記載
+918	918	2ae1518583da16947b64d3aff22de8c75237a7b43697b5feea0933cb44148c46	簡潔化	正本に保持	メール接続の制限・プロキシ（L902）	Allowed servers / Mail sync off → サーバー許可リスト / メール同期無効	必要な判断条件を日本語で記載
+919	919	0f39bb50764b5faae1733069129ca21842b3a3edc20b718559cc172dd282582c	簡潔化	正本に保持	ユーザー・グループの管理と認証要件（L847）	Linked sign-in accounts → 関連付け済みのサインインID	必要な判断条件を日本語で記載
+920	920	7ac92fbd80334d79b202484e29486fa8f071e345e866272d28cf3653a195e959	簡潔化	正本に保持	ユーザー・グループの管理と認証要件（L848）	Application identity and invitation state → サインインIDと招待の状態	必要な判断条件を日本語で記載
+921	921	b44a7b6bd73c9750bad26e1aa6eef35f082a2c36208ea9b0872ec73352baef00	簡潔化	正本に保持	ユーザー・グループの管理と認証要件（L849）	Never used / Signed in (session count) → 未使用 / 有効なセッション数	必要な判断条件を日本語で記載
+922	922	75dc1db3470f5bd3ad2d494d7e703e3032ccc78f8916c8130de460fe388e654b	簡潔化	正本に保持	ユーザー・グループの管理と認証要件（L850）	Changed / Will change / Left out → 変更済みのユーザー / 変更対象のユーザー / 対象外のユーザー	必要な判断条件を日本語で記載
+923	923	b5465f7fa60240ae93b6343d804979afab40c563763ce39a641f9ab6a289752d	簡潔化	正本に保持	ユーザー・グループの管理と認証要件（L851）	Change (user bulk actions) → 一括操作	必要な判断条件を日本語で記載
+929	929	7f58035b1091d68a32dd91364b54557ecddc1e0574a8fc9f3a2bde3006e009cd	簡潔化	正本に保持	管理者操作履歴（L886）	Administrative action / administration history → 管理者操作 / 管理者操作履歴	必要な判断条件を日本語で記載
+930	930	9962259aea08764e8bbfee6ed884b72a648e7996b4f21f61bdcad2555ca8dc70	簡潔化	正本に保持	管理者と利用者（L824）	Administrator-only authentication page → 管理者専用認証ページ	必要な判断条件を日本語で記載
+931	931	387c6781ea003f6b7862d93658bc45944518e02afad4a69145ef9323e89aec95	保持	正本に保持	共用画面・操作（L32）	Page / screen / dialog / panel / tab → ページ / 画面 / ダイアログ / パネル / タブ	対訳と適用範囲を維持
+932	932	9e7c4fd9bd05d53de2f3c3c3a051df212e0315033b581a3ef80d4ce7ef3f1cea	保持	正本に保持	招待・再設定（L867）	Issue / reissue / revoke an invitation token → 招待トークンを発行 / 再発行 / 無効化	対訳と適用範囲を維持
+933	933	f9e8b6cbb884312d7ebedb6649e00fbd8e11ae8552861083b89ba0ae0e495742	保持	正本に保持	招待・再設定（L871）	Password reset / issue a sign-in reset token → パスワード再設定 / サインイン再設定トークンの発行	対訳と適用範囲を維持
+934	934	fa3d346786ed5208572e9e9401f062f39f0371d3e47982d484b6c2e35a459cc3	保持	正本に保持	管理者と利用者（L829）	Sign-in / additional identity verification → サインイン / 追加本人確認	対訳と適用範囲を維持
+935	935	16e298a51a4d78661d4bbd021c40799462bde327d15897f21f26370a30324323	簡潔化	正本に保持	ユーザー・グループの管理と認証要件（L852）	Individual two-factor requirement / instance-wide two-step policy → 個別認証要件の2要素認証 / 全体認証方針の2段階認証	必要な判断条件を日本語で記載
+937	937	0f87318d409f2000496a343c9e508cb3385874194b3f927a08e6159e2bf016a7	削除	正本から除外	G:ページ表記と認証要件／用語方針の継続的改善と既存確定訳	既存確定訳との一時的な不整合や個別修正候補は、承認を得るまで保持し、後…	承認前の維持と修正候補管理はG246–249・273–275で管理済み
+943	943	a093e400b91e5841c140813129268b6e0f8db667d81a78b29f362337e1dadd2a	保持	正本に保持	管理者操作履歴（L887）	Administration（履歴タブ） → 管理者操作	対訳と適用範囲を維持
+944	944	0fe2847ad7b7f867a18717ae6f00e1e666cd5e78a459252acc61bf8284542e25	統合	関連項目へ統合	管理者操作履歴（L888）	Administrative changes → 管理者操作履歴	対訳を維持し、同じ用途の関連項目に隣接
+945	945	f2d3980085f46a81e91461db5ab380b649fb6af6724f2b6475c64b8426927b78	保持	正本に保持	管理者操作履歴（L889）	Administration record settings → 管理者操作履歴の設定	対訳と適用範囲を維持
+946	946	d61d3c5bbb0f9e0af10232154b97052b449609f10e84fa643b16dd4b7ef06a65	保持	正本に保持	管理者と利用者（L825）	Gofer Admin（専用認証ページ） → Gofer管理者ページ	対訳と適用範囲を維持
+947	947	3af4133fa00dfe40002993b86ebc63803527429e2879674eaf6d175ddb4f968b	保持	正本に保持	管理者と利用者（L826）	Sign in to Admin → 管理者ページにサインイン	対訳と適用範囲を維持
+948	948	78df386657b8a6a50649a0ad7b654e482551fc7930140933f415cb29bf31ceb2	保持	正本に保持	管理者と利用者（L827）	Sign in to Gofer Admin → Gofer管理者ページにサインイン	対訳と適用範囲を維持
+949	949	9592c3542d70530067966e615dcb0eb5ce536fae2804ff1bd5a191fba5c772c8	保持	正本に保持	管理者と利用者（L828）	Use webmail sign-in → 一般ユーザーのサインインページへ	対訳と適用範囲を維持
+950	950	98e7487bd1fd155d2bb93cedbd11377e8bf574f03bc335d6cee0861fa170343d	統合	関連項目へ統合	招待・再設定（L868）	Issue and show token → 招待トークンを発行して表示	対訳を維持し、同じ用途の関連項目に隣接
+951	951	e2ea2b2199a85a82d89407f111ba9ad9df3ea04835c890c58b7514626b268db1	統合	関連項目へ統合	招待・再設定（L869）	Rotate and show token → 招待トークンを再発行して表示	対訳を維持し、同じ用途の関連項目に隣接
+952	952	5270813c1ba0d7bc5f392429422f50c0dba75127897c68c3a468c98ffc81a68c	保持	正本に保持	招待・再設定（L870）	Invite as → 招待時の役割	対訳と適用範囲を維持
+953	953	de50bde88c7732c336121557ee5170a21181adab6d2ee5c3002370a93d63a0eb	削除	正本から除外	ja:admin.invite.saved	I saved the invitation → 招待情報を保存しました	保存の単独確認は辞書 admin.invite.saved に保持。招待の発行と区別
+954	954	27c4dbbed6eb47730952b254a8cb9e30bf4e8f667ef154514850f4537f7d7ff9	保持	正本に保持	招待・再設定（L872）	Create / Generate reset token → 再設定トークンを発行	対訳と適用範囲を維持
+955	955	6032bde0d660877321ad7b6cb293a0b7089091ff1ce3bfcf539562c9587bf222	保持	正本に保持	招待・再設定（L873）	Password-reset token created → パスワード再設定トークンを発行しました	対訳と適用範囲を維持
+956	956	d707957eba56a89684438ebb300be0e62e55643a4564bda988435c962e00515e	保持	正本に保持	招待・再設定（L874）	Sign-in reset token created → サインイン再設定トークンを発行しました	対訳と適用範囲を維持
+957	957	795275910abb0507a678015281be88815f01260d32f5693043177f5d3f3d174d	保持	正本に保持	管理者と利用者（L830）	Verify and sign in → 本人確認してサインイン	対訳と適用範囲を維持
+958	958	9a79b73a703decf82a7b4b184e438a96076d0f9ac733d54e2a8e271dc007fb15	保持	正本に保持	管理者と利用者（L831）	Verify administrator session → 管理者の本人確認	対訳と適用範囲を維持
+959	959	135c7bb6b573cc8f8341c004adf4177e04555aae10abad55b07976ea5d4e75ee	統合	関連項目へ統合	ユーザー・グループの管理と認証要件（L845）／ユーザー・グループの管理と認証要件（L852）	Require two-factor（個別要件） → 2要素認証を必須にする	L916・935へ。パスキー単独で充足し得る条件を保持。G248
+960	960	a98bc57919ff778bafe18122266da5c95c2700914045b941b8e10c9aa6dd11ad	保持	正本に保持	ユーザー・グループの管理と認証要件（L853）	Change two-factor requirement（個別要件） → 2要素認証の必須設定を変更	対訳と適用範囲を維持
+961	961	7d79f088be7937f97440fd15eda12506b565e583dc088f84186be887613d8221	保持	正本に保持	ユーザー・グループの管理と認証要件（L854）	Two-factor sign-in（全体方針） → サインイン時の2段階認証	対訳と適用範囲を維持
+963	963	57d41e39260914e7a4a44c1384c9a9bcef1969445fd7f05dec56ebef021a9532	統合	関連項目へ統合	ユーザー・グループの管理と認証要件（L855）; J:G105・G489の維持と5キーの修正記録	管理者操作関連3キーと個別認証要件の一括操作2キーの後続修正は完了した…	L969に共通表示の例外と将来再検討の余地を維持。5キー修正履歴はJ1415–1429
+967	967	b4060a9219c04631625c4792bb9c98e8cb7c7ee3f062b87456c3cf65a33a6079	保持	正本に保持	管理者操作履歴（L890）	Changes made to them / Changes they made → このユーザーへの管理者操作 / このユーザーによる管理者操作	対訳と適用範囲を維持
+968	968	9453c9e2857468f5bbe04d0925f5a734f265bd87a09cff25036d9eacb91b64d3	統合	関連項目へ統合	ユーザー・グループの管理と認証要件（L845）	Require two-factor / Remove two-factor requirement（個別要件・一括操作） → 2要素認証を必須にする / 2要素認証の必須設定を解除	L916へ。一括操作でも全体要件が残り得る条件を維持。G248
+969	969	7542ecfd813a3d15cf01f5b236cfb5735a6a153efb473e683e3d1c99a1285372	簡潔化	正本に保持	ユーザー・グループの管理と認証要件（L855）	Two-factor / Still to set up two-factor（G105・G489） → 2段階認証 / 2段階認証の設定待ち	必要な判断条件を日本語で記載
+973	973	bc55d1739c66e6e4394958aa8b8383963c21890963dfb3566fbd96a0708d36b5	統合	関連項目へ統合	招待・再設定（L876）／招待・再設定（L867）／ja:admin.invite.rotate_title; I:I18N-039	招待トークンの再発行は既存の未使用招待を無効化し、新しいトークンを発行…	再発行と旧招待の無効化は招待用語、個別確認文は辞書、入力仕様は問題記録
+975	975	7c3f8c6fb075e3cd9bbdc4d3eba4793606ea63fddb86cef446f9e79243b65c6d	簡潔化	正本に保持	ユーザー・グループの管理と認証要件（L857）	グループ削除はメンバーの所属を外すが、アカウント・メール・サインインを…	必要な判断条件を日本語で記載
+977	977	2b3ec2b5481feb898515015723243537a436709a5d42769b24c0ddbe80a996f1	簡潔化	正本に保持	ユーザー・グループの管理と認証要件（L859）	セッション一覧の空状態は「現在有効なセッションはありません。」、一括無…	必要な判断条件を日本語で記載
+979	979	7a8ae03a929f6fdf986054372c5b50875460637f6168e8457cdc4f4ae45c34d3	統合	関連項目へ統合	日時・件数（L57）／リカバリーコード（L787）; G:翻訳キーと品質管理	件数は文脈に応じて「グループ{count}件」「{count}人」（メ…	L56・868にグループ／人／パスキー／残存コード／セッションの単位と条件を集約。単複・引数はG66–67
+983	983	d7f8bb8a3fe47168b231b421c7c912c6319f78040fee7f17a831701bf2c6e1bd	統合	関連項目へ統合	管理者操作履歴（L886）／セッション・履歴（L805）; I:I18N-010	セキュリティの履歴はサインイン・セキュリティイベントを、管理者操作履歴…	L929・851に履歴の区別、見出し／空状態、共用ページ移動名を残す。問題はI010・B625
+985	985	5a549abb31227cefeff3a2a09bbfb2f774a7dcba54f8a76906029776301ac60c	統合	関連項目へ統合	ユーザー・グループの管理と認証要件（L861）	セキュリティ履歴の件数は「イベント{count}件」、絞り込み時は「条…	対訳を維持し、同じ用途の関連項目に隣接
+987	987	ef597ee842a2e2fe6a075b69aabc7e8a959b74575af65794004bdeeafa993807	統合	関連項目へ統合	メール接続の制限・プロキシ（L915）	メールアドレスのドメイン制限はメールボックス自身のアドレスに適用し、送…	対訳を維持し、同じ用途の関連項目に隣接
+989	989	c19c7f6a11710db7e757486000a378f0341a3d9a07fa0549e6232145cfefc57e	簡潔化	正本に保持	メール接続の制限・プロキシ（L917）	プロキシ削除後の通知は「プロキシを削除しました。アカウントの再接続中で…	必要な判断条件を日本語で記載
+991	991	a92e96e22499b9c6cf1365fc9d0de06703c207b79b811306d36e3a8f69f04881	統合	関連項目へ統合	管理者操作履歴（L892）	管理者アカウントはGofer一般ユーザーのアカウントと区別する。管理者…	対訳を維持し、同じ用途の関連項目に隣接
+997	997	9a5c7559973d5d5901dd6a192c2e180dfe9ee32af26f3c0d8d17d4bec8a900c7	簡潔化	正本に保持	メール接続の制限・プロキシ（L903）	Mailbox address domains / Email domain → メールアドレスのドメイン	必要な判断条件を日本語で記載
+998	998	dbcbb23c24a6006530f74a755cd9bb49f41a693fc3147e374b0fbe2f2587d32e	簡潔化	正本に保持	メール接続の制限・プロキシ（L904）	Apply the lists / Don't apply the lists → 許可リストを適用する / 許可リストから除外	必要な判断条件を日本語で記載
+999	999	632ceabb69df1bf4331ac6d10a5310af60fa873e30df080ccbf11e5af0987307	保持	正本に保持	メール接続の制限・プロキシ（L905）	Allowed / Refused → 許可 / 拒否	対訳と適用範囲を維持
+1000	1000	60b8eb907d397adb5a1a298d4c7399cfb195b5b8d0829324a1a434c6d015a0e4	保持	正本に保持	メール接続の制限・プロキシ（L906）	Outbound proxies → 外部接続用プロキシ	対訳と適用範囲を維持
+1001	1001	fd05add560f536d53cddfc39dca65e2bfc022034f942ed52d1387305abbaee4a	保持	正本に保持	メール接続の制限・プロキシ（L907）	Make it for everyone / Limit to chosen people → すべての一般ユーザーに許可 / 選択したユーザーのみ許可	対訳と適用範囲を維持
+1002	1002	780437614d8c0838b59d8b6001f5f713c37182e2d70b056e5ae3ffb64564421c	保持	正本に保持	メール接続の制限・プロキシ（L908）	Use as the default proxy → 既定のプロキシとして使用	対訳と適用範囲を維持
+1003	1003	e354c352c750d7dc1cce1e7ee2c2de4f22cc0b81b20889d287ceab8af9bb8580	簡潔化	正本に保持	メール接続の制限・プロキシ（L909）	HTTP discovery → HTTPによる自動検出	必要な判断条件を日本語で記載
+1004	1004	6c4aea6d5224dc13d5a54047d72006937ac168730931a7df447697ccd8e07350	簡潔化	正本に保持	メール接続の制限・プロキシ（L910）	Plaintext transport / Plaintext mail transport → 暗号化されていない通信 / 暗号化されていないメール通信	必要な判断条件を日本語で記載
+1005	1005	680f068ff658b454f232643077fe09035eb007c752aeceadfcdf6181cc880888	簡潔化	正本に保持	メール接続の制限・プロキシ（L911）	Private target / Private discovery or mail target → プライベート接続先 / 自動検出・メール接続のプライベート接続先	必要な判断条件を日本語で記載
+1006	1006	ee28c01a9d0df195fc19125ff691e0aff850d272dcb32a56df4fea709635410e	簡潔化	正本に保持	メール接続の制限・プロキシ（L912）	Security exceptions → セキュリティの例外	必要な判断条件を日本語で記載
+1007	1007	17a91176e343b1c8cb8024564d03c32cd1852168db5a5ec0c4e4198fde537aad	保持	正本に保持	メール接続の制限・プロキシ（L913）	Exact host → ホスト（完全一致）	対訳と適用範囲を維持
+1009	1009	721b1d7cca87402c10d4fd822c6deb6dd52cce368dfa3932b96dc4c31bfcc31e	簡潔化	正本に保持	メール接続の制限・プロキシ（L919）	接続拒否時の例外追加は、制限解除を要求せず可能な対応として案内する。本…	必要な判断条件を日本語で記載
+1015	1015	471623f9047e210b3f6f11338ae37b7cb289f82a7b091634546889896c1886bd	簡潔化	正本に保持	プロフィール画像の診断（L934）	All outcomes / All providers / All statuses → すべて	必要な判断条件を日本語で記載
+1016	1016	6fd2c9e3cfb98dcfaf2287dc50fef383dd990334132f26885ab3d4e14962c1b9	簡潔化	正本に保持	プロフィール画像の診断（L935）	Found / Missing / Missing avatars → 検出 / 未検出 / 未検出のプロフィール画像	必要な判断条件を日本語で記載
+1017	1017	577bda823945765bc2196d79aa446f6fe102b7d6ff755506cff5d3de61115af9	簡潔化	正本に保持	プロフィール画像の診断（L936）	Due check / Full recheck → 定期チェック中 / 全件再チェック中	必要な判断条件を日本語で記載
+1018	1018	4a42683a056a3dd348fd9b429eaf7bd9b42c826fa969e7537785036f9eab9335	保持	正本に保持	プロフィール画像の診断（L937）	Avatar source mix / Sender registry → プロフィール画像の取得元の内訳 / 送信者一覧	対訳と適用範囲を維持
+1019	1019	c546ac0d043d796a4888266732381e9d0d7b92627938e1b3672ffed3b44da770	簡潔化	正本に保持	プロフィール画像の診断（L938）	Avatar provider / source / destination → プロバイダー / 取得元 / 取得先	必要な判断条件を日本語で記載
+1020	1020	bfd989830a5e2d96d9abc167ca6ede098bdbb5101727cdb8edc11bac1a243657	簡潔化	正本に保持	プロフィール画像の診断（L939）	Avatar events / senders / attempt history → イベント / 送信者一覧 / プロフィール画像のチェック履歴	必要な判断条件を日本語で記載
+1021	1021	f500b2943ece65246093a296d9cc57651d1cae4989786f24338067f546f47792	簡潔化	正本に保持	プロフィール画像の診断（L940）	Loading / loading more / no matches / unable to load → 読み込み中 / さらに読み込み中 / 条件に一致する対象なし / 読み込めませんでした	必要な判断条件を日本語で記載
+1022	1022	2a02f3d2b563a39b26211fc7a3de8778a4dd666dd1c4bce51b5b17722d6d527c	簡潔化	正本に保持	プロフィール画像の診断（L941）	Avatar assignments / lookup outcomes / matching items → 割り当て済み {count}件 / チェック結果の合計 {count}件 / 条件に一致する… {count}件	必要な判断条件を日本語で記載
+1023	1023	ae375ff4708ca585519a007bf1d028fafde342f5ead9f4b4422d0b66b5899fdc	簡潔化	正本に保持	プロフィール画像の診断（L942）	Avatar visibility / authorization / access expired → 閲覧権限の確認 / アクセス権の確認 / アクセス期限切れ	必要な判断条件を日本語で記載
+1024	1024	0ec59f6937c2734b439d67c951fd5f870fa2712e6fc332d576549ec2cab69eeb	保持	正本に保持	プロフィール画像の診断（L943）	Invalid provider avatar / fetch / read / unsupported image / too large → プロバイダーのプロフィール画像のURLが無効 / 取得できない / 読み取れない / 画像形式非対応 / サイズ超過	対訳と適用範囲を維持
+1025	1025	c769f186ff36b1577dea2f0774c9eea7671cddf6c11b4f3d26997cc0d9da753a	簡潔化	正本に保持	プロフィール画像の診断（L944）	Avatar warmup / recheck → プロフィール画像の事前取得 / 再チェック	必要な判断条件を日本語で記載
+1026	1026	77b1bb2c78ba798a17b4d53187effaddd2b555fbdaeedb1c64bffbf314d7c14e	保持	正本に保持	連絡先の診断（L950）	Contact event history / no activity → 連絡先のイベント履歴 / 連絡先のイベント履歴はまだありません。	対訳と適用範囲を維持
+1027	1027	db292f44cafb091e1bd89bc8fcb2b3997ee8c3d32d40366ca66bf1303b5749c6	保持	正本に保持	連絡先の診断（L951）	Last completed backfill / started / finished → 最終再取得日時 / 開始 / 終了	対訳と適用範囲を維持
+1028	1028	2677f253f079d7bdacca19e01c15427962fa877863be6b15d7a82be96edb4f3e	保持	正本に保持	連絡先の診断（L952）	Account contacts synced → アカウントの連絡先の同期が完了	対訳と適用範囲を維持
+1029	1029	a236ef30015e2c6f1a83173c9726d3f4eee83b847cccbf8222d1c3a05f6df6dc	保持	正本に保持	連絡先の診断（L953）	Diagnostic status retrieval failed → 診断データを取得できませんでした	対訳と適用範囲を維持
+1030	1030	adc567bccd44985686ff655f6d1d3876366968f4d77e9b005dfc1a76b32a85f7	保持	正本に保持	連絡先の診断（L954）	Contact registry → 連絡先の登録状況	対訳と適用範囲を維持
+1031	1031	4fb4d78a0f1673ca9256d551d07ccaba25a72dd0820e0707ddd13be00144ff51	簡潔化	正本に保持	連絡先の診断（L955）	Backfill（連絡先診断） → 再取得	必要な判断条件を日本語で記載
+1032	1032	93799bf1053fc449e97f15e580a7b457ca491658a641dfe954feed5ce81d5810	簡潔化	正本に保持	連絡先の診断（L956）	Backfill requested / Backfill started → 連絡先の再取得を要求 / 連絡先の再取得を開始	必要な判断条件を日本語で記載
+1033	1033	b7ed1750ea6176263cf878cd52f751c464b72180e641c836612d9b2acfb7e20d	保持	正本に保持	連絡先の診断（L957）	Backfill run / Backfilling → 連絡先の再取得状況 / 連絡先を再取得中	対訳と適用範囲を維持
+1034	1034	a400c60e7d247012f3ae4b6fd7a075f4ecc7b968110c984ad1ba688a03a7faa7	保持	正本に保持	連絡先の診断（L958）	Contact Sync Queued → 連絡先の同期待ち	対訳と適用範囲を維持
+1035	1035	5ca080a636e27661d3c4649df99bb79ebbd7d35bf663af0e74f6e2337a45b1f9	統合	関連項目へ統合	自動登録の禁止・ゴミ箱とインポート（L287）; B:P7B-05	Observed contacts / Suppressed contacts → 自動検出した連絡先 / 自動登録を禁止した連絡先	L351へ。診断件数にも適用。B292の別枠修正済み表記を維持
+1041	1041	9c1c513dc4d610c5abe0af83f5dd74609bda0b431a2777fda8b8bf4dbd2989db	保持	正本に保持	ラベル・メールの処理の診断（L964）	History cursor（Gmail同期） → 同期履歴ID	対訳と適用範囲を維持
+1042	1042	85b73845e1ea66677b0c396beb4a3777d0444ebf713133f0d19c2001487fa1d7	保持	正本に保持	ラベル・メールの処理の診断（L965）	IMAP rows / Known labels → IMAPのメールレコード数 / 把握済みのラベル数	対訳と適用範囲を維持
+1043	1043	68dc2f3f967c23948a71c36e49393bb058b1f8f90adea12b2eb4b0978ff0502f	保持	正本に保持	ラベル・メールの処理の診断（L966）	Gmail API parity / Outlook Graph parity → Gmail APIとIMAPの対応状況 / Outlook GraphとIMAPの対応状況	対訳と適用範囲を維持
+1044	1044	3d4cbd19eac4a0ae7795200fd206cd4f648d90a72fffe4b2b5d9b4b93546889f	簡潔化	正本に保持	ラベル・メールの処理の診断（L967）	Parity delta / Parity status → メール件数の差 / 状態	必要な判断条件を日本語で記載
+1045	1045	2c65d46093e34efdcad0684fbaf5f771c205d63842169017244ff48698853a85	保持	正本に保持	ラベル・メールの処理の診断（L968）	Outgoing failed / SMTP failed / Sent-copy failed → 送信失敗 / SMTP処理の失敗 / 送信済みメールの保存失敗	対訳と適用範囲を維持
+1046	1046	515812fd91e0ca3173a17b3f9b8d920f0d3b2a771510b6b721e86224b04a2864	保持	正本に保持	ラベル・メールの処理の診断（L969）	Completed sends pruned → 送信完了記録の削除数	対訳と適用範囲を維持
+1047	1047	6fbee762a9697bd7110be5c207eb2969302877281d523c9d3a365339fe7c3d4e	簡潔化	正本に保持	ラベル・メールの処理の診断（L970）	Mutation queue / Queued mutations → ラベル変更キュー / ラベル変更の実行待ち	必要な判断条件を日本語で記載
+1048	1048	5f62c56953482083eb32de7b51ef0d577ead79b0272c58ab7c08755ba4a60528	保持	正本に保持	ラベル・メールの処理の診断（L971）	Scanned / Skipped identity → スキャン済み / スキップ数	対訳と適用範囲を維持
+1049	1049	a13bf10049d0c7bdd9311b95800be4de1dbd48e4f5d670a1a7d32c8daa7805fa	保持	正本に保持	ラベル・メールの処理の診断（L972）	Not found / Not found remotely → 見つからなかったメール / 接続先で見つからなかったメール	対訳と適用範囲を維持
+1050	1050	fc817622b67751f6e7dfb0acc7250a080e2610fbd26e528bc86eb0e5f88bf608	簡潔化	正本に保持	ラベル・メールの処理の診断（L973）	Backfillable（ラベル診断） → プロバイダーIDの補完対象	必要な判断条件を日本語で記載
+1051	1051	01cc2d3a78903ed5e3da36d60bb6d6cd753aaea4a140c59ed2202c88075fb74d	保持	正本に保持	ラベル・メールの処理の診断（L974）	SMTP ambiguous → SMTP処理の結果不明	対訳と適用範囲を維持
+1052	1052	faa9422df2612700f73681b624e99f2ca4be3926e9ab1d701f7aba3273e773e0	保持	正本に保持	ラベル・メールの処理の診断（L975）	Active（メール処理） → 待機中・処理中	対訳と適用範囲を維持
+1053	1053	d9afb8f81b4f18e4a6027a13b275626a543e445c2b993db4897b7a2b222719d1	簡潔化	正本に保持	ラベル・メールの処理の診断（L976）	Oldest pending → 未処理操作の最長経過時間	必要な判断条件を日本語で記載
+1054	1054	0b4bb57fa71282e6e6087fc589cc44a4ad44085c1a4fd9000446e02e6f55d4ec	簡潔化	正本に保持	ラベル・メールの処理の診断（L977）	Messages in no folder pruned → フォルダー未所属メールの削除数	必要な判断条件を日本語で記載
