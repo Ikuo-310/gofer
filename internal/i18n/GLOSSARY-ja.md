@@ -322,6 +322,8 @@ P7B-07以降は以下を現行方針とし、英語の単数・複数だけで�
 | Delivery queued / sending / sent / failed / uncertain / canceled | 送信待ち / 送信中 / 送信済み / 送信失敗 / 送信結果不明 / 送信中止 | The sending server's acceptance does not establish recipient receipt. An uncertain result is not a confirmed failure; resending may duplicate delivery. |
 | Guest reply processing | 参加者の回答の確認・反映・再試行 | Incoming guest responses: distinguish sender authentication, the calendar's RSVP state and retention of the received email. Retry of verification or application does not mean the guest resends. |
 | Calendar is busy | カレンダーで別の処理を実行中です。 | A calendar lock is unavailable because another operation is active. |
+| Calendar write access could not be verified | このアカウントのカレンダーへの書き込み権限を確認できません。 | 予定作成時のアカウント側の権限確認。認証情報を扱う機能が利用できない場合もあり、読み取り権限の存在を断定しない。 |
+| Calendar no longer synced | このカレンダーは現在同期されていません。ページを更新してください。 | 同期対象が見つからない場合のほか、インポート・エクスポート中の状態変更にも共用される。表示条件とのずれはI18N-088参照。 |
 | Choose calendars or contacts (DAV service) | カレンダーまたはアドレス帳を選択してください。 | Contacts names the address-book service here, not individual contact records. |
 | Import events / Create calendar | 予定をインポート / カレンダーを作成 | Import into an existing calendar or create a new calendar first. Existing events are identified by UID and left unchanged. |
 | Preparing / Signing in / Creating / Adding events / Imported | 準備中… / カレンダーにサインインしています… / カレンダーを作成しています… / カレンダーに予定を追加しています… / 予定をインポートしました | Import stages: the sign-in label is shown from request submission until progress starts, which may include file receipt and parsing. Counts use 件 and retain both plural keys. |
