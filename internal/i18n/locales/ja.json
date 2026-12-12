@@ -2717,7 +2717,7 @@
   "js.calendar.saved.recurring_created": "繰り返し予定を作成しました",
   "js.calendar.saved.refresh_pending": "Series saved. Its occurrences could not refresh yet; refresh the calendar to load them.",
   "js.calendar.saved.series_updated": "繰り返しの予定をすべて更新しました",
-  "js.calendar.saved.teams_unconfirmed": "予定は保存されましたが、Microsoft側でTeamsのリンクを確認できませんでした。Outlookで予定を確認してください。予定を再作成しないでください。",
+  "js.calendar.saved.teams_unconfirmed": "予定は保存されましたが、Teamsのリンクを確認できませんでした。Outlookで予定を確認してください。予定を再作成しないでください。",
   "js.calendar.saved.to_calendar": "Saved to your calendar.",
   "js.calendar.source.delete": "カレンダーを削除",
   "js.calendar.source.delete_detail": "“{calendar}” and all its events are deleted from {provider}, for every app and device that uses it. This can't be undone.",
