@@ -1,0 +1,1809 @@
+{
+  "baseline": "e7c193c3a5cb9b0c00a00d638c3e520c235a4491",
+  "target": "b64a1cd6f5340ea1586b54717d48029c63555cff",
+  "translation": "8a790d156deeefaacf4e9be872f7d156ec77726d",
+  "research": "264395b35e11804b64bdda69ff8e40f861217e10",
+  "inputBlobs": [
+    {
+      "commit": "e7c193c3a5cb9b0c00a00d638c3e520c235a4491",
+      "path": "internal/i18n/locales/en.json",
+      "blob": "d9ad2b68de301ac15c8834f49326003b43f7d48f"
+    },
+    {
+      "commit": "b64a1cd6f5340ea1586b54717d48029c63555cff",
+      "path": "internal/i18n/locales/en.json",
+      "blob": "9b5c2a547ae4842a9861fc2bf9b3fd037c85a102"
+    },
+    {
+      "commit": "8a790d156deeefaacf4e9be872f7d156ec77726d",
+      "path": "internal/i18n/locales/ja.json",
+      "blob": "c67c96c9490b827a5f6803fb03a3472e9fd1b219"
+    },
+    {
+      "commit": "8a790d156deeefaacf4e9be872f7d156ec77726d",
+      "path": "internal/i18n/GLOSSARY-ja.md",
+      "blob": "c5c9232317cceb443274fe9bde86a8a0be86787a"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/P7A10_SCOPE.json",
+      "blob": "89937a80c8d5522b7226ce904678a4b109df2df8"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/P7A11_SCOPE.json",
+      "blob": "4164ac375460dd74827e65add336fcba2791e452"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/P7A1_SCOPE.json",
+      "blob": "412bc2dcc0af801397101ccdacb5f74570c56aac"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/P7A2_SCOPE.json",
+      "blob": "385bd37975d6a58630f3c445262ee165196621a3"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/P7A3_SCOPE.json",
+      "blob": "b127a079021771cffb404f9b5da2c47b0360d3ad"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/P7A4_SCOPE.json",
+      "blob": "abd3d8e21d3e6b4e16c8ad1e61099d025fda7b5c"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/P7A5_SCOPE.json",
+      "blob": "0d582b8f39833e45a20349c6329c303804869872"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/P7A6_SCOPE.json",
+      "blob": "bb0bc0c2b2a28c440a4aa78c9e950ac4ca8e0293"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/P7A7_SCOPE.json",
+      "blob": "2769f945ffef2baad117b156370baa1b686e4896"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/P7A8_SCOPE.json",
+      "blob": "78d101f396782e0cf4a6f9c1262349f955948c6d"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/P7A9_SCOPE.json",
+      "blob": "0e471d46c3e2cd51d08875de9cab39ca4fb6c6e2"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/P7B_SCOPE.json",
+      "blob": "6843a5e9e9b6501e63a073e96528c3292b5f1d25"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/P7C_SCOPE.json",
+      "blob": "e9dee4b59fb7c31baba11df64613001576e81b03"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/P7A12_SCOPE.md",
+      "blob": "920a3b7258bd05af4f80f2b5990344842ff44f0a"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/I18N_IMPLEMENTATION_ISSUES.md",
+      "blob": "0ef62518e4ae2f419be5b50572505818b25cc5dd"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "scripts/translation-progress.cjs",
+      "blob": "61d4181370698bb1a79f60789568fe297e66a528"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/JA_WORKFLOW.md",
+      "blob": "6d7a9659f51cf648e8709739a71030252494f95b"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/JA_TRANSLATION_GUIDELINES.md",
+      "blob": "027e4328b6cafa76177f7136227ca57bebd3fb16"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/JA_LOCALIZATION.md",
+      "blob": "192cedc53d025188fcb67567b45db8d5e7212067"
+    },
+    {
+      "commit": "264395b35e11804b64bdda69ff8e40f861217e10",
+      "path": "docs/research/translation-progress.json",
+      "blob": "200561a33d6ae1a50f4527da08f7f7ec95773bfc"
+    }
+  ],
+  "english": {
+    "before": 7660,
+    "after": 8785,
+    "duplicatesBefore": {
+      "contacts.avatar.title": 2
+    },
+    "duplicatesAfter": {
+      "contacts.avatar.title": 2
+    },
+    "digestBefore": "713a1de0d391e0da508a045f57968154b9c46ec477e5337b6f974384d186a236",
+    "digestAfter": "70d911ba5bad2f5dd04132eebf73f700fc64a0273232845addaf1575a573ee5a",
+    "sameText": 7553
+  },
+  "catalogCoverage": {
+    "before": [
+      {
+        "path": "internal/i18n/locales/de.json",
+        "keys": 7660
+      },
+      {
+        "path": "internal/i18n/locales/en.json",
+        "keys": 7660
+      },
+      {
+        "path": "internal/i18n/locales/es.json",
+        "keys": 7660
+      },
+      {
+        "path": "internal/i18n/locales/pt-br.json",
+        "keys": 7660
+      },
+      {
+        "path": "internal/i18n/locales/zh-cn.json",
+        "keys": 7660
+      }
+    ],
+    "after": [
+      {
+        "path": "internal/i18n/locales/de.json",
+        "keys": 8785
+      },
+      {
+        "path": "internal/i18n/locales/en.json",
+        "keys": 8785
+      },
+      {
+        "path": "internal/i18n/locales/es.json",
+        "keys": 8785
+      },
+      {
+        "path": "internal/i18n/locales/it.json",
+        "keys": 8785
+      },
+      {
+        "path": "internal/i18n/locales/pt-br.json",
+        "keys": 8785
+      },
+      {
+        "path": "internal/i18n/locales/ro.json",
+        "keys": 8785
+      },
+      {
+        "path": "internal/i18n/locales/zh-cn.json",
+        "keys": 8785
+      }
+    ]
+  },
+  "statuses": {
+    "reviewed": 5641,
+    "untranslated": 1875,
+    "translated": 116,
+    "intentional_english": 28
+  },
+  "verifiedHashes": 11570,
+  "totalByKind": {
+    "same_text": 424,
+    "added": 1202,
+    "removed": 77,
+    "text_changed": 30
+  },
+  "byStatus": {
+    "added": {
+      "new": 1202
+    },
+    "removed": {
+      "reviewed": 43,
+      "untranslated": 34
+    },
+    "text_changed": {
+      "untranslated": 14,
+      "reviewed": 16
+    },
+    "same_text": {
+      "reviewed": 286,
+      "untranslated": 133,
+      "intentional_english": 2,
+      "translated": 3
+    }
+  },
+  "changedPlaceholders": [
+    "auth.field.password_short",
+    "js.mail.missing_folder.choose_other",
+    "js.mail.missing_folder.other",
+    "security.password.help",
+    "signin.change.help"
+  ],
+  "addedOrRemovedPlural": [
+    "admin.activity.kept_for.one",
+    "admin.activity.kept_for.other",
+    "admin.activity.retention.current.one",
+    "admin.activity.retention.current.other",
+    "admin.audit.action.policy.assigned.one",
+    "admin.audit.action.policy.assigned.other",
+    "admin.audit.action.policy.sessions_ended.one",
+    "admin.audit.action.policy.sessions_ended.other",
+    "admin.audit.action.policy.settings_changed.one",
+    "admin.audit.action.policy.settings_changed.other",
+    "admin.audit.action.policy.unassigned.one",
+    "admin.audit.action.policy.unassigned.other",
+    "admin.audit.action.service_account.deleted.one",
+    "admin.audit.action.service_account.deleted.other",
+    "admin.contacts.accounts_failing_count.one",
+    "admin.contacts.accounts_failing_count.other",
+    "admin.diagnostics.people_more.one",
+    "admin.diagnostics.people_more.other",
+    "admin.group.delete_policies.one",
+    "admin.group.delete_policies.other",
+    "admin.jobs.stop_detail.other",
+    "admin.ops.not_sent.one",
+    "admin.ops.not_sent.other",
+    "admin.overview.attention.administrator_mfa_setup.one",
+    "admin.overview.attention.administrator_mfa_setup.other",
+    "admin.overview.attention.administrator_reset_requests.one",
+    "admin.overview.attention.administrator_reset_requests.other",
+    "admin.overview.attention.cant_sign_in.one",
+    "admin.overview.attention.cant_sign_in.other",
+    "admin.overview.attention.mail_not_sent.one",
+    "admin.overview.attention.mail_not_sent.other",
+    "admin.overview.attention.mail_refused.one",
+    "admin.overview.attention.mail_refused.other",
+    "admin.overview.attention.sync_failing.one",
+    "admin.overview.attention.sync_failing.other",
+    "admin.policies.assigned.one",
+    "admin.policies.assigned.other",
+    "admin.policies.days.one",
+    "admin.policies.days.other",
+    "admin.policies.error.sign_in_methods.one",
+    "admin.policies.error.sign_in_methods.other",
+    "admin.policies.exceptions.domains_count.one",
+    "admin.policies.exceptions.domains_count.other",
+    "admin.policies.exceptions.servers_count.one",
+    "admin.policies.exceptions.servers_count.other",
+    "admin.policies.groups_count.one",
+    "admin.policies.groups_count.other",
+    "admin.policies.own_proxies.count.one",
+    "admin.policies.own_proxies.count.other",
+    "admin.policies.proxies.count.one",
+    "admin.policies.proxies.count.other",
+    "admin.policies.settings_count.one",
+    "admin.policies.settings_count.other",
+    "admin.policies.unassigned.one",
+    "admin.policies.unassigned.other",
+    "admin.policy_impact.choice_overridden.one",
+    "admin.policy_impact.choice_overridden.other",
+    "admin.policy_impact.exports_pause.one",
+    "admin.policy_impact.exports_pause.other",
+    "admin.policy_impact.imports_pause.one",
+    "admin.policy_impact.imports_pause.other",
+    "admin.policy_impact.mailboxes_stop.one",
+    "admin.policy_impact.mailboxes_stop.other",
+    "admin.policy_impact.over_account_limit.one",
+    "admin.policy_impact.over_account_limit.other",
+    "admin.policy_impact.people.one",
+    "admin.policy_impact.people.other",
+    "admin.policy_impact.push_stop.one",
+    "admin.policy_impact.push_stop.other",
+    "admin.policy_impact.refused.one",
+    "admin.policy_impact.refused.other",
+    "admin.policy_impact.subscriptions_stop.one",
+    "admin.policy_impact.subscriptions_stop.other",
+    "admin.policy_impact.sync_slower.one",
+    "admin.policy_impact.sync_slower.other",
+    "admin.reset.copy_text_ways.one",
+    "admin.reset.copy_text_ways.other",
+    "admin.reset.ways.one",
+    "admin.reset.ways.other",
+    "admin.retention.current.one",
+    "admin.retention.current.other",
+    "admin.retention.removes.one",
+    "admin.retention.removes.other",
+    "admin.security_overview.detail.failed_day.one",
+    "admin.security_overview.detail.failed_day.other",
+    "admin.security_overview.detail.failed_week.one",
+    "admin.security_overview.detail.failed_week.other",
+    "admin.security_overview.detail.private_servers.one",
+    "admin.security_overview.detail.private_servers.other",
+    "admin.security_overview.detail.unencrypted_servers.one",
+    "admin.security_overview.detail.unencrypted_servers.other",
+    "admin.service_account.delete_confirm.one",
+    "admin.service_account.delete_confirm.other",
+    "admin.service_accounts.count.one",
+    "admin.service_accounts.count.other",
+    "admin.service_accounts.error.too_long.one",
+    "admin.service_accounts.error.too_long.other",
+    "admin.service_accounts.token_count.one",
+    "admin.service_accounts.token_count.other",
+    "admin.sign_in.two_factor.people.one",
+    "admin.sign_in.two_factor.people.other",
+    "admin.sign_in_methods.blocked.one",
+    "admin.sign_in_methods.blocked.other",
+    "admin.sign_in_methods.cant_sign_in.one",
+    "admin.sign_in_methods.cant_sign_in.other",
+    "admin.sign_in_methods.cant_sign_in_short.one",
+    "admin.sign_in_methods.cant_sign_in_short.other",
+    "admin.sign_in_methods.confirm_title.one",
+    "admin.sign_in_methods.confirm_title.other",
+    "admin.sign_in_methods.sign_out_detail.one",
+    "admin.sign_in_methods.sign_out_detail.other",
+    "admin.system_health.accounts_failing_value.one",
+    "admin.system_health.accounts_failing_value.other",
+    "admin.system_health.collect_failing.one",
+    "admin.system_health.collect_failing.other",
+    "admin.system_health.cooldown.one",
+    "admin.system_health.cooldown.other",
+    "admin.system_health.gmail_paused.one",
+    "admin.system_health.gmail_paused.other",
+    "admin.system_health.not_checked.one",
+    "admin.system_health.not_checked.other",
+    "admin.system_health.outgoing_failed_value.one",
+    "admin.system_health.outgoing_failed_value.other",
+    "admin.system_health.people_value.one",
+    "admin.system_health.people_value.other",
+    "admin.system_health.server_waiting.one",
+    "admin.system_health.server_waiting.other",
+    "admin.target_policies.through.one",
+    "admin.target_policies.through.other",
+    "admin.two_factor.confirm_title.one",
+    "admin.two_factor.confirm_title.other",
+    "admin.two_factor.sign_out_detail.one",
+    "admin.two_factor.sign_out_detail.other",
+    "admin.users.bulk.job.title.one",
+    "admin.users.bulk.job.title.other",
+    "admin.users.health.failing.one",
+    "admin.users.health.failing.other",
+    "admin.users.health.not_sent.one",
+    "admin.users.health.not_sent.other",
+    "admin.users.health.refused.one",
+    "admin.users.health.refused.other",
+    "js.mail.archived.one",
+    "js.mail.archived.other",
+    "mail.move.thread_all.one",
+    "mail.move.thread_all.other",
+    "mail.move.thread_part.one",
+    "mail.move.thread_part.other",
+    "mail.move.thread_stays.one",
+    "mail.move.thread_stays.other",
+    "own_proxies.unused.one",
+    "own_proxies.unused.other"
+  ],
+  "newByPrefix": {
+    "admin": 939,
+    "auth": 12,
+    "branding": 1,
+    "calendar": 1,
+    "compose": 7,
+    "identities": 12,
+    "jobs": 2,
+    "js.accounts": 2,
+    "js.compose": 5,
+    "js.folders": 2,
+    "js.mail": 18,
+    "js.notify": 1,
+    "js.settings": 1,
+    "language": 1,
+    "mail": 25,
+    "mcp": 14,
+    "own_proxies": 2,
+    "rules": 5,
+    "security": 6,
+    "server.account_type_dav": 1,
+    "server.data": 4,
+    "server.error": 8,
+    "server.pattern": 9,
+    "server.text": 2,
+    "settings": 107,
+    "signin": 11,
+    "sync": 1,
+    "transfer": 3
+  },
+  "addedWithExactOldSource": 112,
+  "addedWithExactOldScopeMember": 105,
+  "exactRemovedReplacementCandidates": 8,
+  "sameTextByReferenceClass": {
+    "changed_path_counts": 205,
+    "changed_code_same_path_counts": 171,
+    "same": 48
+  },
+  "scopeOverlaps": [],
+  "scopes": {
+    "A": {
+      "keys": 1769,
+      "groups": 1681,
+      "batches": 22,
+      "statuses": {
+        "reviewed": 1754,
+        "intentional_english": 15
+      },
+      "impact": {
+        "same_text": 156,
+        "removed": 29,
+        "text_changed": 8
+      },
+      "impactByStatus": {
+        "removed": {
+          "reviewed": 29
+        },
+        "text_changed": {
+          "reviewed": 8
+        },
+        "same_text": {
+          "reviewed": 155,
+          "intentional_english": 1
+        }
+      },
+      "impactedBatches": {
+        "removed": [
+          "P7-A11-1",
+          "P7-A11-3",
+          "P7-A11-4",
+          "P7-A7-1"
+        ],
+        "text_changed": [
+          "P7-A11-2",
+          "P7-A11-3",
+          "P7-A7-1"
+        ],
+        "same_text": [
+          "P7-A1-2",
+          "P7-A10-1",
+          "P7-A11-1",
+          "P7-A11-2",
+          "P7-A11-3",
+          "P7-A11-4",
+          "P7-A11-5",
+          "P7-A11-6",
+          "P7-A3-1",
+          "P7-A3-3",
+          "P7-A4-1",
+          "P7-A5-1",
+          "P7-A7-1",
+          "P7-A8-1",
+          "P7-A9-1"
+        ]
+      }
+    },
+    "B": {
+      "keys": 1226,
+      "groups": 1122,
+      "batches": 27,
+      "statuses": {
+        "reviewed": 1226
+      },
+      "impact": {
+        "same_text": 52,
+        "removed": 12
+      },
+      "impactByStatus": {
+        "removed": {
+          "reviewed": 12
+        },
+        "text_changed": {},
+        "same_text": {
+          "reviewed": 52
+        }
+      },
+      "impactedBatches": {
+        "removed": [
+          "P7B-19",
+          "P7B-24"
+        ],
+        "text_changed": [],
+        "same_text": [
+          "P7B-03",
+          "P7B-18",
+          "P7B-19",
+          "P7B-20",
+          "P7B-23",
+          "P7B-24",
+          "P7B-25",
+          "P7B-26"
+        ]
+      }
+    },
+    "C": {
+      "keys": 2859,
+      "groups": 2663,
+      "batches": 78,
+      "statuses": {
+        "reviewed": 1111,
+        "untranslated": 1748
+      },
+      "impact": {
+        "same_text": 128,
+        "removed": 31,
+        "text_changed": 14
+      },
+      "impactByStatus": {
+        "removed": {
+          "untranslated": 31
+        },
+        "text_changed": {
+          "untranslated": 12,
+          "reviewed": 2
+        },
+        "same_text": {
+          "untranslated": 125,
+          "reviewed": 3
+        }
+      },
+      "impactedBatches": {
+        "removed": [
+          "P7C-33",
+          "P7C-34",
+          "P7C-48",
+          "P7C-54",
+          "P7C-55",
+          "P7C-57",
+          "P7C-58",
+          "P7C-62",
+          "P7C-63"
+        ],
+        "text_changed": [
+          "P7C-10",
+          "P7C-12",
+          "P7C-33",
+          "P7C-34",
+          "P7C-45",
+          "P7C-47",
+          "P7C-53",
+          "P7C-56",
+          "P7C-58"
+        ],
+        "same_text": [
+          "P7C-09",
+          "P7C-12",
+          "P7C-34",
+          "P7C-39",
+          "P7C-42",
+          "P7C-46",
+          "P7C-47",
+          "P7C-48",
+          "P7C-50",
+          "P7C-51",
+          "P7C-52",
+          "P7C-53",
+          "P7C-54",
+          "P7C-56",
+          "P7C-57",
+          "P7C-58",
+          "P7C-59",
+          "P7C-60",
+          "P7C-62",
+          "P7C-63",
+          "P7C-64",
+          "P7C-72"
+        ]
+      }
+    },
+    "D": {
+      "keys": 127,
+      "groups": 0,
+      "batches": 0,
+      "statuses": {
+        "untranslated": 127
+      },
+      "impact": {
+        "removed": 3,
+        "text_changed": 2,
+        "same_text": 8
+      },
+      "impactByStatus": {
+        "removed": {
+          "untranslated": 3
+        },
+        "text_changed": {
+          "untranslated": 2
+        },
+        "same_text": {
+          "untranslated": 8
+        }
+      },
+      "impactedBatches": {
+        "removed": [],
+        "text_changed": [],
+        "same_text": []
+      }
+    },
+    "separate_review": {
+      "keys": 116,
+      "groups": 0,
+      "batches": 15,
+      "statuses": {
+        "translated": 116
+      },
+      "impact": {
+        "same_text": 3
+      },
+      "impactByStatus": {
+        "removed": {},
+        "text_changed": {},
+        "same_text": {
+          "translated": 3
+        }
+      },
+      "impactedBatches": {
+        "removed": [],
+        "text_changed": [],
+        "same_text": [
+          "P7C-33"
+        ]
+      }
+    }
+  },
+  "dynamicAdded": [
+    {
+      "prefix": "js.mail.flag_color.",
+      "path": "assets/js/app.js",
+      "line": 6839,
+      "code": "if (name === \"flag_color\") return goferT(\"js.mail.flag_color.\" + value)"
+    },
+    {
+      "prefix": "js.mail.missing_folder.shared_",
+      "path": "assets/js/app.js",
+      "line": 26755,
+      "code": "description: known ? goferT(\"js.mail.missing_folder.shared_\" + missing.role) : goferT(\"js.mail.missing_folder.shared_other\"),"
+    },
+    {
+      "prefix": "js.mail.missing_folder.choose_",
+      "path": "assets/js/app.js",
+      "line": 26759,
+      "code": "sharedToast.actionLabel = known ? goferT(\"js.mail.missing_folder.choose_\" + missing.role) : goferT(\"js.mail.missing_folder.choose_other\")"
+    },
+    {
+      "prefix": "js.mail.missing_folder.",
+      "path": "assets/js/app.js",
+      "line": 26768,
+      "code": "description: known ? goferT(\"js.mail.missing_folder.\" + missing.role) : goferT(\"js.mail.missing_folder.other\"),"
+    },
+    {
+      "prefix": "js.mail.missing_folder.choose_",
+      "path": "assets/js/app.js",
+      "line": 26770,
+      "code": "actionLabel: known ? goferT(\"js.mail.missing_folder.choose_\" + missing.role) : goferT(\"js.mail.missing_folder.choose_other\"),"
+    },
+    {
+      "prefix": "admin.api.error.",
+      "path": "internal/handler/admin_api.go",
+      "line": 240,
+      "code": "writeAdminAPIErrorSaying(w, r, status, code, \"admin.api.error.\"+code, fields)"
+    },
+    {
+      "prefix": "admin.api.error.",
+      "path": "internal/handler/admin_api.go",
+      "line": 297,
+      "code": "key := \"admin.api.error.\" + string(code)"
+    },
+    {
+      "prefix": "admin.policy_impact.",
+      "path": "internal/handler/admin_policy_impact.go",
+      "line": 45,
+      "code": "Text: i18n.N(ctx, \"admin.policy_impact.\"+loss.What, loss.Count, \"count\", i18n.Number(ctx, loss.Count), \"people\", i18n.N(ctx, \"admin.policy_impact.people\", loss.People, \"count\", i18n.Number(ctx, loss.People))),"
+    },
+    {
+      "prefix": "admin.account_types.",
+      "path": "internal/handler/admin_policy_options.go",
+      "line": 80,
+      "code": "types = append(types, adminOption{option, i18n.T(ctx, \"admin.account_types.\"+option)})"
+    },
+    {
+      "prefix": "admin.policies.min_sync_interval.",
+      "path": "internal/handler/admin_policy_pages.go",
+      "line": 88,
+      "code": "choices = append(choices, adminChoice{value: string(raw), label: \"admin.policies.min_sync_interval.\" + strconv.Itoa(m)})"
+    },
+    {
+      "prefix": "admin.policies.max_accounts.",
+      "path": "internal/handler/admin_policy_pages.go",
+      "line": 103,
+      "code": "choices = append(choices, adminChoice{value: string(raw), label: \"admin.policies.max_accounts.\" + strconv.Itoa(limit)})"
+    },
+    {
+      "prefix": "admin.policies.password_length.",
+      "path": "internal/handler/admin_policy_pages.go",
+      "line": 118,
+      "code": "choices = append(choices, adminChoice{value: string(raw), label: \"admin.policies.password_length.\" + strconv.Itoa(length)})"
+    },
+    {
+      "prefix": "admin.policies.length.",
+      "path": "internal/handler/admin_policy_pages.go",
+      "line": 132,
+      "code": "choices = append(choices, adminChoice{value: string(raw), label: \"admin.policies.length.\" + option})"
+    },
+    {
+      "prefix": "admin.sign_in.provider.",
+      "path": "internal/handler/admin_sign_in.go",
+      "line": 42,
+      "code": "card := views.AdminSignInCard{Key: provider.Method, Title: i18n.T(ctx, \"admin.sign_in.provider.\"+provider.Method),"
+    },
+    {
+      "prefix": "server.pattern.shared_own_folder_",
+      "path": "internal/handler/server_text.go",
+      "line": 167,
+      "code": "return i18n.T(ctx, \"server.pattern.shared_own_folder_\"+m[2], \"name\", m[1])"
+    },
+    {
+      "prefix": "server.pattern.shared_own_child_",
+      "path": "internal/handler/server_text.go",
+      "line": 170,
+      "code": "return i18n.T(ctx, \"server.pattern.shared_own_child_\"+m[2], \"name\", m[1])"
+    },
+    {
+      "prefix": "admin.role.",
+      "path": "internal/views/admin_administrators.templ",
+      "line": 225,
+      "code": "<span class=\"mt-0.5 block text-xs text-muted-foreground\">{ i18n.T(ctx, \"admin.role.\"+string(role)+\"_help\") }</span>"
+    },
+    {
+      "prefix": "admin.configuration.group.",
+      "path": "internal/views/admin_configuration.templ",
+      "line": 54,
+      "code": "@adminSection(adminSectionProps{ID: \"admin-configuration-\" + group, Title: i18n.T(ctx, \"admin.configuration.group.\"+group), Aside: adminConfigurationGroupLink(group)}) {"
+    },
+    {
+      "prefix": "admin.configuration.setting.",
+      "path": "internal/views/admin_configuration.templ",
+      "line": 80,
+      "code": "<p class=\"mt-1 text-xs text-muted-foreground\">{ i18n.T(ctx, \"admin.configuration.setting.\"+setting.Name) }</p>"
+    },
+    {
+      "prefix": "admin.configuration.value.",
+      "path": "internal/views/admin_configuration.templ",
+      "line": 84,
+      "code": "<span class=\"text-sm text-foreground\" data-admin-configuration-value>{ i18n.T(ctx, \"admin.configuration.value.\"+setting.Word) }</span>"
+    },
+    {
+      "prefix": "settings.operations.action.",
+      "path": "internal/views/admin_diagnostics_operations.templ",
+      "line": 207,
+      "code": "@adminOperationsRow(i18n.T(ctx, \"settings.operations.action.\"+item.Kind), adminMailOriginSource(ctx, item.Source), item.Total, item.ActionRequired, item.Parked, templ.Attributes{\"data-admin-ops-origin\": item.Source + \":\" + item.Kind})"
+    },
+    {
+      "prefix": "admin.network.warning.",
+      "path": "internal/views/admin_network.templ",
+      "line": 26,
+      "code": "<div class=\"text-sm font-bold text-amber-900 dark:text-amber-100\">{ i18n.T(ctx, \"admin.network.warning.\"+warning+\".title\") }</div>"
+    },
+    {
+      "prefix": "admin.network.warning.",
+      "path": "internal/views/admin_network.templ",
+      "line": 27,
+      "code": "<p class=\"mt-1 text-sm leading-relaxed text-amber-800 dark:text-amber-200\">{ i18n.T(ctx, \"admin.network.warning.\"+warning+\".fix\") }</p>"
+    },
+    {
+      "prefix": "admin.role.",
+      "path": "internal/views/admin_role.go",
+      "line": 76,
+      "code": "return i18n.T(ctx, \"admin.role.\"+role)"
+    },
+    {
+      "prefix": "admin.role.",
+      "path": "internal/views/admin_roles.templ",
+      "line": 68,
+      "code": "<p class=\"text-sm text-foreground\">{ i18n.T(ctx, \"admin.role.\"+summary.Role+\"_help\") }</p>"
+    },
+    {
+      "prefix": "admin.permission.",
+      "path": "internal/views/admin_roles.templ",
+      "line": 74,
+      "code": "<li data-admin-role-permission={ string(permission) }>{ i18n.T(ctx, \"admin.permission.\"+string(permission)) }</li>"
+    },
+    {
+      "prefix": "admin.security_overview.section.",
+      "path": "internal/views/admin_security_overview.templ",
+      "line": 51,
+      "code": "@adminSection(adminSectionProps{ID: \"admin-security-overview-\" + section.Key, Title: i18n.T(ctx, \"admin.security_overview.section.\"+section.Key)}) {"
+    },
+    {
+      "prefix": "admin.security_overview.line.",
+      "path": "internal/views/admin_security_overview.templ",
+      "line": 114,
+      "code": "<span class=\"block\">{ i18n.T(ctx, \"admin.security_overview.line.\"+line.Key) }</span>"
+    },
+    {
+      "prefix": "admin.security_overview.detail.",
+      "path": "internal/views/admin_security_overview.templ",
+      "line": 116,
+      "code": "<span class=\"mt-0.5 block text-xs text-muted-foreground\">{ i18n.N(ctx, \"admin.security_overview.detail.\"+line.Key, line.DetailCount, \"count\", i18n.Number(ctx, line.DetailCount)) }</span>"
+    },
+    {
+      "prefix": "admin.sign_in.state.",
+      "path": "internal/views/admin_sign_in_setup.templ",
+      "line": 149,
+      "code": "{ i18n.T(ctx, \"admin.sign_in.state.\"+state) }"
+    },
+    {
+      "prefix": "admin.users.bulk.button.",
+      "path": "internal/views/admin_users_bulk.templ",
+      "line": 372,
+      "code": "{ i18n.N(ctx, \"admin.users.bulk.button.\"+data.Action, data.ChangeCount, \"count\", i18n.Number(ctx, data.ChangeCount)) }"
+    },
+    {
+      "prefix": "admin.users.bulk.action.",
+      "path": "internal/views/admin_users_bulk.templ",
+      "line": 547,
+      "code": "\"change\", i18n.T(ctx, \"admin.users.bulk.action.\"+job.Action), \"count\", i18n.Number(ctx, job.Total))"
+    },
+    {
+      "prefix": "mail.flag_color.",
+      "path": "internal/views/helpers.go",
+      "line": 755,
+      "code": "label += \" · \" + i18n.T(ctx, \"mail.flag_color.\"+color.Key())"
+    },
+    {
+      "prefix": "mail.flag_color.",
+      "path": "internal/views/mail_rules.go",
+      "line": 348,
+      "code": "return mailRuleActionLabel(ctx, action.Kind) + \" · \" + i18n.T(ctx, \"mail.flag_color.\"+action.FlagColor)"
+    },
+    {
+      "prefix": "mail.flag_color.",
+      "path": "internal/views/mailview.templ",
+      "line": 1482,
+      "code": "{{ name := i18n.T(ctx, \"mail.flag_color.\" + color.Key()) }}"
+    },
+    {
+      "prefix": "mail.flag_color.",
+      "path": "internal/views/mailview.templ",
+      "line": 1501,
+      "code": "{ i18n.T(ctx, \"mail.flag_color.\" + color.Key()) }"
+    },
+    {
+      "prefix": "settings.mcp.scope.",
+      "path": "internal/views/settings_mcp.go",
+      "line": 119,
+      "code": "return i18n.T(ctx, \"settings.mcp.scope.\"+scope)"
+    },
+    {
+      "prefix": "settings.mcp.scope.",
+      "path": "internal/views/settings_mcp.go",
+      "line": 123,
+      "code": "return i18n.T(ctx, \"settings.mcp.scope.\"+scope+\".description\")"
+    },
+    {
+      "prefix": "admin.service_account.lifetime.",
+      "path": "internal/views/token_dialogs.templ",
+      "line": 64,
+      "code": "<span class=\"font-medium text-foreground\">{ i18n.T(ctx, \"admin.service_account.lifetime.\"+lifetime) }</span>"
+    }
+  ],
+  "dynamicRemoved": [
+    {
+      "prefix": "js.mail.missing_folder.",
+      "path": "assets/js/app.js",
+      "line": 25005,
+      "code": "description: known ? goferT(\"js.mail.missing_folder.\" + missing.role) : goferT(\"js.mail.missing_folder.other\", { role: missing.role }),"
+    },
+    {
+      "prefix": "js.mail.missing_folder.choose_",
+      "path": "assets/js/app.js",
+      "line": 25007,
+      "code": "actionLabel: known ? goferT(\"js.mail.missing_folder.choose_\" + missing.role) : goferT(\"js.mail.missing_folder.choose_other\", { role: missing.role }),"
+    },
+    {
+      "prefix": "settings.operations.action.",
+      "path": "internal/views/admin_diagnostics_operations.templ",
+      "line": 258,
+      "code": "<div class=\"text-xs font-semibold text-foreground\">{ i18n.T(ctx, \"settings.operations.action.\"+item.Kind) }</div>"
+    }
+  ],
+  "issues": [
+    {
+      "id": "I18N-001",
+      "title": "メール作成画面のCJKラベル折り返し",
+      "recordedPaths": [
+        "assets/css/input.css",
+        "assets/js/app.js",
+        "internal/views/compose.templ"
+      ],
+      "directlyChangedPaths": [
+        "assets/css/input.css",
+        "assets/js/app.js",
+        "internal/views/compose.templ"
+      ]
+    },
+    {
+      "id": "I18N-002",
+      "title": "添付アップロード理由の英語判定",
+      "recordedPaths": [
+        "assets/js/app.js"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    },
+    {
+      "id": "I18N-003",
+      "title": "送信状態APIのエラー未翻訳",
+      "recordedPaths": [
+        "assets/js/app.js",
+        "internal/handler/outgoing_status.go"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    },
+    {
+      "id": "I18N-004",
+      "title": "OAuth再接続案内の動的英語",
+      "recordedPaths": [
+        "internal/handler/user_mail_body_error.go"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-005",
+      "title": "メールサイズ超過の動的英語",
+      "recordedPaths": [
+        "internal/handler/user_mail_body_error.go"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-006",
+      "title": "未知のフォルダー役割識別子の表示",
+      "recordedPaths": [
+        "assets/js/app.js"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    },
+    {
+      "id": "I18N-007",
+      "title": "差出人検証の翻訳文への英語判定",
+      "recordedPaths": [
+        "assets/js/app.js"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    },
+    {
+      "id": "I18N-008",
+      "title": "同期状態のrepair文字列判定",
+      "recordedPaths": [
+        "assets/js/app.js"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    },
+    {
+      "id": "I18N-009",
+      "title": "フォルダー割り当てエラーの原因混在",
+      "recordedPaths": [
+        "internal/handler/folder_roles.go",
+        "internal/storage/folder_role_choice.go"
+      ],
+      "directlyChangedPaths": [
+        "internal/handler/folder_roles.go",
+        "internal/storage/folder_role_choice.go"
+      ]
+    },
+    {
+      "id": "I18N-010",
+      "title": "管理履歴のページ送り用アクセシブル名",
+      "recordedPaths": [
+        "internal/views/admin_activity.templ",
+        "internal/views/admin_audit_activity.templ"
+      ],
+      "directlyChangedPaths": [
+        "internal/views/admin_activity.templ",
+        "internal/views/admin_audit_activity.templ"
+      ]
+    },
+    {
+      "id": "I18N-011",
+      "title": "詳細検索のCC／BCC固定文字列",
+      "recordedPaths": [
+        "internal/views/maillist.templ"
+      ],
+      "directlyChangedPaths": [
+        "internal/views/maillist.templ"
+      ]
+    },
+    {
+      "id": "I18N-012",
+      "title": "Windows CRLFでのJSテスト抽出失敗",
+      "recordedPaths": [
+        "scripts/test-mail-operation-actions.cjs"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-013",
+      "title": "本文翻訳の文書表示経路における未翻訳エラー",
+      "recordedPaths": [
+        "internal/handler/translation.go",
+        "internal/handler/user_translation.go"
+      ],
+      "directlyChangedPaths": [
+        "internal/handler/translation.go",
+        "internal/handler/user_translation.go"
+      ]
+    },
+    {
+      "id": "I18N-014",
+      "title": "メールボックス容量表示の語順固定",
+      "recordedPaths": [
+        "assets/js/actions.js",
+        "internal/views/mailbox_size.templ"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/actions.js"
+      ]
+    },
+    {
+      "id": "I18N-015",
+      "title": "アカウント接続テスト結果の未翻訳メッセージ",
+      "recordedPaths": [
+        "assets/js/settings.js",
+        "internal/handler/account_identities.go",
+        "internal/handler/handler.go",
+        "internal/handler/user_account_connection.go",
+        "internal/mail/user_account_connection.go"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/settings.js",
+        "internal/handler/account_identities.go",
+        "internal/handler/handler.go"
+      ]
+    },
+    {
+      "id": "I18N-016",
+      "title": "連絡先の一括ゴミ箱移動時の個別失敗理由が翻訳を経由しない",
+      "recordedPaths": [
+        "assets/js/app.js",
+        "internal/handler/contact_trash.go",
+        "internal/handler/contact_trash_copies.go"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    },
+    {
+      "id": "I18N-017",
+      "title": "同期対象のカレンダーの選択保存時に成功メッセージが翻訳されない",
+      "recordedPaths": [
+        "internal/handler/calendar_sources.go",
+        "internal/handler/server_text.go",
+        "internal/handler/user_calendar_controls.go",
+        "internal/views/settings.templ"
+      ],
+      "directlyChangedPaths": [
+        "internal/handler/server_text.go",
+        "internal/views/settings.templ"
+      ]
+    },
+    {
+      "id": "I18N-018",
+      "title": "予定への返信操作失敗時の状態変更メッセージが翻訳されない",
+      "recordedPaths": [
+        "internal/handler/calendar_reply.go",
+        "internal/handler/user_calendar_reply_controls.go",
+        "internal/views/calendar_response.templ"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-019",
+      "title": "招待通知の送信再試行時のメッセージが翻訳されない",
+      "recordedPaths": [
+        "internal/handler/calendar_delivery.go",
+        "internal/handler/user_calendar_notification_retry.go",
+        "internal/views/calendar_delivery.templ"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-020",
+      "title": "メール詳細のカレンダーカードに表示される参加者の回答状態が翻訳されない",
+      "recordedPaths": [
+        "internal/handler/calendar_mail_event.go",
+        "internal/views/mail_calendar.templ"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-021",
+      "title": "予定の移動結果が未確認でも未移動と断定する見出し",
+      "recordedPaths": [
+        "assets/js/app.js"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    },
+    {
+      "id": "I18N-022",
+      "title": "削除結果が未確認でも削除失敗と断定する見出し",
+      "recordedPaths": [
+        "assets/js/app.js",
+        "internal/handler/user_calendar_delete.go"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    },
+    {
+      "id": "I18N-023",
+      "title": "Meeting availabilityの英語原文が処理対象を明確に表していない",
+      "recordedPaths": [
+        "internal/handler/user_calendar_meeting_options.go",
+        "internal/views/calendar_create.templ"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-024",
+      "title": "委任会議の非対応メッセージと表示条件の不一致",
+      "recordedPaths": [
+        "internal/handler/calendar_meeting_caldav.go"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-025",
+      "title": "通常到達しないと考えられる繰り返し予定編集のエラー分岐",
+      "recordedPaths": [
+        "internal/handler/calendar_update.go"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-026",
+      "title": "参加者の表示名の長さ超過時にもメールアドレスの修正を求める",
+      "recordedPaths": [
+        "internal/handler/calendar_create.go"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-027",
+      "title": "再試行の開始を保証しない段階で実行中と表示する",
+      "recordedPaths": [
+        "assets/js/app.js",
+        "internal/handler/mail_operations.go"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js",
+        "internal/handler/mail_operations.go"
+      ]
+    },
+    {
+      "id": "I18N-028",
+      "title": "個々の操作件数と一覧項目数の不一致",
+      "recordedPaths": [
+        "internal/handler/mail_operations.go",
+        "internal/models/mail_operations.go",
+        "internal/views/settings.templ"
+      ],
+      "directlyChangedPaths": [
+        "internal/handler/mail_operations.go",
+        "internal/models/mail_operations.go",
+        "internal/views/settings.templ"
+      ]
+    },
+    {
+      "id": "I18N-029",
+      "title": "同期中止要求のHTTPエラー処理と結果未確認時の表示",
+      "recordedPaths": [
+        "assets/js/app.js"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    },
+    {
+      "id": "I18N-030",
+      "title": "同期スキップ理由と状態・結果表示の不一致",
+      "recordedPaths": [
+        "assets/js/app.js",
+        "internal/mail/sync.go",
+        "internal/mail/user_imap_manual.go"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js",
+        "internal/mail/sync.go"
+      ]
+    },
+    {
+      "id": "I18N-031",
+      "title": "JMAP利用時のCardDAV固有エラー表示",
+      "recordedPaths": [
+        "assets/js/settings-page.js"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/settings-page.js"
+      ]
+    },
+    {
+      "id": "I18N-032",
+      "title": "テスト通知送信前の設定保存失敗と送信失敗の見出し共用",
+      "recordedPaths": [
+        "assets/js/app.js"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    },
+    {
+      "id": "I18N-033",
+      "title": "セキュリティの履歴・セッション履歴取得・描画失敗時のエラー表示",
+      "recordedPaths": [
+        "internal/handler/security_events.go",
+        "internal/handler/security_sessions.go",
+        "internal/views/password_security.templ"
+      ],
+      "directlyChangedPaths": [
+        "internal/handler/security_events.go",
+        "internal/handler/security_sessions.go",
+        "internal/views/password_security.templ"
+      ]
+    },
+    {
+      "id": "I18N-034",
+      "title": "メールのコピー・移動における中止要求の異常応答処理",
+      "recordedPaths": [
+        "assets/js/app.js"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    },
+    {
+      "id": "I18N-035",
+      "title": "メールインポート元名称の翻訳適用漏れ",
+      "recordedPaths": [
+        "internal/handler/mail_import_routes.go"
+      ],
+      "directlyChangedPaths": [
+        "internal/handler/mail_import_routes.go"
+      ]
+    },
+    {
+      "id": "I18N-036",
+      "title": "メールエクスポート開始画面のアカウント一覧取得エラーにおける翻訳キーの不一致",
+      "recordedPaths": [
+        "internal/handler/mail_export_routes.go"
+      ],
+      "directlyChangedPaths": [
+        "internal/handler/mail_export_routes.go"
+      ]
+    },
+    {
+      "id": "I18N-037",
+      "title": "グループ説明の入力検証エラーと表示文言の不一致",
+      "recordedPaths": [
+        "internal/directory/directory.go",
+        "internal/handler/admin_groups.go",
+        "internal/views/admin_groups.templ"
+      ],
+      "directlyChangedPaths": [
+        "internal/handler/admin_groups.go",
+        "internal/views/admin_groups.templ"
+      ]
+    },
+    {
+      "id": "I18N-038",
+      "title": "管理画面の複数の取得処理におけるエラーキーの共用",
+      "recordedPaths": [
+        "internal/handler/admin_users.go"
+      ],
+      "directlyChangedPaths": [
+        "internal/handler/admin_users.go"
+      ]
+    },
+    {
+      "id": "I18N-039",
+      "title": "ユーザー名入力案内の制約記載漏れ",
+      "recordedPaths": [
+        "internal/auth/admin_user_invitation.go",
+        "internal/auth/identity_policy.go"
+      ],
+      "directlyChangedPaths": [
+        "internal/auth/admin_user_invitation.go",
+        "internal/auth/identity_policy.go"
+      ]
+    },
+    {
+      "id": "I18N-040",
+      "title": "認証アプリ未登録者の集計範囲と表示文言の不一致",
+      "recordedPaths": [
+        "internal/auth/instance_security_policy.go",
+        "internal/views/admin_sign_in_policy.templ"
+      ],
+      "directlyChangedPaths": [
+        "internal/auth/instance_security_policy.go",
+        "internal/views/admin_sign_in_policy.templ"
+      ]
+    },
+    {
+      "id": "I18N-041",
+      "title": "許可リスト適用除外者と検査結果の表示範囲",
+      "recordedPaths": [
+        "internal/handler/admin_mail_allowlist.go",
+        "internal/views/admin_mail_security.templ"
+      ],
+      "directlyChangedPaths": [
+        "internal/handler/admin_mail_allowlist.go",
+        "internal/views/admin_mail_security.templ"
+      ]
+    },
+    {
+      "id": "I18N-042",
+      "title": "セキュリティ例外取得エラーの共用",
+      "recordedPaths": [
+        "internal/handler/admin.go"
+      ],
+      "directlyChangedPaths": [
+        "internal/handler/admin.go"
+      ]
+    },
+    {
+      "id": "I18N-043",
+      "title": "プロキシ削除後の再接続処理と通知内容の整合性",
+      "recordedPaths": [
+        "internal/handler/admin_proxies.go",
+        "internal/handler/own_proxies.go",
+        "internal/mail/sync.go",
+        "internal/mail/user_imap.go"
+      ],
+      "directlyChangedPaths": [
+        "internal/handler/admin_proxies.go",
+        "internal/handler/own_proxies.go",
+        "internal/mail/sync.go",
+        "internal/mail/user_imap.go"
+      ]
+    },
+    {
+      "id": "I18N-044",
+      "title": "履歴の保存設定取得エラーの共用",
+      "recordedPaths": [
+        "internal/handler/admin_audit_activity.go",
+        "internal/handler/admin_security_events.go"
+      ],
+      "directlyChangedPaths": [
+        "internal/handler/admin_security_events.go"
+      ]
+    },
+    {
+      "id": "I18N-045",
+      "title": "プロフィール画像診断のアクセス再検証エラーの分類不一致",
+      "recordedPaths": [
+        "assets/js/diagnostics.js",
+        "internal/handler/avatar.go",
+        "internal/handler/user_admin_avatars.go",
+        "internal/storage/user_diagnostics.go"
+      ],
+      "directlyChangedPaths": [
+        "internal/handler/avatar.go",
+        "internal/storage/user_diagnostics.go"
+      ]
+    },
+    {
+      "id": "I18N-046",
+      "title": "連絡先診断の動的更新時におけるイベント表示の翻訳適用漏れ",
+      "recordedPaths": [
+        "assets/js/diagnostics.js",
+        "internal/handler/admin.go",
+        "internal/handler/sse_event.go",
+        "internal/views/admin_diagnostics_contacts.templ"
+      ],
+      "directlyChangedPaths": [
+        "internal/handler/admin.go",
+        "internal/views/admin_diagnostics_contacts.templ"
+      ]
+    },
+    {
+      "id": "I18N-047",
+      "title": "連絡先同期の部分失敗と履歴の完了表示",
+      "recordedPaths": [
+        "internal/handler/google_contacts.go",
+        "internal/handler/user_contact_pull.go"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-048",
+      "title": "Gofer Sync無効時の英語説明とコピー保持の不一致",
+      "recordedPaths": [
+        "internal/storage/contact_profiles.go",
+        "internal/storage/contacts_test.go",
+        "internal/storage/user_contact_edit.go"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-049",
+      "title": "同期停止時のGofer Sync説明と集計条件",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-050",
+      "title": "完全削除の通信エラー時の部分結果",
+      "recordedPaths": [
+        "assets/js/app.js"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    },
+    {
+      "id": "I18N-051",
+      "title": "ゴミ箱移動失敗時の部分削除と説明",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-052",
+      "title": "アドレス帳同期停止の途中失敗",
+      "recordedPaths": [
+        "assets/js/app.js"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    },
+    {
+      "id": "I18N-053",
+      "title": "Gofer Sync有効時の移動不可説明と同期状態",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-054",
+      "title": "DAVアカウント作成後のアドレス帳設定・処理開始失敗",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-055",
+      "title": "アドレス帳一覧の取得失敗と接続状態",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-056",
+      "title": "アカウント設定変更時の再試行案内",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-057",
+      "title": "連絡先インポートの既存判定範囲と英語見出し",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-058",
+      "title": "連絡先インポートの書き込み結果の集計と状態",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-059",
+      "title": "連絡先インポートの応答終了と処理状態",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-060",
+      "title": "連絡先インポートの保存後エラーと部分結果",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-061",
+      "title": "プロフィール画像のサイズ上限と英語原文の不一致",
+      "recordedPaths": [
+        "assets/js/app.js"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    },
+    {
+      "id": "I18N-062",
+      "title": "連絡先を残す処理と同期再開結果の不一致",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-063",
+      "title": "連絡先の複数アドレス帳見出しと表示条件の不一致",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-064",
+      "title": "メインの保存場所の書き込み中表示と判定条件",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-065",
+      "title": "自動登録禁止の個別解除と対象範囲",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-066",
+      "title": "連絡先の候補値の確認不要表示と原文",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-067",
+      "title": "メールのコピー・移動の結果通知と集計件数",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-068",
+      "title": "アーカイブ・ゴミ箱の検索失敗と不存在の共用表示",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-069",
+      "title": "Gmail修復の対象外とトークンプロバイダー未設定のエラー共用",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-070",
+      "title": "削除意図保存後の起動失敗通知と残存状態",
+      "recordedPaths": [
+        "assets/js/app.js"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    },
+    {
+      "id": "I18N-071",
+      "title": "旧アカウント削除時のblob削除失敗と完了通知",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-072",
+      "title": "アドレス帳サービスの表示条件と説明",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-073",
+      "title": "Gmailカレンダー権限の説明と要求scope",
+      "recordedPaths": [
+        "internal/mailauth/oauth.go"
+      ],
+      "directlyChangedPaths": [
+        "internal/mailauth/oauth.go"
+      ]
+    },
+    {
+      "id": "I18N-074",
+      "title": "Microsoft権限説明と追加要求scope",
+      "recordedPaths": [
+        "internal/mailauth/oauth.go"
+      ],
+      "directlyChangedPaths": [
+        "internal/mailauth/oauth.go"
+      ]
+    },
+    {
+      "id": "I18N-075",
+      "title": "Gmail標準送信の説明と差出人情報の独自SMTP",
+      "recordedPaths": [
+        "internal/storage/account_identities.go"
+      ],
+      "directlyChangedPaths": [
+        "internal/storage/account_identities.go"
+      ]
+    },
+    {
+      "id": "I18N-076",
+      "title": "初期セットアップの既存ユーザー選択分岐",
+      "recordedPaths": [
+        "internal/auth/setup_owner.go"
+      ],
+      "directlyChangedPaths": [
+        "internal/auth/setup_owner.go"
+      ]
+    },
+    {
+      "id": "I18N-077",
+      "title": "JMAP検出失敗詳細の内部定型文",
+      "recordedPaths": [
+        "internal/mail/jmap_discover.go"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-078",
+      "title": "差出人の追加不可案内と追加可否判定",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-079",
+      "title": "インポート後の接続テスト案内と省略可能な保存",
+      "recordedPaths": [
+        "assets/js/settings-page.js",
+        "internal/views/settings.templ"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/settings-page.js",
+        "internal/views/settings.templ"
+      ]
+    },
+    {
+      "id": "I18N-080",
+      "title": "OAuth再接続の成功通知と認証情報・サービス復帰の失敗",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-081",
+      "title": "招待転送の処理失敗と結果未確認の混同",
+      "recordedPaths": [
+        "assets/js/app.js"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    },
+    {
+      "id": "I18N-082",
+      "title": "カレンダー検出結果の初期選択案内と実際の選択状態",
+      "recordedPaths": [
+        "internal/handler/user_calendar_discovery.go",
+        "internal/storage/calendar.go"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-083",
+      "title": "同期エラー詳細の翻訳経路の不統一",
+      "recordedPaths": [
+        "assets/js/app.js",
+        "internal/handler/calendar_worker.go",
+        "internal/views/calendar.go",
+        "internal/views/calendar.templ"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js",
+        "internal/handler/calendar_worker.go",
+        "internal/views/calendar.templ"
+      ]
+    },
+    {
+      "id": "I18N-084",
+      "title": "同期対象の保存結果と失敗通知の不一致",
+      "recordedPaths": [
+        "assets/js/app.js",
+        "internal/handler/calendar_source_sync.go"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    },
+    {
+      "id": "I18N-085",
+      "title": "予定作成時の読み取り権限を断定する案内",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-086",
+      "title": "カレンダー検出の対応予定表示と説明範囲",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-087",
+      "title": "カレンダーのインポート読取エラーとサイズ超過の混同",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-088",
+      "title": "カレンダーの同期対象外と状態変化のエラー共用",
+      "recordedPaths": [],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-089",
+      "title": "繰り返し予定転送の取得上限と失敗理由の不一致",
+      "recordedPaths": [
+        "internal/handler/calendar_forward.go"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-090",
+      "title": "Teamsリンクの確認不能条件と原文の不一致",
+      "recordedPaths": [
+        "internal/handler/calendar_create.go",
+        "internal/handler/calendar_update.go",
+        "internal/handler/user_calendar_create_handler.go"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-091",
+      "title": "Teams参加情報の除外が特定形式に依存",
+      "recordedPaths": [
+        "internal/calendar/meeting.go",
+        "internal/handler/calendar_create.go"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-092",
+      "title": "Teams置き換え成功通知と参加者通知の送信確認",
+      "recordedPaths": [
+        "assets/js/app.js"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    },
+    {
+      "id": "I18N-093",
+      "title": "返答の重複防止登録と送信済み表現",
+      "recordedPaths": [
+        "internal/storage/calendar_response.go"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-094",
+      "title": "予定の更新番号不正と新旧比較エラーの共用",
+      "recordedPaths": [
+        "internal/handler/calendar_invitation_import.go"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-095",
+      "title": "返答の選択とバージョン検証での案内共用",
+      "recordedPaths": [
+        "internal/handler/calendar_response.go"
+      ],
+      "directlyChangedPaths": []
+    },
+    {
+      "id": "I18N-096",
+      "title": "Teams会議準備データの破棄失敗を通知しない経路",
+      "recordedPaths": [
+        "assets/js/app.js",
+        "internal/handler/calendar_teams_draft.go"
+      ],
+      "directlyChangedPaths": [
+        "assets/js/app.js"
+      ]
+    }
+  ]
+}
