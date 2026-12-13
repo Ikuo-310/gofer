@@ -5724,7 +5724,7 @@
   "server.prefix.selected_contact_failed": "Could not use the selected contact: {detail}",
   "server.prefix.server_said": "The server said: {detail}",
   "server.prefix.teams_credentials_unconfirmed": "準備したTeams会議の認証情報を確認できませんでした：{detail}",
-  "server.prefix.teams_event_unconfirmed": "準備したTeams予定を確認できませんでした：{detail}",
+  "server.prefix.teams_event_unconfirmed": "準備したTeams会議を確認できませんでした：{detail}",
   "server.prefix.test_notification_failed": "Could not send the test notification: {detail}",
   "server.session.authenticator_app": "認証アプリ",
   "server.session.browser_on_platform": "{browser} on {platform}",
