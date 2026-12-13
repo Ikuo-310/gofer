@@ -1,0 +1,47 @@
+{
+  "translation": "8a790d156deeefaacf4e9be872f7d156ec77726d",
+  "research": "5d2be2cec8269a9f7f290fd3171459fa50d43063",
+  "target": "b64a1cd6f5340ea1586b54717d48029c63555cff",
+  "decisions": {
+    "reuse": 401,
+    "english_seed": 1232,
+    "retire": 73,
+    "moved": 4,
+    "reuse_with_usage_change": 13,
+    "context_needed": 3,
+    "retain_catalog_only": 7
+  },
+  "sameSourceDecisions": {
+    "reuse": 401,
+    "reuse_with_usage_change": 13,
+    "context_needed": 3,
+    "retain_catalog_only": 7
+  },
+  "scope": {
+    "A": 1769,
+    "B": 1226,
+    "C": 2859,
+    "D": 127,
+    "separate_review": 116
+  },
+  "projection": {
+    "original": 5992,
+    "retired": 75,
+    "moved_to_e": 27,
+    "reachability_pending": 3
+  },
+  "assignedKeys": 7227,
+  "actionableInAssignedKeys": 3177,
+  "p7eKeys": 1235,
+  "batches": 83,
+  "dictionaryKeys": 8785,
+  "status": {
+    "reviewed": 5580,
+    "untranslated": 3058,
+    "translated": 116,
+    "intentional_english": 28,
+    "context_needed": 3
+  },
+  "verifiedHashes": 11448,
+  "dictionarySha256": "83dbd62e9336d353b0971386ded6862197267f78c9262f750ec3987c79aa6b1f"
+}

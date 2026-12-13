@@ -1,0 +1,1063 @@
+{
+  "total": 424,
+  "groups": [
+    {
+      "id": 1,
+      "paths": "internal/views/admin_system_health.templ",
+      "keys": [
+        "about.field.built_with",
+        "about.field.commit",
+        "about.field.modified",
+        "about.field.release",
+        "about.version.development",
+        "about.version.title"
+      ],
+      "evidence": "System Health の版カードは About と同じ buildinfo.Info の各項目を表示。"
+    },
+    {
+      "id": 2,
+      "paths": "internal/views/admin_diagnostics_labels.templ",
+      "keys": [
+        "admin.accounts",
+        "admin.labels.accounts_detail",
+        "admin.labels.coverage",
+        "admin.labels.known",
+        "admin.labels.last_run",
+        "admin.labels.local_only",
+        "admin.labels.missing_provider",
+        "admin.labels.provider_backed",
+        "admin.labels.queue",
+        "admin.labels.queued",
+        "admin.labels.visible",
+        "admin.labels.with",
+        "admin.labels.without",
+        "admin.no_accounts"
+      ],
+      "evidence": "ラベル診断の詳細を利用者選択後に表示。既存の指標は引き続き status.Totals、最後の実行、キューとアカウント。"
+    },
+    {
+      "id": 3,
+      "paths": "internal/views/admin_diagnostics_labels.templ|internal/views/admin_users.templ",
+      "keys": [
+        "admin.accounts_count.one",
+        "admin.accounts_count.other"
+      ],
+      "evidence": "アカウント件数は依然 accounts_count にアカウント数を渡す。"
+    },
+    {
+      "id": 4,
+      "paths": "internal/views/admin_roles.templ",
+      "keys": [
+        "admin.administrators.count.one",
+        "admin.administrators.count.other",
+        "admin.users.you"
+      ],
+      "evidence": "Roles に管理者件数と現在の利用者の識別を共用。"
+    },
+    {
+      "id": 5,
+      "paths": "internal/handler/admin_policy_lists.go|internal/views/admin_mail_security.templ",
+      "keys": [
+        "admin.allowlist.add_domain",
+        "admin.allowlist.add_server",
+        "admin.allowlist.domains_empty",
+        "admin.allowlist.or",
+        "admin.allowlist.servers_empty"
+      ],
+      "evidence": "許可リストのドメイン・サーバー追加と空表示をポリシー編集へ移す。"
+    },
+    {
+      "id": 6,
+      "paths": "internal/views/admin_mail_security.templ",
+      "keys": [
+        "admin.allowlist.allow",
+        "admin.allowlist.remove_confirm",
+        "admin.allowlist.stop_allowing",
+        "admin.proxies.tab",
+        "admin.security.protocol",
+        "admin.security.revoke_action",
+        "admin.security.revoke_confirm"
+      ],
+      "evidence": "旧許可リスト画面の許可・解除・確認と例外のプロトコルを維持。参照消失は個別判定。"
+    },
+    {
+      "id": 7,
+      "paths": "internal/views/admin_mail_security.templ|internal/views/admin_policy_lists.templ",
+      "keys": [
+        "admin.allowlist.remove"
+      ],
+      "evidence": "新旧リストで同じエントリ削除ボタン。"
+    },
+    {
+      "id": 8,
+      "paths": "internal/views/admin_diagnostics_avatars.templ",
+      "keys": [
+        "admin.avatars.events_detail",
+        "admin.avatars.outcomes",
+        "admin.avatars.provider_activity",
+        "admin.avatars.provider_activity_detail",
+        "admin.avatars.run_title",
+        "admin.avatars.senders_detail",
+        "admin.avatars.source_mix",
+        "admin.avatars.source_mix_detail",
+        "admin.avatars.tab.senders"
+      ],
+      "evidence": "アバター診断の由来、結果、送信者、イベント、プロバイダーの既存指標をカードに移す。"
+    },
+    {
+      "id": 9,
+      "paths": "internal/views/admin_service_accounts.templ",
+      "keys": [
+        "admin.col.actions",
+        "admin.groups.description_label",
+        "admin.invite.username_help"
+      ],
+      "evidence": "操作・説明の汎用ラベルをサービスアカウントにも適用。名前の説明は個別判定。"
+    },
+    {
+      "id": 10,
+      "paths": "internal/views/admin_security_overview.templ",
+      "keys": [
+        "admin.col.actor",
+        "admin.col.client",
+        "admin.col.event",
+        "admin.col.time",
+        "admin.overview.recent_locked"
+      ],
+      "evidence": "Security Overview のイベント列とロック状態に共用。"
+    },
+    {
+      "id": 11,
+      "paths": "internal/views/admin_users.templ",
+      "keys": [
+        "admin.col.role",
+        "admin.col.user_id",
+        "admin.mfa.preview_passkey_alone",
+        "admin.mfa.preview_passkey_code",
+        "admin.mfa.preview_title",
+        "admin.users.stat.admins",
+        "admin.users.summary"
+      ],
+      "evidence": "利用者一覧と認証確認UIの列・パスキー条件を維持。参照消失は個別判定。"
+    },
+    {
+      "id": 12,
+      "paths": "internal/views/admin_security_overview.templ|internal/views/admin_service_accounts.templ",
+      "keys": [
+        "admin.col.status"
+      ],
+      "evidence": "一覧の汎用状態列として共用。"
+    },
+    {
+      "id": 13,
+      "paths": "internal/views/admin_diagnostics_contacts.templ",
+      "keys": [
+        "admin.contacts.account_sync",
+        "admin.contacts.account_sync_detail",
+        "admin.contacts.events_detail",
+        "admin.contacts.no_sync",
+        "admin.contacts.recent_events.one",
+        "admin.contacts.recent_events.other",
+        "admin.contacts.registry",
+        "admin.contacts.run_title",
+        "admin.raw_json"
+      ],
+      "evidence": "連絡先同期・イベント・レジストリ・JSON状態APIをセクション化。件数はイベント数。"
+    },
+    {
+      "id": 14,
+      "paths": "internal/views/admin_policy_pages.templ",
+      "keys": [
+        "admin.group.added_by",
+        "admin.group.candidates_more",
+        "admin.group.changed",
+        "admin.group.delete_description",
+        "admin.group.select_all",
+        "admin.group.select_person",
+        "admin.group.settings",
+        "admin.groups.member_count.one",
+        "admin.groups.member_count.other",
+        "admin.users.search"
+      ],
+      "evidence": "ポリシー割当でグループ・利用者選択のラベルを共用。member_count は人数。"
+    },
+    {
+      "id": 15,
+      "paths": "internal/views/admin_policy_pages.templ|internal/views/admin_service_accounts.templ",
+      "keys": [
+        "admin.group.created",
+        "admin.group.details"
+      ],
+      "evidence": "作成日時と汎用詳細をポリシー・サービスアカウントにも使用。詳細の対象差は個別判定。"
+    },
+    {
+      "id": 16,
+      "paths": "internal/views/admin_groups.templ",
+      "keys": [
+        "admin.group.delete_note",
+        "admin.groups.description_help"
+      ],
+      "evidence": "削除の注記と説明欄の補助を新フォームへ移す。"
+    },
+    {
+      "id": 17,
+      "paths": "internal/handler/admin_api_groups.go|internal/handler/admin_policy_pages.go",
+      "keys": [
+        "admin.groups.error.description_invalid",
+        "admin.groups.error.name_invalid"
+      ],
+      "evidence": "グループ名と説明の入力エラーを管理APIと画面で共用。"
+    },
+    {
+      "id": 18,
+      "paths": "internal/handler/admin_policy_options.go|internal/handler/admin_policy_pages.go",
+      "keys": [
+        "admin.groups.error.failed"
+      ],
+      "evidence": "グループの処理失敗をポリシーの候補解決でも表示。"
+    },
+    {
+      "id": 19,
+      "paths": "internal/handler/admin_api_groups.go",
+      "keys": [
+        "admin.groups.error.name_taken"
+      ],
+      "evidence": "グループ名の重複を管理APIでも表示。"
+    },
+    {
+      "id": 20,
+      "paths": "internal/handler/admin_policy_pages.go",
+      "keys": [
+        "admin.groups.error.nobody",
+        "admin.groups.error.too_many.one",
+        "admin.groups.error.too_many.other",
+        "admin.mfa.option_totp_help",
+        "server.error.invalid_form",
+        "settings.appearance.classic",
+        "settings.appearance.classic_description",
+        "settings.appearance.express",
+        "settings.appearance.express_description",
+        "settings.appearance.minimal",
+        "settings.appearance.minimal_description",
+        "settings.appearance.mode.dark",
+        "settings.appearance.mode.light"
+      ],
+      "evidence": "既存の外観の選択肢と認証補助、グループ入力と人数制限の文言をポリシーに再利用。"
+    },
+    {
+      "id": 21,
+      "paths": "internal/views/admin_nav.go",
+      "keys": [
+        "admin.nav.activity_short",
+        "admin.nav.administrators",
+        "admin.nav.avatars",
+        "admin.nav.avatars_short",
+        "admin.nav.contacts",
+        "admin.nav.groups",
+        "admin.nav.labels",
+        "admin.nav.operations_short",
+        "admin.nav.overview",
+        "admin.nav.users"
+      ],
+      "evidence": "ナビゲーション再構成後も同じ画面名またはその短縮名。"
+    },
+    {
+      "id": 22,
+      "paths": "internal/views/admin_diagnostics_operations.templ|internal/views/admin_nav.go",
+      "keys": [
+        "admin.nav.operations"
+      ],
+      "evidence": "Operations のメニュー・見出しで同じ画面名を共用。"
+    },
+    {
+      "id": 23,
+      "paths": "internal/views/admin_nav.go|internal/views/admin_sign_in_policy.templ|internal/views/admin_sign_in_setup.templ",
+      "keys": [
+        "admin.nav.sign_in"
+      ],
+      "evidence": "サインイン設定の画面名を新旧のナビゲーションで利用。"
+    },
+    {
+      "id": 24,
+      "paths": "internal/views/admin_diagnostics_operations.templ",
+      "keys": [
+        "admin.ops.attention",
+        "admin.ops.avg_connect",
+        "admin.ops.avg_queue",
+        "admin.ops.avg_total",
+        "admin.ops.avg_transaction",
+        "admin.ops.by_account",
+        "admin.ops.by_origin",
+        "admin.ops.by_origin_detail",
+        "admin.ops.by_origin_empty",
+        "admin.ops.by_type",
+        "admin.ops.card.connections",
+        "admin.ops.card.copy_active",
+        "admin.ops.card.copy_ambiguous",
+        "admin.ops.card.copy_failed",
+        "admin.ops.card.messages",
+        "admin.ops.card.out_active",
+        "admin.ops.card.out_ambiguous",
+        "admin.ops.card.out_failed",
+        "admin.ops.card.smtp_ambiguous",
+        "admin.ops.card.smtp_attempts",
+        "admin.ops.card.smtp_failed",
+        "admin.ops.card.smtp_successes",
+        "admin.ops.description",
+        "admin.ops.drafts_state",
+        "admin.ops.folder_counts",
+        "admin.ops.folder_sync",
+        "admin.ops.idle_counts",
+        "admin.ops.labels_drafts",
+        "admin.ops.labels_drafts_empty",
+        "admin.ops.labels_state",
+        "admin.ops.last_run",
+        "admin.ops.mailbox_health",
+        "admin.ops.mutations",
+        "admin.ops.mutations_empty",
+        "admin.ops.need_attention.one",
+        "admin.ops.need_attention.other",
+        "admin.ops.next_retry",
+        "admin.ops.none",
+        "admin.ops.oldest",
+        "admin.ops.parked",
+        "admin.ops.parked_count.one",
+        "admin.ops.parked_count.other",
+        "admin.ops.pruned.drafts",
+        "admin.ops.pruned.folders",
+        "admin.ops.pruned.labels",
+        "admin.ops.pruned.mutations",
+        "admin.ops.pruned.orphans",
+        "admin.ops.pruned.sends",
+        "admin.ops.pruned.threads",
+        "admin.ops.queue",
+        "admin.ops.queue_detail",
+        "admin.ops.retained",
+        "admin.ops.retention",
+        "admin.ops.retention_detail",
+        "admin.ops.smtp",
+        "admin.ops.smtp_detail",
+        "admin.ops.smtp_lifetime",
+        "admin.security.total"
+      ],
+      "evidence": "診断を Detail・Retention・SMTP に抽出し既存項目と引数を維持。Everyone の別集計と汎用件数は個別判定。"
+    },
+    {
+      "id": 25,
+      "paths": "internal/views/admin_diagnostics_contacts.templ|internal/views/admin_jobs.templ|internal/views/admin_users_bulk.templ",
+      "keys": [
+        "admin.progress"
+      ],
+      "evidence": "連絡先、グループ操作、管理ジョブで汎用の進捗表示。"
+    },
+    {
+      "id": 26,
+      "paths": "internal/views/admin_policy_lists.templ",
+      "keys": [
+        "admin.proxies.default_badge",
+        "admin.security.host",
+        "admin.security.port"
+      ],
+      "evidence": "既定プロキシ、ホスト、ポートのラベルをポリシーリストで共用。"
+    },
+    {
+      "id": 27,
+      "paths": "internal/views/outbound_proxies.templ",
+      "keys": [
+        "admin.proxies.delete",
+        "admin.proxies.delete_confirm"
+      ],
+      "evidence": "同じプロキシの削除ボタンと確認。"
+    },
+    {
+      "id": 28,
+      "paths": "internal/handler/admin_policy_lists.go|internal/handler/admin_proxies.go",
+      "keys": [
+        "admin.proxies.not_found"
+      ],
+      "evidence": "プロキシの参照先が見つからない場合に共用。"
+    },
+    {
+      "id": 29,
+      "paths": "internal/handler/admin_policies.go|internal/handler/admin_proxies.go",
+      "keys": [
+        "admin.proxies.policy_failed",
+        "admin.proxies.policy_off",
+        "admin.proxies.policy_on"
+      ],
+      "evidence": "既定ポリシーに移ったプロキシ追加可否の更新結果・失敗。"
+    },
+    {
+      "id": 30,
+      "paths": "internal/handler/admin_policy_pages.go|internal/views/admin_policies.templ",
+      "keys": [
+        "admin.proxies.policy_off_detail",
+        "admin.proxies.policy_on_detail"
+      ],
+      "evidence": "プロキシ追加可否の説明をポリシー編集へ移す。"
+    },
+    {
+      "id": 31,
+      "paths": "internal/views/admin_activity.templ",
+      "keys": [
+        "admin.retention.note"
+      ],
+      "evidence": "保持期間の注記はActivityに移っても保持設定に付く。"
+    },
+    {
+      "id": 32,
+      "paths": "internal/views/admin_diagnostics_avatars.templ|internal/views/admin_diagnostics_contacts.templ",
+      "keys": [
+        "admin.run_status",
+        "admin.tab.events"
+      ],
+      "evidence": "診断の実行状態とイベントを共通名称で表示。"
+    },
+    {
+      "id": 33,
+      "paths": "internal/views/admin_diagnostics.templ",
+      "keys": [
+        "admin.scope.label"
+      ],
+      "evidence": "診断UIの共通化後も利用者の対象選択ラベル。"
+    },
+    {
+      "id": 34,
+      "paths": "internal/handler/admin_policy_lists.go",
+      "keys": [
+        "admin.security.http_confirm",
+        "admin.security.http_confirm_action",
+        "admin.security.plaintext_confirm",
+        "admin.security.plaintext_confirm_action",
+        "admin.security.private_confirm",
+        "admin.security.private_confirm_action"
+      ],
+      "evidence": "ポリシー編集でもHTTP・平文・プライベート接続の例外確認。"
+    },
+    {
+      "id": 35,
+      "paths": "internal/handler/admin_policies.go|internal/views/admin_sign_in_policy.templ",
+      "keys": [
+        "admin.sign_in.two_factor.administrators",
+        "admin.sign_in.two_factor.everyone"
+      ],
+      "evidence": "既定MFA行の適用対象の選択肢。"
+    },
+    {
+      "id": 36,
+      "paths": "internal/views/admin_policies.templ|internal/views/admin_sign_in_policy.templ",
+      "keys": [
+        "admin.sign_in.two_factor.administrators_only",
+        "admin.sign_in.two_factor.off_detail",
+        "admin.sign_in.two_factor.on_detail",
+        "admin.sign_in.two_factor.preview_all_ready",
+        "admin.sign_in.two_factor.preview_no_sessions",
+        "admin.sign_in.two_factor.preview_passkey_note",
+        "admin.sign_in.two_factor.preview_sessions.one",
+        "admin.sign_in.two_factor.preview_sessions.other",
+        "admin.sign_in.two_factor.preview_without_app.one",
+        "admin.sign_in.two_factor.preview_without_app.other",
+        "admin.sign_in.two_factor.require_everyone"
+      ],
+      "evidence": "MFA確認をポリシーへ移す。WithoutAppTotal と SessionsToEnd の件数を表示。"
+    },
+    {
+      "id": 37,
+      "paths": "internal/views/admin_policies.templ|internal/views/admin_policy_impact.templ|internal/views/admin_sign_in_methods.templ|internal/views/admin_sign_in_policy.templ",
+      "keys": [
+        "admin.sign_in.two_factor.preview_more.one",
+        "admin.sign_in.two_factor.preview_more.other"
+      ],
+      "evidence": "確認ダイアログの省略数としての共用。指し先の確認を個別判定に記録。"
+    },
+    {
+      "id": 38,
+      "paths": "internal/handler/admin_user_mailboxes.go",
+      "keys": [
+        "admin.user.proxy_default"
+      ],
+      "evidence": "ポリシー由来になっても既定プロキシの説明。"
+    },
+    {
+      "id": 39,
+      "paths": "dynamic-prefix-only",
+      "keys": [
+        "admin.users.bulk.action.add-to-group",
+        "admin.users.bulk.action.clear-mfa",
+        "admin.users.bulk.action.disable",
+        "admin.users.bulk.action.enable",
+        "admin.users.bulk.action.remove-from-group",
+        "admin.users.bulk.action.require-mfa",
+        "admin.users.bulk.action.require-password-change",
+        "admin.users.bulk.action.sign-out",
+        "admin.users.bulk.button.add-to-group.one",
+        "admin.users.bulk.button.add-to-group.other",
+        "admin.users.bulk.button.clear-mfa.one",
+        "admin.users.bulk.button.clear-mfa.other",
+        "admin.users.bulk.button.disable.one",
+        "admin.users.bulk.button.disable.other",
+        "admin.users.bulk.button.enable.one",
+        "admin.users.bulk.button.enable.other",
+        "admin.users.bulk.button.remove-from-group.one",
+        "admin.users.bulk.button.remove-from-group.other",
+        "admin.users.bulk.button.require-mfa.one",
+        "admin.users.bulk.button.require-mfa.other",
+        "admin.users.bulk.button.require-password-change.one",
+        "admin.users.bulk.button.require-password-change.other",
+        "admin.users.bulk.button.sign-out.one",
+        "admin.users.bulk.button.sign-out.other",
+        "js.mail.missing_folder.archive",
+        "js.mail.missing_folder.choose_archive",
+        "js.mail.missing_folder.choose_drafts",
+        "js.mail.missing_folder.choose_junk",
+        "js.mail.missing_folder.choose_sent",
+        "js.mail.missing_folder.choose_trash",
+        "js.mail.missing_folder.drafts",
+        "js.mail.missing_folder.junk",
+        "js.mail.missing_folder.sent",
+        "js.mail.missing_folder.trash",
+        "settings.operations.action.archive",
+        "settings.operations.action.delete",
+        "settings.operations.action.empty_folder",
+        "settings.operations.action.label_add",
+        "settings.operations.action.label_remove",
+        "settings.operations.action.mark_folder_read",
+        "settings.operations.action.mark_read",
+        "settings.operations.action.mark_unread",
+        "settings.operations.action.move",
+        "settings.operations.action.not_spam",
+        "settings.operations.action.spam",
+        "settings.operations.action.star",
+        "settings.operations.action.unarchive",
+        "settings.operations.action.unstar"
+      ],
+      "evidence": "一括操作の action と件数を引き継ぐ。既知のフォルダーロールは共有用説明を分岐し選択ラベルを共用。操作診断は引き続き item.Kind。"
+    },
+    {
+      "id": 40,
+      "paths": "internal/views/admin_users_bulk.templ",
+      "keys": [
+        "admin.users.bulk.left_out"
+      ],
+      "evidence": "一括操作の対象外通知を新しい表示位置へ移す。"
+    },
+    {
+      "id": 41,
+      "paths": "internal/handler/admin_users_bulk_job.go|internal/views/admin_users_bulk.templ",
+      "keys": [
+        "admin.users.bulk.nothing"
+      ],
+      "evidence": "一括操作の対象がないエラーをジョブにも使用。"
+    },
+    {
+      "id": 42,
+      "paths": "internal/handler/admin.go|internal/handler/admin_mail_allowlist.go|internal/handler/admin_policies.go",
+      "keys": [
+        "auth.admin.access_lost"
+      ],
+      "evidence": "管理処理でアクセス権を失った場合の通知。"
+    },
+    {
+      "id": 43,
+      "paths": "internal/handler/admin.go",
+      "keys": [
+        "auth.admin.exception.confirm_risk",
+        "auth.admin.exception.http_failed",
+        "auth.admin.exception.plaintext_added",
+        "auth.admin.exception.plaintext_failed",
+        "auth.admin.exception.private_added",
+        "auth.admin.exception.private_failed",
+        "auth.admin.exception.revoke_failed",
+        "auth.admin.exception.revoked",
+        "auth.admin.verify_failed",
+        "server.error.failed_to_load_mail_security_exceptions"
+      ],
+      "evidence": "例外のリスク確認、接続先、追加・取消結果を同種の操作で使用。消失は個別判定。"
+    },
+    {
+      "id": 44,
+      "paths": "internal/handler/admin.go|internal/handler/admin_policy_lists.go",
+      "keys": [
+        "auth.admin.exception.domain_invalid",
+        "auth.admin.exception.http_added",
+        "auth.admin.exception.plaintext_invalid",
+        "auth.admin.exception.private_invalid"
+      ],
+      "evidence": "例外の入力検証と追加結果を新しいポリシー側に移す。"
+    },
+    {
+      "id": 45,
+      "paths": "internal/handler/admin.go|internal/handler/admin_mail_allowlist.go|internal/handler/admin_policies.go|internal/handler/admin_policy_options.go|internal/handler/admin_proxies.go|internal/handler/admin_security_events.go",
+      "keys": [
+        "auth.admin.form_invalid"
+      ],
+      "evidence": "管理設定の不正フォームに汎用通知を共用。"
+    },
+    {
+      "id": 46,
+      "paths": "internal/handler/admin_security_events.go",
+      "keys": [
+        "auth.admin.retention.changed.one",
+        "auth.admin.retention.changed.other",
+        "auth.admin.retention.invalid",
+        "auth.admin.retention.unchanged.one",
+        "auth.admin.retention.unchanged.other",
+        "server.error.failed_to_load_administrator_security_activity",
+        "server.error.failed_to_update_security_activity_retention",
+        "server.error.managed_authentication_is_required"
+      ],
+      "evidence": "履歴保持日数の変更・未変更の件数と入力／取得失敗を維持。"
+    },
+    {
+      "id": 47,
+      "paths": "internal/handler/admin_policies.go|internal/handler/admin_sign_in.go",
+      "keys": [
+        "auth.admin.sign_in.change_failed",
+        "auth.admin.sign_in.request_invalid",
+        "auth.admin.sign_in.required_administrators",
+        "auth.admin.sign_in.required_everyone.one",
+        "auth.admin.sign_in.required_everyone.other",
+        "auth.admin.sign_in.unchanged",
+        "auth.admin.verify.instance_policy"
+      ],
+      "evidence": "既定MFAの更新をポリシー側へ移す。required_everyone の count は取り消しセッション数。"
+    },
+    {
+      "id": 48,
+      "paths": "internal/handler/admin_users.go",
+      "keys": [
+        "auth.admin.users.delete_started",
+        "auth.admin.users.invitation_fix"
+      ],
+      "evidence": "利用者削除開始と招待の修正に関する通知。"
+    },
+    {
+      "id": 49,
+      "paths": "internal/handler/admin_administrators.go",
+      "keys": [
+        "auth.admin.users.user_unavailable"
+      ],
+      "evidence": "対象利用者が利用できない場合の汎用エラー。"
+    },
+    {
+      "id": 50,
+      "paths": "internal/handler/admin_mail_allowlist.go|internal/handler/admin_policy_lists.go",
+      "keys": [
+        "auth.allowlist.choose_provider",
+        "auth.allowlist.domain_added",
+        "auth.allowlist.domain_invalid",
+        "auth.allowlist.provider_allowed",
+        "auth.allowlist.provider_blocked",
+        "auth.allowlist.removed",
+        "auth.allowlist.server_added",
+        "auth.allowlist.server_invalid"
+      ],
+      "evidence": "プロバイダー、ドメイン、サーバーの許可リストをポリシーへ移す。値と追加・削除は同じ。"
+    },
+    {
+      "id": 51,
+      "paths": "internal/handler/credential_reset_passkey.go|internal/handler/credential_reset_providers.go",
+      "keys": [
+        "auth.enrollment.unavailable",
+        "auth.reset.token_invalid"
+      ],
+      "evidence": "パスキー・外部認証の登録不可と無効トークンのエラーを共用。"
+    },
+    {
+      "id": 52,
+      "paths": "internal/handler/required_password_change.go",
+      "keys": [
+        "auth.password.change_unavailable"
+      ],
+      "evidence": "必須パスワード変更の利用不可案内。"
+    },
+    {
+      "id": 53,
+      "paths": "internal/views/admin_administrators.templ|internal/views/admin_jobs.templ|internal/views/admin_policies.templ|internal/views/admin_policy_impact.templ|internal/views/admin_policy_pages.templ|internal/views/admin_service_accounts.templ|internal/views/admin_sign_in_methods.templ|internal/views/admin_sign_in_policy.templ|internal/views/admin_target_policies.templ|internal/views/admin_two_factor_confirm.templ|internal/views/admin_users_bulk.templ|internal/views/token_dialogs.templ",
+      "keys": [
+        "common.cancel"
+      ],
+      "evidence": "各管理ダイアログで同じ取消ボタン。"
+    },
+    {
+      "id": 54,
+      "paths": "internal/views/admin_policy_lists.templ|internal/views/admin_policy_pages.templ",
+      "keys": [
+        "common.close"
+      ],
+      "evidence": "設定リスト・ダイアログに同じ閉じる操作。"
+    },
+    {
+      "id": 55,
+      "paths": "internal/views/shared_mailbox_choices.templ",
+      "keys": [
+        "common.done",
+        "settings.account.folder_roles"
+      ],
+      "evidence": "共有メールボックスでも完了操作とフォルダー役割の設定を表示。"
+    },
+    {
+      "id": 56,
+      "paths": "internal/views/admin_policies.templ|internal/views/admin_policy_pages.templ",
+      "keys": [
+        "common.save"
+      ],
+      "evidence": "ポリシー画面で汎用の保存操作。"
+    },
+    {
+      "id": 57,
+      "paths": "internal/views/dav_account.templ",
+      "keys": [
+        "dav.add_account"
+      ],
+      "evidence": "DAVのアカウント追加操作。"
+    },
+    {
+      "id": 58,
+      "paths": "internal/httpguard/middleware.go",
+      "keys": [
+        "httpguard.cross_origin"
+      ],
+      "evidence": "クロスオリジン拒否時のエラー。"
+    },
+    {
+      "id": 59,
+      "paths": "assets/js/app.js",
+      "keys": [
+        "js.common.please_try_again",
+        "js.compose.image.inline",
+        "js.compose.link.confirm",
+        "js.compose.link.edit_title",
+        "js.compose.link.label",
+        "js.compose.link.placeholder",
+        "js.compose.link.remove",
+        "js.compose.link.save",
+        "js.compose.link.text_label",
+        "js.compose.link.title",
+        "js.compose.plain.cancel",
+        "js.compose.plain.confirm",
+        "js.compose.plain.message",
+        "js.compose.plain.title",
+        "js.compose.sent_not_saved",
+        "js.folders.delete_in_trash",
+        "js.folders.delete_no_trash",
+        "js.mail.archive.failed",
+        "js.mail.this_folder"
+      ],
+      "evidence": "リンク操作をMarkdownにも共用。削除は共有用接尾辞を分離。メール単体のアーカイブ失敗表示を維持。用途差と参照消失は個別判定。"
+    },
+    {
+      "id": 60,
+      "paths": "assets/js/app.js|assets/js/virtual-scroll.js",
+      "keys": [
+        "js.mail.column.attachment",
+        "js.mail.column.date",
+        "js.mail.column.from",
+        "js.mail.column.subject",
+        "js.mail.column.thread",
+        "js.mail.column.to"
+      ],
+      "evidence": "仮想スクロールへの移動後も同じメール列のラベル。"
+    },
+    {
+      "id": 61,
+      "paths": "internal/views/mailview.templ",
+      "keys": [
+        "mail.actions.download",
+        "mail.actions.labels",
+        "mail.actions.more_label",
+        "mail.actions.move",
+        "mail.actions.not_spam",
+        "mail.actions.report_spam",
+        "mail.draft.continue",
+        "mail.draft.discard",
+        "mail.field.cc",
+        "mail.field.to",
+        "mail.move.title",
+        "mail.move.title_thread",
+        "mail.thread.more.one",
+        "mail.thread.more.other",
+        "mail.thread.not_spam",
+        "mail.thread.spam",
+        "mail.thread.to",
+        "shortcuts.forward",
+        "shortcuts.reply"
+      ],
+      "evidence": "メッセージ操作と受信者欄の再配置。対象や受信者数の変化は個別判定。"
+    },
+    {
+      "id": 62,
+      "paths": "internal/views/helpers.go|internal/views/maillist.templ",
+      "keys": [
+        "mail.actions.unstar"
+      ],
+      "evidence": "スター解除をヘルパーと一覧で共用。"
+    },
+    {
+      "id": 63,
+      "paths": "internal/views/maillist.templ",
+      "keys": [
+        "mail.column.attachment",
+        "mail.column.date",
+        "mail.column.from",
+        "mail.column.subject",
+        "mail.column.thread",
+        "mail.column.to",
+        "mail.filters.title"
+      ],
+      "evidence": "一覧列の項目とフィルター見出しを維持。"
+    },
+    {
+      "id": 64,
+      "paths": "internal/views/sidebar_shared.templ",
+      "keys": [
+        "mail.folder.toggle"
+      ],
+      "evidence": "共有サイドバーでも heading を folder 引数に渡して折りたたみを表示。"
+    },
+    {
+      "id": 65,
+      "paths": "internal/views/password_security.templ",
+      "keys": [
+        "own_proxies.title",
+        "security.passkeys.extra_totp_locked",
+        "security.passkeys.extra_totp_passkey_counts",
+        "security.sessions.revoke_others",
+        "security.sessions.revoke_others_confirm"
+      ],
+      "evidence": "セキュリティ設定の再配置。セッション取消の対象拡大は個別判定。"
+    },
+    {
+      "id": 66,
+      "paths": "internal/views/enrollment_redemption.templ",
+      "keys": [
+        "security.passkeys.noscript",
+        "signin.back",
+        "signin.or",
+        "signin.redeem.description"
+      ],
+      "evidence": "認証登録後の戻る操作・選択区切り・パスキーのJS要件を共用。説明範囲は個別判定。"
+    },
+    {
+      "id": 67,
+      "paths": "internal/views/mcp_oauth.templ|internal/views/settings_mcp.templ",
+      "keys": [
+        "security.verify.title"
+      ],
+      "evidence": "MCP設定・認可でも本人確認の汎用見出し。"
+    },
+    {
+      "id": 68,
+      "paths": "internal/handler/admin_administrators.go|internal/handler/admin_jobs.go|internal/handler/admin_policies.go|internal/handler/admin_policy_options.go|internal/handler/admin_policy_pages.go|internal/handler/admin_roles.go|internal/handler/admin_security_events.go|internal/handler/admin_security_overview.go|internal/handler/admin_service_accounts.go|internal/handler/admin_sign_in.go|internal/handler/handler.go",
+      "keys": [
+        "server.error.admin_access_required"
+      ],
+      "evidence": "追加の管理ハンドラーにも管理者権限必須のエラー。"
+    },
+    {
+      "id": 69,
+      "paths": "internal/handler/admin_administrators.go|internal/handler/admin_overview.go|internal/handler/admin_roles.go|internal/handler/admin_users.go",
+      "keys": [
+        "server.error.failed_to_load_administrator_users"
+      ],
+      "evidence": "Roles の読込にも共用。取得対象の違いは個別判定。"
+    },
+    {
+      "id": 70,
+      "paths": "internal/handler/admin_groups.go",
+      "keys": [
+        "server.error.failed_to_load_groups"
+      ],
+      "evidence": "同じ管理グループ読込失敗。"
+    },
+    {
+      "id": 71,
+      "paths": "internal/handler/handler.go",
+      "keys": [
+        "server.error.failed_to_load_security_settings",
+        "server.error.this_account_has_no_archive_folder",
+        "server.error.this_account_has_no_trash_folder"
+      ],
+      "evidence": "汎用セキュリティ設定ロード失敗と、通常アカウントのアーカイブ・ゴミ箱不在。共有側は専用エラーへ分岐。"
+    },
+    {
+      "id": 72,
+      "paths": "internal/handler/admin_sign_in.go",
+      "keys": [
+        "server.error.failed_to_load_sign_in_policy",
+        "server.error.failed_to_verify_administrator_session"
+      ],
+      "evidence": "サインイン設定の読込と管理セッションの再検証のエラー。"
+    },
+    {
+      "id": 73,
+      "paths": "internal/handler/mcp_oauth.go|internal/handler/mcp_settings.go|internal/handler/shared_identities.go|internal/handler/shared_mailbox_choices.go",
+      "keys": [
+        "server.error.invalid_form_data"
+      ],
+      "evidence": "MCP・共有メールボックスの新フォームにも不正データの汎用エラー。"
+    },
+    {
+      "id": 74,
+      "paths": "internal/handler/calendar_subscription.go|internal/handler/handler.go|internal/handler/sync_interval.go|internal/handler/translation.go",
+      "keys": [
+        "server.error.settings_unavailable"
+      ],
+      "evidence": "購読・翻訳・同期間隔の設定利用不可を共用。"
+    },
+    {
+      "id": 75,
+      "paths": "internal/views/settings.templ",
+      "keys": [
+        "settings.account.reconnect",
+        "settings.compose.format.html",
+        "settings.compose.format.plain",
+        "settings.outlook_push.legend",
+        "settings.outlook_push.managed_off",
+        "settings.outlook_push.off",
+        "settings.outlook_push.webhooks",
+        "settings.outlook_push.webhooks_description",
+        "settings.sync.polling"
+      ],
+      "evidence": "HTML／プレーン、再接続、Outlook Webhookの選択。同期ポーリングの説明範囲は個別判定。"
+    },
+    {
+      "id": 76,
+      "paths": "internal/policy/regional.go",
+      "keys": [
+        "settings.regional.date_format.title",
+        "settings.regional.language.title",
+        "settings.regional.time_format.title",
+        "settings.regional.week_start.title"
+      ],
+      "evidence": "同じ地域設定の項目名を管理ポリシーでも共用。"
+    },
+    {
+      "id": 77,
+      "paths": "internal/handler/admin_policies.go",
+      "keys": [
+        "settings.section.accounts.title",
+        "settings.section.advanced.title",
+        "settings.section.appearance.title",
+        "settings.section.compose-display.title",
+        "settings.section.export-import.title",
+        "settings.section.regional.title",
+        "settings.section.security.title",
+        "settings.section.sync.title"
+      ],
+      "evidence": "利用者設定の分類見出しをポリシーの同じカテゴリに使う。"
+    },
+    {
+      "id": 78,
+      "paths": "internal/handler/sync_interval.go|internal/views/settings.templ",
+      "keys": [
+        "settings.sync.minutes.one",
+        "settings.sync.minutes.other"
+      ],
+      "evidence": "同期間隔の分表示を最短間隔エラーにも使用。単位と件数引数は維持。"
+    },
+    {
+      "id": 79,
+      "paths": "internal/views/branding.templ|internal/views/login.templ",
+      "keys": [
+        "signin.tagline"
+      ],
+      "evidence": "ブランド画面でログインの同じタグラインを共用。"
+    },
+    {
+      "id": 80,
+      "paths": "internal/views/export_import_tab.templ",
+      "keys": [
+        "transfer.export_button",
+        "transfer.import_button",
+        "transfer.mail.export",
+        "transfer.mail.export_detail",
+        "transfer.mail.import",
+        "transfer.mail.import_detail",
+        "transfer.mail.transfer",
+        "transfer.mail.transfer_button",
+        "transfer.mail.transfer_detail",
+        "transfer.profile.export",
+        "transfer.profile.export_detail",
+        "transfer.profile.import",
+        "transfer.profile.import_detail"
+      ],
+      "evidence": "エクスポート・インポートに表示許可条件が付くが操作名と説明対象を維持。"
+    },
+    {
+      "id": 81,
+      "paths": "internal/views/mail_import.templ|internal/views/mail_transfer.templ",
+      "keys": [
+        "transfer.status.canceled_after"
+      ],
+      "evidence": "転送と取り込みで中止前に処理した件数を total に渡す。"
+    }
+  ],
+  "exceptions": {
+    "admin.ops.retained": {
+      "decision": "context_needed",
+      "english": true,
+      "reason": "旧詳細は status.Total。全利用者カードは Pending+Failed で、「保持中の処理記録」が指す集合と差がある。"
+    },
+    "admin.ops.attention": {
+      "decision": "reuse_with_usage_change",
+      "reason": "全利用者カードでは MailOpsFailed、個別では ActionRequired。既存訳「対応が必要」は内訳を断定しない。"
+    },
+    "admin.security.total": {
+      "decision": "reuse_with_usage_change",
+      "reason": "メール処理診断でも count の汎用合計として共用。"
+    },
+    "admin.invite.username_help": {
+      "decision": "reuse_with_usage_change",
+      "reason": "サービスアカウント名でも共用。既存訳はユーザー名と限定せず、文字種と長さのみを示す。"
+    },
+    "admin.group.details": {
+      "decision": "reuse_with_usage_change",
+      "reason": "ポリシーの変更詳細でも「詳細」の汎用見出しとして適用可能。"
+    },
+    "js.compose.image.inline": {
+      "decision": "reuse_with_usage_change",
+      "reason": "Markdown 画像の既定代替文にも利用可。既存訳は画像種別のみを示す。"
+    },
+    "mail.move.title": {
+      "decision": "reuse_with_usage_change",
+      "reason": "新版では単体用。既存訳は単体に使える。"
+    },
+    "mail.move.title_thread": {
+      "decision": "reuse_with_usage_change",
+      "reason": "新版では会話用に分岐。旧原文も会話用で訳の対象を維持。"
+    },
+    "mail.thread.more.one": {
+      "decision": "reuse_with_usage_change",
+      "reason": "contacts-1 は省略された受信者人数。既存訳「他…人」の単位に合う。"
+    },
+    "mail.thread.more.other": {
+      "decision": "reuse_with_usage_change",
+      "reason": "contacts-1 は省略された受信者人数。既存訳「他…人」の単位に合う。"
+    },
+    "security.sessions.revoke_others_confirm": {
+      "decision": "context_needed",
+      "reason": "AIアクセストークン・アプリも失効する新版の案内と合わせて判断する。"
+    },
+    "signin.redeem.description": {
+      "decision": "reuse_with_usage_change",
+      "reason": "外部アカウント・パスキーにもトークン引換が拡張。既存訳はトークンと一回制約だけを説明。"
+    },
+    "server.error.failed_to_load_administrator_users": {
+      "decision": "context_needed",
+      "reason": "Rolesの取得失敗にも共用され、旧訳の「ユーザー情報」だけでは対象を表せない。修正案を独立確認する。"
+    },
+    "settings.sync.polling": {
+      "decision": "reuse_with_usage_change",
+      "reason": "同期画面再編後も interval を minutes として表示。訳は定期確認と分だけを表す。"
+    },
+    "settings.sync.minutes.one": {
+      "decision": "reuse_with_usage_change",
+      "reason": "新しい埋め込み先でも分単位の期間。「{count}分」はそのまま挿入可。"
+    },
+    "settings.sync.minutes.other": {
+      "decision": "reuse_with_usage_change",
+      "reason": "新しい埋め込み先でも分単位の期間。「{count}分」はそのまま挿入可。"
+    }
+  }
+}
