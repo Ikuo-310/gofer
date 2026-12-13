@@ -118,7 +118,8 @@ function feature(key) {
   return parts.length > 1 ? parts[0] : 'server'
 }
 const e = [...transitions.values()].filter(r => ['english_seed','context_needed'].includes(r.decision))
-const batches = []
+// Reproduce the assignments published in the original migration evidence.
+const initialBatches = []
 for (const [area, records] of Object.entries(by(e, r => feature(r.key))).sort(([a],[b]) => a.localeCompare(b, 'en'))) {
   // Keep identical strings in the same feature adjacent for review. The ledger
   // also preserves cross-feature matches, where reuse requires separate context.
@@ -132,14 +133,76 @@ for (const [area, records] of Object.entries(by(e, r => feature(r.key))).sort(([
   let batch
   for (const component of components) {
     if (!batch || batch.groups.flatMap(g => g.keys).length + component.length > 40) {
-      batch = {id: 'P7-E-' + String(batches.length+1).padStart(2,'0'), feature: area, groups: []}
-      batches.push(batch)
+      batch = {id: 'P7-E-' + String(initialBatches.length+1).padStart(2,'0'), feature: area, groups: []}
+      initialBatches.push(batch)
     }
     batch.groups.push({id: batch.id + '-G' + String(batch.groups.length+1).padStart(2,'0'), keys: sorted(component.map(r=>r.key)),
       sources: sorted(new Set(component.map(r=>r.current)))})
   }
 }
-const assignments = new Map(batches.flatMap(b=>b.groups.flatMap(g=>g.keys.map(k=>[k,{batch:b.id,group:g.id}]))))
+// Use the specific workflow first when a reviewed group spans related labels.
+// The original groups stay intact, including reusable text and plural forms.
+const batchTopics = [
+  ['メールの旗・色と検索', /(?:flag_color|^rules\.)/],
+  ['共有メールボックスの設定・名前・認可', /^settings\.shared_mailboxes\./],
+  ['共有メールボックスの操作・フォルダー・送信者', /(?:shared_mailbox|shared_(?:own|folder|archive|drafts|junk|sent|trash|other|no_trash)|with_shared|message_shared|^identities\.shared)/],
+  ['メール一覧・会話・フォルダー操作', /^(?:js\.mail\.|mail\.|folders\.|js\.folders\.)/],
+  ['作成画面・Markdown・署名', /^(?:js\.)?(?:compose\.|settings\.(?:compose|signature|signatures)\.)/],
+  ['同期・Outlook・Gmail・通知', /^(?:sync\.|(?:js\.)?notify\.|settings\.(?:sync|gmail_realtime|outlook_push|notifications)\.|server\.(?:error\.sync_interval|msg\.real_time))/],
+  ['MCP同意・アクセス範囲', /^(?:mcp\.consent\.|settings\.mcp\.(?:scope|mailbox))/],
+  ['MCP接続・トークンとアプリ管理', /^settings\.mcp\./],
+  ['管理APIの入力・確認・応答', /^admin\.api\./],
+  ['管理ロールと権限', /^admin\.(?:roles?|permission)\./],
+  ['管理サービスアカウントの一覧・作成', /^admin\.service_accounts\./],
+  ['管理サービスアカウントのトークン発行・失効', /^admin\.service_account\.(?:created|copy|lifetime|never_expires|new_token|no_tokens|revoke|token)/],
+  ['管理サービスアカウントの権限・停止・削除', /^admin\.service_account\./],
+  ['構成情報の表示・サーバーと保存先', /^admin\.configuration\.(?!setting\.(?:GOFER_(?:OAUTH|GOOGLE_LOGIN|MICROSOFT_LOGIN|OIDC|GMAIL|OUTLOOK|VAPID|IDLE|SYNC|AVATAR)|GOOGLE_OAUTH|MICROSOFT_OAUTH))/],
+  ['構成情報の認証プロバイダー・同期・通知', /^admin\.configuration\.setting\./],
+  ['管理ネットワークと接続の診断', /^admin\.network\./],
+  ['システム健全性の同期・送信とワーカー', /^admin\.system_health\.(?:accounts|busiest|cooldown|gmail|holding|idle|no_servers|operations|outgoing|raise|refused|server_|sync|waiting|workers)/],
+  ['システム健全性の集計・保存量', /^(?:admin\.system_health\.|server\.error\.failed_to_load_system_health)/],
+  ['認証の診断・接続方法', /^admin\.sign_in\./],
+  ['ポリシーの影響確認と対象表示', /^admin\.(?:policy_impact|target_policies)\./],
+  ['ポリシーの割当・照会・適用順', /^admin\.policies\.(?:applies|assign|delete_assigned|delete_unassigned|groups_count|lookup|move_|no_candidates|order_|priority|unassign|who_both)/],
+  ['ポリシーのプロキシ割当と利用者による追加', /^(?:admin\.(?:proxies\.|policies\.(?:own_proxies|proxies)|policy\.setting\.(?:default_proxy|own_proxies|proxies))|own_proxies\.)/],
+  ['ポリシーの許可サーバー・ドメイン・例外', /^(?:admin\.(?:policies\.(?:exceptions|list(?:\.|$)|providers)|policy\.setting\.(?:discovery|mail_allowed|private_servers|unencrypted))|auth\.allowlist\.)/],
+  ['ポリシーのサインイン方法・MFAと変更確認', /^admin\.(?:sign_in_methods\.|two_factor\.|mfa\.|policies\.mfa|policy\.setting\.(?:mfa|sign_in_methods))/],
+  ['ポリシーのセッション期間・パスワード長', /^admin\.(?:policies\.(?:days|length|password_length)|policy\.setting\.(?:password|session_))/],
+  ['ポリシーのメール接続・アカウント数・同期間隔', /^(?:admin\.(?:account_types\.|policies\.(?:max_accounts|min_sync_interval)|policy\.setting\.(?:mail_account_types|mail_max_accounts|min_sync_interval))|server\.(?:account_type|pattern\.account)|js\.accounts\.connect_error\.account_|settings\.accounts\.)/],
+  ['ポリシーの翻訳・購読・通知・データ持ち出し', /^(?:admin\.(?:translation_providers\.|policy\.setting\.(?:calendar_subscriptions|mail_export|mail_import|profile_transfer|translation_providers|web_push))|server\.(?:error\.(?:calendar_subscriptions|translation_not_allowed|web_push_not_allowed)|data\.)|settings\.translation\.|calendar\.|transfer\.)/],
+  ['ポリシーの表示・地域設定・サインイン表示', /^(?:admin\.(?:policies\.group_conversations|policy\.setting\.(?:date_format|group_conversations|language|server_name|sign_in_message|support_link|theme|time_format|week_start))|branding\.|language\.|settings\.preference_locked$)/],
+  ['ポリシーの一覧・編集・既定値', /^(?:admin\.(?:policies\.|policy\.setting\.)|server\.error\.failed_to_load_policies)/],
+  ['管理のユーザー・グループ・招待', /^(?:admin\.(?:group\.|groups\.|invite\.|user\.|users\.)|auth\.admin\.users\.|server\.error\.failed_to_load_administrator_users)/],
+  ['監査イベントと活動履歴の保持', /^admin\.(?:audit\.|activity\.|retention\.)/],
+  ['セキュリティ概要・本人確認・セッション', /^(?:admin\.security_overview\.|security\.|auth\.verify\.|server\.error\.failed_to_load_security_overview)/],
+  ['サインイン・パスワード・トークン引換', /^(?:admin\.reset\.|auth\.|signin\.)/],
+  ['診断とメール処理・連絡先・ラベル', /^admin\.(?:contacts|diagnostics|labels|ops)\./],
+  ['管理ジョブと一括操作の進行・停止', /^(?:admin\.jobs\.|jobs\.)/],
+  ['管理画面のナビゲーション・概要', /^admin\.(?:nav|overview|col|error|value)\./],
+]
+const batches = batchTopics.map(([feature], index) => ({
+  id: 'P7-E-R' + String(index + 1).padStart(2, '0'), feature, groups: [],
+}))
+for (const initial of initialBatches) {
+  for (const group of initial.groups) {
+    const index = batchTopics.findIndex(([, pattern]) => group.keys.some(key => pattern.test(key)))
+    assert(index >= 0, group.keys.join(', '))
+    batches[index].groups.push({...group, sourceFeature: initial.feature})
+  }
+}
+assert(batches.every(batch => batch.groups.length > 0))
+const assignments = new Map(initialBatches.flatMap(b=>b.groups.flatMap(g=>g.keys.map(k=>[k,{batch:b.id,group:g.id}]))))
+const revisedAssignments = new Map(batches.flatMap(b => b.groups.flatMap(g => g.keys.map(key => [key, b.id]))))
+assert.deepEqual(sorted(revisedAssignments.keys()), sorted(assignments.keys()))
+const initialGroups = new Map(initialBatches.flatMap(b => b.groups.map(group => [group.id, group])))
+assert.equal(batches.flatMap(b => b.groups).length, initialGroups.size)
+for (const {id, keys, sources} of batches.flatMap(b => b.groups)) {
+  assert.deepEqual({id, keys, sources}, initialGroups.get(id))
+  initialGroups.delete(id)
+}
+assert.equal(initialGroups.size, 0)
+const pluralPairs = e.filter(row => row.key.endsWith('.one') && revisedAssignments.has(row.key.replace(/\.one$/, '.other')))
+for (const {key} of pluralPairs) assert.equal(revisedAssignments.get(key), revisedAssignments.get(key.replace(/\.one$/, '.other')), key)
 assert.deepEqual(sorted(assignments.keys()), sorted(e.map(r=>r.key)))
 assert.equal(batches.flatMap(b=>b.groups.flatMap(g=>g.keys)).length, e.length)
 assert(e.every(r => Object.hasOwn(next,r.key)))
@@ -182,15 +245,21 @@ if (trialRepo) {
     catalog_sha256:hash(sorted(english).map(k=>JSON.stringify([k,next[k]])).join('\n'))},default_status:'untranslated',entries})
 }
 const counts = (items, fn) => Object.fromEntries(Object.entries(by(items,fn)).map(([k,v])=>[k,v.length]))
+const batchSizes = batches.map(b => b.groups.reduce((size, g) => size + g.keys.length, 0))
 for(const r of transitions.values()) r.nextAssignment=assignments.get(r.key)
 fs.writeFileSync(path.join(dir,'migration.jsonl'), [...transitions.values()].map(r=>JSON.stringify(r)).join('\n')+'\n')
-save('p7e-batches.json',{status:'proposal',batches})
+save('p7e-batches.json',{status:'proposal',revision:2,batches})
 save('scope-projection.json',{base:research,projection})
 save('verification.json',{translation,research,target,decisions:counts([...transitions.values()],r=>r.decision),
   sameSourceDecisions:counts([...transitions.values()].filter(r=>r.kind==='same_text'),r=>r.decision),
   scope:counts(projection,r=>r.stage),projection:counts(projection,r=>r.disposition),
   assignedKeys:active.length, actionableInAssignedKeys:active.filter(key => !['reviewed','intentional_english'].includes(entries[key]?.status)).length,
-  p7eKeys:e.length, batches:batches.length, dictionaryKeys:english.length,
+  p7eKeys:e.length, batches:batches.length, p7eGroups:batches.flatMap(b=>b.groups).length,
+  pluralPairsInSameBatch:pluralPairs.length,
+  smallestBatch:Math.min(...batchSizes), largestBatch:Math.max(...batchSizes),
+  batchesAtMostTenKeys:batchSizes.filter(size=>size<=10).length,
+  singletonBatches:batchSizes.filter(size=>size===1).length,
+  dictionaryKeys:english.length,
   status:counts(english,k=>entries[k]?.status??'untranslated'),
   verifiedHashes:Object.values(entries).filter(e=>e.status!=='context_needed').length*2,
   dictionarySha256:hash(JSON.stringify(ja,null,2)+'\n')})
