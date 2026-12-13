@@ -89,7 +89,7 @@ ChatGPTの独立翻訳レビューでは修正候補のみを「グループID�
 
 | パス | ブランチ | 役割 |
 | --- | --- | --- |
-| `I:\code\Gofer` | `i18n/japanese` | 本家 v0.26.0（e7c193c3）から作成済みの翻訳開発worktree |
+| `I:\code\Gofer` | `i18n/japanese` | 本家 v0.27.0（b64a1cd6）に追随した翻訳開発worktree |
 | `I:\code\Gofer-research` | `research/ja-localization` | 調査・開発文書の正本 |
 | `I:\code\Gofer-ci` | `ci/ja-build` | Fork専用CI Workflow。ForkのGitHub既定ブランチとして設定済み |
 
@@ -123,7 +123,7 @@ Windows はソース編集と静的検証に使う。Go／JavaScript テスト�
 | `master` | 本家追随専用 |
 | `ci/ja-build` | Fork 独自のビルド Workflow。Forkの既定ブランチとして設定済み |
 | `research/ja-localization` | 調査・開発資料。初回ビルド検証にも使用可能 |
-| `i18n/japanese` | v0.26.0（`e7c193c3`）から作成する翻訳ブランチ |
+| `i18n/japanese` | v0.27.0（`b64a1cd6`）を現行基準とする翻訳ブランチ |
 
 本家向け PR は本家の指定ベースから分岐し、翻訳用コミットを取り込む。`ci/ja-build` をマージすると Workflow が混入するため、提出前に `git diff --name-status <本家ベース>...HEAD` で変更範囲を確認する。
 
@@ -137,7 +137,7 @@ Windows はソース編集と静的検証に使う。Go／JavaScript テスト�
 
 ### 日本語版のビルド基準とWorkflow起動
 
-翻訳基準はGofer v0.26.0（`e7c193c3a5cb9b0c00a00d638c3e520c235a4491`）に固定する。`ci/ja-build` はWorkflow実行元であり、製品ソースの統合先ではない。`i18n/japanese` の承認済みコミットを `source_commit` に指定し、Workflow内で直接チェックアウトする。CIブランチへの翻訳コミットのマージや辞書コピーは不要。CIブランチ自体の製品コードが翻訳基準より新しくても、テスト・ビルド対象は指定コミットである。次期正式版への翻訳追随は別工程とし、中間ビルド時に基準版を変更しない。当時はWindows側にGo環境がなかった。GoテストはGitHub Actions上で実施する。
+翻訳基準はGofer v0.27.0（`b64a1cd6f5340ea1586b54717d48029c63555cff`）に固定する。`ci/ja-build` はWorkflow実行元であり、製品ソースの統合先ではない。`i18n/japanese` の承認済みコミットを `source_commit` に指定し、Workflow内で直接チェックアウトする。CIブランチへの翻訳コミットのマージや辞書コピーは不要。CIブランチ自体の製品コードが翻訳基準より新しくても、テスト・ビルド対象は指定コミットである。次期正式版への翻訳追随は別工程とする。当時はWindows側にGo環境がなかった。GoテストはGitHub Actions上で実施する。
 
 Workflowは `.github/workflows/gofer-ja.yml` の **Gofer Japanese development image**。GitHub Web画面から `ci/ja-build` を選んで手動実行できる。ユーザー承認後はCodexからGitHub REST APIの `workflow_dispatch` でも起動できる。Pushごとの自動ビルドにはしない。起動前に既存手順と現行Workflowを確認し、基準版やブランチ構成を推測して変更しない。今回、CI実行元と製品ソースを混同してCIブランチへの翻訳統合を検討したため、この区別を起動前に確認する。
 
@@ -185,10 +185,18 @@ dispatch受付だけでは成功と判断しない。Codexは同じ認証ヘッ�
 
 ## 正式版への追随
 
-1. **基準を確定する。** 翻訳開始基準はv0.26.0とし、新しい正式版の公開後はそのタグのコミットを記録し、`git diff v0.26.0 <次期タグ> -- internal/i18n assets/js internal/views internal/handler components scripts` で対象を確認する。`en.json` をパースして追加・削除・値変更・引数変更を抽出し、接頭辞集計と重複確認をやり直す。名前変更は参照先の差分から判断する。P5-A開始前のv0.26.0には5言語辞書が含まれていた。次期タグでは辞書一覧と有効キー集合を再確定する。
+1. **基準を確定する。** 現行翻訳基準はv0.27.0とし、新しい正式版の公開後はそのタグのコミットを記録し、`git diff v0.27.0 <次期タグ> -- internal/i18n assets/js internal/views internal/handler components scripts` で対象を確認する。`en.json` をパースして追加・削除・値変更・引数変更を抽出し、接頭辞集計と重複確認をやり直す。名前変更は参照先の差分から判断する。P5-A開始前のv0.26.0には5言語辞書が含まれていた。次期タグでは辞書一覧と有効キー集合を再確定する。
 2. **辞書外の差分を確定する。** `i18n.go`、`dates.go`、`script.go`、`user.go`、`locale.go`、`server_text.go`、`assets/js/i18n.js`、`public-language.js`、`settings-page.js`、`app.js`、`sw.js`、地域設定・カレンダー・管理のテンプレート、共有コンポーネント、件名処理と関連テストを確認する。キーの原文が同じでも使用箇所の追加、引数の意味の変更、単位や書式の共用を確認する。
 3. **開発・運用手順を更新する。** `AGENTS.md`、`CONTRIBUTING.md`、`go.mod`、`Taskfile.yml`、`Dockerfile`、`compose.yaml`、`.env.example`、`assets/embed.go`、`.github/workflows/docker.yml`、`scripts/release-build.sh`、設定ガイドをタグ間で比較する。Windowsネイティブビルドは参考情報のみとし、GitHub ActionsとPortainerを実開発・検証環境とする。新正式版ではCIビルドも確認する。
 
 新しい正式版が公開された場合は、その英語辞書、キーの使用箇所、i18n処理の差分を確認する。既存の日本語翻訳資産は維持し、キー追加・削除・意味変更を分類して追随する。
 
 ビルド・公開・実機検証は個別の承認・指示と現行Workflowを確認して実施する。上記の環境・実行例は記載時点のものであり、現在の環境状態を保証しない。翻訳上の原則・適用条件は翻訳ガイドラインと正本用語集を参照し、対象の判断根拠や過去の実績は研究文書の該当箇所を確認する。
+
+## v0.27.0の固定対象とリリース別履歴
+
+P7-A～Dの旧固定対象・グループ・バッチと各版の初回訳維持率は当時の記録を維持する。v0.27.0の作業対象は [移行対応表](v0.27.0-stage2/scope-projection.json) のoriginalを旧バッチで扱い、retired・moved_to_e・reachability_pendingは同表の処理先を確認する。P7-Eの正式対象は [固定対象](P7E_SCOPE.json) の1,235キー・1,140グループ・36バッチ。移行表の旧バッチIDはグループIDを介してP7-Eの新版バッチに対応する。
+
+現行進捗は新版の英語辞書とタグ・コミットを基準とし、過去の辞書・進捗・対象・確定実績は各リリースのGit HEADとBlobを参照する。進捗率と初回訳維持率はリリース・対象・分母を併記し、旧版の数値を遡及変更しない。翻訳はP7C-26の固定36キーから再開し、開始前に対応表と現行進捗を照合する。
+
+将来の正式版では現行基準と新タグを比較し、キー・用途・引数の移行表、旧固定対象の投影、追加対象のグループとバッチを準備する。隔離統合と移行試験、CIの第1親・許可条件、DBと復元条件を確認し、独立レビューと正式移行承認後に正本を更新する。
