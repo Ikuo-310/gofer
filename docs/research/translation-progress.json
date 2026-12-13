@@ -28944,6 +28944,21 @@
       "status": "reviewed",
       "source_sha256": "f156b1f06337aa7103145eac5b58d73c06961ce29cb307b99f878f9bc1fc2f90",
       "translation_sha256": "052901284956a9c699ead183536614edb663abfa967c52328c3cff0251ace6af"
+    },
+    "server.prefix.teams_event_unconfirmed": {
+      "status": "reviewed",
+      "source_sha256": "eb7923dc86347f74c5e7bd46c0f7b91cb3e38dc2ba078ad2c54b90ca65a8b774",
+      "translation_sha256": "6bc193010d3e2887e67dc6f65837415d423cb09b81bd75825858d0f36edacf30"
+    },
+    "server.text.the_organizer_cancelled_this_event": {
+      "status": "reviewed",
+      "source_sha256": "b4b7614f7feb2d9f09a9797d9f9b69b3d4330f0d961095322aa85bb08dc0e3ec",
+      "translation_sha256": "46bea18177a70602844499cc0057dd4bae85dee222a05800c7401fa01668a583"
+    },
+    "server.text.this_invitation_has_changes_that_aren_t_in": {
+      "status": "reviewed",
+      "source_sha256": "4d3bad1227846131a26a720a08c3412fea21eedb46b504125519a75acb8cc269",
+      "translation_sha256": "778e8e629ad9f88bd8924c988250ffb3395623e59d200b0723528ad8de6917dc"
     }
   }
 }
