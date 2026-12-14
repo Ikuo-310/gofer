@@ -28,6 +28,7 @@ Goferの日本語UIで使う標準訳と適用条件。多義語は原文キー�
 | Select a date / Select time | 日付を選択 / 時刻を選択 | 共用の日付・時刻入力の既定表示 |
 | Open Mail operations | メールの処理を開く | 既存の処理画面を開く操作 |
 | Search / Select | 検索… / 選択… | 共用選択欄の検索入力／未選択時の既定表示。個別指定優先 |
+| Toggle off and on | オンにし直す | オンになっている設定をいったんオフにして再度オンにする操作 |
 | Request blocked | リクエストがブロックされました | HTMXの拒否通知見出し。理由は別の本文 |
 | Page / screen / dialog / panel / tab | ページ / 画面 / ダイアログ / パネル / タブ | 独立したWebページ・ナビゲーション先／UI全体や表示領域／実装構造に応じて判断 |
 
