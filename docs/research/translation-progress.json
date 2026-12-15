@@ -29096,6 +29096,51 @@
       "status": "reviewed",
       "source_sha256": "9e180828af831def6dde8fc95430786ffbcd2193a51846ba38fb4e10054f730c",
       "translation_sha256": "7e3205d79b3eb9b43e7412ec52927fa5059fbc4094b98ad949e2373dc0ef5d80"
+    },
+    "server.text.scheduling_messages_and_invitations_cannot_be_deleted_in": {
+      "status": "reviewed",
+      "source_sha256": "07f926143e1cae7b0ceae816b23742f4f0be49bdc0bc1f675e6d04c3dc0b07af",
+      "translation_sha256": "0d113f4615a0e4d97da62a451a2bad7816a31f0ddbf169bde7ccc4b8023df960"
+    },
+    "server.text.series_with_exceptions_invitations_or_online_meetings_must_2": {
+      "status": "reviewed",
+      "source_sha256": "3a4e1c0d70748be0b1f073a6b8c40fe0472ee6cbd3523bda7348fdd61d90e06a",
+      "translation_sha256": "671a80cdba49dcca486a7d3415f42bf9f46805a05254dd1c7b409dc0532b243c"
+    },
+    "server.text.this_event_cannot_be_deleted_in_gofer": {
+      "status": "reviewed",
+      "source_sha256": "f998eb5c01148d26647e32b4658a63bef4c55a9418e890fd53d2109515630638",
+      "translation_sha256": "e2308771dad544695c82991419f5899db1a3095927f77c6625356c0ab500a38e"
+    },
+    "server.text.this_event_cannot_be_deleted_in_gofer_refresh": {
+      "status": "reviewed",
+      "source_sha256": "73482bcb4aadeeb443c973edcf10154288ef773c4a51938d69ca18a5532d2323",
+      "translation_sha256": "236a9e6bd8e72a0aca2a965dc6d7bdf1b23ef37de89ceb8d9b4bd3b37ea89be9"
+    },
+    "server.text.this_provider_must_supply_a_strong_event_version_2": {
+      "status": "reviewed",
+      "source_sha256": "2f843fcbd9a239a9ac850e5036457bc18d6a5e24f52270bba84480e21f1a326e",
+      "translation_sha256": "43d70ee2f98c2f8729fc3e1c5ad70518b00f652ab8e249011044b455ab85ebd4"
+    },
+    "server.text.this_series_cannot_be_safely_deleted_in_gofer": {
+      "status": "reviewed",
+      "source_sha256": "8bc2bd7635158a47592f298d2289b81245d647519656db34da4622e189d51664",
+      "translation_sha256": "74724470cc52f633e93c2de3bc9065ba24223adb4ee1a8959ab3f555e2c8f31a"
+    },
+    "server.text.this_series_timezone_is_not_supported_delete_it": {
+      "status": "reviewed",
+      "source_sha256": "af42cb4392ca924f9b8ec0cdc53c4d0bc07908814b11dcff3b3f194e22304b6b",
+      "translation_sha256": "0a9d1b9972b0c2a89bf761c889e2e44cbb93a9efd2049f749d357c52db9bc87e"
+    },
+    "server.text.this_series_uses_floating_times_delete_it_in": {
+      "status": "reviewed",
+      "source_sha256": "d2d013192dc530cc8f698caef362ba18db002074f282123513e3d71c295aa7d2",
+      "translation_sha256": "2a3818ff117171be0f2579a1bacd60853ea0c6ae5b7cbefe04a96b7b70904b59"
+    },
+    "server.text.this_series_uses_repeat_settings_that_gofer_cannot_2": {
+      "status": "reviewed",
+      "source_sha256": "4912c91deb792f3c6340fdbdfbf467464dc2fb1d5a578ebec373ff8246462362",
+      "translation_sha256": "10e4e0ad75b041b6b130d5df7353bb52c486f4eb2216f8412e75d43c60c70b2f"
     }
   }
 }
