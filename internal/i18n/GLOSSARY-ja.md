@@ -342,6 +342,7 @@ Gofer、Gmail、Outlook、iCloud、IMAP、SMTP、JMAP、CalDAV、CardDAV、OAuth
 | Old time / new time notification | 参加者に元の日時が通知されます。 / 参加者に新しい日時が通知されます。 | 移動取り消し／移動の事前案内 |
 | Event created / updated / deleted / moved | 予定を作成しました / 予定を更新しました / 予定を削除しました / 予定を移動しました | 成功結果。繰り返し全体は範囲を明示し、単発／繰り返しの作成を区別 |
 | Deletion not confirmed / Event not moved | 削除結果を確認できませんでした / 予定の移動 | 結果未確認と失敗を区別。移動見出しは失敗・未確認で共用 |
+| Event version | 予定の変更確認に必要な情報 | 利用者向けの操作案内。実装上の検証条件に応じて表現する |
 | Meeting saved. Guest notifications are being delivered. | 予定を保存しました。参加者への通知を送信中です。 | 予定保存済み・通知送信中。通知完了は未確認 |
 | Copy without Teams / Meeting replaced | Teams情報を含まない予定のコピー / 会議の置き換え | Teams情報を除いたコピーを先に作り、元の予定を削除 |
 | Meeting availability | オンライン会議の利用可否 | Meet／Teamsの利用可否。参加者・予定の空き状況と区別。カレンダー選択前の案内・表示失敗・要求不正にも適用 |

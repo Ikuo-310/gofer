@@ -3493,7 +3493,7 @@
   "js.calendar.delete.series": "繰り返しの予定を削除",
   "js.calendar.delete.series_done": "繰り返しの予定をすべて削除しました",
   "js.calendar.delete.series_done_detail": "繰り返しの予定をすべてカレンダーから削除しました。",
-  "js.calendar.delete.unconfirmed": "削除結果を確認できませんでした。カレンダーを同期し、予定を開き直してからもう一度お試しください。",
+  "js.calendar.delete.unconfirmed": "削除結果を確認できませんでした。カレンダーを同期し、予定を開き直してから再試行してください。",
   "js.calendar.description.collapse": "説明を折りたたむ",
   "js.calendar.description.expand": "説明を展開",
   "js.calendar.edit.failed": "Could not update this event.",
