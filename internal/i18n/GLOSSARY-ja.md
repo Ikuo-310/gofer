@@ -569,7 +569,7 @@ Gmail／Outlookの標準送信と手動の差出人用SMTPは別。独自SMTPは
 | Mail operations / Mail operation | メールの処理 | 設定見出し・種別の既定名・通知・エラー・状態取得・一覧で共用。一般の利用者の操作と区別 |
 | Regroup / Regroup existing mail | 再構築 / 既存メールのスレッドを再構築 | 設定画面の操作ボタン・見出し。 |
 | Mail operation queued / Could not retry mail operation / failed to get mail operation status / Loading mail operations... | メールの処理を実行待ちに登録しました / メールの処理を再試行できませんでした / メールの処理状況を取得できませんでした / メールの処理一覧を読み込み中… | 既存の「メールの処理」方針を通知・エラー・状態取得・一覧に適用する。 |
-| Next try | 次回再試行日時 | 処理詳細の次回再試行時刻 |
+| Attempt count / Next try | 実行回数 / 次回実行日時 | メールの処理の利用者向け表示。次回は初回実行待ちも含む。失敗後の再試行に限定された日時は「次回再試行日時」 |
 | Retry now | 今すぐ再試行 | 失敗した処理を再試行待ちに登録 |
 | Reconcile now | 処理結果を確認 | 接続先で結果不明の既存処理を確認し、必要なら保存等を続ける。読み取り専用・通常同期・単純再試行・再送・Gmail修復とは別 |
 | Sent copy | 送信済みメールの保存 | 送信後の送信済みフォルダーへの保存。送信とは別 |
@@ -579,7 +579,7 @@ Gmail／Outlookの標準送信と手動の差出人用SMTPは別。独自SMTPは
 | Queued (operation details) | 登録日時 | 処理が登録された時刻。状態表示と区別 |
 | Queued (outgoing mail) | 送信待ち | 送信メールの状態表示 |
 | Waiting | 待機中 | 処理の文脈に応じた待機状態 |
-| Retry | 再試行 | 同じ処理を直接実行し直す場合 |
+| Retry / Run again / Resume / Continue | 再試行 / 再実行 / 再開 / 続行 | 失敗した処理をもう一度試みる／ルールや機能を改めて実行／中断・一時停止した処理を途中から続ける／操作手順や処理を先へ進める。英語だけで機械的に決めず、実装・状態・表示用途で判断 |
 | Try Again | アカウント設定に戻る | `settings.account.try_again` はアカウント設定に戻る。画面遷移の場合は行き先を示す |
 | Gofer is trying them again now. | Goferが再試行を受け付けました。 | 再試行登録とワーカー通知後。接続先での実行開始・成功は未確定。一括再試行見出しも受付・登録（I18N-027） |
 | {count} operation(s) currently retained locally | ローカルに保持されている処理一覧：{count}項目 | ローカルに保持するグループ数＋単独処理数。要確認項目・再試行可能な個別処理・対象メールの数と区別（I18N-028） |
