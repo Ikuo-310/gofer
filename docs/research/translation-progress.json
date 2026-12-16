@@ -30381,6 +30381,21 @@
       "status": "reviewed",
       "source_sha256": "c235199ae1ab3e2a82d374123b4cd22b3f6e37d08e86d3f7eca7727f553f7aa6",
       "translation_sha256": "17acc7a4b9434a394cb7e499f930b017341e921abc2f25097e1051a43d2b4ee4"
+    },
+    "server.pattern.mail_sync_started.one": {
+      "status": "reviewed",
+      "source_sha256": "039ebc6b9e4d23a1ffecef0a8cb6a2687f1158f02c475e7a4a96dcf41411fda6",
+      "translation_sha256": "8b7e7037b660287406612208928d4149e10da9a4e157faac36eabeee14bffd3b"
+    },
+    "server.pattern.mail_sync_started.other": {
+      "status": "reviewed",
+      "source_sha256": "10bcffb79e94a9d9e6be34220de1e08a4e6910168ff7bf1c9c9729467939ef70",
+      "translation_sha256": "8b7e7037b660287406612208928d4149e10da9a4e157faac36eabeee14bffd3b"
+    },
+    "server.text.that_account_is_not_available_for_mail_sync": {
+      "status": "reviewed",
+      "source_sha256": "fe67a53641a3b3de0fc449533c7c1f4d104e4cd489fb325e2550a624cca49345",
+      "translation_sha256": "eb1984599ece707f77c739872d0c6a07650cdb9c45afd1b0ebc1deb25728b929"
     }
   }
 }
