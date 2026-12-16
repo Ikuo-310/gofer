@@ -538,7 +538,7 @@ Gmail／Outlookの標準送信と手動の差出人用SMTPは別。独自SMTPは
 |---|---|---|
 | Sync / synchronization | 同期 / 同期処理 | |
 | Sync interval / Sync Frequency | 同期間隔 | 周期・定期確認の間隔。「5分ごと」など |
-| Polling | ポーリング / 定期確認 | 技術診断／利用者向けの間隔表示 |
+| Polling | 定期確認 / 定期的な確認 / 定期的に確認する / ポーリング | 機能名・設定項目名／説明文中の名詞／説明文中の動作／技術診断・技術的な説明 |
 | Account Sync Mode | アカウントの同期方式 | アカウント単位の同期方法・対象。同期間隔と区別 |
 | Real-time | リアルタイム | IMAP IDLEのフォルダー同期 |
 | IMAP IDLE / IDLE folders | IMAP IDLE / IDLE監視対象のフォルダー | IMAPの技術名。一般の待機状態と区別 |
