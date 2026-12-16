@@ -180,6 +180,7 @@ Gofer、Gmail、Outlook、iCloud、IMAP、SMTP、JMAP、CalDAV、CardDAV、OAuth
 | New rule | ルールの新規作成 | |
 | Progress | 進捗状況 | 手動実行の進捗バーのアクセシブル名 |
 | Stop here | 一致時に後続ルールを適用しない | 一致したメールへの現在の処理後に後続ルールを停止。手動実行の停止と区別 |
+| Move to another account (rule activity) | 別アカウントへの移動を実行待ちに登録 | 移動処理の登録と移動の完了を区別。先行ルールの移動登録も後続の移動を抑止する |
 
 比較欄は項目・方法・値の順で独立。文字列比較は大文字・小文字を区別せず、肯定はどれかに一致、否定はいずれにも一致しない場合に成立。
 
