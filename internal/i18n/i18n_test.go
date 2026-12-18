@@ -2,6 +2,7 @@ package i18n
 
 import (
 	"context"
+	"encoding/json"
 	"net/http/httptest"
 	"os"
 	"path/filepath"
@@ -14,14 +15,17 @@ import (
 
 func TestLocalesStartWithEnglish(t *testing.T) {
 	got := Locales()
-	if len(got) < 5 || got[0] != English || !slices.Contains(got, Locale("de")) || !slices.Contains(got, Locale("es")) || !slices.Contains(got, Locale("pt-br")) || !slices.Contains(got, Locale("zh-cn")) {
-		t.Fatalf("Locales() = %v, want English first and German, Spanish, Brazilian Portuguese and Simplified Chinese present", got)
+	if len(got) < 6 || got[0] != English || !slices.Contains(got, Locale("de")) || !slices.Contains(got, Locale("es")) || !slices.Contains(got, Locale("pt-br")) || !slices.Contains(got, Locale("zh-cn")) || !slices.Contains(got, Locale("ja")) {
+		t.Fatalf("Locales() = %v, want English first and German, Spanish, Brazilian Portuguese, Simplified Chinese and Japanese present", got)
 	}
 	if locale, ok := Parse("pt-BR"); !ok || locale != "pt-br" {
 		t.Fatalf("Parse(pt-BR) = %q, %v", locale, ok)
 	}
 	if locale, ok := Parse("zh-CN"); !ok || locale != "zh-cn" {
 		t.Fatalf("Parse(zh-CN) = %q, %v", locale, ok)
+	}
+	if locale, ok := Parse("ja"); !ok || locale != "ja" {
+		t.Fatalf("Parse(ja) = %q, %v", locale, ok)
 	}
 }
 
@@ -43,6 +47,9 @@ func TestMatchPicksTheBestCatalog(t *testing.T) {
 		"zh-CN,zh;q=0.9,en;q=0.8":  "zh-cn",
 		"zh":                       "zh-cn",
 		"fr-FR,zh;q=0.5,en;q=0.4":  "zh-cn",
+		"ja":                       "ja",
+		"ja-JP":                    "ja",
+		"ja-JP,ja;q=0.9,en;q=0.8":  "ja",
 	}
 	for header, want := range cases {
 		if got := Match(header); got != want {
@@ -62,6 +69,10 @@ func TestFromRequestPrefersTheCookie(t *testing.T) {
 	if got := FromRequest(r); got != English {
 		t.Fatalf("unknown cookie: got %q, want the browser's English", got)
 	}
+	r.Header.Set("Cookie", CookieName+"=ja")
+	if got := FromRequest(r); got != "ja" {
+		t.Fatalf("Japanese cookie: got %q", got)
+	}
 }
 
 func TestFromSettingLeavesAutoToTheBrowser(t *testing.T) {
@@ -72,6 +83,9 @@ func TestFromSettingLeavesAutoToTheBrowser(t *testing.T) {
 	}
 	if got, ok := FromSetting("es"); !ok || got != "es" {
 		t.Errorf("FromSetting(es) = %q, %v", got, ok)
+	}
+	if got, ok := FromSetting("ja"); !ok || got != "ja" {
+		t.Errorf("FromSetting(ja) = %q, %v", got, ok)
 	}
 }
 
@@ -254,8 +268,21 @@ func TestScriptHasOnlyBrowserMessagesWithEnglishFilledIn(t *testing.T) {
 	}
 }
 
+func TestJapaneseScriptIsServedWithJapaneseLocale(t *testing.T) {
+	scripts.Delete(Locale("ja"))
+	body, _ := Script("ja")
+	got := string(body)
+	cancel, err := json.Marshal(catalogs["ja"]["js.common.cancel"])
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !strings.Contains(got, `"locale":"ja"`) || !strings.Contains(got, `"language.name.ja":"日本語"`) || !strings.Contains(got, `"js.common.cancel":`+string(cancel)) {
+		t.Fatalf("Japanese browser catalog is missing locale, language name, or browser messages: %s", got[:min(len(got), 500)])
+	}
+}
+
 func TestLanguageNames(t *testing.T) {
-	en, es, zh := WithLocale(context.Background(), English), WithLocale(context.Background(), "es"), WithLocale(context.Background(), "zh-cn")
+	en, es, zh, ja := WithLocale(context.Background(), English), WithLocale(context.Background(), "es"), WithLocale(context.Background(), "zh-cn"), WithLocale(context.Background(), "ja")
 	cases := []struct{ got, want string }{
 		{LanguageName(en, "de"), "German"},
 		{LanguageName(en, "zh-CN"), "Chinese"},
@@ -264,8 +291,35 @@ func TestLanguageNames(t *testing.T) {
 		{LanguageName(es, "zh-CN"), "Chino"},
 		{LanguageName(zh, "de"), "德语"},
 		{LanguageName(zh, "zh-CN"), "中文"},
+		{NativeName("ja"), "日本語"},
+		{LanguageName(en, "ja"), "Japanese"},
+		{LanguageName(ja, "ja"), "日本語"},
 	}
 	for _, c := range cases {
+		if c.got != c.want {
+			t.Errorf("got %q, want %q", c.got, c.want)
+		}
+	}
+	if got := Lang(ja); got != "ja" {
+		t.Errorf("Lang(ja) = %q", got)
+	}
+}
+
+func TestJapaneseTimeRelatedTranslations(t *testing.T) {
+	ctx := WithLocale(context.Background(), "ja")
+	for _, c := range []struct{ got, want string }{
+		{N(ctx, "sync.time.minutes_ago", 2), "2分前"},
+		{N(ctx, "sync.time.hours_ago", 2), "2時間前"},
+		{N(ctx, "settings.compose.autosave.seconds", 5), "5秒"},
+		{N(ctx, "settings.list.mark_read.after", 5), "5秒後"},
+		{T(ctx, "sync.time.just_now"), "たった今"},
+		{T(ctx, "admin.invite.expires", "date", "12月2日 15:30"), "有効期限：12月2日 15:30"},
+		{T(ctx, "admin.invite.expired_at", "date", "12月2日"), "期限切れ：12月2日"},
+		{T(ctx, "auth.session_expired"), "セッションの有効期限が切れました。もう一度サインインしてください。"},
+		{N(ctx, "js.compose.retry_in", 5), "Goferは5分後に再試行します。"},
+		{T(ctx, "js.settings.sync.polling_title", "minutes", 5), "定期確認（5分ごと）"},
+		{T(ctx, "server.pattern.carddav_discover_timeout", "tried", "DNS lookup"), "CardDAVの検出がタイムアウトしました。試行内容：DNS lookup。プロバイダーが指定する正確なCardDAVベースURLを入力して、もう一度お試しください。"},
+	} {
 		if c.got != c.want {
 			t.Errorf("got %q, want %q", c.got, c.want)
 		}
