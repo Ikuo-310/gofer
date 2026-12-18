@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "source": {
-    "tag": "v0.27.0",
-    "commit": "b64a1cd6f5340ea1586b54717d48029c63555cff",
-    "catalog_sha256": "70d911ba5bad2f5dd04132eebf73f700fc64a0273232845addaf1575a573ee5a"
+    "tag": "v0.28.0",
+    "commit": "794bbd546479e85a37ce8010da392905205dca64",
+    "catalog_sha256": "e0bea48409cb7b1f0d1c4c3b271bbf76c67bdc17acce9f0f1c2fb27f871b4427"
   },
   "default_status": "untranslated",
   "entries": {
@@ -5642,16 +5642,6 @@
       "status": "reviewed",
       "source_sha256": "cea4d2e010b8fd52bc28a66eca24ff0d616b2c7d982545757780c196c5cc04c7",
       "translation_sha256": "618a09c130d312bf0ff5d8548bdcecb9610f30f4052f142602a3c779cabf164f"
-    },
-    "components.hour": {
-      "status": "reviewed",
-      "source_sha256": "f0063b808736318d3f5038c3a6c3b6349183cc678ed93d2e7963248ae7ed7318",
-      "translation_sha256": "7a661802fe6165405b61bc5c71836344c2c04ad379320b5e9fe2be8fbb8cb3d4"
-    },
-    "components.minute": {
-      "status": "reviewed",
-      "source_sha256": "4b78665bec78390a0feb7a1ec09c92f21b0322772778cc5ad025be97d9554ce8",
-      "translation_sha256": "b6a993c256ef577abb04b0c353affde222af27a0e4254d66bb697a154cfec553"
     },
     "components.search": {
       "status": "reviewed",
@@ -25861,11 +25851,6 @@
       "source_sha256": "1c3c36c66261bf9af63991152e1614e01e671babf7eea271434dd5e8d124a348",
       "translation_sha256": "759d98d771d5a344b56e0dc40a5d7b03907de2ba2f3ff4457b3f0b76416c4914"
     },
-    "settings.sync.minutes_short": {
-      "status": "translated",
-      "source_sha256": "e1bded87ee24b702d6c1baf5edf99fccfc0d2e1d5bca603aef4937fb6c282fe2",
-      "translation_sha256": "f3473aad95db5635e23ede90a8e3673b0395ccac294243f5dcb966b3e3b99feb"
-    },
     "settings.sync.mode_title": {
       "status": "reviewed",
       "source_sha256": "3afe2df68c7326d8baea69a4234bbdf8cd5323ca8b57acd475fda13a08b1742d",
@@ -30646,11 +30631,6 @@
       "status": "reviewed",
       "source_sha256": "c3ef8dcfa52094325f918a3609d779bf5ec3491293fcaac14f83e0fbae366fb3",
       "translation_sha256": "59a1b421f4073fe51dee4034122894b7fc8e83f4dad8de7ab93722bd81b2ddd4"
-    },
-    "rules.categories.remove_one": {
-      "status": "reviewed",
-      "source_sha256": "faeea17afe9ce83feb4db5031353fe8b4b87cb245328c9957caffaa327e67b59",
-      "translation_sha256": "fdd07613f74198f57a5b5d7332836c8f9d473cc4d10ee5cc0456e1b46082a21e"
     },
     "rules.categories.removed.one": {
       "status": "reviewed",

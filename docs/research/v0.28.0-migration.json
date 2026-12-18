@@ -1,0 +1,1022 @@
+{
+  "schema_version": 1,
+  "from": {
+    "tag": "v0.27.0",
+    "commit": "b64a1cd6f5340ea1586b54717d48029c63555cff",
+    "catalog_sha256": "70d911ba5bad2f5dd04132eebf73f700fc64a0273232845addaf1575a573ee5a"
+  },
+  "to": {
+    "tag": "v0.28.0",
+    "commit": "794bbd546479e85a37ce8010da392905205dca64",
+    "catalog_sha256": "e0bea48409cb7b1f0d1c4c3b271bbf76c67bdc17acce9f0f1c2fb27f871b4427"
+  },
+  "policy": {
+    "historical_scopes": "preserved",
+    "new_keys": "F",
+    "new_keys_status": "untranslated",
+    "deleted_keys": "retired_from_active_scope",
+    "changed_source": "review_if_previously_translated"
+  },
+  "removed": [
+    {
+      "key": "admin.role.groups_selected",
+      "source": "{n} groups",
+      "status": "untranslated",
+      "scope": {
+        "stage": "E",
+        "batch": "P7-E-R10",
+        "group": "P7-E-36-G10"
+      }
+    },
+    {
+      "key": "components.hour",
+      "source": "Hour",
+      "status": "reviewed",
+      "scope": {
+        "stage": "A",
+        "batch": "P7-A10-1",
+        "group": "G018"
+      }
+    },
+    {
+      "key": "components.minute",
+      "source": "Minute",
+      "status": "reviewed",
+      "scope": {
+        "stage": "A",
+        "batch": "P7-A10-1",
+        "group": "G019"
+      }
+    },
+    {
+      "key": "rules.categories.remove_one",
+      "source": "Remove {category}",
+      "status": "reviewed",
+      "scope": {
+        "stage": "C",
+        "batch": "P7C-35",
+        "group": "P7C-G1297"
+      }
+    },
+    {
+      "key": "settings.sync.minutes_short",
+      "source": "{minutes} min",
+      "status": "translated",
+      "scope": {
+        "stage": "separate_review",
+        "batch": "P7C-33",
+        "group": null
+      }
+    },
+    {
+      "key": "settings.mcp.unavailable",
+      "source": "The MCP server is available in personal and open mode.",
+      "status": "untranslated",
+      "scope": {
+        "stage": "E",
+        "batch": "P7-E-R08",
+        "group": "P7-E-65-G32"
+      }
+    }
+  ],
+  "changed": [
+    {
+      "key": "settings.mcp.mailboxes_all_description",
+      "old_source": "Every mailbox, including ones added later. Pick mailboxes instead to keep the rest out of reach; limited this way, it can’t manage accounts or settings.",
+      "new_source": "Every mailbox, including ones added later. Pick mailboxes instead to keep the rest out of reach; limited this way, it can’t reach contacts or manage accounts or settings.",
+      "status": "untranslated",
+      "scope": {
+        "stage": "E",
+        "batch": "P7-E-R07",
+        "group": "P7-E-64-G38"
+      }
+    }
+  ],
+  "added": [
+    {
+      "key": "admin.policy.setting.ai_access",
+      "feature": "AI・MCP",
+      "source": "AI access",
+      "reference": "internal/policy/settings.go:297",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policy.setting.ai_access.detail",
+      "feature": "AI・MCP",
+      "source": "AI apps reach people's mail through Gofer's MCP server, with only what each token or app was allowed. Turning it off refuses the tokens and apps people already have until it's allowed again.",
+      "reference": "internal/handler/admin_policy_pages.go:687",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policy.setting.ai_access.help",
+      "feature": "AI・MCP",
+      "source": "Whether people can connect AI apps to their mail from Settings.",
+      "reference": "internal/policy/settings.go:297",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "common.notifications",
+      "feature": "共通UI",
+      "source": "Notifications",
+      "reference": "components/toast/toast.templ:73",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "components.pagination.label",
+      "feature": "共通UI",
+      "source": "Pagination",
+      "reference": "components/pagination/pagination.templ:71",
+      "exact_translation_candidates": [
+        "settings.list.navigation.pagination"
+      ]
+    },
+    {
+      "key": "components.pagination.more_pages",
+      "feature": "共通UI",
+      "source": "More pages",
+      "reference": "components/pagination/pagination.templ:217",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "components.pagination.next",
+      "feature": "共通UI",
+      "source": "Next",
+      "reference": "components/pagination/pagination.templ:193",
+      "exact_translation_candidates": [
+        "common.next",
+        "settings.calendar_sync.coming"
+      ]
+    },
+    {
+      "key": "components.pagination.previous",
+      "feature": "共通UI",
+      "source": "Previous",
+      "reference": "components/pagination/pagination.templ:165",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "components.time_field.no_match",
+      "feature": "共通UI",
+      "source": "That isn't a time of day",
+      "reference": "components/timefield/timefield.templ:65",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "components.time_field.search",
+      "feature": "共通UI",
+      "source": "Type a time",
+      "reference": "components/timefield/timefield.templ:52",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "folder.all",
+      "feature": "統合All",
+      "source": "All",
+      "reference": "internal/i18n/folders.go DefaultFolderName",
+      "exact_translation_candidates": [
+        "mail.select.all"
+      ]
+    },
+    {
+      "key": "identities.catch_all_description",
+      "feature": "差出人・catch-all",
+      "source": "Domains where every address reaches this account. A reply to mail sent to one of those addresses is sent from it.",
+      "reference": "internal/views/account_identities.templ:170",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "identities.catch_all_edit",
+      "feature": "差出人・catch-all",
+      "source": "Change the catch-all domains",
+      "reference": "internal/views/account_identities.templ:176, internal/views/account_identities.templ:180",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "identities.catch_all_hint",
+      "feature": "差出人・catch-all",
+      "source": "Separate them with commas. Add only domains where every address is yours: replies are sent from whichever address there a message was sent to, unless one of your identities has it.",
+      "reference": "internal/views/account_identities.templ:221",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "identities.catch_all_invalid",
+      "feature": "差出人・catch-all",
+      "source": "“{domain}” is not a domain name.",
+      "reference": "internal/handler/account_identities.go:250",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "identities.catch_all_label",
+      "feature": "差出人・catch-all",
+      "source": "Domains",
+      "reference": "internal/views/account_identities.templ:219",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "identities.catch_all_none",
+      "feature": "差出人・catch-all",
+      "source": "None",
+      "reference": "internal/views/account_identities.templ:166",
+      "exact_translation_candidates": [
+        "js.mail.card_layout.none",
+        "mail.select.none"
+      ]
+    },
+    {
+      "key": "identities.catch_all_not_saved",
+      "feature": "差出人・catch-all",
+      "source": "The catch-all domains could not be saved.",
+      "reference": "internal/handler/account_identities.go:255",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "identities.catch_all_reported",
+      "feature": "差出人・catch-all",
+      "source": "The server lets this account send from any address at these domains, so a reply to mail sent to one of those addresses is sent from it.",
+      "reference": "internal/views/account_identities.templ:172",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "identities.catch_all_title",
+      "feature": "差出人・catch-all",
+      "source": "Catch-all domains",
+      "reference": "internal/views/account_identities.templ:159, internal/views/account_identities.templ:216",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "identities.catch_all_too_many",
+      "feature": "差出人・catch-all",
+      "source": "Add at most {count} domains.",
+      "reference": "internal/handler/account_identities.go:252",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "identities.catch_all_unavailable",
+      "feature": "差出人・catch-all",
+      "source": "This account sends only from the addresses its provider lists, so it can't have catch-all domains.",
+      "reference": "internal/handler/account_identities.go:231",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "mail.filters.any_flag_color",
+      "feature": "旗色",
+      "source": "Any flag color",
+      "reference": "internal/views/maillist.templ:789",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "mail.view.mailvelope_failed",
+      "feature": "Mailvelope",
+      "source": "This message couldn't be opened in Mailvelope, so it's shown as it was received.",
+      "reference": "internal/views/mailview.templ:1172",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "rules.categories.add_one",
+      "feature": "ルール",
+      "source": "Add “{category}”",
+      "reference": "internal/views/mail_rules.go:319",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "server.error.password_for_new_server",
+      "feature": "接続先・移行",
+      "source": "Enter the password again to sign in to a different server.",
+      "reference": "internal/handler/server_text.go:1195",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "server.error.oauth_servers_fixed",
+      "feature": "接続先・移行",
+      "source": "The servers of an account that signs in with Google or Microsoft can't be changed.",
+      "reference": "internal/handler/server_text.go:1196",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.add_account.display_name_hint",
+      "feature": "アカウント追加",
+      "source": "Only shown in Gofer, to tell your accounts apart. People see the sender name on your mail.",
+      "reference": "internal/views/settings.templ:4084, internal/views/settings.templ:4145, internal/views/settings.templ:4256",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.add_account.sender_same",
+      "feature": "アカウント追加",
+      "source": "Use as sender name",
+      "reference": "internal/views/settings.templ:4031",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.add_account.sender_same_hint",
+      "feature": "アカウント追加",
+      "source": "The name people see on your mail. You can change it later under Identities.",
+      "reference": "internal/views/settings.templ:4032",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.mail_access.grant",
+      "feature": "Outlook SMTP",
+      "source": "Allow sending over SMTP",
+      "reference": "internal/views/outlook_mail_access.templ:22",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.mail_access.outlook_needed",
+      "feature": "Outlook SMTP",
+      "source": "Microsoft may bounce mail Gofer sends from personal Outlook accounts. Allow sending over SMTP to avoid it.",
+      "reference": "internal/views/outlook_mail_access.templ:30",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.panes.scrollbars_title",
+      "feature": "スクロールバー",
+      "source": "Scrollbars",
+      "reference": "internal/views/settings.templ:7587",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.panes.scrollbars_description",
+      "feature": "スクロールバー",
+      "source": "How scrollbars show throughout Gofer. Hidden, you can still scroll with a mouse wheel, trackpad or touch.",
+      "reference": "internal/views/settings.templ:7588",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.panes.scrollbars.show",
+      "feature": "スクロールバー",
+      "source": "Always show",
+      "reference": "internal/views/settings.templ:7593, internal/views/settings.templ:7598, internal/views/settings_labels.go:281",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.panes.scrollbars.scrolling",
+      "feature": "スクロールバー",
+      "source": "Show while scrolling",
+      "reference": "internal/views/settings.templ:7599, internal/views/settings_labels.go:277",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.panes.scrollbars.hide",
+      "feature": "スクロールバー",
+      "source": "Hide",
+      "reference": "internal/views/settings.templ:7600, internal/views/settings_labels.go:279",
+      "exact_translation_candidates": [
+        "common.hide",
+        "js.compose.attachments.hide"
+      ]
+    },
+    {
+      "key": "transfer.profile.result.servers_kept.one",
+      "feature": "接続先・移行",
+      "source": "{accounts} was left as it was: the profile names other servers. To use them, change them in the account's settings and enter its password.",
+      "reference": "internal/views/profile_transfer.templ:399",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "transfer.profile.result.servers_kept.other",
+      "feature": "接続先・移行",
+      "source": "{accounts} were left as they were: the profile names other servers. To use them, change them in each account's settings and enter its password.",
+      "reference": "internal/views/profile_transfer.templ:399",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.mcp.not_allowed",
+      "feature": "AI・MCP",
+      "source": "Your administrator doesn't allow AI access.",
+      "reference": "internal/handler/mcp_settings.go:188, internal/views/settings_mcp.templ:35",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.mcp.scope.calendar.read",
+      "feature": "AI・MCP",
+      "source": "Read calendars",
+      "reference": "internal/views/settings_mcp.go:120,124",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.mcp.scope.calendar.read.description",
+      "feature": "AI・MCP",
+      "source": "Events on your calendars, with their guests and meeting links.",
+      "reference": "internal/views/settings_mcp.go:120,124",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.mcp.scope.calendar.manage",
+      "feature": "AI・MCP",
+      "source": "Manage calendars",
+      "reference": "internal/views/settings_mcp.go:120,124",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.mcp.scope.calendar.manage.description",
+      "feature": "AI・MCP",
+      "source": "Create, change and delete events and answer invitations. Guests and organizers get an email.",
+      "reference": "internal/views/settings_mcp.go:120,124",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.mcp.scope.contacts.read",
+      "feature": "AI・MCP",
+      "source": "Read contacts",
+      "reference": "internal/views/settings_mcp.go:120,124",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.mcp.scope.contacts.read.description",
+      "feature": "AI・MCP",
+      "source": "Search your contacts and read their details.",
+      "reference": "internal/views/settings_mcp.go:120,124",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.mcp.scope.contacts.manage",
+      "feature": "AI・MCP",
+      "source": "Manage contacts",
+      "reference": "internal/views/settings_mcp.go:120,124",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.mcp.scope.contacts.manage.description",
+      "feature": "AI・MCP",
+      "source": "Add, change and delete contacts, also on the accounts that hold them.",
+      "reference": "internal/views/settings_mcp.go:120,124",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "mcp.consent.bad_request",
+      "feature": "AI・MCP",
+      "source": "The app asked to connect in a way Gofer doesn't support, so it was not let in. Add the server to the app again, or ask the app's developer.",
+      "reference": "internal/handler/mcp_oauth.go:277",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "mcp.consent.not_allowed",
+      "feature": "AI・MCP",
+      "source": "Your administrator doesn't allow AI access, so no app can be connected to your mail.",
+      "reference": "internal/handler/mcp_oauth.go:299",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.account.keep_content",
+      "feature": "メール保持",
+      "source": "Keep mail on this server",
+      "reference": "internal/views/keep_content.templ:86, internal/views/keep_content.templ:109, internal/views/settings.templ:2661",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.description",
+      "feature": "メール保持",
+      "source": "Gofer can download this account's mail ahead of time and keep it on this server. Kept mail opens right away, even when the mail server can't be reached, and search finds the words inside it. It stays in its folders and still follows the mail server: mail deleted there is deleted here too.",
+      "reference": "internal/views/keep_content.templ:105",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.level_when_opened",
+      "feature": "メール保持",
+      "source": "When opened",
+      "reference": "internal/views/keep_content.templ:80",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.level_when_opened_detail",
+      "feature": "メール保持",
+      "source": "Only mail you open is kept. This is the default.",
+      "reference": "internal/views/keep_content.templ:110",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.level_days",
+      "feature": "メール保持",
+      "source": "Last {days} days",
+      "reference": "internal/views/keep_content.templ:78",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.level_all",
+      "feature": "メール保持",
+      "source": "Everything",
+      "reference": "internal/views/keep_content.templ:76",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.choice_size",
+      "feature": "メール保持",
+      "source": "{count} messages, about {size}",
+      "reference": "internal/views/keep_content.templ:112",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.choice_size_one",
+      "feature": "メール保持",
+      "source": "{count} message, about {size}",
+      "reference": "internal/views/keep_content.templ:65 ＋ internal/views/keep_content.templ:112",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.what_is_kept",
+      "feature": "メール保持",
+      "source": "Spam and Trash aren't kept. Messages that exceed the size limit of {size} are kept only when you open them. Mail you opened yourself always stays.",
+      "reference": "internal/views/keep_content.templ:125",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.confirm",
+      "feature": "メール保持",
+      "source": "Confirm change",
+      "reference": "internal/views/keep_content.templ:146, internal/views/keep_content.templ:184",
+      "exact_translation_candidates": [
+        "security.passkeys.extra_totp_confirm"
+      ]
+    },
+    {
+      "key": "settings.keep_content.progress_running",
+      "feature": "メール保持",
+      "source": "Downloading: {kept} of {wanted} messages kept",
+      "reference": "internal/views/keep_content.templ:233",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.progress_waiting",
+      "feature": "メール保持",
+      "source": "{kept} of {wanted} messages kept",
+      "reference": "internal/views/keep_content.templ:238",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.progress_done",
+      "feature": "メール保持",
+      "source": "All {count} messages are kept",
+      "reference": "internal/views/keep_content.templ:236",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.progress_done_one",
+      "feature": "メール保持",
+      "source": "{count} message is kept",
+      "reference": "internal/views/keep_content.templ:65 ＋ internal/views/keep_content.templ:236",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.progress_label",
+      "feature": "メール保持",
+      "source": "Mail kept on this server",
+      "reference": "internal/views/folders_manage.templ:451, internal/views/keep_content.templ:242",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.progress_size",
+      "feature": "メール保持",
+      "source": "{kept} of {wanted}",
+      "reference": "internal/views/folders_manage.templ:452, internal/views/keep_content.templ:243",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.too_big",
+      "feature": "メール保持",
+      "source": "{count} messages exceed the size limit of {size} and are kept only when you open them.",
+      "reference": "internal/views/keep_content.templ:247",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.too_big_one",
+      "feature": "メール保持",
+      "source": "{count} message exceeds the size limit of {size} and is kept only when you open it.",
+      "reference": "internal/views/keep_content.templ:65 ＋ internal/views/keep_content.templ:247",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.failed",
+      "feature": "メール保持",
+      "source": "{count} messages couldn't be downloaded. Gofer tries them again later.",
+      "reference": "internal/views/keep_content.templ:263",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.failed_one",
+      "feature": "メール保持",
+      "source": "{count} message couldn't be downloaded. Gofer tries it again later.",
+      "reference": "internal/views/keep_content.templ:65 ＋ internal/views/keep_content.templ:263",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.try_again",
+      "feature": "メール保持",
+      "source": "Try again",
+      "reference": "internal/views/keep_content.templ:270",
+      "exact_translation_candidates": [
+        "js.mail.body.retry"
+      ]
+    },
+    {
+      "key": "settings.keep_content.save_failed",
+      "feature": "メール保持",
+      "source": "This choice couldn't be saved. Try again.",
+      "reference": "internal/handler/keep_content.go:92, internal/handler/keep_content.go:102",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.confirm_title",
+      "feature": "メール保持",
+      "source": "Change how much mail is kept?",
+      "reference": "internal/views/keep_content.templ:164",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.confirm_more",
+      "feature": "メール保持",
+      "source": "Gofer keeps {count} messages, about {size}, on this server. It downloads the ones it doesn't have yet in the background, and you can keep working meanwhile.",
+      "reference": "internal/views/keep_content.templ:171",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.confirm_more_one",
+      "feature": "メール保持",
+      "source": "Gofer keeps {count} message, about {size}, on this server. It downloads it in the background if it doesn't have it yet, and you can keep working meanwhile.",
+      "reference": "internal/views/keep_content.templ:65 ＋ internal/views/keep_content.templ:171",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.confirm_less",
+      "feature": "メール保持",
+      "source": "Mail Gofer downloaded on its own from before the last {days} days is removed from this server. Mail you opened stays, and the rest downloads again when you open it.",
+      "reference": "internal/views/keep_content.templ:173",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.confirm_when_opened",
+      "feature": "メール保持",
+      "source": "All mail Gofer downloaded on its own is removed from this server. Mail you opened stays, and the rest downloads again when you open it.",
+      "reference": "internal/views/keep_content.templ:167",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "server.text.couldnt_change_which_folders_are_kept",
+      "feature": "メール保持",
+      "source": "Couldn't change which folders are kept.",
+      "reference": "internal/handler/server_text.go:666",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.folders.keep_window_days",
+      "feature": "メール保持",
+      "source": "the last {days} days",
+      "reference": "internal/views/folders_manage.templ:400",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.folders.keep_window_all",
+      "feature": "メール保持",
+      "source": "everything",
+      "reference": "internal/views/folders_manage.templ:402",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.folders.keep_note",
+      "feature": "メール保持",
+      "source": "This account keeps {window} on this server. Each folder's menu chooses whether its mail is included.",
+      "reference": "internal/views/folders_manage.templ:416",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.folders.keep_note_gmail",
+      "feature": "メール保持",
+      "source": "This account keeps {window} on this server, except Spam and Trash.",
+      "reference": "internal/views/folders_manage.templ:414",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.folders.keep_change",
+      "feature": "メール保持",
+      "source": "Change…",
+      "reference": "internal/views/folders_manage.templ:428",
+      "exact_translation_candidates": [
+        "js.contacts.book_stop.change"
+      ]
+    },
+    {
+      "key": "settings.folders.kept_count",
+      "feature": "メール保持",
+      "source": "{kept} of {wanted} kept locally",
+      "reference": "internal/views/folders_manage.templ:375",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.folders.kept_all",
+      "feature": "メール保持",
+      "source": "All kept locally",
+      "reference": "internal/views/folders_manage.templ:373",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.folders.not_kept",
+      "feature": "メール保持",
+      "source": "Not kept locally",
+      "reference": "internal/views/folders_manage.templ:371",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.choose_folders",
+      "feature": "メール保持",
+      "source": "Choose folders…",
+      "reference": "internal/views/keep_content.templ:134",
+      "exact_translation_candidates": [
+        "js.mail.search.choose_folders",
+        "mail.search.scope.choose_folders"
+      ]
+    },
+    {
+      "key": "settings.folders.keep_menu_label",
+      "feature": "メール保持",
+      "source": "Kept on this server: {window}",
+      "reference": "internal/views/folders_manage.templ:446",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.folders.keep_include",
+      "feature": "メール保持",
+      "source": "Include this folder",
+      "reference": "internal/views/folders_manage.templ:466",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "js.kept_content.done",
+      "feature": "メール保持",
+      "source": "Mail kept locally",
+      "reference": "assets/js/app.js:8978",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "js.kept_content.done_all.one",
+      "feature": "メール保持",
+      "source": "The email from {account} is kept locally.",
+      "reference": "assets/js/app.js:8982",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "js.kept_content.done_all.other",
+      "feature": "メール保持",
+      "source": "All {count} emails from {account} are kept locally.",
+      "reference": "assets/js/app.js:8982",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "js.kept_content.done_none",
+      "feature": "メール保持",
+      "source": "There's no mail from {account} to keep.",
+      "reference": "assets/js/app.js:8980",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "js.kept_content.done_some",
+      "feature": "メール保持",
+      "source": "{kept} of {wanted} emails from {account} are kept locally. Some exceed the size limit or couldn't be downloaded.",
+      "reference": "assets/js/app.js:8984",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "js.kept_content.removed",
+      "feature": "メール保持",
+      "source": "Mail no longer kept locally",
+      "reference": "assets/js/app.js:8971",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "js.kept_content.removed_detail",
+      "feature": "メール保持",
+      "source": "From {account}, only emails you open are kept.",
+      "reference": "assets/js/app.js:8972",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "js.kept_content.stopped",
+      "feature": "メール保持",
+      "source": "Couldn't download all mail",
+      "reference": "assets/js/app.js:8966",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "js.kept_content.stopped_detail",
+      "feature": "メール保持",
+      "source": "The server of {account} stopped answering. Downloading goes on after its next sync.",
+      "reference": "assets/js/app.js:8967",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "js.kept_content.failed",
+      "feature": "メール保持",
+      "source": "Couldn't keep mail locally",
+      "reference": "assets/js/app.js:8966",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "js.kept_content.failed_detail",
+      "feature": "メール保持",
+      "source": "Something went wrong with {account}. It's tried again after its next sync.",
+      "reference": "assets/js/app.js:8967",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.download_anyway",
+      "feature": "メール保持",
+      "source": "Download anyway",
+      "reference": "internal/views/keep_content.templ:256",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "js.mail.body.keep_hint",
+      "feature": "メール保持",
+      "source": "Mail kept on this server opens even when the mail server can't be reached.",
+      "reference": "assets/js/app.js:28936",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "js.mail.body.keep_mail",
+      "feature": "メール保持",
+      "source": "Keep mail on this server…",
+      "reference": "assets/js/app.js:28941",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policy.setting.max_keep_content",
+      "feature": "メール保持",
+      "source": "Mail kept on this server",
+      "reference": "internal/policy/settings.go:315",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policy.setting.max_keep_content.help",
+      "feature": "メール保持",
+      "source": "How much of each account's mail people can keep on this server, in the account's Keep mail on this server dialog.",
+      "reference": "internal/policy/settings.go:315",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policy.setting.max_keep_content.detail",
+      "feature": "メール保持",
+      "source": "People who chose more keep this much instead, and what Gofer downloaded beyond it is removed. Mail people open is kept either way.",
+      "reference": "internal/handler/admin_policy_pages.go:687",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policies.max_keep_content.when_opened",
+      "feature": "メール保持",
+      "source": "Only mail people open",
+      "reference": "internal/handler/admin_policy_pages.go:54",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policies.max_keep_content.days_30",
+      "feature": "メール保持",
+      "source": "Last 30 days",
+      "reference": "internal/handler/admin_policy_pages.go:55",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policies.max_keep_content.days_90",
+      "feature": "メール保持",
+      "source": "Last 90 days",
+      "reference": "internal/handler/admin_policy_pages.go:56",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policies.max_keep_content.days_365",
+      "feature": "メール保持",
+      "source": "Last 365 days",
+      "reference": "internal/handler/admin_policy_pages.go:57",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policies.max_keep_content.all",
+      "feature": "メール保持",
+      "source": "Everything",
+      "reference": "internal/handler/admin_policy_pages.go:58",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policy.setting.keep_content_max_message_size",
+      "feature": "メール保持",
+      "source": "Size limit for kept mail",
+      "reference": "internal/policy/settings.go:330",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policy.setting.keep_content_max_message_size.help",
+      "feature": "メール保持",
+      "source": "The largest message downloaded on its own when people keep an account's mail on this server.",
+      "reference": "internal/policy/settings.go:330",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policy.setting.keep_content_max_message_size.detail",
+      "feature": "メール保持",
+      "source": "Bigger messages are kept once people open them, or when they download them anyway.",
+      "reference": "internal/handler/admin_policy_pages.go:687",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policies.keep_content_size.5",
+      "feature": "メール保持",
+      "source": "5 MB",
+      "reference": "internal/handler/admin_policy_pages.go:112",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policies.keep_content_size.10",
+      "feature": "メール保持",
+      "source": "10 MB",
+      "reference": "internal/handler/admin_policy_pages.go:112",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policies.keep_content_size.25",
+      "feature": "メール保持",
+      "source": "25 MB",
+      "reference": "internal/handler/admin_policy_pages.go:112",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policies.keep_content_size.50",
+      "feature": "メール保持",
+      "source": "50 MB",
+      "reference": "internal/handler/admin_policy_pages.go:112",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policies.keep_content_size.64",
+      "feature": "メール保持",
+      "source": "64 MB, the largest message Gofer opens",
+      "reference": "internal/handler/admin_policy_pages.go:112",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policy.setting.keep_content_over_limit",
+      "feature": "メール保持",
+      "source": "Download mail over the size limit",
+      "reference": "internal/policy/settings.go:339",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policy.setting.keep_content_over_limit.help",
+      "feature": "メール保持",
+      "source": "Whether people can download, in one go, the kept mail that exceeds the size limit.",
+      "reference": "internal/policy/settings.go:339",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policy.setting.keep_content_over_limit.detail",
+      "feature": "メール保持",
+      "source": "Turned off, opening a big message still works.",
+      "reference": "internal/handler/admin_policy_pages.go:687",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.admin_limit",
+      "feature": "メール保持",
+      "source": "Your administrator allows keeping up to “{level}”.",
+      "reference": "internal/views/keep_content.templ:119",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.admin_limit_when_opened",
+      "feature": "メール保持",
+      "source": "Your administrator allows keeping only mail you open.",
+      "reference": "internal/views/keep_content.templ:121",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.not_allowed",
+      "feature": "メール保持",
+      "source": "Your administrator doesn't allow keeping this much mail.",
+      "reference": "internal/handler/keep_content.go:97",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "settings.keep_content.over_limit_not_allowed",
+      "feature": "メール保持",
+      "source": "Your administrator doesn't allow downloading mail over the size limit.",
+      "reference": "internal/handler/keep_content.go:144",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policy_impact.keep_less.one",
+      "feature": "メール保持",
+      "source": "{count} account of {people} keeps less mail on this server. What Gofer downloaded beyond the limit is removed; mail they opened stays.",
+      "reference": "internal/handler/admin_policy_impact.go:46,364",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.policy_impact.keep_less.other",
+      "feature": "メール保持",
+      "source": "{count} accounts of {people} keep less mail on this server. What Gofer downloaded beyond the limit is removed; mail they opened stays.",
+      "reference": "internal/handler/admin_policy_impact.go:46,364",
+      "exact_translation_candidates": []
+    },
+    {
+      "key": "admin.jobs.kind.keep_mail",
+      "feature": "メール保持",
+      "source": "Keeping mail on this server",
+      "reference": "internal/views/admin_jobs.templ:188",
+      "exact_translation_candidates": []
+    }
+  ]
+}
