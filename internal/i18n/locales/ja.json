@@ -4728,7 +4728,7 @@
   "js.settings.dav.signing_in": "サインイン中…",
   "js.settings.dav.unreachable": "サーバーに接続できませんでした。",
   "js.settings.discovery.applied": "設定を適用しました（{source}）：{summary}",
-  "js.settings.discovery.checking": "プロバイダーのXML、MXレコード、DNS SRVレコード、検証済みの一般的なホスト名を確認しています…",
+  "js.settings.discovery.checking": "プロバイダーのXML、MXレコード、DNS SRVレコードを確認し、一般的なホスト名を検証しています…",
   "js.settings.discovery.choose": "適用する設定を選択",
   "js.settings.discovery.discover": "設定を検出",
   "js.settings.discovery.discovering": "検出中…",
