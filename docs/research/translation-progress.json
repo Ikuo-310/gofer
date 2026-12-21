@@ -31696,6 +31696,246 @@
       "status": "reviewed",
       "source_sha256": "8e13216a05b75255681daa6d0da8938db3480ee79257419a088bb3b3a4c6f6c2",
       "translation_sha256": "153a5a5cd61cdec8fcb62c817422d565c29c7337f8f664916c969ed864485498"
+    },
+    "settings.theme.delete_title": {
+      "status": "reviewed",
+      "source_sha256": "847da5b67a4f2b569b8d1fe5b865701ed503a7b02f71aaec923358e8a441c75d",
+      "translation_sha256": "417995b7e9b10c3119e2adc702dae3338f72daa53424cfdb42581869cd2d50f3"
+    },
+    "settings.theme.discard_description": {
+      "status": "reviewed",
+      "source_sha256": "56de915e0059ca34299b1ebfd9512480d99f203396e886b1f2e1ed2fd365cb63",
+      "translation_sha256": "a2834174ffd90e6436ef2a064d1ea4364093dade9838805cda00fbff5d19d94b"
+    },
+    "settings.theme.discard_label": {
+      "status": "reviewed",
+      "source_sha256": "cb929b818109293817cb71d4e9f5e36c277036c82a053ed4147d5f25bc37a6a1",
+      "translation_sha256": "e25276d30c8f5723c1cc58ba2802fb0b2a0281928f2bd93503efa050e6854985"
+    },
+    "js.settings.theme.discard_text.classic": {
+      "status": "reviewed",
+      "source_sha256": "5ed4a7426d5c75049708cab84d10c7f8e17762c228a8f9c4c7aefa3a632c3171",
+      "translation_sha256": "4892601b18b9a35b1fe2b4794e11304589bd200058f9a8f2c3929b247b94c064"
+    },
+    "js.settings.theme.discard_text.custom": {
+      "status": "reviewed",
+      "source_sha256": "079ec2cd508f580aa8116f9625774e38086b70d05b9ddaacc7f9fea1addaf49c",
+      "translation_sha256": "8d9fe79fe727e8fc1a0bf82112bc41e8f45c9278a66d65992fcde7c7c87e16b5"
+    },
+    "js.settings.theme.discard_text.minimal": {
+      "status": "reviewed",
+      "source_sha256": "e69be1f5ff3d4108769caf6e427abd108d4573c6c7d418790607f82de38adcff",
+      "translation_sha256": "c9d47fe24e98250ad9e7284d3a352b494ddad85d47689837cba57ab7e42efe33"
+    },
+    "settings.theme.duplicate_full": {
+      "status": "reviewed",
+      "source_sha256": "a23ef4fd5f1d2dcb42fde193394d203448671d0ad168658148cf1240e0c6b154",
+      "translation_sha256": "46fa9f6af856010e1796fb1eddba5887ef8ef5c5b46140e0668459083a1054cc"
+    },
+    "settings.theme.duplicate_hint": {
+      "status": "reviewed",
+      "source_sha256": "48a08880849dabd57e6da15b0b904797fe44693fd961f9e827968b9fd36a42c7",
+      "translation_sha256": "8af5deee1595531e0e6ab524c171fe5a98dd047e98f1ac2b1ddaf266c7c1774c"
+    },
+    "settings.theme.edit_description": {
+      "status": "reviewed",
+      "source_sha256": "4aa9b1a2e8e53c05b2034a689750df05211e706a5f409399b5dd7733eff6040a",
+      "translation_sha256": "3d760803e3bc19b35effac7b8318e31a24fae54baa91c1470dec0b7297f0ea4b"
+    },
+    "settings.theme.edit_each_hint": {
+      "status": "reviewed",
+      "source_sha256": "8ce48a55568a21caafeba727211d12e695641042c946a6964dc94471ddf3d375",
+      "translation_sha256": "644dc7bdfa8027944a0202d50bb75e54b83394c280714ca6ef762e184994fd0d"
+    },
+    "settings.theme.edit_label": {
+      "status": "reviewed",
+      "source_sha256": "7f118323e08be7440062e628f4d97b2675a089f8abbebdd4bc6493116e63f83b",
+      "translation_sha256": "26425f4438f98b7b41890e7b949988097ee53c65f4612bf6b076b5918d5d1a76"
+    },
+    "settings.theme.full": {
+      "status": "reviewed",
+      "source_sha256": "030bec770adc70971f74e3f9cfbe1f56daf076c539066905191d7dc1a060516a",
+      "translation_sha256": "1f4eef9bfc9bd30f8ae507bab53677258bdd0a41df7b179d4ce72b2ba0ecac75"
+    },
+    "settings.theme.hint.accent": {
+      "status": "reviewed",
+      "source_sha256": "4107ff4df84b522221b013c98d2a95295607d4cddde3f8b65c493d0edc5a41d0",
+      "translation_sha256": "13402387b0ebd2028192e14cfaab0c426c465d9b279fb44fe57d5dce92c4d21f"
+    },
+    "settings.theme.hint.background": {
+      "status": "reviewed",
+      "source_sha256": "2dddc5119fa732d07b8a8a64eb7d3a1768746ee24f8ba08f9bdf35236253c26a",
+      "translation_sha256": "086581ef89865385e897fb32b45e9cf383b1a1da84bcdc5a12fa7a83f3698143"
+    },
+    "settings.theme.hint.border": {
+      "status": "reviewed",
+      "source_sha256": "8d4ff475048c8fcdd76f7c16268140ce0e7a946e72572b6df7af631907b4eb7c",
+      "translation_sha256": "a3e241fbc777bc2e881c563c006fa1e73e56b1ebc74c77afba91e4f64c9fcb3b"
+    },
+    "settings.theme.hint.brass": {
+      "status": "reviewed",
+      "source_sha256": "09ecae98d3aa6900f983c57d3cd0567d12d63a5e394a40091d8ec2221b764c6b",
+      "translation_sha256": "a55b11ce333029dcb606ca3ca3233f31f7a7169365507d55631b45bf9f374cd5"
+    },
+    "settings.theme.hint.card": {
+      "status": "reviewed",
+      "source_sha256": "e855bf510f6b8a0ff45295c47446e8ffb55a5cd7c3621437da2e08b2803bae57",
+      "translation_sha256": "f4ebca4b15944932f8be9f0043a6c7f9582d66ab1bf69d8e242568cda5fcc6ef"
+    },
+    "settings.theme.hint.copper": {
+      "status": "reviewed",
+      "source_sha256": "5b4754f4aca3d355279e1876245fc31dc31f5d5285878eddd71ed9eed2b292c4",
+      "translation_sha256": "c3c00bf1d7b4c5baaabaab12771106eaa8d33322b68d7a0fbe3976a34d3654b5"
+    },
+    "settings.theme.hint.destructive": {
+      "status": "reviewed",
+      "source_sha256": "cd8732201632e927768b8919fb9a7699e3978e28a1dbc6481ff5750f357eecf4",
+      "translation_sha256": "c909f9989f5e21904f0cf95f69107de77ff8fc169e2a0baa048a159948ec0581"
+    },
+    "settings.theme.hint.foreground": {
+      "status": "reviewed",
+      "source_sha256": "3a495eb5b8fb7df1bdbce224237202b2fb91b0586c4446148ee111f6af10a30b",
+      "translation_sha256": "5abbc1995bd00241e94fc7272653afdc4b5ab1f8e12553ec125f7e72c019d505"
+    },
+    "settings.theme.hint.gofer-logo": {
+      "status": "reviewed",
+      "source_sha256": "2d2ff944ab61e03afc60bf653a9863146347b8b3da70d2330c5b2d90f948db17",
+      "translation_sha256": "4880ff6de73da9150ce50d04fa562f1b2b9a0494effae27dd464432198c32def"
+    },
+    "settings.theme.hint.ink": {
+      "status": "reviewed",
+      "source_sha256": "543fa3a0e01a2e4b48ca11806a7cbbc1ebd913e120dbdf971e7b5d2f273bc87f",
+      "translation_sha256": "8d957b1552664b4aa279dd4ed8f9bbcbda71201bfba2d01f1b55ba02236b18c5"
+    },
+    "settings.theme.hint.input": {
+      "status": "reviewed",
+      "source_sha256": "d08f83546e3e93156faa252fefff91243f51d0742a4bec8db1822bf1e1daa648",
+      "translation_sha256": "b2eabfac679c55044cbebd6a985db190237b6c4f1ef7a75f9bd8230876864388"
+    },
+    "settings.theme.hint.muted": {
+      "status": "reviewed",
+      "source_sha256": "dd38f513950256dfadaac671503f54cdf100a417029d05d1438dbcef649ff8e9",
+      "translation_sha256": "fadbdb291d968d142e92db1b1c7d6c9d999bb11e8c8a041ce58c54bd758c1b69"
+    },
+    "settings.theme.hint.muted-foreground": {
+      "status": "reviewed",
+      "source_sha256": "c4ae58d1678b2df7463b0d4e883c93a9a9fbfdc3833eb1fda7d45514fc16c869",
+      "translation_sha256": "5879d2fe0f54d06288d3b4b0a864c7d6972452d1c4322a212f1836444c1b79a1"
+    },
+    "settings.theme.hint.paper": {
+      "status": "reviewed",
+      "source_sha256": "4faf0da81f21e6020c82ab8140f8b6c6873a7a463f46ed52384219d4f6cb117e",
+      "translation_sha256": "b64ed40cb6db8231fef633aa453c58408adbc82aea9b869b59a4b3858fd250ed"
+    },
+    "settings.theme.hint.popover": {
+      "status": "reviewed",
+      "source_sha256": "439211451f42870a03e4487a10c14405e623d1ac205a7c28c10d1b64a431f738",
+      "translation_sha256": "c8af19d43cf8740a58263973aced50943ffa4d514c30af96558a2221ac973e14"
+    },
+    "settings.theme.hint.primary": {
+      "status": "reviewed",
+      "source_sha256": "fa8406c5bac6a7b175f15588cdaf2f5efdce79632a85d1c44d9de1e81b5e96d7",
+      "translation_sha256": "7db675990bbee2e40f459c8e3926f6a118bc34128d49f717a801d01c3704bcbc"
+    },
+    "settings.theme.hint.ring": {
+      "status": "reviewed",
+      "source_sha256": "944245d2dc15f1ae82bd9f285bf78ae73d8f16f84c1f53a559ddb3ce29083a2e",
+      "translation_sha256": "7ece696feb1429874f5618f2bf94674451ee2925e347b2ce893e571c90285604"
+    },
+    "settings.theme.hint.secondary": {
+      "status": "reviewed",
+      "source_sha256": "f25aad082d65842d8856e98c2528ac44f56946b9a2fce1c513c48edd5f29ab6c",
+      "translation_sha256": "2ed66d7f2b2f90dc5a6ec6e4450989121e1dbad85cd4a34cd4ee32562489cc6a"
+    },
+    "settings.theme.hint.sidebar": {
+      "status": "reviewed",
+      "source_sha256": "95e7992b9c536563b6b6df488f8f7e98a2441fa3d67a9858f95513472b1aaa51",
+      "translation_sha256": "9ac5dc7d117098bc0a75f22db5aefbf342b25c8a2eb7400cdc1d7e24f99d3869"
+    },
+    "settings.theme.hint.sidebar-accent": {
+      "status": "reviewed",
+      "source_sha256": "806dd296c3d0550f8a16de06835b4abcf275a2331d7f022b6f349b75f0ac2682",
+      "translation_sha256": "b0bab8105a6427c69ec4583714d5b81f0ed4c9929009c8b3120f2e1bdac6bc5e"
+    },
+    "settings.theme.hint.sidebar-primary": {
+      "status": "reviewed",
+      "source_sha256": "70f38fb318085ee9cb149d469e90278ddae01343d953b99d324c701013e6a564",
+      "translation_sha256": "d7f02380a417fec8ceb3315ff8408f0ac49de6a9c6fa7e6b73589a6e75cc764a"
+    },
+    "settings.theme.hint.success": {
+      "status": "reviewed",
+      "source_sha256": "5dfa99a6fa762317d2573a51f75567281f5460a2521f37713a82f5eac0b22c77",
+      "translation_sha256": "d0b860674c99f4cfa7a7e5cf6863fa6faa3f519e34cae6cfbbc87029cecb2da9"
+    },
+    "settings.theme.logo_hint": {
+      "status": "reviewed",
+      "source_sha256": "92643565cec42cd6376e55e9c3f7b8dad3ac7dfaf9f5317476d06c2d06d8c3f7",
+      "translation_sha256": "6bda9e39c95aa51b80e140bcb586122b5bccffe1cf3716f6b7b94f3a1f5fbc10"
+    },
+    "settings.theme.modes_note": {
+      "status": "reviewed",
+      "source_sha256": "d86da249aa0f356fbcdff634924af0c77732586ea7e6e1833d7ee53d924b3102",
+      "translation_sha256": "8a571e3d3ffee65a285c15b265ff7d69158925dabffd16f2f27485afe0127054"
+    },
+    "settings.theme.own_description": {
+      "status": "reviewed",
+      "source_sha256": "04877b5b1c8f01340964c424f99dd63a5ab102e881ef6f509eee78bc19176ee9",
+      "translation_sha256": "507887ceffad58c08b1fa63942c1785d1cee7019bd1bd3262ce30539eafd5321"
+    },
+    "settings.theme.own_title": {
+      "status": "reviewed",
+      "source_sha256": "46ed788789f6ecab984f321993dfa1796537a27c55d721504ddb38956ece905b",
+      "translation_sha256": "6454e44010fc6184f17f5c6dd43f192398aaa9321b1a04f1398c821f9e8123cb"
+    },
+    "settings.theme.preview.body_1": {
+      "status": "reviewed",
+      "source_sha256": "cc4ee334c00bee0216209b79b152b304c0ae410c4a02e5d00b7fd68289fecf50",
+      "translation_sha256": "e8799f3ae9e3cd3ae60fcca6069414422a4fcee67ea09291635cb3d4663cb87d"
+    },
+    "settings.theme.preview.body_2_after": {
+      "status": "reviewed",
+      "source_sha256": "8961a89bdd9d308e4243ce643565b8cacf585dbd2d33941980c3ad472064d8a6",
+      "translation_sha256": "b8d60db49eac399a44180787c9961a447856f9f109f8f982c986ff5d65458db6"
+    },
+    "settings.theme.preview.body_2_before": {
+      "status": "reviewed",
+      "source_sha256": "04db9e46783590e26c5c3df60c00c542865fb847bdacff587ce4c8b9c6594b25",
+      "translation_sha256": "7d29d776f8bb382610f8779dbd719965ee07c4711f05bf915032e3dacd6b8d11"
+    },
+    "settings.theme.preview.body_2_link": {
+      "status": "reviewed",
+      "source_sha256": "950b16d9404bd76e96d5904a08b2b309c2d5e2f68907887791253b92c981b063",
+      "translation_sha256": "e3d43e0377b848d45292161b46c31cac970edfae8edd5d74d7d5d68a76af35f7"
+    },
+    "settings.theme.preview.body_greeting": {
+      "status": "reviewed",
+      "source_sha256": "fa46c4d47382e1a6561481279f273e1c9f9d03ab4d4e2853b7144f272b2cc021",
+      "translation_sha256": "f69a2b935634055a323c278c8da4f6ca816cdbabf5b26cedd8021b84748eee2e"
+    },
+    "settings.theme.preview.date_1": {
+      "status": "reviewed",
+      "source_sha256": "2c644fe036cc9df9f6d9387656c827f2b2126d11a8eb4688a263a773fdeaa36e",
+      "translation_sha256": "27192114f254950c99e755dab939e1dde56337d21775b168481172a0467791a7"
+    },
+    "settings.theme.preview.date_1_full": {
+      "status": "reviewed",
+      "source_sha256": "ee0c59937c9299639923bccb1ab8529a142820fc1557bac58a308c2024138105",
+      "translation_sha256": "0d042fa5984a5f893a8830f1ab5bab0c0132196dbf20c0b8cf5f7f4a424d41de"
+    },
+    "settings.theme.preview.date_2_full": {
+      "status": "reviewed",
+      "source_sha256": "ece946e533b9657de8b062bf2cbcf692dd17de8fb46da18e3cef5aa89cfad732",
+      "translation_sha256": "95e4a61e5d3fe7928ede2eba662cdaae749e7693bd5a114633b6c1790ef04b62"
+    },
+    "settings.theme.preview.date_3_full": {
+      "status": "reviewed",
+      "source_sha256": "adc13cc3e5fc7e55d75ccc7ca6e7eea9290779bde9bae1d25b1aa9d9f1756eca",
+      "translation_sha256": "9c18e4fc44ad59eeeb57aecbe3bc6f600ed06eaaabe36bce8f522031f4aed701"
+    },
+    "settings.theme.preview.preview_1": {
+      "status": "reviewed",
+      "source_sha256": "36f6f15aaaea6535acd5b018287ca6da3dc8b1d7993df4dd4a8928f5654db22b",
+      "translation_sha256": "6c125d31cc79a1f7ac790aba62146bfc70891f62874add06032add3e4f018a33"
     }
   }
 }
