@@ -8080,7 +8080,7 @@
   "settings.theme.logo": "ロゴの色",
   "settings.theme.logo.copper": "Goferアイコンの色",
   "settings.theme.logo.same_as_secondary": "サブカラーと同じ",
-  "settings.theme.logo_hint": "サイドバーに表示するGoferのロゴです。別の色を選ばない限り、メインカラーと同じ色になります。",
+  "settings.theme.logo_hint": "サイドバーに表示するGoferのロゴです。別の色を選ばない限り、メインカラーに合わせて色が決まります。",
   "settings.theme.modes_note": "ライトモードとダークモードでそれぞれ別の配色を設定できます。",
   "settings.theme.name": "テーマ名",
   "settings.theme.new": "新しいテーマを作成",
