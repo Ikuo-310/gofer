@@ -7657,7 +7657,7 @@
   "settings.notifications.web_push_not_allowed": "Your administrator doesn't allow Web Push notifications, so Gofer can notify you only while it's open in a tab.",
   "settings.notifications.permission_note": "オンにすると、必要に応じてブラウザーが通知の許可を求めます。",
   "settings.notifications.sample_avatar": "プロフィール画像の例：",
-  "settings.notifications.sample_avatar_credit": "Renee FrenchのデザインをもとにTakuya Uedaが制作したGo gopher",
+  "settings.notifications.sample_avatar_credit": "Renee Frenchのデザインをもとにウエダ・タクヤが制作したGo gopher",
   "settings.notifications.test": "テスト通知を送信",
   "settings.notifications.test_title": "現在の通知方法でテスト通知を送信",
   "settings.notifications.title": "デスクトップ通知",
