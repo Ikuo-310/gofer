@@ -652,7 +652,7 @@ Gmail／Outlookの標準送信と手動の差出人用SMTPは別。独自SMTPは
 | Reading pane | メール閲覧領域 | |
 | No reading pane / Infinite scroll | 分割なし / 自動読み込み | 画面配置／スクロール方式の短い選択肢。一般名称は「メール閲覧領域」「スクロールで自動読み込み」 |
 | Translation request is too large | 翻訳リクエストがサイズ制限を超えています | 翻訳要求のサイズ制限。メール本文のサイズと区別 |
-| Translate action / translation service | メール本文の表示領域に翻訳ボタンを表示します。 / GoogleのWeb翻訳サービス | 操作の位置を本文の右横・内部に限定しない。利用者向けの接続先は「サービス」 |
+| Translate action / translation service | メール本文の表示領域に翻訳ボタンを表示 / GoogleのWeb翻訳サービス | 操作の位置を本文の右横・内部に限定しない。利用者向けの接続先は「サービス」 |
 
 ### テーマ・スタイル・配色
 

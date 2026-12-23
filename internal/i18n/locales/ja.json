@@ -7877,7 +7877,7 @@
   "settings.regional.week_start.saturday": "土曜日",
   "settings.regional.week_start.sunday": "日曜日",
   "settings.regional.week_start.title": "週の開始曜日",
-  "settings.section.about.description": "実行中のGoferのバージョンと入手元を確認します。",
+  "settings.section.about.description": "実行中のGoferのバージョンとビルド情報を確認します。",
   "settings.section.about.title": "Goferについて",
   "settings.section.accounts.description": "メールやカレンダーのアカウントを接続・管理します。",
   "settings.section.accounts.title": "アカウント",
