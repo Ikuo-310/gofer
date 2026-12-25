@@ -33406,6 +33406,151 @@
       "status": "reviewed",
       "source_sha256": "8d6c98a28fcbaf3a2e9f65856d29208e253c963b6f63b257cec29806ffba2f79",
       "translation_sha256": "b546aa97fc7085197b8fc84f59a6dd4496e93fe18835463d05096ddf3df4613d"
+    },
+    "auth.reason.totp_last": {
+      "status": "reviewed",
+      "source_sha256": "f6eee42680169df8876d6b55eac92c522c395beb3c299244bdfad0357d9dbbb3",
+      "translation_sha256": "0aa8b66d36cfcdcf487040fb453014ea6480a25d960472dee39ba90659bf8d73"
+    },
+    "auth.security.recovery_confirm_replace": {
+      "status": "reviewed",
+      "source_sha256": "cead74d439908c8bee5ab903fefa2811d7aa16b6150e89f52c370b70050bc04d",
+      "translation_sha256": "592f985735a55a2db3c0447832df62defb405a1d0b1a345d4f7907fa75183883"
+    },
+    "auth.security.recovery_form": {
+      "status": "reviewed",
+      "source_sha256": "36cc3b19922929e66ca41147aebd83238a958bcba67c2cc65078069455b52a1c",
+      "translation_sha256": "456c7074a5e3c35e9bcc8df91148f65e069759654d5d75ae9ee652c35b3b6c20"
+    },
+    "auth.security.recovery_generate_unavailable": {
+      "status": "reviewed",
+      "source_sha256": "3fbf37693d32ec0b02d0619c56e03b74aab09dc14bad507992bcbcb54d699bf4",
+      "translation_sha256": "5618fe7bbe05bb40dfb0dc0fc6b96f114841070d9972a6f47e5a4968557e4005"
+    },
+    "auth.security.recovery_replace_unavailable": {
+      "status": "reviewed",
+      "source_sha256": "e9d96a3a29d02e4a523af94ec9067697a6f715b170a4a6c6fde89e69f6c5070b",
+      "translation_sha256": "fe2e28146076c82d9a5edf327a4de531f33897120870099a726889bb194111e1"
+    },
+    "auth.security.recovery_request": {
+      "status": "reviewed",
+      "source_sha256": "919f22e499e92f788c95d6b60b28cded08a6005d9df14c8d8fe8f441aba7de2d",
+      "translation_sha256": "39d95f8af7d923a8b6c9c07c290f46ba4d58500b5440a839b03c2990ea129fa1"
+    },
+    "auth.security.totp_add_another": {
+      "status": "reviewed",
+      "source_sha256": "56259a56cb232852d73883021fd28f7e958db906a15739e272aa536f21b126c9",
+      "translation_sha256": "19d08c8fdb99d2d40f3c17e2cf80387ccaee9d0a87d3ecd90671bb59a5ca05dc"
+    },
+    "auth.security.totp_disable_unavailable": {
+      "status": "reviewed",
+      "source_sha256": "d0f74e7570f83db1154ea123ff2a4df87aaf14f9e38071ba9982aa10b8f32790",
+      "translation_sha256": "7bd68442a4231c1f6f891ca1fa7c5e6fcf7049461c305a1891d223c55d52d474"
+    },
+    "auth.security.totp_form": {
+      "status": "reviewed",
+      "source_sha256": "2df5a32d8dd77f557b4c54718361537113049612419e4e17c379e2617a711404",
+      "translation_sha256": "057a22c89fcaa05dab69e0e651be0c681f3ac238f46e576d8244aa3276839582"
+    },
+    "auth.security.totp_request": {
+      "status": "reviewed",
+      "source_sha256": "55bb930c703e927cfcde574c4169d9b7d51030a71914eb6783919402937b75ba",
+      "translation_sha256": "c4d5b23c6ef671584d77f48087167d0ae97dd4c81513c7917bc161b16a06cba9"
+    },
+    "auth.security.totp_required": {
+      "status": "reviewed",
+      "source_sha256": "9b47c86cd98c693f0541ef2b256b2436c40dad4d30fe631229866cdb17b9fb57",
+      "translation_sha256": "27e3387f1327a5f564b884b9120e3e4748f79a89a3d5529b9ba94033a8a48fe8"
+    },
+    "auth.security.totp_update_unavailable": {
+      "status": "reviewed",
+      "source_sha256": "e43914eb3a338b35e7b48649b869927ce5adf40e0f6fab2eb88a6e04000a8b02",
+      "translation_sha256": "0e16bc31369c4c35b023361bb1db4a251202eae34437fd721e03aced19469eb5"
+    },
+    "security.recovery.description": {
+      "status": "reviewed",
+      "source_sha256": "2dfbe0f6e18209f993cfe69461c04c94ec3b664df2db0bcd32fc47f30cb53834",
+      "translation_sha256": "bc477ed9e9dcaa074287c3daddb3da163e7e63a9a8656c85be4e3f19f4cc35b3"
+    },
+    "security.recovery.saved_check": {
+      "status": "reviewed",
+      "source_sha256": "ca1584548ead550932ed0dc1133fdff675c23e4c8e2c1f05211867e649466673",
+      "translation_sha256": "95df4a38e90d9af4bb11669c9dd7796947993d159d89be1d85e708ea753bfea8"
+    },
+    "security.recovery.unavailable": {
+      "status": "reviewed",
+      "source_sha256": "e68fbae0ccf11641c735db814c9e39bafb1543efd0eb120a2f68c4df96bed551",
+      "translation_sha256": "bfd8a9ae5084061c67319ec3858db2eee85d813a251767dd0010e547dac93f95"
+    },
+    "security.recovery.verify_note": {
+      "status": "reviewed",
+      "source_sha256": "37b40247842fda03f340853e07d5000d72d4d1c5175893e6c1c437cdc3f9e631",
+      "translation_sha256": "ba5b65ddde7048c660d58821be0e7e75907283f09143b860fa198dd8657f0e59"
+    },
+    "security.totp.code_label.new": {
+      "status": "reviewed",
+      "source_sha256": "a7aa567d2ddb59c62415ed97c0303f75746d8a6a1288b38896219c5ef78876ed",
+      "translation_sha256": "7c74baa59d9ca73044f000735707a4a73d3f36d990e202614cc0069f6d68cbac"
+    },
+    "security.totp.off": {
+      "status": "reviewed",
+      "source_sha256": "ca7981b46ecf2c1787b6d76d81d9fd7fa0ca95842e2fcc2a452869891a9334d1",
+      "translation_sha256": "383bbb5e8490445a209b509cb1df049413a7b9a53a859c268ffbd3e841b46a9d"
+    },
+    "security.totp.off_description": {
+      "status": "reviewed",
+      "source_sha256": "b268eb7cd9729655473b6fc8ddd6e3872e8942887b6a0b45764d9eca8ba548c1",
+      "translation_sha256": "a6fd5afe43f861052762cff8cea692f8dc03c857522623c6bbcaf1ea441de80b"
+    },
+    "security.totp.on": {
+      "status": "reviewed",
+      "source_sha256": "130011756125313c72f2cab730db4347e2841526d236a89cb25f38789fa49229",
+      "translation_sha256": "3ac909bffc994b065cfcab040b7ea03c48e81a273ce8a227722d31e2318af3cc"
+    },
+    "security.totp.qr_alt.new": {
+      "status": "reviewed",
+      "source_sha256": "20a0c6c44b8cc8374eec2e97d14c2f24402497e856bf7b29e14ae12fb0fe8e8b",
+      "translation_sha256": "5a8d37755d6713a295edd83107e1f9bddd1ded60e7e80f803896a0c78ee8387d"
+    },
+    "security.totp.qr_alt.replace": {
+      "status": "reviewed",
+      "source_sha256": "e84e2859f6d3654300a8abf8b48a9cc91c785d096695bba9ba8b437db721cfd3",
+      "translation_sha256": "8e93e654df13487a86f034e0008838b93e20e4b9efb28dbe54abcc60ed0d16f7"
+    },
+    "security.totp.submit.new": {
+      "status": "reviewed",
+      "source_sha256": "3cfdeee2cc1ac51792b5b562afa6cefc81d4fef52549e000649ca279b1f557e8",
+      "translation_sha256": "d668f7dcb26ba1a4aff64c1e282c715b04bdc81d6ee1987c7027c4361598c0c9"
+    },
+    "security.totp.verify_description.replace": {
+      "status": "reviewed",
+      "source_sha256": "9b0c96e6313974601343fa04b2a244da6fc86bab25882f76ed11f973ce071ba0",
+      "translation_sha256": "a9562e42b04ecc6f8eeeb3a266ba21fef15c24bf0fe245b403dce0f36db1a0b2"
+    },
+    "security.totp.verify_note": {
+      "status": "reviewed",
+      "source_sha256": "40a66d1d4ac1368c757aca7fe8c0bf308f641fca40c7c5ab9975604b9bcd4e48",
+      "translation_sha256": "60aa5f1efb45e9bc27297ada0ab7114c226a670e835b1fa7040167560bfca599"
+    },
+    "server.msg.authenticator_disabled_and_recovery_codes_revoked_other": {
+      "status": "reviewed",
+      "source_sha256": "e583e32b4961497267dd855ecb4c526c477c3505874b054efbd9d0cd90b70789",
+      "translation_sha256": "ebb573097564d99033a42ec523d839175e30bb0b1fa860bfb044a30cf7f496ff"
+    },
+    "server.msg.authenticator_enabled_generate_and_save_recovery_codes": {
+      "status": "reviewed",
+      "source_sha256": "e344f11d216ed60f194a1b68f621f05962414c3fb3a5fd1f61dd6bf5ad5853cf",
+      "translation_sha256": "3d953aec4c88f96b988d35b05c95cb33b3536edb11c19eefb5d221eefebcc6ba"
+    },
+    "server.msg.authenticator_replaced_other_signed_in_devices_were": {
+      "status": "reviewed",
+      "source_sha256": "578a17bcec677ac2beeded4772acc00b7362eabecf7663dc19cffb1dcedfa2b6",
+      "translation_sha256": "ea39af5bc4ed8c0876b0c57b2045299bccfb127be9cedec8d8dff2bb79d15129"
+    },
+    "server.msg.recovery_codes_replaced_the_previous_unused_codes": {
+      "status": "reviewed",
+      "source_sha256": "68c5472bc84f84f04e0a2bd06721965a75205f25e3c937ae62863695527a7ff2",
+      "translation_sha256": "706b32a1a51ee425ad4d62cb9593f927a16bf5750a1c947b4514dbcc0f01f049"
     }
   }
 }
