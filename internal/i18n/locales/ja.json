@@ -8703,7 +8703,7 @@
   "transfer.profile.review": "インポート内容を確認",
   "transfer.profile.rules.one": "メールルール：{count}件",
   "transfer.profile.rules.other": "メールルール：{count}件",
-  "transfer.profile.rules_detail": "既存のメールルールの末尾に追加します。再接続が必要なアカウントのフォルダーを参照するルールは無効な状態で追加されます。元々有効だったルールは必要なフォルダーがすべて同期されると再び有効になります。",
+  "transfer.profile.rules_detail": "既存のメールルールの末尾に追加します。再接続が必要なアカウントで参照先フォルダーを特定できないルールは無効な状態で追加されます。元々有効だったルールは必要なフォルダーがすべて同期されると再び有効になります。",
   "transfer.profile.rules_heading": "メールルール",
   "transfer.profile.same_email": "Gofer内の同一メールアドレス",
   "transfer.profile.same_name": "Gofer内の同じ名前",
