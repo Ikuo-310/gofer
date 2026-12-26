@@ -368,6 +368,7 @@ I18N-034・035とも製品コード・英語辞書は未変更。上流提出は
 
 - **分類**：一般的な製品実装・表示文言上の問題。対象はP7B-G0055。
 - **確認済み**：`internal/directory/directory.go` の `CleanDescription` は前後の空白を除き、500文字超過、不正なUTF-8、改行・復帰・タブ以外の制御文字を同じ `ErrDescriptionLong` で返す。グループ作成・変更から伝播し、`internal/handler/admin_groups.go` の `adminGroupFormError` はいずれも文字数だけを案内する `admin.groups.error.description_invalid` に変換し、`internal/views/admin_groups.templ` が入力欄に表示する。承認済み訳「説明は500文字以内で入力してください。」を維持する。
+- **C56の名前欄に関する関連事項**：`internal/directory/directory.go` の `CleanName` は空白を整理した後、空欄、100文字超過、不正なUTF-8、残存する制御文字を `ErrNameInvalid` とする。グループ管理はこのエラーを、ポリシー管理は同じ `CleanName` に由来する `policy.ErrNameInvalid` を、いずれも `admin.groups.error.name_invalid` に変換する。同キーは100文字以内の入力を案内するため、文字数以外の拒否理由を示さない。C56工程1・3で静的確認した。実機での再現・表示は未確認。
 - **改善候補**：検証理由に応じてエラーと表示文言を使い分ける。
 - **確認状況**：Codex静的調査・ChatGPT独立コード確認済み。実機再現、全影響範囲、最新上流、既存Issue／PRとの重複は未確認。
 
