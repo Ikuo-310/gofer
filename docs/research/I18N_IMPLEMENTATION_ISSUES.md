@@ -103,6 +103,10 @@
 | I18N-123 | プロフィール画像チェック結果の集計と英語説明の差 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
 | I18N-124 | 連絡先同期一覧の対象範囲と英語説明の差 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
 | I18N-125 | 連絡先再取得の表示範囲と実行対象の差 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
+| I18N-126 | 未同期フォルダーを失敗に集計 | 静的確認済み。実機・通常到達条件・最新上流・上流Issue／PR重複は未確認。 |
+| I18N-127 | IDLEの判定待ち件数が内訳に表示されない | 静的確認済み。実機・通常到達条件・最新上流・上流Issue／PR重複は未確認。 |
+| I18N-128 | アドレス帳同期が無効でも設定済み表示が優先される | 静的確認済み。実機・通常到達条件・最新上流・上流Issue／PR重複は未確認。 |
+| I18N-129 | セキュリティの履歴の閲覧範囲と英語説明の差 | 静的確認済み。実機・通常到達条件・最新上流・上流Issue／PR重複は未確認。 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -179,6 +183,8 @@ P7C-09のG0345は同じ `ErrFolderRoleChoice` の英語文字列変換用キー�
 - **上流追随・出典**：原文・両画面・支援技術表示を確認。[P7B_SCOPE.md](P7B_SCOPE.md) のP7-A11引継ぎ。
 
 P7B-24で日本語訳を両用途に成立する「履歴のページ移動」に変更し、日本語での意味範囲の不一致に対応した。英語原文側の問題は残り、国際化実装・共用キーの問題として継続管理する。Codex静的調査・ChatGPT独立コード確認済み、実際の支援技術による読み上げは未確認。
+
+C60補足（G2203・G2206）。internal/views/admin_activity.templ と admin_audit_activity.templ はフィルター切替時のadminActivityPillとユーザー管理無効時の案内を共用。英語はセキュリティ履歴・認証履歴に限定した表現で、管理者操作履歴にも表示される。日本語は両用途に対応済み。静的確認済み。実機・通常到達条件・最新上流・上流Issue／PR重複は未確認。
 
 ## I18N-011 詳細検索のCC／BCC固定文字列
 
@@ -910,3 +916,23 @@ I18N-040〜044はCodex静的調査・ChatGPT独立コード確認済み。実機
 
 - **対象・静的確認**：C59 G2172・G2173。`internal/handler/admin.go` と `user_admin_backfill.go` は全体または指定ユーザーを対象に実行し、`internal/views/admin_diagnostics_contacts.templ` と `assets/js/diagnostics.js` は状態説明を共用する。表示中の選択と実行中ジョブの対象は異なり得る。
 - **未確認**：実機表示、全到達条件、最新上流、既存上流Issue／PRとの重複。
+
+## I18N-126 未同期フォルダーを失敗に集計
+
+- **対象・静的確認**：G2186。internal/storage/mail_operations_admin.go は対象フォルダーのlast_full_sync_atとlast_incremental_sync_atがともにNULLならsync_errorの有無にかかわらず失敗に加算する。初回同期前と失敗を区別できない。I18N-030のスキップ理由とは別。
+- **未確認**：実機・通常到達条件・最新上流・上流Issue／PR重複は未確認。
+
+## I18N-127 IDLEの判定待ち件数が内訳に表示されない
+
+- **対象・静的確認**：G2187。internal/handler/mail_operations.go と user_admin_diagnostics.go は稼働情報がない場合や正常でなく理由が空の場合をPendingに加算。internal/views/admin_diagnostics_operations.templ はConfigured・Healthy・Fallbackのみを表示するため内訳の合計が設定済み数を下回り得る。I18N-102の理由の翻訳漏れとは別。
+- **未確認**：実機・通常到達条件・最新上流・上流Issue／PR重複は未確認。
+
+## I18N-128 アドレス帳同期が無効でも設定済み表示が優先される
+
+- **対象・静的確認**：G2199。internal/storage/contacts.go のlistContactSyncStatusesはGmail・Outlookまたは同期設定がある行を抽出し、同じ条件でCapableを真にする。internal/views/admin_diagnostics_contacts.templ のadminContactSyncLabelは実行中・エラーを除きEnabledが偽でもCapableが真なら「設定済み」を返し、通常の一覧取得では「無効」に到達しない。I18N-124の対象範囲とは別。
+- **未確認**：実機・通常到達条件・最新上流・上流Issue／PR重複は未確認。
+
+## I18N-129 セキュリティの履歴の閲覧範囲と英語説明の差
+
+- **対象・静的確認**：G2201。internal/auth/admin_security_event_repository.go のListAdministratorSecurityEventPageは全体権限がない場合、対象ユーザーが担当グループに所属するイベントに件数・一覧を限定する。英語原文はGofer全体の履歴と説明する。閲覧権限の範囲を明示した承認訳を維持。
+- **未確認**：実機・通常到達条件・最新上流・上流Issue／PR重複は未確認。
