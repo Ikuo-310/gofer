@@ -36121,6 +36121,116 @@
       "status": "reviewed",
       "source_sha256": "6799b7b7e372bc6f3a6535c79843262351a60ffd72f8f3aced0b54f7200170fa",
       "translation_sha256": "9143b7b37071815a8970cbf62be3bdcac95dd86fe86217ec4c3b09c2f44df0ae"
+    },
+    "httpguard.cross_origin": {
+      "status": "reviewed",
+      "source_sha256": "22804d8b401892d75698d6db92bae556d8501cd91d19f3cd671235bee487d623",
+      "translation_sha256": "df2839efae6402badeb6225861fd4cfe7a9b743e65f74febb7ed3aed5a758c95"
+    },
+    "httpguard.untrusted_host": {
+      "status": "reviewed",
+      "source_sha256": "369979846442133131126867b69493a0b30696e561b734a48c639461a2a428a1",
+      "translation_sha256": "e51af26d6e3bd927459e0248ddc0de2bd5f52b212409f4b9c9ddd9d21d6cae45"
+    },
+    "server.error.invalid_calendar_date": {
+      "status": "reviewed",
+      "source_sha256": "68d65890d299be5cc361825fb537a6b0df9a23453c6b0df038a391e70c264524",
+      "translation_sha256": "734c4e721eb0a3815e7e94a1929b65b9c6173620842a6e6d14fbfd8acb3ed8e9"
+    },
+    "server.error.invalid_calendar_month": {
+      "status": "reviewed",
+      "source_sha256": "c64850b5aff5fa516491dc229f19fd9144bcb83faad71e91ae48e43e1e2bf2d3",
+      "translation_sha256": "a0accb1dd715b7621b6571e7e08f32216ee220216bb890c27832845ce7d4b9ec"
+    },
+    "server.error.the_server_returned_an_invalid_home_url": {
+      "status": "reviewed",
+      "source_sha256": "e55bfe641f305e3062f45243eb8b25a55d6fc94e69af10ce5f0f224982469f72",
+      "translation_sha256": "3a13f9f09b2c188e6ddbf34324b7d3d8ea652c4d50240431c0115652565663b7"
+    },
+    "server.pattern.connect_to": {
+      "status": "reviewed",
+      "source_sha256": "57213428024a436acf9824bfa6d54ece0117215ac19597072acc2a17afe15258",
+      "translation_sha256": "6845fa4349b5a004a1b4f71de54292d11253d34406d8c7462450435851a0d851"
+    },
+    "server.pattern.name_limit": {
+      "status": "reviewed",
+      "source_sha256": "6ccefe9a2164eeabdf9d259b541f0e62dfd4644674acf600f29e8ed0d3e49ea3",
+      "translation_sha256": "397d8ebee5eab1ad5a4ce13541b2e1d3d869ce7c274e3451202ef7372b74b945"
+    },
+    "server.pattern.not_an_address": {
+      "status": "reviewed",
+      "source_sha256": "737348222b32a7091de426b728926f748213a80edf12f4343f9fc927d1f9e474",
+      "translation_sha256": "ff117e5ad946c8a9cfa56fa368d67611f1afe07eb36ef186ec0194a3b2c99122"
+    },
+    "server.pattern.reconnect_reason": {
+      "status": "reviewed",
+      "source_sha256": "dc1a1f87ab52f5634c6463326c679869c78281b699a658d681c83b8d362c8de3",
+      "translation_sha256": "a4ba81b6cbe21f36ec1805c73e9f9226c9962e2e10ce33d9488d72ec3fd03052"
+    },
+    "server.prefix.authenticate": {
+      "status": "reviewed",
+      "source_sha256": "e248c2800c93fede2190fc49f40899ec634f5e4c4179d31e0fef3b88e5db7501",
+      "translation_sha256": "12a7fea639c7e22dd577bd3040970341dbee7a1578fb28cfaa3edb6eba571aa3"
+    },
+    "server.prefix.get_account": {
+      "status": "reviewed",
+      "source_sha256": "ec36ff2767515d5722bae049657e907f9bd943a33e469c4663b2d59a0edcaca2",
+      "translation_sha256": "931787ec755100ce34414791fb7a20a7bb447a485074c6997d08c936f572a637"
+    },
+    "server.prefix.get_config": {
+      "status": "reviewed",
+      "source_sha256": "b1d796c7cc7a8f83876106b7850bb10e0ac8fbb5f532a3323959280239aa8e5a",
+      "translation_sha256": "ee00b44d18ba42151f2b7b5e4cf51fc1352470af766edc199d87761feb4307c3"
+    },
+    "server.prefix.get_credentials": {
+      "status": "reviewed",
+      "source_sha256": "f7ba936f0cd605ee752204f29529692d4c58b96855b20a3f8d1bad74116e793e",
+      "translation_sha256": "56addb4700df7ae6673194c002e9c263111f5b582406d685a8c6b5227f66b67f"
+    },
+    "server.prefix.server_said": {
+      "status": "reviewed",
+      "source_sha256": "40628b759eaf68ceb7e707917cc6366363a62c20e6e56de2ae70a2b6149bb830",
+      "translation_sha256": "9ebda82f57fdb82d6928e4fdf4b51954466523bdad7e27e1553b328b2bcef17a"
+    },
+    "server.text.completed_successfully": {
+      "status": "reviewed",
+      "source_sha256": "cd23b8d8a5041a0e288e73769e60b132adb9311878b35a1d8027eeb105966810",
+      "translation_sha256": "3478307175e24ba5ea063ad181059039af305011eac57bed43f60df62d0b3f0a"
+    },
+    "server.text.one_of_the_accounts_is_no_longer_available": {
+      "status": "reviewed",
+      "source_sha256": "d2f0909a5389d848ea872c2a5f72723ddebd6c9997d1be4ba289976543682bc5",
+      "translation_sha256": "d6e5894a8054c4423d1a028d10ebab87796e77f7ca39130994f778461fa1c4b6"
+    },
+    "server.text.the_account_is_no_longer_available": {
+      "status": "reviewed",
+      "source_sha256": "b1d10b66fec3aa89842739480364423ea2c80f5968e7aca00f25b00b9105097e",
+      "translation_sha256": "75e9e1449f893cfb0ae69c8ebd0fc8f1ba9666f02705deedf171719f98dd1ea8"
+    },
+    "server.text.the_account_was_not_active": {
+      "status": "reviewed",
+      "source_sha256": "5a0a8a413512dbb365c83b4a5abab466b6a6287a546e3fd1769694dcdafbe4bf",
+      "translation_sha256": "ebbb955a28a32fe967a07f05fc67550a2a35a0c8d67fb3928fb146445a5f7653"
+    },
+    "server.text.the_attempt_did_not_complete": {
+      "status": "reviewed",
+      "source_sha256": "0141717b1c84e23a97af8dfc050df33d0c3d257c717c1b388989a3d1fab26e03",
+      "translation_sha256": "af5e28ce4a73eba343823bd57d9b114cee6ea09ae3e2d4f9248dd3eb75f3c4a6"
+    },
+    "server.text.the_name_can_be_at_most_120_characters": {
+      "status": "reviewed",
+      "source_sha256": "4be189c939d7e96ef3606aec32b392ee0b841215b0f29c57b3538a02a34677af",
+      "translation_sha256": "cfc56817614d390d4ccd6d15350a49c1935ca3b0c690f4992c09cdf7f161fa79"
+    },
+    "server.text.the_name_can_t_have_line_breaks_or": {
+      "status": "reviewed",
+      "source_sha256": "f4e8740235caeb325246ffee5684717b7c67ca2af406d27c97f13f2dc57d4ba1",
+      "translation_sha256": "ff4bb6245846fb4b6367ac7c2dbce78501c0203a2c4250a325652525eb4f2de7"
+    },
+    "server.text.too_many_attempts_were_made": {
+      "status": "reviewed",
+      "source_sha256": "96719b4dd1365efb31b5f13712ac7592260fee102abcfe640d427321049657bf",
+      "translation_sha256": "78ec1cbe447044ac23ea845d2d1c00070d56f8584d7898372bfd6cd69da0145c"
     }
   }
 }
