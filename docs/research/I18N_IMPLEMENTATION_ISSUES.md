@@ -164,6 +164,10 @@
 | I18N-154 | パスキーの登録種別・バックアップフラグと表示範囲 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-155 | 無効化対象セッションの不一致と失効案内の共用 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-156 | OIDCサインインIDの操作結果が英語で直接描画される | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-157 | ユーザー無効化時のセッション数と原文の有効件数の差 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-158 | ユーザー無効化とMCPアクセスへの影響 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-159 | グループ所属解除と実効ポリシーの影響 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-160 | 最後の管理者の保護条件と原文の役割範囲 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -1145,4 +1149,24 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 ## I18N-156 OIDCサインインIDの操作結果が英語で直接描画される
 
 - **対象・静的確認**：関連OIDC経路。handler.goのoidc_linked・oidc_unlinked・oidc_link_failedはOIDCLoginNameと英語固定文を連結しdata.Messageへ代入する。password_security.templはdata.Messageを直接描画する。Google・Microsoftは対応キーやserverTextを通る。Dot静的独立確認による候補。
+- **未確認**：実機・全到達条件・最新上流・上流Issue／PR重複。
+
+## I18N-157 ユーザー無効化時のセッション数と原文の有効件数の差
+
+- **対象・静的確認**：D01 G02。repository.goの状態変更は期限や認証バージョンを条件にせず `revoked_at IS NULL` のセッションを更新し行数を通知する。期限切れ等も含み得る。admin_user_sessions.goの管理者による全セッション無効化は認証バージョンと両有効期限を条件とする。I18N-121は端末数と有効セッション数、I18N-155は別の失効案内の共用であり異なる。
+- **未確認**：実機・全到達条件・最新上流・上流Issue／PR重複。
+
+## I18N-158 ユーザー無効化とMCPアクセスへの影響
+
+- **対象・静的確認**：D01 G02〜G04。repository.goは無効化時にauth_versionを更新し、mcp_tokens.goとmcp_oauth.goは保存された版との差によりトークン・OAuth許可の利用を拒否する。再有効化は旧版を復元しない。管理者による全セッション無効化とsecurity_session_management.goの本人側MCPアクセス失効は別経路。E移管対象security.sessions.revoke_others_confirmは変更しない。
+- **未確認**：実機・全到達条件・最新上流・上流Issue／PR重複。
+
+## I18N-159 グループ所属解除と実効ポリシーの影響
+
+- **対象・静的確認**：D01 G05。admin_groups.goのRemoveGroupMembersは保護グループで追加権限を要求し、解除時はguardSignInMethodsを適用する。追加時のguardPolicyChangeとは区別する。bulk.goはサインイン手段・メールボックスへの悪影響がある変更を拒否し得る。アカウント自体の変更と所属に基づく実効制限の変更は別。
+- **未確認**：実機・全到達条件・最新上流・上流Issue／PR重複。
+
+## I18N-160 最後の管理者の保護条件と原文の役割範囲
+
+- **対象・静的確認**：D01 G06。admin_user_status.goは本人の無効化を拒否する。repository.goから呼ぶadmin_roles.goのrequireAnotherSuperAdministratorは対象がSuper administratorの場合に別の有効なSuper administratorと有効な認証アプリ登録を確認する。原文administratorの役割範囲とは異なる。
 - **未確認**：実機・全到達条件・最新上流・上流Issue／PR重複。
