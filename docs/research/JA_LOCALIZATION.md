@@ -2688,3 +2688,19 @@ G01はHTTP検出、平文、プライベート接続先の一致条件、名前�
 HTTP検出のMX由来ドメインはI18N-167、実効プロキシはI18N-133に補足。I18N-134・135は削除警告と対象アカウントの照合、I18N-015は接続テスト結果、043はプロキシ削除時の再接続、070・071は削除処理、078は差出人追加可否の既存論点。JMAP送信済みコピー失敗とアカウント削除は別経路として扱う。
 
 固定22キーをreviewedに確定。reviewed 7,449、intentional_english 28、translated 34、untranslated 1,506、context_needed 3。レビュー確定7,477／9,020、P7-D 86／121。登録原文・訳文SHA-256各7,511件。実機・全到達条件・最新上流・上流Issue／PR重複は未確認。Goテスト・製品JS統合テスト・ビルド・CI・実機確認は未実施。Dot最終独立監査待ち。
+
+## P7D-05 担当変更試行
+
+### P7D-05 担当変更試行と独立機能監査
+
+今回のみ従来の6工程の担当分担を変更し、Dotが初回翻訳・実装調査、ユーザーがレビュー・承認、Codexが独立機能監査と確定を担当した。Codexの初回翻訳は行っていない。Dot初回訳維持26／35キー（74.29%）、3／5グループ（60%）。ユーザー指摘に基づく変更8キー、Codex独立監査による追加承認1キー。従来のCodex初回訳とは別集計。
+
+- D05-G01（15件） `calendar.color.allow_access`、`js.calendar.access.allow`、`js.calendar.access.color`、`js.calendar.access.owned`、`js.calendar.access.personal`、`js.calendar.access.title.color`、`js.calendar.access.title.delete`、`js.calendar.access.title.remove`、`js.calendar.access.title.rename`、`js.calendar.access.title.rename_mine`、`settings.calendar_sync.allow_full`、`settings.calendar_sync.created_only`、`settings.calendar_sync.full_access_after`、`settings.calendar_sync.full_access_before`、`settings.calendar_sync.full_access_title`。
+- D05-G02（9件） `calendar.delete.event_note`、`calendar.delete.occurrence_note`、`calendar.delete.series_note`、`calendar.delete.title_event`、`calendar.delete.title_occurrence`、`js.calendar.delete.confirm_event`、`js.calendar.delete.confirm_event_detail`、`js.calendar.delete.confirm_occurrence`、`js.calendar.delete.confirm_occurrence_detail`。
+- D05-G03（6件） `contacts.book_stop.remove_detail`、`contacts.place.restore_description`、`contacts.view.trash_notice`、`js.contacts.trash.confirm_restore`、`js.contacts.trash.confirm_restore_single`、`js.contacts.unresolved.arrived_detail`。
+- D05-G04（4件） `settings.contacts.clear_all_confirm`、`settings.contacts.delete_discovered_description`、`settings.contacts.delete_discovered_dialog`、`settings.contacts.delete_discovered_warning`。
+- D05-G05（1件） `settings.operations.undo.delete`。
+
+G01はGoogleカレンダーの権限、所有と共有、色、再認証とリンク連結を確認。メイン・ファミリーカレンダー削除制限を追加承認訳に反映。G02は単発・個別回・全体の削除と接続先を確認。G03は同期停止、ゴミ箱、復元先、書き戻し登録と成功を区別。G04は自動検出と手動保存、再登録禁止条件を確認。G05はGofer内の保留削除の取り消しと再表示条件を確認。I18N-168〜170を新規記録しI18N-139を補足。
+
+固定35キーをreviewedに確定。reviewed 7,484、intentional_english 28、translated 34、untranslated 1,471、context_needed 3。レビュー確定7,512／9,020、P7-D固定121／121。登録原文・訳文SHA-256各7,546件。実機・全到達条件・最新上流・上流Issue／PR重複は未確認。Goテスト・製品JS統合テスト・ビルド・CI・実機確認は未実施。Dot最終独立監査待ち。Dパート完了宣言は監査後。
