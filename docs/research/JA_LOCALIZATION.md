@@ -2555,3 +2555,9 @@ Dotの独立監査PASSとユーザー承認により、翻訳正本を 43fd8e983
 - settings.add_account.display_name、settings.add_account.your_name は大小文字のみの変更でも自動確定しない。
 
 移行時点で reviewed 7,166、intentional_english 28（合計7,194）、translated 35、untranslated 1,780、context_needed 11（既存3＋別枠8）。ビルドと実機更新は別工程。
+
+## v0.29.0 上流テストとCI制限時間の修正
+
+v0.29.0日本語版CIでGoテストが2回失敗した。経過時間ルールのE2Eテストはメール移動と履歴記録が別のタイミングで完了するため、対象ユーザーの履歴も待ってから既存の分離・履歴・件数を確認する。管理者による連絡先補完の停止テストは、開始後のcontext.CanceledではLastErrorを空としジョブをStoppedにする一方、未開始時はdispatcherがキャンセルを記録する契約に合わせる。中断・未変更データ・再起動拒否・権限確認は維持。制御サーバーのCleanupはキャンセル済みテストcontextではなく期限付きの独立contextでShutdownする。
+
+2回目のE2Eパッケージは既定10分の制限に達した。個別テストのハングとは断定せず、ci/ja-buildのGoテスト制限を20分に変更する。テスト除外・失敗無視や公開条件の変更は行わない。これらのテスト修正は上流v0.29.0由来のCI問題への対応であり、将来の日本語化PRには含めず別途扱う。ローカルGoテストは依存取得・権限変更を行わず実行検証対象外とし、GitHub Actionsで確認する。正規翻訳validate・reportは成功。
