@@ -1,0 +1,1398 @@
+{
+  "release": "v0.29.0",
+  "commit": "3ba634c05e8fb2fdc823a986aaa1dead76f52f2d",
+  "translation": "d725a3eceaa9b7f2dce83c7db454f5d353a7e2ef",
+  "research": "17b3350487b2f90abf46e8206b840b548f43b4ef",
+  "classification": "P7C_SCOPE.json decision=D → v0.27.0-stage2/scope-projection.json stage=D, original",
+  "excluded": [
+    {
+      "key": "admin.allowlist.description",
+      "stage": "D",
+      "batch": null,
+      "group": null,
+      "disposition": "retired"
+    },
+    {
+      "key": "admin.reset.detail",
+      "stage": "D",
+      "batch": null,
+      "group": null,
+      "disposition": "moved_to_e",
+      "nextAssignment": {
+        "batch": "P7-E-34",
+        "group": "P7-E-34-G04"
+      }
+    },
+    {
+      "key": "admin.security.description_allowlist",
+      "stage": "D",
+      "batch": null,
+      "group": null,
+      "disposition": "retired"
+    },
+    {
+      "key": "admin.security.exceptions_intro",
+      "stage": "D",
+      "batch": null,
+      "group": null,
+      "disposition": "retired"
+    },
+    {
+      "key": "admin.users.privacy",
+      "stage": "D",
+      "batch": null,
+      "group": null,
+      "disposition": "moved_to_e",
+      "nextAssignment": {
+        "batch": "P7-E-50",
+        "group": "P7-E-50-G22"
+      }
+    },
+    {
+      "key": "security.sessions.revoke_others_confirm",
+      "stage": "D",
+      "batch": null,
+      "group": null,
+      "disposition": "moved_to_e",
+      "nextAssignment": {
+        "batch": "P7-E-69",
+        "group": "P7-E-69-G07"
+      }
+    }
+  ],
+  "status_at_start": "untranslated",
+  "keys": 121,
+  "characters": 14387,
+  "batches": [
+    {
+      "id": "P7D-01",
+      "title": "管理者ユーザー削除・無効化・履歴保持",
+      "groups": [
+        {
+          "id": "D01-G01",
+          "name": "削除確認・拒否",
+          "check": "無効な一般ユーザー限定。接続先とローカル、履歴と認証情報、開始と完了を区別。入力値はユーザー名。",
+          "related_c": [
+            "admin.audit.action.user.deleted",
+            "admin.audit.permission.users.delete",
+            "auth.admin.users.delete_pending",
+            "auth.admin.users.delete_resumed",
+            "auth.admin.users.delete_started",
+            "auth.admin.users.delete_stopped"
+          ],
+          "entries": [
+            {
+              "key": "admin.delete.title",
+              "source": "Permanently delete {user}?",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_users.templ:1087"
+              ]
+            },
+            {
+              "key": "admin.delete.description",
+              "source": "This removes the user's Gofer account and local data. It cannot be undone.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_users.templ:1090"
+              ]
+            },
+            {
+              "key": "admin.delete.removes",
+              "source": "Gofer will permanently remove",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_users.templ:1095"
+              ]
+            },
+            {
+              "key": "admin.delete.removes_signin",
+              "source": "The local sign-in profile, password, passkeys, authenticator, recovery codes, sessions, and linked sign-in identities.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_users.templ:1097"
+              ]
+            },
+            {
+              "key": "admin.delete.removes_mailboxes",
+              "source": "Configured mailboxes and stored mailbox credentials.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_users.templ:1098"
+              ]
+            },
+            {
+              "key": "admin.delete.removes_data",
+              "source": "Locally cached mail and attachments, contacts, signatures, settings, drafts, queued sends, and pending operations.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_users.templ:1099"
+              ]
+            },
+            {
+              "key": "admin.delete.remote",
+              "source": "Gofer does not delete messages, contacts, calendars, or the account at Gmail, Outlook, or another mail provider.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_users.templ:1103"
+              ]
+            },
+            {
+              "key": "admin.delete.audit",
+              "source": "Redacted security-event records are retained for administration and audit history.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_users.templ:1104"
+              ]
+            },
+            {
+              "key": "admin.delete.backup",
+              "source": "This screen cannot export another user's private mail. Re-enable the user before deletion if they need to export Gofer-only data, or stop Gofer and take a verified service backup.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_users.templ:1108"
+              ]
+            },
+            {
+              "key": "admin.delete.confirm_before",
+              "source": "Type",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_users.templ:1116"
+              ]
+            },
+            {
+              "key": "admin.delete.confirm_after",
+              "source": "to confirm",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_users.templ:1116"
+              ]
+            },
+            {
+              "key": "auth.admin.users.delete_confirm",
+              "source": "Type the exact username to confirm permanent deletion.",
+              "reference": "literal",
+              "refs": [
+                "internal/handler/admin_service.go:100"
+              ]
+            },
+            {
+              "key": "auth.admin.users.delete_only_disabled",
+              "source": "Only a disabled standard webmail user can be deleted. Refresh the page and try again.",
+              "reference": "literal",
+              "refs": [
+                "internal/handler/admin_service.go:101"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D01-G02",
+          "name": "無効化と結果",
+          "check": "単独・一括の停止範囲と保持対象、セッション件数を照合。",
+          "related_c": [
+            "admin.users.bulk.title.disable.one",
+            "admin.users.bulk.title.disable.other"
+          ],
+          "entries": [
+            {
+              "key": "admin.users.disable_detail",
+              "source": "The user will be signed out everywhere immediately. Gofer will pause mailbox sync, sending, and other provider activity. Their mail, accounts, credentials, and settings remain stored.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_users.templ:1011"
+              ]
+            },
+            {
+              "key": "admin.users.bulk.detail.disable",
+              "source": "They're signed out everywhere now, and Gofer pauses their mail sync and sending. Their mail, accounts, credentials and settings stay stored.",
+              "reference": "dynamic",
+              "refs": [
+                "internal/views/admin_users_bulk.templ:317"
+              ]
+            },
+            {
+              "key": "auth.admin.users.disabled_sessions.one",
+              "source": "User disabled and 1 active session revoked. Their data and credentials were preserved.",
+              "reference": "plural",
+              "refs": [
+                "internal/handler/admin_users.go:598"
+              ]
+            },
+            {
+              "key": "auth.admin.users.disabled_sessions.other",
+              "source": "User disabled and {count} active sessions revoked. Their data and credentials were preserved.",
+              "reference": "plural",
+              "refs": [
+                "internal/handler/admin_users.go:598"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D01-G03",
+          "name": "再有効化",
+          "check": "既存の無効なセッションは復活しない。",
+          "related_c": [
+            "admin.users.enable_title"
+          ],
+          "entries": [
+            {
+              "key": "admin.users.enable_detail",
+              "source": "This restores sign-in and provider activity. Existing credentials remain unchanged, but revoked sessions stay revoked and the user must sign in again.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_users.templ:1009"
+              ]
+            },
+            {
+              "key": "auth.admin.users.enabled",
+              "source": "User enabled. Existing credentials were preserved, and previously revoked sessions remain signed out.",
+              "reference": "literal",
+              "refs": [
+                "internal/handler/admin_users.go:603"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D01-G04",
+          "name": "全セッション",
+          "check": "ユーザー無効化と再サインイン可否を区別。",
+          "related_c": [
+            "admin.users.sign_out_title",
+            "auth.admin.users.sign_out_failed"
+          ],
+          "entries": [
+            {
+              "key": "admin.users.sign_out_detail",
+              "source": "Every browser and app where they're signed in is signed out now. They can sign in again straight away: their password, two-factor authentication and data don't change.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_users.templ:1056"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D01-G05",
+          "name": "所属解除",
+          "check": "非所属は対象外。アカウントを維持。",
+          "related_c": [
+            "admin.users.bulk.button.remove-from-group.one",
+            "admin.users.bulk.button.remove-from-group.other",
+            "admin.users.bulk.done.remove-from-group.one",
+            "admin.users.bulk.done.remove-from-group.other",
+            "admin.users.bulk.title.remove-from-group.one",
+            "admin.users.bulk.title.remove-from-group.other"
+          ],
+          "entries": [
+            {
+              "key": "admin.users.bulk.detail.remove-from-group",
+              "source": "Choose the group. Anyone who isn't in it is skipped. Their accounts don't change.",
+              "reference": "dynamic",
+              "refs": [
+                "internal/views/admin_users_bulk.templ:317"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D01-G06",
+          "name": "管理者の保護",
+          "check": "本人と認証アプリを使える最後の管理者。",
+          "related_c": [
+            "admin.administrators.description"
+          ],
+          "entries": [
+            {
+              "key": "admin.administrators.note",
+              "source": "You can't disable yourself, and the last administrator who can sign in with an authenticator app can't be disabled.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_administrators.templ:90"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D01-G07",
+          "name": "履歴保存",
+          "check": "保存期間短縮時の完全削除と管理者操作履歴の検証範囲。I18N-130参照。",
+          "related_c": [
+            "admin.audit.retention.current.one",
+            "admin.audit.retention.current.other",
+            "auth.admin.retention.changed.one",
+            "auth.admin.retention.changed.other",
+            "auth.admin.retention.invalid",
+            "auth.admin.retention.unchanged.one"
+          ],
+          "entries": [
+            {
+              "key": "admin.audit.retention.note",
+              "source": "Older changes are deleted automatically, and the log keeps a checkpoint so what remains still verifies. A shorter period permanently removes the changes outside it.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_audit_activity.templ:84"
+              ]
+            },
+            {
+              "key": "admin.retention.note",
+              "source": "Older events are deleted automatically. Reducing this period permanently removes audit history outside the new window.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_activity.templ:124"
+              ]
+            }
+          ]
+        }
+      ],
+      "keys": 24,
+      "characters": 2337
+    },
+    {
+      "id": "P7D-02",
+      "title": "管理者認証・招待・パスワード再設定・初期設定",
+      "groups": [
+        {
+          "id": "D02-G01",
+          "name": "招待・再設定",
+          "check": "招待と再設定、管理者と一般ユーザー、送信とコピー、トークン発行の有無。",
+          "related_c": [
+            "admin.invite.administrator_next",
+            "admin.invite.copy_text",
+            "admin.invite.copy_text_administrator",
+            "admin.invite.description",
+            "admin.invite.issue_detail",
+            "admin.invite.issue_title"
+          ],
+          "entries": [
+            {
+              "key": "admin.invite.send_note",
+              "source": "Send the page address and token through a trusted channel. The token is deliberately not placed in the URL, where browser history, proxies, or logs could retain it.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_users.templ:1411"
+              ]
+            },
+            {
+              "key": "admin.required_change.detail",
+              "source": "Existing sessions will be signed out now. At their next login, the user must replace their password before accessing webmail. They can sign in with their current password and any required authenticator app code. No reset token is generated.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_users.templ:1194"
+              ]
+            },
+            {
+              "key": "admin.reset.copy_text",
+              "source": "Gofer password reset for {username}\nOpen: {url}\nReset token: {token}\nExpires: {expires}",
+              "reference": "dynamic",
+              "refs": [
+                "internal/views/admin_users.templ:410"
+              ]
+            },
+            {
+              "key": "admin.reset.send_note",
+              "source": "Send the page address and token through a trusted channel. Issuing this token does not change existing access or remove an earlier password-change requirement. Successful redemption signs the user out everywhere, keeps their authenticator app (TOTP), and does not enable a disabled account.",
+              "reference": "dynamic",
+              "refs": [
+                "internal/views/admin_users.templ:410"
+              ]
+            },
+            {
+              "key": "admin.reset_admin.detail",
+              "source": "Nothing changes until they use the token. Then they choose a new password, their authenticator app, recovery codes and passkeys stop working, and they're signed out everywhere. At their next sign-in they set up an authenticator app and save new recovery codes. Any earlier unused reset token stops working, and Gofer shows the new one only once.",
+              "reference": "dynamic",
+              "refs": [
+                "internal/views/admin_users.templ:408"
+              ]
+            },
+            {
+              "key": "admin.reset_admin.send_note",
+              "source": "Send the page address and token through a trusted channel, and make sure it reaches them: whoever uses it gets into the admin console. A disabled administrator stays disabled.",
+              "reference": "dynamic",
+              "refs": [
+                "internal/views/admin_users.templ:408"
+              ]
+            },
+            {
+              "key": "admin.users.bulk.detail.require-password-change",
+              "source": "They're signed out everywhere now and must choose a new password at their next sign-in. No reset token is created.",
+              "reference": "dynamic",
+              "refs": [
+                "internal/views/admin_users_bulk.templ:317"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D02-G02",
+          "name": "認証要件",
+          "check": "個別と全体、パスキー単独と追加要素、既存セッション。",
+          "related_c": [
+            "admin.mfa.change",
+            "admin.mfa.change_title",
+            "admin.mfa.choice",
+            "admin.mfa.description",
+            "admin.mfa.option_passkey",
+            "admin.mfa.option_totp"
+          ],
+          "entries": [
+            {
+              "key": "admin.mfa.change_detail",
+              "source": "Choose what counts as the second step, or remove the requirement. Existing sessions are unchanged.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_users.templ:863"
+              ]
+            },
+            {
+              "key": "admin.mfa.option_passkey_help",
+              "source": "Signing in with a password still asks for the authenticator app code. The person can still choose to be asked for it after a passkey too.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_users.templ:881"
+              ]
+            },
+            {
+              "key": "admin.users.bulk.detail.clear-mfa",
+              "source": "Two-factor authentication stops being required of them one by one. An authenticator app they set up is still asked for, and the instance's policy still applies.",
+              "reference": "dynamic",
+              "refs": [
+                "internal/views/admin_users_bulk.templ:317"
+              ]
+            },
+            {
+              "key": "admin.users.bulk.detail.require-mfa",
+              "source": "Every sign-in will need a second step, and a passkey is enough; a password still needs the authenticator app code. Anyone with neither sets up the app at their next sign-in. Their current sessions don't change.",
+              "reference": "dynamic",
+              "refs": [
+                "internal/views/admin_users_bulk.templ:317"
+              ]
+            },
+            {
+              "key": "auth.admin.sign_in.required_administrators",
+              "source": "Two-factor sign-in is now required of administrators only. Nobody's authenticator app or sessions changed.",
+              "reference": "literal",
+              "refs": [
+                "internal/handler/admin_policies.go:644"
+              ]
+            },
+            {
+              "key": "auth.admin.users.mfa_required",
+              "source": "Two-factor sign-in is now required for this user, always with the authenticator app code. Existing sessions and factors were left unchanged.",
+              "reference": "literal",
+              "refs": [
+                "internal/handler/admin_users.go:548"
+              ]
+            },
+            {
+              "key": "auth.admin.users.mfa_required_passkey",
+              "source": "Two-factor sign-in is now required for this user; a passkey is enough. Existing sessions and factors were left unchanged.",
+              "reference": "literal",
+              "refs": [
+                "internal/handler/admin_users.go:544"
+              ]
+            },
+            {
+              "key": "auth.admin.users.needs_totp",
+              "source": "This user needs an authenticator app before they can be enabled while an authenticator app (TOTP) is required.",
+              "reference": "literal",
+              "refs": [
+                "internal/handler/admin_service.go:77"
+              ]
+            },
+            {
+              "key": "auth.reason.totp_required",
+              "source": "Your administrator requires an authenticator app (TOTP), so this one can't be removed. You can replace it with another one.",
+              "reference": "literal",
+              "refs": [
+                "internal/handler/auth_text.go:39"
+              ]
+            },
+            {
+              "key": "auth.reason.totp_required_passkey",
+              "source": "Your administrator requires a second step at sign-in. Add a passkey before removing this authenticator app.",
+              "reference": "literal",
+              "refs": [
+                "internal/handler/auth_text.go:41"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D02-G03",
+          "name": "初期設定",
+          "check": "既存パスワードとコードの件数・置換範囲。",
+          "related_c": [
+            "setup.review.identities.one",
+            "setup.review.identities.other",
+            "setup.review.mailboxes.one",
+            "setup.review.mailboxes.other",
+            "setup.review.passkeys.one",
+            "setup.review.passkeys.other",
+            "setup.review.sessions.one",
+            "setup.review.sessions.other",
+            "setup.review.target_mailboxes.one",
+            "setup.review.target_mailboxes.other",
+            "setup.review.target_sessions.one",
+            "setup.review.target_sessions.other",
+            "setup.review.totps.one",
+            "setup.review.totps.other",
+            "setup.review.unassigned.one",
+            "setup.review.unassigned.other"
+          ],
+          "entries": [
+            {
+              "key": "setup.review.passwords.one",
+              "source": "Owner password prepared; {count} existing password credential will be replaced.",
+              "reference": "plural",
+              "refs": [
+                "internal/views/setup.templ:541"
+              ]
+            },
+            {
+              "key": "setup.review.passwords.other",
+              "source": "Owner password prepared; {count} existing password credentials will be replaced.",
+              "reference": "plural",
+              "refs": [
+                "internal/views/setup.templ:541"
+              ]
+            },
+            {
+              "key": "setup.review.recovery.one",
+              "source": "Recovery batch acknowledged; {count} unused recovery code will be replaced.",
+              "reference": "plural",
+              "refs": [
+                "internal/views/setup.templ:543"
+              ]
+            },
+            {
+              "key": "setup.review.recovery.other",
+              "source": "Recovery batch acknowledged; {count} unused recovery codes will be replaced.",
+              "reference": "plural",
+              "refs": [
+                "internal/views/setup.templ:543"
+              ]
+            }
+          ]
+        }
+      ],
+      "keys": 21,
+      "characters": 3037
+    },
+    {
+      "id": "P7D-03",
+      "title": "個人のサインイン・パスキー・認証アプリ・リカバリー",
+      "groups": [
+        {
+          "id": "D03-G01",
+          "name": "アプリとセッション",
+          "check": "連携解除の範囲と履歴の保存。",
+          "related_c": [
+            "security.apps.connect_named",
+            "security.apps.connected_on",
+            "security.apps.description",
+            "security.apps.keep_one",
+            "security.apps.none",
+            "security.apps.not_configured"
+          ],
+          "entries": [
+            {
+              "key": "security.apps.disconnect_confirm",
+              "source": "Disconnect this sign-in identity? This removes only this identity as a way to sign in to Gofer and does not disconnect any mailbox.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:638",
+                "internal/views/password_security.templ:1150"
+              ]
+            },
+            {
+              "key": "security.apps.scope",
+              "source": "Connecting Google, Microsoft, or another OpenID Connect identity adds only a way to sign in to Gofer. It does not connect a Gmail or Outlook mailbox or grant Gofer access to mail, contacts, calendars, or other provider resources.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:669"
+              ]
+            },
+            {
+              "key": "security.sessions.retention",
+              "source": "Signed-out sessions are retained for up to 30 days. Session tokens and internal identifiers are never shown. Signing out another session does not change its credentials.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:837"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D03-G02",
+          "name": "パスキーと認証アプリ",
+          "check": "追加認証の切替と登録・解除条件。",
+          "related_c": [
+            "auth.security.totp_add_another",
+            "auth.security.totp_disable_unavailable",
+            "auth.security.totp_form",
+            "auth.security.totp_request",
+            "auth.security.totp_required",
+            "auth.security.totp_update_unavailable"
+          ],
+          "entries": [
+            {
+              "key": "security.passkeys.add_description",
+              "source": "Your browser will ask your device or security key to create the passkey. Adding one signs out every other browser and device.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:492"
+              ]
+            },
+            {
+              "key": "security.passkeys.description",
+              "source": "Sign in with your device, security key, fingerprint, or screen lock instead of a password. Adding one signs out other devices.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:482"
+              ]
+            },
+            {
+              "key": "security.passkeys.extra_totp_confirm_off",
+              "source": "Signing in with a passkey will no longer ask for your authenticator app code. Your password still needs it. Your other devices will be signed out.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:586"
+              ]
+            },
+            {
+              "key": "security.passkeys.extra_totp_confirm_on",
+              "source": "Signing in with a passkey will also ask for your authenticator app code. Your other devices will be signed out.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:590"
+              ]
+            },
+            {
+              "key": "security.passkeys.extra_totp_confirm_on_here",
+              "source": "Signing in with a passkey will also ask for your authenticator app code. You signed in here with a passkey alone, so you'll be signed out here and on your other devices.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:588"
+              ]
+            },
+            {
+              "key": "security.passkeys.extra_totp_description",
+              "source": "When this is off, your passkey is enough to sign in. Signing in with your password always asks for the code.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:546"
+              ]
+            },
+            {
+              "key": "security.passkeys.extra_totp_passkey_counts",
+              "source": "Your administrator requires a second step at sign-in, and a passkey counts. Your password still needs the app code.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:553"
+              ]
+            },
+            {
+              "key": "security.totp.on_description",
+              "source": "Signing in with your password or another app also asks for a code from your authenticator app. After a passkey, it depends on your choice under Passkeys.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:1055"
+              ]
+            },
+            {
+              "key": "security.totp.turn_off_confirm",
+              "source": "This removes your authenticator app, so sign-ins no longer ask for a code. Unused recovery codes will also be revoked and other signed-in devices will be signed out.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:688"
+              ]
+            },
+            {
+              "key": "security.totp.verify_description.new",
+              "source": "Scan this code and enter the current six-digit code. The authenticator is not enabled until the code is verified. Other signed-in devices will then be signed out.",
+              "reference": "dynamic",
+              "refs": [
+                "internal/views/password_security.templ:697"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D03-G03",
+          "name": "パスワード",
+          "check": "変更と本人確認の区別。",
+          "related_c": [
+            "auth.security.verify_unavailable",
+            "security.password.has",
+            "security.password.none",
+            "security.verify.description",
+            "security.verify.fallback",
+            "security.verify.passkey_detail"
+          ],
+          "entries": [
+            {
+              "key": "security.password.change_description",
+              "source": "Changing your password signs out every other browser and device. This browser receives a fresh session.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:422"
+              ]
+            },
+            {
+              "key": "security.password.verify_note",
+              "source": "Verify this session above before changing the password. With an authenticator app (TOTP) set up, the current password alone is not enough.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:478"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D03-G04",
+          "name": "リカバリー",
+          "check": "一度限りの表示と旧コード失効の時点。",
+          "related_c": [
+            "auth.security.recovery_confirm_replace",
+            "auth.security.recovery_form",
+            "auth.security.recovery_generate_unavailable",
+            "auth.security.recovery_replace_unavailable",
+            "auth.security.recovery_request",
+            "security.recovery.description"
+          ],
+          "entries": [
+            {
+              "key": "security.recovery.already_shown",
+              "source": "This pending batch was already displayed. If it was not saved, start over to generate a different batch before confirming.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:753"
+              ]
+            },
+            {
+              "key": "security.recovery.generate_note",
+              "source": "Generating a new batch does not revoke the current codes until the new plaintext set is explicitly acknowledged.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:777"
+              ]
+            },
+            {
+              "key": "security.recovery.revoke_confirm",
+              "source": "Revoke every unused recovery code? This cannot be undone.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:787"
+              ]
+            },
+            {
+              "key": "security.recovery.shown_once",
+              "source": "These plaintext codes are shown once. The previous batch remains active until you confirm that this set is saved.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:746"
+              ]
+            }
+          ]
+        }
+      ],
+      "keys": 19,
+      "characters": 2554
+    },
+    {
+      "id": "P7D-04",
+      "title": "接続先セキュリティ例外・プロキシ・JMAP・アカウント削除",
+      "groups": [
+        {
+          "id": "D04-G01",
+          "name": "接続例外と経路",
+          "check": "HTTP検出、平文、プライベート接続先の承認と取消、プロキシの範囲。",
+          "related_c": [
+            "admin.proxies.default_badge",
+            "admin.security.approved_detail",
+            "admin.security.used_by"
+          ],
+          "entries": [
+            {
+              "key": "admin.proxies.detail",
+              "source": "Accounts can connect to their mail, contact and calendar servers through an HTTP or SOCKS5 proxy. Each account uses the default proxy unless its owner picks another one, or a direct connection, in the account's settings. Gofer still looks up each server's address itself and asks the proxy for that address, so private network exceptions keep applying. Avatars, calendar subscriptions and remote images use the default proxy.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/outbound_proxies.templ:48"
+              ]
+            },
+            {
+              "key": "admin.security.http_ack",
+              "source": "I understand that HTTP discovery is unauthenticated and that I must review the returned servers before applying them.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_mail_security.templ:282"
+              ]
+            },
+            {
+              "key": "admin.security.http_confirm",
+              "source": "Allow HTTP mail discovery for this domain? The response can be changed in transit.",
+              "reference": "literal",
+              "refs": [
+                "internal/handler/admin_policy_lists.go:142",
+                "internal/views/admin_mail_security.templ:272"
+              ]
+            },
+            {
+              "key": "admin.security.http_detail",
+              "source": "Allow Gofer to try HTTP autoconfig for one exact email domain after all HTTPS sources fail.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_mail_security.templ:271"
+              ]
+            },
+            {
+              "key": "admin.security.plaintext_ack",
+              "source": "I understand that passwords and message data may be readable on the network, and that this approval applies only to this exact endpoint.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_mail_security.templ:310"
+              ]
+            },
+            {
+              "key": "admin.security.plaintext_confirm",
+              "source": "Allow credentials and message data to travel without encryption to this endpoint?",
+              "reference": "literal",
+              "refs": [
+                "internal/handler/admin_policy_lists.go:148",
+                "internal/views/admin_mail_security.templ:290"
+              ]
+            },
+            {
+              "key": "admin.security.plaintext_detail",
+              "source": "Allow one exact HTTP (such as a JMAP server), IMAP, or SMTP endpoint to connect without TLS. OAuth tokens are never allowed over this mode.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_mail_security.templ:289"
+              ]
+            },
+            {
+              "key": "admin.security.private_ack",
+              "source": "I understand that this exact target is reachable from the Gofer server and that the exception does not approve any other host or port.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_mail_security.templ:339"
+              ]
+            },
+            {
+              "key": "admin.security.private_confirm",
+              "source": "Allow Gofer to connect to this exact private target?",
+              "reference": "literal",
+              "refs": [
+                "internal/handler/admin_policy_lists.go:150",
+                "internal/views/admin_mail_security.templ:319"
+              ]
+            },
+            {
+              "key": "admin.security.private_detail",
+              "source": "Gofer refuses to connect to loopback, private, link-local, or otherwise internal addresses, so no account or message can reach your local network through it. Allow one exact server here, such as a mail server on your own network, a local mail bridge, or a test lab. Choose Proxy to let people add a proxy on your network, at exactly this host and port, for their own accounts.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_mail_security.templ:318"
+              ]
+            },
+            {
+              "key": "admin.security.revoke_confirm",
+              "source": "Revoke this security exception? Accounts using it will stop reconnecting.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_mail_security.templ:380"
+              ]
+            },
+            {
+              "key": "admin.security.warning",
+              "source": "HTTP discovery can be modified in transit. Plaintext HTTP, IMAP, or SMTP can expose passwords and message contents to anyone who can observe the network. Only approve endpoints you control.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_mail_security.templ:264"
+              ]
+            },
+            {
+              "key": "admin.security.warning_title",
+              "source": "These exceptions weaken Gofer's normal security guarantees",
+              "reference": "literal",
+              "refs": [
+                "internal/views/admin_mail_security.templ:263"
+              ]
+            },
+            {
+              "key": "security.mail.description",
+              "source": "Gofer only connects to public mail servers, and only over encrypted connections. Add an exception here for a server it would otherwise refuse, such as one on your own network.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/password_security.templ:908"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D04-G02",
+          "name": "JMAP",
+          "check": "サービスごとの権限と送信経路。",
+          "related_c": [
+            "calendar.home.jmap",
+            "dav.type_jmap",
+            "identities.jmap_cannot_add",
+            "server.error.add_mail_with_imap_or_jmap",
+            "server.error.contacts_over_jmap_are_not_set_up_for",
+            "server.error.contacts_over_jmap_need_a_jmap_account"
+          ],
+          "entries": [
+            {
+              "key": "identities.jmap_send_through",
+              "source": "This JMAP server sends only from the addresses it lists, and lists none covering a whole domain (such as *@example.com), so an address added here goes out through another SMTP server. A copy is still saved in this account's Sent folder. If you add a whole-domain identity on the server, press Refresh from JMAP to send through the account's server instead.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/account_identities.templ:601"
+              ]
+            },
+            {
+              "key": "server.error.the_jmap_server_doesnt_offer_calendars_for_this",
+              "source": "the JMAP server doesn't offer calendars for this login; if you signed in with an API token, create one that also has the calendars permission",
+              "reference": "literal",
+              "refs": [
+                "internal/handler/server_text.go:590"
+              ]
+            },
+            {
+              "key": "server.error.the_jmap_server_doesnt_offer_contacts_for_this",
+              "source": "the JMAP server doesn't offer contacts for this login; if you signed in with an API token, create one that also has the contacts permission",
+              "reference": "literal",
+              "refs": [
+                "internal/handler/server_text.go:588"
+              ]
+            },
+            {
+              "key": "server.text.sending_wont_work_the_jmap_server_doesnt_let",
+              "source": "Sending won't work: the JMAP server doesn't let this login send mail. If you signed in with an API token, create one that also has the Email submission permission.",
+              "reference": "literal",
+              "refs": [
+                "internal/handler/server_text.go:593"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D04-G03",
+          "name": "接続アカウント",
+          "check": "メールとDAVの連結値、ローカルと外部の削除範囲。",
+          "related_c": [
+            "server.prefix.mark_account_deleting"
+          ],
+          "entries": [
+            {
+              "key": "settings.account.delete_after",
+              "source": " and its locally stored mail, contacts, scheduled sends, and account settings from Gofer. It does not delete anything from your mail provider.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/settings.templ:2276"
+              ]
+            },
+            {
+              "key": "settings.account.delete_before",
+              "source": "This removes ",
+              "reference": "literal",
+              "refs": [
+                "internal/views/settings.templ:2276"
+              ]
+            },
+            {
+              "key": "settings.account.delete_dav_after",
+              "source": " and its locally stored calendars, contacts and settings from Gofer. It does not delete anything from the server.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/settings.templ:2274"
+              ]
+            },
+            {
+              "key": "settings.account.delete_dav_before",
+              "source": "This removes ",
+              "reference": "literal",
+              "refs": [
+                "internal/views/settings.templ:2274"
+              ]
+            }
+          ]
+        }
+      ],
+      "keys": 22,
+      "characters": 3208
+    },
+    {
+      "id": "P7D-05",
+      "title": "カレンダー・連絡先の権限・削除・復元・メール削除",
+      "groups": [
+        {
+          "id": "D05-G01",
+          "name": "カレンダー権限",
+          "check": "共有・所有、変更対象、全権限確認の断片。",
+          "related_c": [
+            "server.error.could_not_change_whether_this_calendar_syncs",
+            "server.msg.google_calendar_access_is_missing_reconnect_this",
+            "server.msg.microsoft_calendar_access_is_missing_reconnect_this",
+            "server.text.caldav_response_exceeds_the_calendar_sync_size_limit",
+            "server.text.calendar_access_or_event_details_changed_refresh_the",
+            "server.text.calendar_access_or_settings_changed_refresh_and_reopen"
+          ],
+          "entries": [
+            {
+              "key": "calendar.color.allow_access",
+              "source": "Allow full calendar access",
+              "reference": "literal",
+              "refs": [
+                "internal/views/calendar.templ:486"
+              ]
+            },
+            {
+              "key": "js.calendar.access.allow",
+              "source": "Allow full calendar access",
+              "reference": "literal",
+              "refs": [
+                "assets/js/app.js:18749"
+              ]
+            },
+            {
+              "key": "js.calendar.access.color",
+              "source": "Google keeps calendar colors in your calendar list, which Gofer can change only with full calendar access. Allow it to change the color of “{calendar}” and your other calendars in Google Calendar too, from here: Google asks you to sign in again and confirm, then brings you back.",
+              "reference": "literal",
+              "refs": [
+                "assets/js/app.js:18748"
+              ]
+            },
+            {
+              "key": "js.calendar.access.owned",
+              "source": "Google lets Gofer rename and delete only the calendars it created. Allow full calendar access to manage “{calendar}” and every other calendar you own from here: Google asks you to sign in again and confirm, then brings you back.",
+              "reference": "literal",
+              "refs": [
+                "assets/js/app.js:18748"
+              ]
+            },
+            {
+              "key": "js.calendar.access.personal",
+              "source": "Google lets Gofer change your calendar list only with full calendar access. Allow it to rename or remove “{calendar}” and other calendars shared with you, just for you, from here: Google asks you to sign in again and confirm, then brings you back.",
+              "reference": "literal",
+              "refs": [
+                "assets/js/app.js:18748"
+              ]
+            },
+            {
+              "key": "js.calendar.access.title.color",
+              "source": "Allow Gofer to change the color of “{calendar}”?",
+              "reference": "dynamic",
+              "refs": [
+                "assets/js/app.js:18747"
+              ]
+            },
+            {
+              "key": "js.calendar.access.title.delete",
+              "source": "Allow Gofer to delete “{calendar}”?",
+              "reference": "dynamic",
+              "refs": [
+                "assets/js/app.js:18747"
+              ]
+            },
+            {
+              "key": "js.calendar.access.title.remove",
+              "source": "Allow Gofer to remove “{calendar}” just for you?",
+              "reference": "dynamic",
+              "refs": [
+                "assets/js/app.js:18747"
+              ]
+            },
+            {
+              "key": "js.calendar.access.title.rename",
+              "source": "Allow Gofer to rename “{calendar}”?",
+              "reference": "dynamic",
+              "refs": [
+                "assets/js/app.js:18747"
+              ]
+            },
+            {
+              "key": "js.calendar.access.title.rename_mine",
+              "source": "Allow Gofer to rename “{calendar}” just for you?",
+              "reference": "dynamic",
+              "refs": [
+                "assets/js/app.js:18747"
+              ]
+            },
+            {
+              "key": "settings.calendar_sync.allow_full",
+              "source": "Allow full calendar access",
+              "reference": "literal",
+              "refs": [
+                "internal/views/settings.templ:5929"
+              ]
+            },
+            {
+              "key": "settings.calendar_sync.created_only",
+              "source": "Google lets Gofer rename and delete just the calendars made from Gofer. To manage all the calendars you own from here, and rename or remove calendars shared with you just for you, allow full calendar access: Google asks you to sign in again and confirm.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/settings.templ:5919"
+              ]
+            },
+            {
+              "key": "settings.calendar_sync.full_access_after",
+              "source": "; reconnecting afterwards asks for the usual access only.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/settings.templ:5914"
+              ]
+            },
+            {
+              "key": "settings.calendar_sync.full_access_before",
+              "source": "It can rename and delete any calendar you own, and rename or remove calendars shared with you just for you. Google only lets you take that back by removing all of Gofer's access in your ",
+              "reference": "literal",
+              "refs": [
+                "internal/views/settings.templ:5914"
+              ]
+            },
+            {
+              "key": "settings.calendar_sync.full_access_title",
+              "source": "Gofer manages all your Google calendars",
+              "reference": "literal",
+              "refs": [
+                "internal/views/settings.templ:5913"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D05-G02",
+          "name": "予定削除",
+          "check": "初期表示とJS更新、単発・個別・全体。",
+          "related_c": [
+            "js.calendar.delete.check_failed",
+            "js.calendar.delete.occurrence_done",
+            "js.calendar.delete.removed",
+            "js.calendar.delete.series_done_detail",
+            "js.calendar.delete.unconfirmed"
+          ],
+          "entries": [
+            {
+              "key": "calendar.delete.event_note",
+              "source": "This deletes the event from your calendar provider, not just Gofer. You can’t undo this in Gofer.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/calendar_event.templ:355"
+              ]
+            },
+            {
+              "key": "calendar.delete.occurrence_note",
+              "source": "Only this occurrence will be removed from your calendar provider. The rest of the series stays unchanged. You can’t undo this in Gofer.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/calendar_event.templ:353"
+              ]
+            },
+            {
+              "key": "calendar.delete.series_note",
+              "source": "This deletes all occurrences, including past and future events, from your calendar provider—not just Gofer. You can’t undo this in Gofer.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/calendar_event.templ:351"
+              ]
+            },
+            {
+              "key": "calendar.delete.title_event",
+              "source": "Delete this event?",
+              "reference": "literal",
+              "refs": [
+                "internal/views/calendar_event.templ:308"
+              ]
+            },
+            {
+              "key": "calendar.delete.title_occurrence",
+              "source": "Delete this occurrence?",
+              "reference": "literal",
+              "refs": [
+                "internal/views/calendar_event.templ:313"
+              ]
+            },
+            {
+              "key": "js.calendar.delete.confirm_event",
+              "source": "Delete this event?",
+              "reference": "literal",
+              "refs": [
+                "assets/js/app.js:18482"
+              ]
+            },
+            {
+              "key": "js.calendar.delete.confirm_event_detail",
+              "source": "{event} will be removed from your calendar.",
+              "reference": "literal",
+              "refs": [
+                "assets/js/app.js:18483"
+              ]
+            },
+            {
+              "key": "js.calendar.delete.confirm_occurrence",
+              "source": "Delete this occurrence?",
+              "reference": "literal",
+              "refs": [
+                "assets/js/app.js:18482"
+              ]
+            },
+            {
+              "key": "js.calendar.delete.confirm_occurrence_detail",
+              "source": "{event} will be removed. The rest of the series is unchanged.",
+              "reference": "literal",
+              "refs": [
+                "assets/js/app.js:18483"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D05-G03",
+          "name": "アドレス帳と復元",
+          "check": "同期停止、ゴミ箱、復元先と未解決の状態。",
+          "related_c": [
+            "contacts.book_stop.keep",
+            "contacts.book_stop.keep_detail",
+            "contacts.book_stop.last",
+            "contacts.book_stop.note",
+            "contacts.book_stop.remove",
+            "contacts.book_stop.title_fallback"
+          ],
+          "entries": [
+            {
+              "key": "contacts.book_stop.remove_detail",
+              "source": "Only from Gofer: the server keeps them, and syncing this address book again brings them back.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/sidebar.templ:1651"
+              ]
+            },
+            {
+              "key": "contacts.place.restore_description",
+              "source": "Restored contacts exist in the place you choose from then on, and are written there. The place they were in before keeps nothing of them.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/contacts.templ:3781"
+              ]
+            },
+            {
+              "key": "contacts.view.trash_notice",
+              "source": "This contact was moved to the Trash on {date}. It's deleted for good on {purge}, from its address books too. Restore it to edit it.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/contacts.templ:2988"
+              ]
+            },
+            {
+              "key": "js.contacts.trash.confirm_restore",
+              "source": "They go to Gofer's Trash, and restoring them writes them back there.",
+              "reference": "literal",
+              "refs": [
+                "assets/js/app.js:3864"
+              ]
+            },
+            {
+              "key": "js.contacts.trash.confirm_restore_single",
+              "source": "It goes to Gofer's Trash, and restoring it writes it back there.",
+              "reference": "literal",
+              "refs": [
+                "assets/js/app.js:3864"
+              ]
+            },
+            {
+              "key": "js.contacts.unresolved.arrived_detail",
+              "source": "In To resolve, delete it everywhere or keep it without that place.",
+              "reference": "literal",
+              "refs": [
+                "assets/js/app.js:9907",
+                "assets/js/app.js:10060",
+                "internal/notifications/service.go:272"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D05-G04",
+          "name": "連絡先の消去",
+          "check": "全件と自動検出分の対象差。",
+          "related_c": [
+            "settings.contacts.account_contacts_description",
+            "settings.contacts.allow_again",
+            "settings.contacts.auto_create_description",
+            "settings.contacts.clear_all",
+            "settings.contacts.delete_discovered",
+            "settings.contacts.local_description"
+          ],
+          "entries": [
+            {
+              "key": "settings.contacts.clear_all_confirm",
+              "source": "Clear all suppressed contacts? These addresses may be rediscovered later.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/settings.templ:1517"
+              ]
+            },
+            {
+              "key": "settings.contacts.delete_discovered_description",
+              "source": "Remove contacts that were created by discovery. Manually saved contacts are kept.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/settings.templ:1318"
+              ]
+            },
+            {
+              "key": "settings.contacts.delete_discovered_dialog",
+              "source": "Remove contacts Gofer created through discovery. Manually saved contacts will be kept.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/settings.templ:1330"
+              ]
+            },
+            {
+              "key": "settings.contacts.delete_discovered_warning",
+              "source": "This action deletes all discovered contacts. Deleted addresses may be suppressed from automatic recreation depending on your contact settings.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/settings.templ:1333"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D05-G05",
+          "name": "メール操作",
+          "check": "削除とローカルの取り消し、接続先の状態。",
+          "related_c": [
+            "settings.operations.group.title.delete.one",
+            "settings.operations.group.title.delete.other",
+            "settings.operations.undo.group.one",
+            "settings.operations.undo.group.other",
+            "settings.operations.undo.label",
+            "settings.operations.undo.move",
+            "settings.operations.undo.read",
+            "settings.operations.undo.starred",
+            "settings.operations.undo.title"
+          ],
+          "entries": [
+            {
+              "key": "settings.operations.undo.delete",
+              "source": "Gofer will stop trying to delete this message and show it again in its folder, if that folder still exists. Nothing changes on your server. You can't reverse this afterwards.",
+              "reference": "literal",
+              "refs": [
+                "internal/views/settings.templ:7065"
+              ]
+            }
+          ]
+        }
+      ],
+      "keys": 35,
+      "characters": 3251
+    }
+  ]
+}
