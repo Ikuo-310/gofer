@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "source": {
-    "tag": "v0.28.0",
-    "commit": "794bbd546479e85a37ce8010da392905205dca64",
-    "catalog_sha256": "e0bea48409cb7b1f0d1c4c3b271bbf76c67bdc17acce9f0f1c2fb27f871b4427"
+    "tag": "v0.29.0",
+    "commit": "3ba634c05e8fb2fdc823a986aaa1dead76f52f2d",
+    "catalog_sha256": "9d0f68561b0273ac4be6157d19cde07cdf2a0ec55f0dc56b5575c57f2b2b1855"
   },
   "default_status": "untranslated",
   "entries": {
@@ -16410,9 +16410,8 @@
       "translation_sha256": "a04d8fd1e8b9b873314bb16f4771876763138a8198f7e5da8464e009d209db91"
     },
     "mail.folder_menu.rules": {
-      "status": "reviewed",
-      "source_sha256": "76ebe9a1a43df3ab34c127bd216028f07fcad87834131247d8a48beca6e8c0bb",
-      "translation_sha256": "187f5f8286dcf1a45eec469d9cb19bb455202eea84965ed361b1fa5dc6f260d6"
+      "status": "context_needed",
+      "reason": "Source changed in v0.29.0; prior translation and hashes are preserved in migration record."
     },
     "mail.folder_menu.spam_to_trash": {
       "status": "reviewed",
@@ -23734,9 +23733,8 @@
       "translation_sha256": "2e7baa271f891eb4ee608b4f0fb1dc9817dfba6f16526582bec03d7edd0fe0d9"
     },
     "settings.add_account.display_name": {
-      "status": "reviewed",
-      "source_sha256": "18d67c992b71ce69eb924554dbace110236c7e2db06effceb3d690b8cd64a671",
-      "translation_sha256": "209c6f1684096f34f946ee6edf803ca3e7e975ddc1a0806233a00aae6ca10384"
+      "status": "context_needed",
+      "reason": "Source changed in v0.29.0; prior translation and hashes are preserved in migration record."
     },
     "settings.add_account.email": {
       "status": "reviewed",
@@ -23814,9 +23812,8 @@
       "translation_sha256": "5d121e5d4a3e7e7625ac07ce784c74d6312cd1809cac2dda07c3293310e102d9"
     },
     "settings.add_account.your_name": {
-      "status": "reviewed",
-      "source_sha256": "9cd26bee4d76694cb03cfee8c2355a83339157f2e9234fd1352c12597da72474",
-      "translation_sha256": "7ec26292414bccefa35290004928d8cf8f5e19d2bfb8b0c0322ee9e8b2854349"
+      "status": "context_needed",
+      "reason": "Source changed in v0.29.0; prior translation and hashes are preserved in migration record."
     },
     "settings.advanced.prefetch_title": {
       "status": "reviewed",
@@ -30663,9 +30660,8 @@
       "translation_sha256": "a0528cacf0ce1df5050c75075384ce4c1c0014a5086ae8798cbfcb1a5ffd5392"
     },
     "rules.active_note": {
-      "status": "reviewed",
-      "source_sha256": "87c357604ae86e4340922190bc3b00a547cfd052084ebb9313f844fef90924dd",
-      "translation_sha256": "fde8bff84634f58639f5d8f7b8eebde0cf6d85564d788e641a60c07cf73aac69"
+      "status": "context_needed",
+      "reason": "Source changed in v0.29.0; prior translation and hashes are preserved in migration record."
     },
     "rules.activity.by_hand": {
       "status": "reviewed",
@@ -31168,9 +31164,8 @@
       "translation_sha256": "272e1fc9687c62ede6dca50b1bb3f43f0e32d5951c9df059d9bc2256aa5de62c"
     },
     "rules.description": {
-      "status": "reviewed",
-      "source_sha256": "dbbdb60b4348bac26e03ce5943674fc98f4ebbfe7f2535887d66c45bcda69ca0",
-      "translation_sha256": "f74e11dde80091b6458931d759e34c9d3b2893f102d60133a93723e79e184432"
+      "status": "context_needed",
+      "reason": "Source changed in v0.29.0; prior translation and hashes are preserved in migration record."
     },
     "rules.do_this": {
       "status": "reviewed",
@@ -31223,9 +31218,8 @@
       "translation_sha256": "e21702657e7522e410731d5e937ceb9dcceca9a5da90e3589b5611cf53b524cc"
     },
     "rules.filters.folder_pill": {
-      "status": "reviewed",
-      "source_sha256": "974daf1a3900f4b0589e6bb7e75c37799fbeae293eb633ef54d48a369ce2bed2",
-      "translation_sha256": "1d4d266385c7e172bcaa4e07430a0425e1f71ac6ba4446aecf3b590414efb871"
+      "status": "context_needed",
+      "reason": "Source changed in v0.29.0; prior translation and hashes are preserved in migration record."
     },
     "rules.filters.remove_pill": {
       "status": "reviewed",
@@ -31298,9 +31292,8 @@
       "translation_sha256": "16bb1d2b098c2b2fe3a05081964960cae3e7266ac3e72b8daa44e06076a515d3"
     },
     "rules.intro": {
-      "status": "reviewed",
-      "source_sha256": "4bf9f5056a2850608d04e27b0f2abf7425949e28d2d69ceb38d2c6e054afe96e",
-      "translation_sha256": "ff671daf90b656c9f695304d33d048664552dcbba2a8cc5c24d82e8ab8ed8d1d"
+      "status": "context_needed",
+      "reason": "Source changed in v0.29.0; prior translation and hashes are preserved in migration record."
     },
     "rules.is_active": {
       "status": "reviewed",
@@ -32083,9 +32076,8 @@
       "translation_sha256": "810e43083a33c59211d633c397262c5b774e8ce09cd886df6ac7598eb521a789"
     },
     "settings.section.rules.description": {
-      "status": "reviewed",
-      "source_sha256": "02eba3bc2208ff98246e02ccafbe6ae40086edca3fc3d7d9509af17fc754cd11",
-      "translation_sha256": "b796bc3d9b56f683f7b29889c14df27049a9ed7221b13f7480156a41764e43d0"
+      "status": "context_needed",
+      "reason": "Source changed in v0.29.0; prior translation and hashes are preserved in migration record."
     },
     "js.settings.signature.delete_title": {
       "status": "reviewed",

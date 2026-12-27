@@ -2541,3 +2541,17 @@ HTTPガードはHost検査後に同一オリジンを検査し、ループバッ
 G2524は完全一致キーが優先され、汎用パターンは登録済み理由の訳を挿入する。既知のOAuth理由3種の専用キーは対象外として維持。G2359・G2360などの発生元、G2524汎用パターンの通常到達条件は未特定。実機・全到達条件・最新上流・上流Issue／PR重複、Goテスト・製品JS統合テスト・ビルド・ブラウザー表示は未確認。
 
 検証：正規validate・report、進捗自動テスト、承認5訳逐語照合、辞書無変更、進捗変更22キー・対象外とメタデータ維持、原文・訳文SHA-256各7,237件、全辞書プレースホルダー、文書配置・既存本文・索引・差分を確認。reviewed 7,174とintentional_english 28の合計7,202／8,908キー。工程6のDot最終独立監査を待つ。
+
+## v0.29.0 正式移行（P7C-64完了後）
+
+Dotの独立監査PASSとユーザー承認により、翻訳正本を 43fd8e98371ea48ca77a8eede1d7982ffdc92443 へfast-forwardした。第1親は正式タグ v0.29.0（3ba634c05e8fb2fdc823a986aaa1dead76f52f2d）、第2親は旧翻訳 4f2a99a36d75415a2b8a8ac7022f82ec8ac8cbbe。tree d083b567e9c0e850749b1e2c154051956f9bdf17 はDotの独立再構成と一致。旧調査基準は d184092bf02d7c22f360b10eed8ea8b23d964205。
+
+[移行表](v0.29.0-migration.json)の changed に旧訳と旧状態・登録ハッシュを保全。v0.28.0の8,908件から追加112、削除0、原文変更13で9,020件。原文不変8,895件の訳と進捗を維持。旧固定対象・分母・過去実績は変更しない。有効対象はC 2,813、D 121、E 1,233、[旧F](v0.28.0-migration.json) 129。旧Fのメール保持関連5件は新版英語で未訳を継続。新版追加112件は旧Fと分け、英語暫定・untranslatedで管理する。グループとバッチは後日編成する。
+
+旧reviewedの次の8件は別枠再レビューとし、暫定英語・context_neededで完了ハッシュを登録しない。
+
+- 移動に加えコピーも含む操作を確認する対象は mail.folder_menu.rules、rules.filters.folder_pill。
+- 経過時間による処理と新着限定の解除を確認する対象は rules.active_note、rules.description、rules.intro、settings.section.rules.description。
+- settings.add_account.display_name、settings.add_account.your_name は大小文字のみの変更でも自動確定しない。
+
+移行時点で reviewed 7,166、intentional_english 28（合計7,194）、translated 35、untranslated 1,780、context_needed 11（既存3＋別枠8）。ビルドと実機更新は別工程。

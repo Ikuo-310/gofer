@@ -1,0 +1,1713 @@
+{
+  "from": "794bbd546479e85a37ce8010da392905205dca64",
+  "to": "3ba634c05e8fb2fdc823a986aaa1dead76f52f2d",
+  "old_count": 8908,
+  "new_count": 9020,
+  "removed": [],
+  "changed": [
+    {
+      "key": "mail.folder_menu.rules",
+      "old_source": "Rules that move mail here",
+      "new_source": "Rules that put mail here",
+      "old_translation": "ここにメールを移動するルール",
+      "old_entry": {
+        "status": "reviewed",
+        "source_sha256": "76ebe9a1a43df3ab34c127bd216028f07fcad87834131247d8a48beca6e8c0bb",
+        "translation_sha256": "187f5f8286dcf1a45eec469d9cb19bb455202eea84965ed361b1fa5dc6f260d6"
+      },
+      "reason": "moveからputへ範囲拡大",
+      "references": [
+        "internal/views/folders_manage.templ:301",
+        "internal/views/sidebar.templ:158"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.active_note",
+      "old_source": "An inactive rule leaves new mail alone, but can still be run by hand.",
+      "new_source": "An inactive rule leaves mail alone, but can still be run by hand.",
+      "old_translation": "無効なルールは新着メールに自動適用されませんが、手動で実行できます。",
+      "old_entry": {
+        "status": "reviewed",
+        "source_sha256": "87c357604ae86e4340922190bc3b00a547cfd052084ebb9313f844fef90924dd",
+        "translation_sha256": "fde8bff84634f58639f5d8f7b8eebde0cf6d85564d788e641a60c07cf73aac69"
+      },
+      "reason": "新着限定を削除",
+      "references": [
+        "internal/views/mail_rules.templ:709"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.description",
+      "old_source": "When a message arrives and the conditions hold, the rule does the actions.",
+      "new_source": "When the conditions hold for a message, the rule does the actions.",
+      "old_translation": "メールが届き条件を満たすと、ルールに設定された操作を実行します。",
+      "old_entry": {
+        "status": "reviewed",
+        "source_sha256": "dbbdb60b4348bac26e03ce5943674fc98f4ebbfe7f2535887d66c45bcda69ca0",
+        "translation_sha256": "f74e11dde80091b6458931d759e34c9d3b2893f102d60133a93723e79e184432"
+      },
+      "reason": "到着時限定を削除",
+      "references": [
+        "internal/views/mail_rules.templ:167"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.filters.folder_pill",
+      "old_source": "Moves mail to {folder}",
+      "new_source": "Puts mail in {folder}",
+      "old_translation": "{folder}に移動",
+      "old_entry": {
+        "status": "reviewed",
+        "source_sha256": "974daf1a3900f4b0589e6bb7e75c37799fbeae293eb633ef54d48a369ce2bed2",
+        "translation_sha256": "1d4d266385c7e172bcaa4e07430a0425e1f71ac6ba4446aecf3b590414efb871"
+      },
+      "reason": "moveからputへ範囲拡大",
+      "references": [
+        "internal/views/mail_rules.go:297",
+        "internal/views/mail_rules.templ:373"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.intro",
+      "old_source": "Rules act on new mail as it arrives, even while Gofer is closed in your browser. They run from top to bottom; drag a rule to change its place.",
+      "new_source": "Rules act on new mail as it arrives, or on mail that reaches an age you choose, even while Gofer is closed in your browser. They run from top to bottom; drag a rule to change its place.",
+      "old_translation": "ルールはブラウザーでGoferを開いていない間も、新着メールに適用されます。上から順に実行されます。ドラッグして順序を変更できます。",
+      "old_entry": {
+        "status": "reviewed",
+        "source_sha256": "4bf9f5056a2850608d04e27b0f2abf7425949e28d2d69ceb38d2c6e054afe96e",
+        "translation_sha256": "ff671daf90b656c9f695304d33d048664552dcbba2a8cc5c24d82e8ab8ed8d1d"
+      },
+      "reason": "経過時間によるルールを追加",
+      "references": [
+        "internal/views/mail_rules.templ:39"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.add_account.display_name",
+      "old_source": "Display Name",
+      "new_source": "Display name",
+      "old_translation": "表示名",
+      "old_entry": {
+        "status": "reviewed",
+        "source_sha256": "18d67c992b71ce69eb924554dbace110236c7e2db06effceb3d690b8cd64a671",
+        "translation_sha256": "209c6f1684096f34f946ee6edf803ca3e7e975ddc1a0806233a00aae6ca10384"
+      },
+      "reason": "大文字表記のみ変更",
+      "references": [
+        "internal/views/settings.templ:4132",
+        "internal/views/settings.templ:4133",
+        "internal/views/settings.templ:4138",
+        "internal/views/settings.templ:4193",
+        "internal/views/settings.templ:4194",
+        "internal/views/settings.templ:4199",
+        "internal/views/settings.templ:4307",
+        "internal/views/settings.templ:4308",
+        "internal/views/settings.templ:4313",
+        "internal/views/settings.templ:5205"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.add_account.your_name",
+      "old_source": "Your Name",
+      "new_source": "Your name",
+      "old_translation": "名前",
+      "old_entry": {
+        "status": "reviewed",
+        "source_sha256": "9cd26bee4d76694cb03cfee8c2355a83339157f2e9234fd1352c12597da72474",
+        "translation_sha256": "7ec26292414bccefa35290004928d8cf8f5e19d2bfb8b0c0322ee9e8b2854349"
+      },
+      "reason": "大文字表記のみ変更",
+      "references": [
+        "internal/views/settings.templ:4100"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.section.rules.description",
+      "old_source": "Sort, file and clean up new mail automatically, on the server, around the clock.",
+      "new_source": "Sort, file and clean up mail automatically, on the server, around the clock.",
+      "old_translation": "サーバー上で新着メールを24時間いつでも自動で振り分け、移動や削除などの処理を行います。",
+      "old_entry": {
+        "status": "reviewed",
+        "source_sha256": "02eba3bc2208ff98246e02ccafbe6ae40086edca3fc3d7d9509af17fc754cd11",
+        "translation_sha256": "b796bc3d9b56f683f7b29889c14df27049a9ed7221b13f7480156a41764e43d0"
+      },
+      "reason": "新着限定を削除",
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.keep_content.description",
+      "old_source": "Gofer can download this account's mail ahead of time and keep it on this server. Kept mail opens right away, even when the mail server can't be reached, and search finds the words inside it. It stays in its folders and still follows the mail server: mail deleted there is deleted here too.",
+      "new_source": "Gofer can download this account's mail ahead of time, so it opens right away.",
+      "old_translation": "Gofer can download this account's mail ahead of time and keep it on this server. Kept mail opens right away, even when the mail server can't be reached, and search finds the words inside it. It stays in its folders and still follows the mail server: mail deleted there is deleted here too.",
+      "old_entry": {
+        "status": "untranslated"
+      },
+      "reason": "保持の説明を短縮",
+      "references": [
+        "internal/views/keep_content.templ:165",
+        "internal/views/keep_content.templ:166"
+      ],
+      "existing_e": null,
+      "existing_f": true
+    },
+    {
+      "key": "settings.keep_content.what_is_kept",
+      "old_source": "Spam and Trash aren't kept. Messages that exceed the size limit of {size} are kept only when you open them. Mail you opened yourself always stays.",
+      "new_source": "Spam and Trash aren't kept. Messages that exceed the size limit of {size} are kept only when you open them.",
+      "old_translation": "Spam and Trash aren't kept. Messages that exceed the size limit of {size} are kept only when you open them. Mail you opened yourself always stays.",
+      "old_entry": {
+        "status": "untranslated"
+      },
+      "reason": "開いたメールの保持に関する文を削除",
+      "references": [
+        "internal/views/keep_content.templ:171"
+      ],
+      "existing_e": null,
+      "existing_f": true
+    },
+    {
+      "key": "settings.keep_content.confirm_less",
+      "old_source": "Mail Gofer downloaded on its own from before the last {days} days is removed from this server. Mail you opened stays, and the rest downloads again when you open it.",
+      "new_source": "Mail Gofer downloaded on its own from before the last {days} days is removed from this server. It stays in its folders and downloads again when you open it.",
+      "old_translation": "Mail Gofer downloaded on its own from before the last {days} days is removed from this server. Mail you opened stays, and the rest downloads again when you open it.",
+      "old_entry": {
+        "status": "untranslated"
+      },
+      "reason": "削除対象と再取得の説明を変更",
+      "references": [
+        "internal/views/keep_content.templ:309"
+      ],
+      "existing_e": null,
+      "existing_f": true
+    },
+    {
+      "key": "settings.keep_content.confirm_when_opened",
+      "old_source": "All mail Gofer downloaded on its own is removed from this server. Mail you opened stays, and the rest downloads again when you open it.",
+      "new_source": "All mail Gofer downloaded on its own is removed from this server. It stays in its folders and downloads again when you open it.",
+      "old_translation": "All mail Gofer downloaded on its own is removed from this server. Mail you opened stays, and the rest downloads again when you open it.",
+      "old_entry": {
+        "status": "untranslated"
+      },
+      "reason": "削除対象と再取得の説明を変更",
+      "references": [
+        "internal/views/keep_content.templ:303"
+      ],
+      "existing_e": null,
+      "existing_f": true
+    },
+    {
+      "key": "admin.policy.setting.max_keep_content.detail",
+      "old_source": "People who chose more keep this much instead, and what Gofer downloaded beyond it is removed. Mail people open is kept either way.",
+      "new_source": "People who chose more keep this much instead, and what Gofer downloaded beyond it is removed. This doesn't change how long mail that people open is kept.",
+      "old_translation": "People who chose more keep this much instead, and what Gofer downloaded beyond it is removed. Mail people open is kept either way.",
+      "old_entry": {
+        "status": "untranslated"
+      },
+      "reason": "開いたメールの保持期間への影響を明確化",
+      "references": [],
+      "existing_e": null,
+      "existing_f": true
+    }
+  ],
+  "added": [
+    {
+      "key": "jobs.rule_run.age_count_failed",
+      "source": "The mail could not be checked. Try again.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/handler/mail_rule_runs.go:419"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "jobs.rule_run.age_stopped",
+      "source": "The rule stopped before it got through every message. Gofer changes the rest at its daily check.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/handler/mail_rule_runs.go:424"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "jobs.rule_run.turn_on_failed",
+      "source": "The rule could not be turned on. Try again.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/handler/mail_rule_runs.go:422"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.column.account",
+      "source": "Account",
+      "status": "untranslated",
+      "exact_source_candidates": [
+        {
+          "key": "admin.user.account",
+          "translation": "アカウント",
+          "status": "reviewed"
+        },
+        {
+          "key": "js.mail.card_field.account",
+          "translation": "アカウント",
+          "status": "reviewed"
+        },
+        {
+          "key": "js.mail.filters.account_id",
+          "translation": "アカウント",
+          "status": "reviewed"
+        },
+        {
+          "key": "js.sync.account",
+          "translation": "アカウント",
+          "status": "reviewed"
+        },
+        {
+          "key": "mail.filters.account",
+          "translation": "アカウント",
+          "status": "reviewed"
+        },
+        {
+          "key": "settings.operations.details.account",
+          "translation": "アカウント",
+          "status": "reviewed"
+        },
+        {
+          "key": "settings.signatures.account",
+          "translation": "アカウント",
+          "status": "reviewed"
+        }
+      ],
+      "references": [
+        "assets/js/app.js:11469",
+        "assets/js/app.js:11470",
+        "assets/js/virtual-scroll.js:2286",
+        "assets/js/virtual-scroll.js:2287"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.header.bcc",
+      "source": "Bcc:",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mailview.templ:945"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.header.cc",
+      "source": "Cc:",
+      "status": "untranslated",
+      "exact_source_candidates": [
+        {
+          "key": "js.compose.forward.cc",
+          "translation": "Cc:",
+          "status": "intentional_english"
+        }
+      ],
+      "references": [
+        "internal/views/mailview.templ:944"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.header.date",
+      "source": "Date:",
+      "status": "untranslated",
+      "exact_source_candidates": [
+        {
+          "key": "js.compose.forward.date",
+          "translation": "Date:",
+          "status": "intentional_english"
+        }
+      ],
+      "references": [
+        "assets/js/app.js:12319",
+        "assets/js/app.js:12436",
+        "internal/views/mailview.templ:241",
+        "internal/views/mailview.templ:454",
+        "internal/views/mailview.templ:920"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.header.folder",
+      "source": "Folder:",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "assets/js/app.js:12320",
+        "assets/js/app.js:12437",
+        "internal/views/mailview.templ:441"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.header.from",
+      "source": "From:",
+      "status": "untranslated",
+      "exact_source_candidates": [
+        {
+          "key": "js.compose.forward.from",
+          "translation": "From:",
+          "status": "intentional_english"
+        }
+      ],
+      "references": [
+        "assets/js/app.js:12312",
+        "assets/js/app.js:12432",
+        "internal/views/mailview.templ:231",
+        "internal/views/mailview.templ:432",
+        "internal/views/mailview.templ:913"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.header.subject",
+      "source": "Subject:",
+      "status": "untranslated",
+      "exact_source_candidates": [
+        {
+          "key": "js.compose.forward.subject",
+          "translation": "Subject:",
+          "status": "intentional_english"
+        }
+      ],
+      "references": [
+        "assets/js/app.js:12400",
+        "internal/views/mailview.templ:248",
+        "internal/views/mailview.templ:349",
+        "internal/views/mailview.templ:926"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.header.tags",
+      "source": "Tags:",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mailview.templ:445"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.header.to",
+      "source": "To:",
+      "status": "untranslated",
+      "exact_source_candidates": [
+        {
+          "key": "js.compose.forward.to",
+          "translation": "To:",
+          "status": "intentional_english"
+        }
+      ],
+      "references": [
+        "assets/js/app.js:12318",
+        "assets/js/app.js:12435",
+        "internal/views/mailview.templ:237",
+        "internal/views/mailview.templ:943"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.missing_folder.choose_inbox",
+      "source": "Choose an Inbox folder",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.missing_folder.inbox",
+      "source": "This account has no Inbox folder.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.send_already_sending.one",
+      "source": "The message is already being sent",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.send_already_sending.other",
+      "source": "{count} messages are already being sent",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.send_canceled.one",
+      "source": "The message won't be sent",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.send_canceled.other",
+      "source": "{count} messages won't be sent",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.send_uncertain.one",
+      "source": "The message may already have been sent",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.send_uncertain.other",
+      "source": "{count} messages may already have been sent",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.toolbar.star",
+      "source": "Star",
+      "status": "untranslated",
+      "exact_source_candidates": [
+        {
+          "key": "js.mail.action.star",
+          "translation": "スターを付ける",
+          "status": "reviewed"
+        },
+        {
+          "key": "js.mail.card_field.starred",
+          "translation": "スター",
+          "status": "reviewed"
+        },
+        {
+          "key": "rules.action.star",
+          "translation": "スターを付ける",
+          "status": "reviewed"
+        },
+        {
+          "key": "settings.operations.action.star",
+          "translation": "スターを付ける",
+          "status": "reviewed"
+        },
+        {
+          "key": "shortcuts.star",
+          "translation": "スターを付ける",
+          "status": "reviewed"
+        }
+      ],
+      "references": [
+        "assets/js/app.js:12343"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.toolbar.tags",
+      "source": "Tags",
+      "status": "untranslated",
+      "exact_source_candidates": [
+        {
+          "key": "js.mail.filters.tags",
+          "translation": "タグ",
+          "status": "reviewed"
+        },
+        {
+          "key": "mail.tags",
+          "translation": "タグ",
+          "status": "reviewed"
+        }
+      ],
+      "references": [
+        "assets/js/app.js:12344"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.mail.toolbar.unread",
+      "source": "Unread",
+      "status": "untranslated",
+      "exact_source_candidates": [
+        {
+          "key": "js.mail.filters.flag.unread",
+          "translation": "未読",
+          "status": "reviewed"
+        },
+        {
+          "key": "js.mail.filters.unread",
+          "translation": "未読",
+          "status": "reviewed"
+        },
+        {
+          "key": "mail.search.cmd.is_unread",
+          "translation": "未読",
+          "status": "reviewed"
+        },
+        {
+          "key": "mail.select.unread",
+          "translation": "未読",
+          "status": "reviewed"
+        },
+        {
+          "key": "mail.state.unread",
+          "translation": "未読",
+          "status": "reviewed"
+        }
+      ],
+      "references": [
+        "assets/js/app.js:12345"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "js.sync.paused",
+      "source": "Sync is paused",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "assets/js/app.js:14664",
+        "assets/js/app.js:18645",
+        "assets/js/app.js:19890"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "mail.column.account",
+      "source": "Account",
+      "status": "untranslated",
+      "exact_source_candidates": [
+        {
+          "key": "admin.user.account",
+          "translation": "アカウント",
+          "status": "reviewed"
+        },
+        {
+          "key": "js.mail.card_field.account",
+          "translation": "アカウント",
+          "status": "reviewed"
+        },
+        {
+          "key": "js.mail.filters.account_id",
+          "translation": "アカウント",
+          "status": "reviewed"
+        },
+        {
+          "key": "js.sync.account",
+          "translation": "アカウント",
+          "status": "reviewed"
+        },
+        {
+          "key": "mail.filters.account",
+          "translation": "アカウント",
+          "status": "reviewed"
+        },
+        {
+          "key": "settings.operations.details.account",
+          "translation": "アカウント",
+          "status": "reviewed"
+        },
+        {
+          "key": "settings.signatures.account",
+          "translation": "アカウント",
+          "status": "reviewed"
+        }
+      ],
+      "references": [
+        "assets/js/app.js:11469",
+        "assets/js/app.js:11470",
+        "assets/js/virtual-scroll.js:2286",
+        "assets/js/virtual-scroll.js:2287",
+        "internal/views/maillist.templ:969",
+        "internal/views/maillist.templ:972",
+        "internal/views/maillist.templ:998",
+        "internal/views/maillist.templ:999"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "mail.column.multiple_mailboxes",
+      "source": "Multiple mailboxes",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/maillist.templ:1473"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "mail.labels.apply_archive",
+      "source": "Apply and archive",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mailview.templ:1576"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "mail.toolbar.not_spam",
+      "source": "Not spam",
+      "status": "untranslated",
+      "exact_source_candidates": [
+        {
+          "key": "js.mail.action.not_spam",
+          "translation": "迷惑メールではないと指定",
+          "status": "reviewed"
+        },
+        {
+          "key": "mail.actions.not_spam",
+          "translation": "迷惑メールではないと指定",
+          "status": "reviewed"
+        },
+        {
+          "key": "settings.operations.action.not_spam",
+          "translation": "迷惑メールではないと指定",
+          "status": "reviewed"
+        }
+      ],
+      "references": [
+        "internal/views/mailview.templ:775"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "mail.toolbar.read",
+      "source": "Read",
+      "status": "untranslated",
+      "exact_source_candidates": [
+        {
+          "key": "js.mail.filters.flag.read",
+          "translation": "既読",
+          "status": "reviewed"
+        },
+        {
+          "key": "js.mail.filters.read",
+          "translation": "既読",
+          "status": "reviewed"
+        },
+        {
+          "key": "mail.search.cmd.is_read",
+          "translation": "既読",
+          "status": "reviewed"
+        },
+        {
+          "key": "mail.select.read",
+          "translation": "既読",
+          "status": "reviewed"
+        }
+      ],
+      "references": [
+        "internal/views/mailview.templ:841"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "mail.toolbar.star",
+      "source": "Star",
+      "status": "untranslated",
+      "exact_source_candidates": [
+        {
+          "key": "js.mail.action.star",
+          "translation": "スターを付ける",
+          "status": "reviewed"
+        },
+        {
+          "key": "js.mail.card_field.starred",
+          "translation": "スター",
+          "status": "reviewed"
+        },
+        {
+          "key": "rules.action.star",
+          "translation": "スターを付ける",
+          "status": "reviewed"
+        },
+        {
+          "key": "settings.operations.action.star",
+          "translation": "スターを付ける",
+          "status": "reviewed"
+        },
+        {
+          "key": "shortcuts.star",
+          "translation": "スターを付ける",
+          "status": "reviewed"
+        }
+      ],
+      "references": [
+        "assets/js/app.js:12343",
+        "internal/views/mailview.templ:210",
+        "internal/views/mailview.templ:813"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "mail.toolbar.unread",
+      "source": "Unread",
+      "status": "untranslated",
+      "exact_source_candidates": [
+        {
+          "key": "js.mail.filters.flag.unread",
+          "translation": "未読",
+          "status": "reviewed"
+        },
+        {
+          "key": "js.mail.filters.unread",
+          "translation": "未読",
+          "status": "reviewed"
+        },
+        {
+          "key": "mail.search.cmd.is_unread",
+          "translation": "未読",
+          "status": "reviewed"
+        },
+        {
+          "key": "mail.select.unread",
+          "translation": "未読",
+          "status": "reviewed"
+        },
+        {
+          "key": "mail.state.unread",
+          "translation": "未読",
+          "status": "reviewed"
+        }
+      ],
+      "references": [
+        "assets/js/app.js:12345",
+        "internal/views/mailview.templ:218",
+        "internal/views/mailview.templ:840"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.action.copy",
+      "source": "Copy to folder",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.action_text.copy",
+      "source": "Copy to {folder}",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mail_rules.go:445"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.activity.daily",
+      "source": "Daily check",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mail_rules.go:728"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.activity.note.copy",
+      "source": "copy",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.activity.note.copy_chosen_folder_gone",
+      "source": "not copied: the chosen folder is gone",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.activity.note.copy_folder_gone",
+      "source": "not copied: the folder “{folder}” is gone",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.activity.note.copy_of_copy",
+      "source": "not copied: the message may itself be a copy",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.activity.note.copy_own_account",
+      "source": "not copied: the folder is in the same account",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.activity.note.copying_to",
+      "source": "copying to “{folder}” in {account}",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.activity.note.more_checked",
+      "source": "also changed {messages} not listed here",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.activity.note.turned_on",
+      "source": "changed {messages} when it was turned on",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.age.count_label",
+      "source": "Number of days, months or years",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mail_rules.templ:887"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.age.days.one",
+      "source": "{count} day",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.age.days.other",
+      "source": "{count} days",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.age.months.one",
+      "source": "{count} month",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.age.months.other",
+      "source": "{count} months",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.age.note",
+      "source": "Gofer checks the age once a day.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mail_rules.templ:681",
+        "internal/views/mail_rules.templ:682"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.age.note_more",
+      "source": "The age is that of the newest message in the conversation. Gofer looks in the folder you choose, or in every folder except Spam, Trash and Drafts. Mail you move back is moved again at the next check.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mail_rules.templ:682"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.age.unit.days",
+      "source": "days",
+      "status": "untranslated",
+      "exact_source_candidates": [
+        {
+          "key": "calendar.repeat.unit.days",
+          "translation": "日",
+          "status": "reviewed"
+        },
+        {
+          "key": "js.calendar.repeat.unit.day.other",
+          "translation": "日",
+          "status": "reviewed"
+        },
+        {
+          "key": "settings.list.subject_threading.window_unit",
+          "translation": "日",
+          "status": "reviewed"
+        }
+      ],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.age.unit.months",
+      "source": "months",
+      "status": "untranslated",
+      "exact_source_candidates": [
+        {
+          "key": "js.calendar.repeat.unit.month.other",
+          "translation": "か月",
+          "status": "reviewed"
+        }
+      ],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.age.unit.years",
+      "source": "years",
+      "status": "untranslated",
+      "exact_source_candidates": [
+        {
+          "key": "js.calendar.repeat.unit.year.other",
+          "translation": "年",
+          "status": "reviewed"
+        }
+      ],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.age.unit_label",
+      "source": "Days, months or years",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mail_rules.templ:890"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.age.years.one",
+      "source": "{count} year",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.age.years.other",
+      "source": "{count} years",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.bulk.aged.one",
+      "source": "{count} stays off because it acts on mail already here. Turn it on by itself to see what it would change.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.bulk.aged.other",
+      "source": "{count} stay off because they act on mail already here. Turn them on one at a time to see what they would change.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.field.age",
+      "source": "Age",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mail_rules.templ:682"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.hint.copy",
+      "source": "The message stays where it is. Its copy stays even if the message is deleted later.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mail_rule_folders.go:237",
+        "internal/views/mail_rule_folders.go:240"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.hint.copy_own_account",
+      "source": "Mail that arrives in {account} isn't copied, because the folder is in that account.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mail_rule_folders.go:240"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.import.age_off",
+      "source": "Comes in turned off. When you turn it on, Gofer first shows how many messages it would change.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mail_rules_import.templ:92"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.import.done_aged.one",
+      "source": "{count} stays off until you turn it on, because it acts on mail already here.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.import.done_aged.other",
+      "source": "{count} stay off until you turn them on, because they act on mail already here.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.op.older_than",
+      "source": "is older than",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.save_note_age",
+      "source": "Before it turns on, Gofer shows how many messages it would change.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mail_rules.templ:721"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.turn_on.after",
+      "source": "From then on, Gofer checks once a day.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mail_rules.templ:1107"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.turn_on.done.changed.one",
+      "source": "The rule is on. It changed {count} message.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.turn_on.done.changed.other",
+      "source": "The rule is on. It changed {count} messages.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.turn_on.done.nothing",
+      "source": "The rule is on. Nothing changed: the messages had moved, or no longer needed it.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mail_rules.go:644"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.turn_on.for_good",
+      "source": "The originals are deleted from their account for good.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mail_rules.templ:1104"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.turn_on.nothing",
+      "source": "No mail needs this rule yet. Once it is on, Gofer checks once a day.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mail_rules.templ:1095"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.turn_on.stopped",
+      "source": "Stopped after {messages} of {total}. What was changed stays changed. While the rule is on, Gofer changes the rest at its daily check.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mail_rules.templ:1130"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.turn_on.title",
+      "source": "Turn on {name}",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mail_rules.templ:142"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.turn_on.would_change.one",
+      "source": "message will change when you turn it on.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.turn_on.would_change.other",
+      "source": "messages will change when you turn it on.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "rules.when_age",
+      "source": "When",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mail_rules.templ:650"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "server.error.settings_too_large",
+      "source": "the settings are too large to save",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/handler/handler.go:4826",
+        "internal/handler/handler.go:4843"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "server.error.this_message_was_downloaded_but_unreadable",
+      "source": "This message was downloaded, but Gofer couldn't read its content.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/handler/server_text.go:1206"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "server.msg.gofer_couldn_t_check_that_the_account",
+      "source": "Gofer couldn't check that the account saved this email",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/handler/server_text.go:1122"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "server.msg.the_account_already_has_a_different_email",
+      "source": "The account already has a different email with the same ID and doesn't keep both",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/handler/server_text.go:1123"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "server.text.choose_a_folder_of_another_account_to_copy",
+      "source": "Choose a folder of another account to copy mail to.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/handler/server_text.go:365"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "server.text.choose_how_old_mail_has_to_be",
+      "source": "Choose how old mail has to be, up to 100 years.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/handler/server_text.go:378"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "server.text.choose_the_folder_to_copy_mail_to",
+      "source": "Choose the folder to copy mail to.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/handler/server_text.go:364"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "server.text.nothing_was_synced_because_sync_is_paused",
+      "source": "Nothing was synced because sync is paused.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/handler/server_text.go:781"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.account.pause_sync",
+      "source": "Pause sync",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/settings.templ:2635"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.account.resume_sync",
+      "source": "Resume sync",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/settings.templ:2632"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.folder_roles.local_description",
+      "source": "Choose which of these folders is the Inbox and which one is for spam. A folder can't be renamed, moved or deleted while it has a role.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/folder_roles.templ:25"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.folder_roles.local_inbox",
+      "source": "Its mail also shows in the unified Inbox.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.folder_roles.local_junk",
+      "source": "Where mail in Local folders goes when you mark it as spam.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.folder_roles.local_saved",
+      "source": "Saved.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/folder_roles.templ:129"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.folder_roles.no_folder",
+      "source": "No folder",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/folder_field.go:212"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "shortcuts.collapse_thread",
+      "source": "Back to conversation or collapse",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/sidebar.templ:1399"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "shortcuts.expand_thread",
+      "source": "Expand or go to first email",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/sidebar.templ:1398"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "shortcuts.key.left",
+      "source": "Left",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/sidebar.templ:1399"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "shortcuts.key.right",
+      "source": "Right",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/sidebar.templ:1398"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "signin.leaving.app",
+      "source": "Opening the app",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/leaving_page.templ:14"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "signin.leaving.hint",
+      "source": "If nothing happens, choose Continue.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/leaving_page.templ:33"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "signin.leaving.title",
+      "source": "Opening {place}",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/leaving_page.templ:16"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "sync.paused",
+      "source": "Sync is paused",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "assets/js/app.js:14664",
+        "assets/js/app.js:18645",
+        "assets/js/app.js:19890",
+        "internal/views/admin_user_page.templ:605",
+        "internal/views/calendar.go:410",
+        "internal/views/settings.templ:1684",
+        "internal/views/settings.templ:2147",
+        "internal/views/sidebar.templ:1297",
+        "internal/views/sidebar.templ:1303"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "mcp.consent.place_app",
+      "source": "This opens an app on your device, not a website. Any app can use an address like this, so Gofer can't tell which one opens.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mcp_oauth.templ:79"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "mcp.consent.accounts_note",
+      "source": "The app asks for this. Tick it only if you want it to add and remove your accounts.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/mcp_oauth.templ:102"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.keep_content.description_more",
+      "source": "Kept mail opens even when the mail server can't be reached, and search finds the words inside it. It stays in its folders and still follows the mail server: mail deleted there is deleted here too.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/keep_content.templ:166"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.keep_content.level_title",
+      "source": "Mail to keep",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/keep_content.templ:171"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.keep_content.progress_paused",
+      "source": "Sync is paused: {kept} of {wanted} messages kept",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/keep_content.templ:378"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.keep_content.opened_title",
+      "source": "Mail you opened",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/keep_content.templ:270"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.keep_content.opened_description",
+      "source": "How long it stays on this server after you last opened it.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/keep_content.templ:270"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.keep_content.opened_description_more",
+      "source": "Removed mail stays in its folders and downloads again when you open it. Starred mail, drafts and mail kept by the choice above aren't removed.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/keep_content.templ:270"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.keep_content.opened_always",
+      "source": "Always keep",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/keep_content.templ:107"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.keep_content.opened_days",
+      "source": "Remove after {days} days",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/keep_content.templ:105"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.keep_content.confirm_opened_always",
+      "source": "Mail you open always stays on this server.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/keep_content.templ:318"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.keep_content.confirm_opened_days",
+      "source": "Mail you haven't opened for {days} days is removed from this server. It stays in its folders and downloads again when you open it, but search doesn't find the words inside it until then. Starred mail, drafts and mail that's kept anyway aren't removed.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/keep_content.templ:316"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    },
+    {
+      "key": "settings.keep_content.folders_description",
+      "source": "You can leave folders out, or include Spam and Trash.",
+      "status": "untranslated",
+      "exact_source_candidates": [],
+      "references": [
+        "internal/views/keep_content.templ:197"
+      ],
+      "existing_e": null,
+      "existing_f": false
+    }
+  ]
+}
