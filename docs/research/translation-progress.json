@@ -37491,6 +37491,116 @@
       "status": "reviewed",
       "source_sha256": "22bb874e5d90e76db429bfc04fe927b3b9ac7096f486e7ba4febe51b2b118823",
       "translation_sha256": "410a8e0630261eb3d600972c80ca7eb24b3c5a7b08bdd89a19059428a8974c8a"
+    },
+    "admin.proxies.detail": {
+      "status": "reviewed",
+      "source_sha256": "61262a90742687cc71bf63a37d57967f13b3da5c55214bfaaf3d06fd86a82308",
+      "translation_sha256": "8a21f976290bdc49fa26298da9bc2e72d4195e269174b61667c6f3a3e76765b1"
+    },
+    "admin.security.http_ack": {
+      "status": "reviewed",
+      "source_sha256": "3c6a3873c021c4cab7aeade5f06cb558d193bd93ff6cc499107a7838b74a542d",
+      "translation_sha256": "474272b4142cc4fa159c73dad340a511294d98033e186d273e12730396041b2c"
+    },
+    "admin.security.http_confirm": {
+      "status": "reviewed",
+      "source_sha256": "5a20f65d4ef08fda6d816ea8101038f1d6a00dd2b3189fe30285a7dd031bf48b",
+      "translation_sha256": "a2d107939c4344bbff9d5eb02ae8ea59b5188df0d0bcbd653e38cd05c99b24f7"
+    },
+    "admin.security.http_detail": {
+      "status": "reviewed",
+      "source_sha256": "7df72f1353f2c4c64c3e3b46d9660864663332c8b48ac46cdfe31cabd61f68cb",
+      "translation_sha256": "359a7c8db38642915755e7f0f6a9eb4a652f8b9855a8369901f135cc7e2ee4d6"
+    },
+    "admin.security.plaintext_ack": {
+      "status": "reviewed",
+      "source_sha256": "79f51cbc20222b2a8dc98554fc92ab38b49ef4a8db554672d9cbbad7d716194d",
+      "translation_sha256": "d5b8e9c24b7be2010bffa16ce07b1c7040030c2d2a2e8755816c8d93f12e20bb"
+    },
+    "admin.security.plaintext_confirm": {
+      "status": "reviewed",
+      "source_sha256": "fc28b88d3623419540cd3cfdf14ae2df7b84373778836c03f2828ab3b269dc42",
+      "translation_sha256": "40d9826fb87a5468d421481f0d6290c93dd01c9ced9fdea5a8c8c00df17b1da5"
+    },
+    "admin.security.plaintext_detail": {
+      "status": "reviewed",
+      "source_sha256": "b8737c3270477ec9b2e692ebbb465c385bbd1d9dfa1431be7b7887f015ac4177",
+      "translation_sha256": "f05234897f85ba9749ff4865d5f1fe0095feca774b8b71ea48eb752b4f5ee426"
+    },
+    "admin.security.private_ack": {
+      "status": "reviewed",
+      "source_sha256": "efa2f132169e620c267b213c6b9cb12b7892903d85e5db929c3e2b657d5b3e57",
+      "translation_sha256": "8511c4d6a4c25cb6e27321c6163fd825ef275b7c0480ad1d2fa3b6a88f87558d"
+    },
+    "admin.security.private_confirm": {
+      "status": "reviewed",
+      "source_sha256": "aa6f639a6df48559644b59b1bf0f8eb5f5e26b22c63b1face268df1bdd04ba33",
+      "translation_sha256": "bfdb84e6df3ad66e1d9f09fe80f91232754ee5a000b38480465a7b87b448e795"
+    },
+    "admin.security.private_detail": {
+      "status": "reviewed",
+      "source_sha256": "9a1d188956cd56bc43107424755682f962e8f52efb2d38410544e2ec5cd5bda4",
+      "translation_sha256": "2fa53b71045ba7e2394d31bf86eaa1f07e2f57badbb7b4d801236ca90192c03b"
+    },
+    "admin.security.revoke_confirm": {
+      "status": "reviewed",
+      "source_sha256": "7f6a95da335c1ca2d87e7ab03314deb35b779316b893fc07fa4f1bf3d0d72d7c",
+      "translation_sha256": "9c79805a5671ff1fd2a8cae15c9f39ae7cda83a2212d45ea198f53800da2a18c"
+    },
+    "admin.security.warning": {
+      "status": "reviewed",
+      "source_sha256": "933755ab9799f95786936736527921e9611693bd2f6be97f79d2d24dc1db24ec",
+      "translation_sha256": "23d7f6e37a81dc13b9eed77ba8ef8e35d1ea7fcb2e952451156f1b471d28cc87"
+    },
+    "admin.security.warning_title": {
+      "status": "reviewed",
+      "source_sha256": "36945f69b7e3161b1b8676b92a7f9089ffa89fd34f667dc267858ebfb5ab9804",
+      "translation_sha256": "18e0af869b9101fa50c291e8eca863ca8effac375d53e69d7972e6481027cd04"
+    },
+    "security.mail.description": {
+      "status": "reviewed",
+      "source_sha256": "6778f8517e13080797ff60cbc3c2d3069639111307d1bd2695d128c4020862d6",
+      "translation_sha256": "879b2e08579ee82927aa4f8058965da19ed826aaa49dacdae9d31e7cb1a60fd2"
+    },
+    "identities.jmap_send_through": {
+      "status": "reviewed",
+      "source_sha256": "9eb0323b3b32c677b3d753259b76cad4bad2fd2bab0959ea54a27f62ec34ccab",
+      "translation_sha256": "5c9bb212514eefa23029ffcdae264d374c94ad2b0d94490d6187053a7bad6647"
+    },
+    "server.error.the_jmap_server_doesnt_offer_calendars_for_this": {
+      "status": "reviewed",
+      "source_sha256": "23758580b9ea3e9f49061be835227b3bb718e6ca3ee185be8c0649d7a6e89ef6",
+      "translation_sha256": "a6daca9476cf1114ad289c9ae0c003a163117d042a9aa10745910d6a9a7c84c2"
+    },
+    "server.error.the_jmap_server_doesnt_offer_contacts_for_this": {
+      "status": "reviewed",
+      "source_sha256": "c6ed52323825858c0cfd5a21bdf3bdeb9cd458ab0c4e1d57112af4dc21b4c2f5",
+      "translation_sha256": "0ec7d41791b42aed85ec2173c82779198c8a2684a527d34947f991375419be2b"
+    },
+    "server.text.sending_wont_work_the_jmap_server_doesnt_let": {
+      "status": "reviewed",
+      "source_sha256": "d66bde2f2bcadd683fa2f1e08183d68610dae71c084bc74225339edfa25a2ce2",
+      "translation_sha256": "8da40f2247bd139b8903d6dbf0e7a1dd91fa8027fa82270d20dd2d0197ebe6d9"
+    },
+    "settings.account.delete_before": {
+      "status": "reviewed",
+      "source_sha256": "ee4ca02b11f72bdd16c07f7177fbe22380a228b8b1d1360ba8a2df1f0d94674d",
+      "translation_sha256": "b269e4a0914bdda584d38bae797de9bd901ca4c150034266a3e4f1b22e3ddd7e"
+    },
+    "settings.account.delete_after": {
+      "status": "reviewed",
+      "source_sha256": "a216fb334cc1c4f1a86d9ebf5429ef2d843548a01dfe948c691351aece5ed21f",
+      "translation_sha256": "9227d792bb5649fda66e884cb8d7aa2152039d6af1802b214327bb10c9f6155e"
+    },
+    "settings.account.delete_dav_before": {
+      "status": "reviewed",
+      "source_sha256": "ee4ca02b11f72bdd16c07f7177fbe22380a228b8b1d1360ba8a2df1f0d94674d",
+      "translation_sha256": "b269e4a0914bdda584d38bae797de9bd901ca4c150034266a3e4f1b22e3ddd7e"
+    },
+    "settings.account.delete_dav_after": {
+      "status": "reviewed",
+      "source_sha256": "9bbec06bb2c54aad999621c6ea2e61726e7f6ab7948fa15afe18101dac837068",
+      "translation_sha256": "8fd851149df31e98cc1a2c8586d0c8e008b23131faf29cab0dcfb1ef45a2ff34"
     }
   }
 }

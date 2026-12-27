@@ -99,6 +99,20 @@ G03はパスワード変更前の本人確認と変更後の新セッション�
 - D04-G02 JMAP（4件）— サービスごとの権限と送信経路。
 - D04-G03 接続アカウント（4件）— メールとDAVの連結値、ローカルと外部の削除範囲。
 
+### P7D-04 担当変更試行と独立機能監査
+
+今回のみ従来の6工程の担当分担を変更し、Dotが初回翻訳・実装調査、ユーザーがレビュー・承認、Codexが独立機能監査と確定を担当した。Codexの初回翻訳は行っていない。Dot初回訳維持20／22キー（90.91%）、2／3グループ（66.67%）。ユーザー指摘は private_ack の読点1キー、Codex独立機能監査による追加承認は admin.proxies.detail の1キー。従来のCodex初回訳の維持率とは別試行。
+
+- D04-G01（14件） `admin.proxies.detail`、`admin.security.http_ack`、`admin.security.http_confirm`、`admin.security.http_detail`、`admin.security.plaintext_ack`、`admin.security.plaintext_confirm`、`admin.security.plaintext_detail`、`admin.security.private_ack`、`admin.security.private_confirm`、`admin.security.private_detail`、`admin.security.revoke_confirm`、`admin.security.warning`、`admin.security.warning_title`、`security.mail.description`。
+- D04-G02（4件） `identities.jmap_send_through`、`server.error.the_jmap_server_doesnt_offer_calendars_for_this`、`server.error.the_jmap_server_doesnt_offer_contacts_for_this`、`server.text.sending_wont_work_the_jmap_server_doesnt_let`。
+- D04-G03（4件） `settings.account.delete_after`、`settings.account.delete_before`、`settings.account.delete_dav_after`、`settings.account.delete_dav_before`。
+
+G01はHTTP検出、平文、プライベート接続先の一致条件、名前解決、ユーザー別実効プロキシ、例外取消後の再接続を静的確認。プロフィール画像は既定ポリシー、購読カレンダー・外部画像は対象ユーザーの実効値を参照し追加承認訳に反映。G02はJMAPの連絡先・カレンダー・送信能力、トークン案内、別SMTP送信後のコピー保存と失敗条件、ドメイン単位の許可と更新を確認。G03はsettings.templでメールアドレスとDAVアカウント名の挿入、ローカル削除と接続先データ、受付と完了を区別した。
+
+HTTP検出のMX由来ドメインはI18N-167、実効プロキシはI18N-133に補足。I18N-134・135は削除警告と対象アカウントの照合、I18N-015は接続テスト結果、043はプロキシ削除時の再接続、070・071は削除処理、078は差出人追加可否の既存論点。JMAP送信済みコピー失敗とアカウント削除は別経路として扱う。
+
+固定22キーをreviewedに確定。reviewed 7,449、intentional_english 28、translated 34、untranslated 1,506、context_needed 3。レビュー確定7,477／9,020、P7-D 86／121。登録原文・訳文SHA-256各7,511件。実機・全到達条件・最新上流・上流Issue／PR重複は未確認。Goテスト・製品JS統合テスト・ビルド・CI・実機確認は未実施。Dot最終独立監査待ち。
+
 ## P7D-05 カレンダー・連絡先の権限・削除・復元・メール削除
 
 - D05-G01 カレンダー権限（15件）— 共有・所有、変更対象、全権限確認の断片。
