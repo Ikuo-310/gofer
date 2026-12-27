@@ -425,7 +425,10 @@ Gofer、Gmail、Outlook、iCloud、IMAP、SMTP、JMAP、CalDAV、CardDAV、OAuth
 | Check the connection | 接続を確認 | ウィザードの補足。テスト実行と区別 |
 | Choose calendars or contacts (DAV service) | カレンダーまたはアドレス帳を選択してください。 | DAVのサービス選択 |
 | invalid form | フォームデータが無効です | フォーム解析の共用エラー。`server.error.invalid_form_data` と統一 |
+| Unable to read / Could not read ... request | ～のリクエストを確認できませんでした | フォームなどから受け取った操作リクエストの解析失敗。操作自体の失敗や、実データ・ファイルの読み取り失敗とは区別 |
 | mailbox OAuth is not configured / mailbox OAuth is unavailable / unsupported oauth provider | メールアカウントのOAuthが設定されていません / メールアカウントのOAuthを利用できません / 対応していないOAuthプロバイダーです | 未設定／利用不可／非対応。メール以外のアドレス帳・カレンダーも共用 |
+
+OAuthのauthorization・consentは、利用者向けの接続案内では「アクセス許可」を基本とし、技術的な認可情報や処理とは区別する。
 
 OAuthはサインイン、アクセス許可、認可情報の保存、情報更新、同期開始を区別。保存・更新失敗は再接続、同期開始失敗は同期の再試行。具体的な操作名があれば「再試行」を重ねない。アドレス帳の権限は「アドレス帳へのアクセス」。
 
