@@ -262,7 +262,7 @@
   "admin.audit.description": "管理画面での変更やGoferによる自動削除などの処理を閲覧権限の範囲内で確認できます。各記録は直前の記録とつながっているため検証時に記録の改変や途中の記録の削除を検出できます。",
   "admin.audit.done": "完了",
   "admin.audit.empty": "管理者操作の履歴はまだありません。",
-  "admin.audit.empty_filter": "この種類の履歴はありません",
+  "admin.audit.empty_filter": "該当する履歴はありません",
   "admin.audit.exception.http_discovery": "HTTPによる自動検出",
   "admin.audit.exception.plaintext_transport": "暗号化されていない通信",
   "admin.audit.exception.private_target": "プライベート接続先",
