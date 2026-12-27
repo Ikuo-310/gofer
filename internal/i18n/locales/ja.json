@@ -4623,7 +4623,7 @@
   "js.operations.retry_all.skipped.other": "{count}件は再試行できませんでした",
   "js.operations.retry_failed": "メールの処理を再試行できませんでした",
   "js.operations.retry_failed_title": "再試行できませんでした",
-  "js.operations.unchanged": "処理は変更されませんでした",
+  "js.operations.unchanged": "処理の結果を確認できませんでした",
   "js.operations.undo_failed_title": "変更を取り消せませんでした",
   "js.operations.undone": "変更を取り消しました",
   "js.operations.undone_help": "Goferは可能な範囲でメールを変更前の状態に戻しました",
