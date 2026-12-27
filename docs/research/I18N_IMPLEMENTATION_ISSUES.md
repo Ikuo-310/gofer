@@ -158,6 +158,13 @@
 | I18N-149 | 招待への返答可否と書き込み権限案内の不一致 | Codex静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-150 | CalDAV・JMAPカレンダー検出後の選択案内が英語で残る | Codex静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 
+| I18N-151 | 外部サインイン解除に必要な主要サインイン手段 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-152 | 追加本人確認案内のパスワード変更以外での共用 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-153 | OAuth再接続理由のその他のエラーを認可失効とする表示 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-154 | パスキーの登録種別・バックアップフラグと表示範囲 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-155 | 無効化対象セッションの不一致と失効案内の共用 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-156 | OIDCサインインIDの操作結果が英語で直接描画される | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
 - **発見・分類**：P7B-01後のユーザー実機確認／多言語レイアウト。日本語の「差出人」が「差出」「人」に折り返され、現行対応言語を切り替えたユーザー実機確認で中国語も同様に発生した。その他の現行対応言語はユーザーが確認した条件では発生せず、該当ラベルはラテン文字4文字以下に収まっていた。正式対応済みの中国語でも発生するため、日本語固有ではない多言語レイアウトの改善候補とする。Codexによる独立再現・計算済みCSSの測定は未実施。確認した端末幅・スタイル・倍率等の詳細は未記録であり、未確認条件での発生有無は断定しない。
@@ -951,6 +958,8 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 - **未確認**：実機表示、端末とセッションの対応、最新上流、既存上流Issue／PRとの重複。
 
 
+- **C82 G2428の関連経路**：パスワード変更後の通知は他のサインイン済み端末を示すが、password_change.goの無効化単位はセッション。実機と端末との対応は未確認。
+
 ## I18N-122 個別認証ポリシーの表示変換分岐の欠落
 
 - **対象・静的確認**：C59 G2154。`internal/handler/admin_users.go` が `individual_policy_passkey` を設定するが、`internal/views/admin.templ` の `adminValueLabel` に変換分岐がなく、一覧・詳細で内部識別子が表示され得る。
@@ -1107,3 +1116,33 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 - **対象・静的確認**：C78 G2483・G2485。`google_calendar.go` は検出件数の後にCalDAVの「The first calendar is selected by default.」またはJMAPの「The default calendar is selected.」を付加する。`server_text.go` は件数を正規表現で変換し後続部分を再帰変換するが、該当する完全一致訳が確認できず英語が残り得る。
 - **関連**：I18N-082は初期選択案内と実際の選択状態の不一致で、今回の未翻訳経路とは別。
 - **未確認**：実機・全到達条件・最新上流・上流Issue／PR重複。Codex静的調査に基づく。
+
+## I18N-151 外部サインイン解除に必要な主要サインイン手段
+
+- **対象・静的確認**：C82 G2571〜G2573。外部サインインID解除は残る主要サインイン手段が必要で、認証アプリだけの追加では成立しない場合がある。authenticator_inventory.goとfederated_identity.goで確認。I18N-108は認証アプリ自体の無効化で別経路。
+- **未確認**：実機・全到達条件・最新上流・上流Issue／PR重複。
+
+## I18N-152 追加本人確認案内のパスワード変更以外での共用
+
+- **対象・静的確認**：C83 G2452。verification_required=1はパスワード変更に加えセッション無効化・セキュリティ履歴取得でも使用される。I18N-033は履歴取得・描画失敗の別問題。
+- **未確認**：実機・全到達条件・最新上流・上流Issue／PR重複。
+
+## I18N-153 OAuth再接続理由のその他のエラーを認可失効とする表示
+
+- **対象・静的確認**：C82 G2609・G2610。retry.goのoauthReconnectReasonはinvalid_clientとconsent・interaction以外のdefaultを認可失効とする。I18N-004の動的英語表示とは別。
+- **未確認**：実機・全到達条件・最新上流・上流Issue／PR重複。
+
+## I18N-154 パスキーの登録種別・バックアップフラグと表示範囲
+
+- **対象・静的確認**：C83 G2455〜G2457。passkey_security.goのpasskeySecurityViewDataはAttachment、BackupState、BackupEligibleに基づきラベルを返す。閲覧端末との同一性や全端末への同期完了を検証しない。
+- **未確認**：実機・全到達条件・最新上流・上流Issue／PR重複。
+
+## I18N-155 無効化対象セッションの不一致と失効案内の共用
+
+- **対象・静的確認**：C83 G2433。security_session_management.goのErrSecuritySessionTargetInvalidは対象参照の不一致や更新対象が得られない場合も含み、実際の期限切れ・失効には限らない。
+- **未確認**：実機・全到達条件・最新上流・上流Issue／PR重複。
+
+## I18N-156 OIDCサインインIDの操作結果が英語で直接描画される
+
+- **対象・静的確認**：関連OIDC経路。handler.goのoidc_linked・oidc_unlinked・oidc_link_failedはOIDCLoginNameと英語固定文を連結しdata.Messageへ代入する。password_security.templはdata.Messageを直接描画する。Google・Microsoftは対応キーやserverTextを通る。Dot静的独立確認による候補。
+- **未確認**：実機・全到達条件・最新上流・上流Issue／PR重複。
