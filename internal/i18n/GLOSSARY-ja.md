@@ -75,6 +75,7 @@ Gofer、Gmail、Outlook、iCloud、IMAP、SMTP、JMAP、CalDAV、CardDAV、OAuth
 | Spam | 迷惑メール | 標準フォルダー。技術説明・プロバイダーの名称では「スパム」も可 |
 | Trash | ゴミ箱 | 標準フォルダー |
 | Archive | アーカイブ | 操作・移動先 |
+| Flag color | フラグの色 | メールの色指定。設定するとスターも付き、色だけを解除してもスターは残る。ツールバーでスターの付け外しに共用する短い表示は「スター」 |
 | Starred / star | スター付き / スターを付ける | メールの状態／操作。解除側は原文を確認 |
 | Scheduled | 送信予約 | |
 | Folder | フォルダー | |
