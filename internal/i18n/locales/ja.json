@@ -7922,7 +7922,7 @@
   "settings.signatures.forwards": "転送",
   "settings.signatures.forwards_description": "メールの転送時に挿入されます。",
   "settings.signatures.manage": "署名を管理",
-  "settings.signatures.markdown_placeholder": "Markdownで署名を入力してください（例：太字 や リンク (https://example.com)）。画像は貼り付けて追加できます。",
+  "settings.signatures.markdown_placeholder": "Markdownで署名を入力してください（例：**太字** や [リンク](https://example.com)）。画像は貼り付けて追加できます。",
   "settings.signatures.mode_hint": "通常の編集には「ビジュアル編集」、HTMLソースの貼り付けには「HTML」、テキストで記述するには「Markdown」を使用してください。表示時と保存時に安全でないタグは削除されます。",
   "settings.signatures.name_placeholder": "仕事用、個人用、サポート…",
   "settings.signatures.new": "新規メール",
