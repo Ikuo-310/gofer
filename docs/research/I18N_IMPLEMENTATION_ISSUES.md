@@ -182,6 +182,8 @@
 | I18N-172 | アーカイブ成功応答の件数を読めない場合の単数表示 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
 | I18N-173 | 共有メールボックスの再検出待ちと初回未確認の共用案内 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
 | I18N-174 | 共有差出人の受理・拒否表示と実際の確認範囲 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
+| I18N-175 | キャッチオール宛て返信の差出人案内と選択優先順位 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
+| I18N-176 | IMAP IDLEの学習上限と増加条件の説明範囲 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -411,6 +413,8 @@ P7C-15追加確認：差出人専用SMTPの接続テストでは `internal/handl
 - **確認状況**：Codex静的調査・ChatGPT独立コード確認済み。実機再現、全影響範囲、最新上流、上流Issue・PRとの重複は未確認。製品コード・英語辞書は未変更、上流提出は未実施。I18N-001〜030とは別経路。
 
 P7C-42（v0.28.0）でG1561の通信例外時の共用を静的に再確認。G1566は総数が正の場合にCardDAV固有の進捗を表示する。JMAPでの当該イベントの発生と実表示は未確認。
+
+- **EF07-G05、v0.29.0補足**。assets/js/settings-page.js は overJMAP を準備表示に使うが、AbortError では共通の js.settings.address_book.timeout を表示。CardDAV限定のサーバー正規表現とは別経路。JMAPでの実発生は未確認。
 
 ## I18N-032 テスト通知送信前の設定保存失敗と送信失敗の見出し共用
 
@@ -864,6 +868,8 @@ I18N-040〜044はCodex静的調査・ChatGPT独立コード確認済み。実機
 - **接続中理由の照合**：`internal/mail/user_imap_background.go` の接続中理由には末尾ピリオドがある。`internal/handler/sse_event.go` は理由をそのまま `i18n.Stored` に渡し、`internal/i18n/stored.go` は英語辞書のピリオドなし原文と完全一致で照合するため、この値が当該経路に渡る場合は翻訳されない。初期描画の `idleFallbackTooltip` は末尾ピリオドを除くため、同一視しない。
 - **確認状況・対応候補**：Codexによる静的経路の確認。翻訳済み理由の保持・再利用および句読点を含む照合の整合を製品側で検討する。実機再現・実表示、各経路の全到達条件・全影響範囲、最新上流、既存上流Issue／PRとの重複、ChatGPTによる独立実装確認は未確認。製品コードの変更・上流提出は行っていない。
 
+- **EF06-G05、v0.29.0補足**。mailbox_limit の数値入り原文と sign_in_required は初期表示・SSEの Stored 照合対象。settings.templ が属性に残す元の理由を settings-page.js が再利用する経路は残る。更新順による実表示は未確認。
+
 ## I18N-103 メールルール手動実行の失敗件数と結果表示
 
 - **分類・基準**：一般的な製品実装・結果表示の問題候補。P7C-37、Gofer v0.28.0、翻訳HEAD `072a6de8d27d25b30d9ddd616cae2803ea5b83ef`。既存台帳を検索し同一経路の記録は見つからなかった。I18N-101はメールの処理の一括取り消しであり、対象・結果通知の経路が異なる。
@@ -1275,3 +1281,13 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 - EF03-G09・EF04-G01、v0.29.0、翻訳89255038。internal/mail/jmap_sync.go の recordJMAPSharedSenders は対応アカウントの CapabilitySubmission があれば accepted を記録する。個別のFromアドレスの受理を問い合わせた結果とは限らない。internal/mail/smtp/sender_check.go の確認では MAIL FROM に続く RCPT TO での拒否も返り得る。internal/mail/shared_mailboxes.go の sharedSenderCheckState は段階を区別せず500以上を rejected にする。
 - internal/views/account_identities_shared.templ はどちらも差出人アドレスの判定として表示。送信機能の有無、宛先段階の失敗、差出人の判定を区別することを検討。配送成功は保証しない。I18N-007 の翻訳文による英語判定、I18N-078 の追加可否とは異なる。両台帳に同一原因なし。実機・各サーバーの応答・最新上流・上流Issue／PR重複未確認。
+
+## I18N-175 キャッチオール宛て返信の差出人案内と選択優先順位
+
+- EF05-G06、v0.29.0、翻訳21de0960。identities.catch_all_description／hint／reported は該当宛先から返信すると案内。internal/handler/compose_identity.go の replyFrom は使用可能な差出人に絞り、共有先に対応する差出人、元のFromに一致する差出人・本人を優先する。その後To、Ccの順で各アドレスを本人、既存差出人、対象ドメインの順に判定し最初の一致で終了する。
+- 例えばToの先頭が本人なら後続の対象ドメイン宛先は既定の返信元にならない。優先条件を原文で明示することを検討。受信設定やサーバーの送信許可を変える機能ではない。I18N-078の追加可否、174の受理判定とは別。ユーザー判断で承認訳維持。両台帳に同一原因なし。実機・全経路・最新上流・上流Issue／PR重複未確認。
+
+## I18N-176 IMAP IDLEの学習上限と増加条件の説明範囲
+
+- EF06-G04、v0.29.0、翻訳21de0960。settings.sync.idle_limit.start／learned は拒否なく1日経過後の増加とサーバーが許可した数を案内。internal/mail/imap/idle_limit.go の climbLocked は上限まで接続した状態が24時間続き、待機対象があり、天井未満で、直近の拒否から72時間以内の抑止期間外の場合に1増やす。refused は保持数と従前値から下限1で減らす。
+- 保存された学習値は試行中の上限も含み得る。サーバーの明示的な許可数と区別し、増加条件を補うことを検討。I18N-102の再描画、127の待機件数とは別。両台帳に同一原因なし。実機・境界時の表示・最新上流・上流Issue／PR重複未確認。
