@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "source": {
-    "tag": "v0.29.0",
-    "commit": "3ba634c05e8fb2fdc823a986aaa1dead76f52f2d",
-    "catalog_sha256": "9d0f68561b0273ac4be6157d19cde07cdf2a0ec55f0dc56b5575c57f2b2b1855"
+    "tag": "v0.30.0",
+    "commit": "a0c19c4c95bc8c3ddb18673c87f760eecf528875",
+    "catalog_sha256": "4093ae85c78401fb2de3df8f54de81533cd763e915de65d6614cafc767c45f57"
   },
   "default_status": "untranslated",
   "entries": {
@@ -32258,14 +32258,12 @@
       "translation_sha256": "ee2e7af19b766163d2700f13cf5dc82f9081c5af503817aec31ffebbd1d8c603"
     },
     "settings.section.security-open.description": {
-      "status": "reviewed",
-      "source_sha256": "3b25a7deda62dc0ed3df74f278c84bcda8765f6875def3a88ae2393627f39ad9",
-      "translation_sha256": "dedb06126026035edc0f113566974501164d8e32d6c3eac6b92eaaa215dbd174"
+      "status": "context_needed",
+      "reason": "v0.30.0 再レビュー待ち。認証なしでも接続先と送信者に伝わる情報を設定。旧訳と登録ハッシュは移行表に保存。"
     },
     "settings.section.security.description": {
-      "status": "reviewed",
-      "source_sha256": "4633cea794595a68dbaf5a39efce4de9f1d01e05455b4de785cb8e14bede1c08",
-      "translation_sha256": "b21a4471b0811eea0004e0308769804c439a980ccbfed1f6b80b2f4591fb61d8"
+      "status": "context_needed",
+      "reason": "v0.30.0 再レビュー待ち。認証ありのセキュリティ概要にプライバシーを追加。旧訳と登録ハッシュは移行表に保存。"
     },
     "settings.section.sync.description": {
       "status": "reviewed",
@@ -34103,9 +34101,8 @@
       "translation_sha256": "8df60d09752b3f00a2114be61d0fee084a598a4d06d4f58113e5f63831707d6a"
     },
     "admin.mfa.preview_note": {
-      "status": "reviewed",
-      "source_sha256": "bc00d1682c60c1dd8375079670fca7349dfd759723191fb570254c465e71896c",
-      "translation_sha256": "97c9f1a13592b695a46184bb17d0413d0111f31772d779e61f9b5efbb6f1ba70"
+      "status": "context_needed",
+      "reason": "v0.30.0 再レビュー待ち。有効なパスキーがあれば先にそれでサインインして認証アプリを設定。旧訳と登録ハッシュは移行表に保存。"
     },
     "admin.mfa.preview_title": {
       "status": "reviewed",
@@ -34323,9 +34320,8 @@
       "translation_sha256": "8afdb85be26189528016fe12bcd2e31154482b1574e9a4f0d1ad6263481867a3"
     },
     "admin.users.bulk.detail.sign-out": {
-      "status": "reviewed",
-      "source_sha256": "5bf4767168cc30a2cebae5a20a5a53b0dbf62dede034a561aa6746515bbe234d",
-      "translation_sha256": "1e30ca6527304b054e7a82cd3473c8839fa2b621a1e8114643f2f574dc947b71"
+      "status": "context_needed",
+      "reason": "v0.30.0 再レビュー待ち。一括サインアウトでAIアプリとアクセストークンも失効。旧訳と登録ハッシュは移行表に保存。"
     },
     "admin.users.bulk.done.add-to-group.one": {
       "status": "reviewed",
@@ -34903,9 +34899,8 @@
       "translation_sha256": "3f0577f9b1e5732369bf3ca3825f553a60aced47776607b5c2ca43fff72b7c29"
     },
     "admin.proxies.edit_detail": {
-      "status": "reviewed",
-      "source_sha256": "858426c5a8419091b218a34a5d9c260b679be6f30a4353051f08e99604e5c028",
-      "translation_sha256": "aafed0c9b22ad9e81f7d72c9be1eb028632b133fd8e0346731bee59dde2aa090"
+      "status": "context_needed",
+      "reason": "v0.30.0 再レビュー待ち。種類・ホスト・ポート変更時は保存パスワードの再入力が必要。旧訳と登録ハッシュは移行表に保存。"
     },
     "admin.proxies.edit_title": {
       "status": "reviewed",
@@ -37268,9 +37263,8 @@
       "translation_sha256": "559d37e32f9f53b5ac0cb5473d8140afbe1c5c79c2d3c7d526edf182f466860d"
     },
     "admin.users.sign_out_detail": {
-      "status": "reviewed",
-      "source_sha256": "45b935071b83132a207e52665adade0e6b17603c84fc7a8da90e81784a9dc7de",
-      "translation_sha256": "279cb4411cdf7b0b7d0022c0a8079ccb418aea12b8ead2df9a53ea676b42bf3b"
+      "status": "context_needed",
+      "reason": "v0.30.0 再レビュー待ち。単独サインアウトでもAIアプリとアクセストークンが失効。旧訳と登録ハッシュは移行表に保存。"
     },
     "admin.users.bulk.detail.remove-from-group": {
       "status": "reviewed",

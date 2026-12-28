@@ -1,0 +1,682 @@
+{
+  "from": "3ba634c05e8fb2fdc823a986aaa1dead76f52f2d",
+  "to": "a0c19c4c95bc8c3ddb18673c87f760eecf528875",
+  "old_count": 9020,
+  "new_count": 9039,
+  "removed": [],
+  "changed": [
+    {
+      "key": "admin.mfa.preview_note",
+      "kind": "changed",
+      "old_source": "Without an authenticator app yet, they set one up the first time the code is needed. They can always ask for more on their own Security page.",
+      "new_source": "Without an authenticator app yet, they set one up the first time the code is needed, after signing in with their passkey if they have one. They can always ask for more on their own Security page.",
+      "old_translation": "認証アプリが未設定の場合は初めて認証コードが必要になったときに設定します。本人はいつでも「セキュリティ」ページで認証要件をさらに厳しくできます。",
+      "new_translation": "Without an authenticator app yet, they set one up the first time the code is needed, after signing in with their passkey if they have one. They can always ask for more on their own Security page.",
+      "old_entry": {
+        "status": "reviewed",
+        "source_sha256": "bc00d1682c60c1dd8375079670fca7349dfd759723191fb570254c465e71896c",
+        "translation_sha256": "97c9f1a13592b695a46184bb17d0413d0111f31772d779e61f9b5efbb6f1ba70"
+      },
+      "new_entry": {
+        "status": "context_needed",
+        "reason": "v0.30.0 再レビュー待ち。有効なパスキーがあれば先にそれでサインインして認証アプリを設定。旧訳と登録ハッシュは移行表に保存。"
+      },
+      "old_status": "reviewed",
+      "new_status": "context_needed",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "有効なパスキーがあれば先にそれでサインインして認証アプリを設定",
+      "references": [
+        "internal/views/admin_users.templ:842",
+        "internal/views/admin_users_templ.go:2306"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "パスキー／EF31・40参照"
+    },
+    {
+      "key": "admin.proxies.edit_detail",
+      "kind": "changed",
+      "old_source": "Leave the password empty to keep the saved one.",
+      "new_source": "Leave the password empty to keep the saved one. If you change the type, host or port, enter it again.",
+      "old_translation": "保存済みのパスワードを使い続ける場合は空欄のままにしてください。",
+      "new_translation": "Leave the password empty to keep the saved one. If you change the type, host or port, enter it again.",
+      "old_entry": {
+        "status": "reviewed",
+        "source_sha256": "858426c5a8419091b218a34a5d9c260b679be6f30a4353051f08e99604e5c028",
+        "translation_sha256": "aafed0c9b22ad9e81f7d72c9be1eb028632b133fd8e0346731bee59dde2aa090"
+      },
+      "new_entry": {
+        "status": "context_needed",
+        "reason": "v0.30.0 再レビュー待ち。種類・ホスト・ポート変更時は保存パスワードの再入力が必要。旧訳と登録ハッシュは移行表に保存。"
+      },
+      "old_status": "reviewed",
+      "new_status": "context_needed",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "種類・ホスト・ポート変更時は保存パスワードの再入力が必要",
+      "references": [
+        "internal/views/outbound_proxies.templ:130",
+        "internal/views/outbound_proxies_templ.go:725"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "プロキシ／EF29参照"
+    },
+    {
+      "key": "admin.users.bulk.detail.sign-out",
+      "kind": "changed",
+      "old_source": "Every browser and app where they're signed in is signed out now. They can sign in again straight away; nothing else about them changes.",
+      "new_source": "Every browser and app where they're signed in is signed out now, and any AI apps and access tokens they use stop working. They can sign in again straight away; nothing else about them changes.",
+      "old_translation": "サインイン中のすべてのブラウザーとアプリでセッションを直ちに無効化します。ユーザーはすぐにサインインし直せます。その他の変更はありません。",
+      "new_translation": "Every browser and app where they're signed in is signed out now, and any AI apps and access tokens they use stop working. They can sign in again straight away; nothing else about them changes.",
+      "old_entry": {
+        "status": "reviewed",
+        "source_sha256": "5bf4767168cc30a2cebae5a20a5a53b0dbf62dede034a561aa6746515bbe234d",
+        "translation_sha256": "1e30ca6527304b054e7a82cd3473c8839fa2b621a1e8114643f2f574dc947b71"
+      },
+      "new_entry": {
+        "status": "context_needed",
+        "reason": "v0.30.0 再レビュー待ち。一括サインアウトでAIアプリとアクセストークンも失効。旧訳と登録ハッシュは移行表に保存。"
+      },
+      "old_status": "reviewed",
+      "new_status": "context_needed",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "一括サインアウトでAIアプリとアクセストークンも失効",
+      "references": [],
+      "dynamic": [
+        "internal/views/admin_users_bulk.templ:317",
+        "internal/handler/admin_users_bulk_test.go:356"
+      ],
+      "sameSource": [],
+      "proposal": "失効通知／EF14・39参照"
+    },
+    {
+      "key": "admin.users.sign_out_detail",
+      "kind": "changed",
+      "old_source": "Every browser and app where they're signed in is signed out now. They can sign in again straight away: their password, two-factor authentication and data don't change.",
+      "new_source": "Every browser and app where they're signed in is signed out now, and any AI apps and access tokens they use stop working. They can sign in again straight away: their password, two-factor authentication and data don't change.",
+      "old_translation": "サインイン中のすべてのブラウザーとアプリでこのユーザーのセッションを直ちに無効にします。すぐにサインインし直せます。パスワード、2要素認証の設定、データは変わりません。",
+      "new_translation": "Every browser and app where they're signed in is signed out now, and any AI apps and access tokens they use stop working. They can sign in again straight away: their password, two-factor authentication and data don't change.",
+      "old_entry": {
+        "status": "reviewed",
+        "source_sha256": "45b935071b83132a207e52665adade0e6b17603c84fc7a8da90e81784a9dc7de",
+        "translation_sha256": "279cb4411cdf7b0b7d0022c0a8079ccb418aea12b8ead2df9a53ea676b42bf3b"
+      },
+      "new_entry": {
+        "status": "context_needed",
+        "reason": "v0.30.0 再レビュー待ち。単独サインアウトでもAIアプリとアクセストークンが失効。旧訳と登録ハッシュは移行表に保存。"
+      },
+      "old_status": "reviewed",
+      "new_status": "context_needed",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "単独サインアウトでもAIアプリとアクセストークンが失効",
+      "references": [
+        "internal/views/admin_users.templ:1056",
+        "internal/views/admin_users_templ.go:3766"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "失効通知／EF14・39参照"
+    },
+    {
+      "key": "settings.section.security-open.description",
+      "kind": "changed",
+      "old_source": "Choose which mail servers Gofer may connect to. Sign-in settings appear only when Gofer runs with sign-in.",
+      "new_source": "Choose which mail servers Gofer may connect to and what senders can learn. Sign-in settings appear only when Gofer runs with sign-in.",
+      "old_translation": "Goferが接続できるメールサーバーを選択します。サインインの設定は、Goferへのサインインが必要な場合にのみ表示されます。",
+      "new_translation": "Choose which mail servers Gofer may connect to and what senders can learn. Sign-in settings appear only when Gofer runs with sign-in.",
+      "old_entry": {
+        "status": "reviewed",
+        "source_sha256": "3b25a7deda62dc0ed3df74f278c84bcda8765f6875def3a88ae2393627f39ad9",
+        "translation_sha256": "dedb06126026035edc0f113566974501164d8e32d6c3eac6b92eaaa215dbd174"
+      },
+      "new_entry": {
+        "status": "context_needed",
+        "reason": "v0.30.0 再レビュー待ち。認証なしでも接続先と送信者に伝わる情報を設定。旧訳と登録ハッシュは移行表に保存。"
+      },
+      "old_status": "reviewed",
+      "new_status": "context_needed",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "認証なしでも接続先と送信者に伝わる情報を設定",
+      "references": [
+        "internal/views/settings.templ:78",
+        "internal/views/settings_templ.go:143"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "画像・Privacy／EF02確定分とEF39参照"
+    },
+    {
+      "key": "settings.section.security.description",
+      "kind": "changed",
+      "old_source": "Manage sign-in methods, active sessions, and security activity.",
+      "new_source": "Manage sign-in methods, active sessions, privacy, and security activity.",
+      "old_translation": "サインイン方法、有効なセッション、セキュリティの履歴を管理します。",
+      "new_translation": "Manage sign-in methods, active sessions, privacy, and security activity.",
+      "old_entry": {
+        "status": "reviewed",
+        "source_sha256": "4633cea794595a68dbaf5a39efce4de9f1d01e05455b4de785cb8e14bede1c08",
+        "translation_sha256": "b21a4471b0811eea0004e0308769804c439a980ccbfed1f6b80b2f4591fb61d8"
+      },
+      "new_entry": {
+        "status": "context_needed",
+        "reason": "v0.30.0 再レビュー待ち。認証ありのセキュリティ概要にプライバシーを追加。旧訳と登録ハッシュは移行表に保存。"
+      },
+      "old_status": "reviewed",
+      "new_status": "context_needed",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "認証ありのセキュリティ概要にプライバシーを追加",
+      "references": [],
+      "dynamic": [
+        "internal/views/settings.templ:76"
+      ],
+      "sameSource": [],
+      "proposal": "画像・Privacy／EF02確定分とEF39参照"
+    }
+  ],
+  "added": [
+    {
+      "key": "admin.proxies.password_needed",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "The proxy wasn't saved. If you change the type, host or port, enter the password again or remove the saved one.",
+      "old_translation": null,
+      "new_translation": "The proxy wasn't saved. If you change the type, host or port, enter the password again or remove the saved one.",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "added",
+      "references": [
+        "internal/handler/admin_proxies.go:122",
+        "internal/handler/own_proxies.go:101"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "プロキシ／EF29参照"
+    },
+    {
+      "key": "auth.admin.users.signed_out_ai",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "The user wasn't signed in to Gofer. Their AI apps and access tokens no longer work.",
+      "old_translation": null,
+      "new_translation": "The user wasn't signed in to Gofer. Their AI apps and access tokens no longer work.",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "added",
+      "references": [
+        "internal/handler/admin_users.go:619"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "失効通知／EF14・39参照"
+    },
+    {
+      "key": "auth.login.passkey_required",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "Sign in with your passkey instead. If you've lost it, ask your administrator for a reset token and use it to add a new passkey.",
+      "old_translation": null,
+      "new_translation": "Sign in with your passkey instead. If you've lost it, ask your administrator for a reset token and use it to add a new passkey.",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "added",
+      "references": [
+        "internal/handler/local_login.go:37",
+        "internal/handler/local_login.go:128"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "パスキー／EF31・40参照"
+    },
+    {
+      "key": "calendar.status.unread_events",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "Last synced {time}. Gofer can't read some events, so changes to them don't show here: {events}",
+      "old_translation": null,
+      "new_translation": "Last synced {time}. Gofer can't read some events, so changes to them don't show here: {events}",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [
+        "{events}",
+        "{time}"
+      ],
+      "ja_args": [
+        "{events}",
+        "{time}"
+      ],
+      "fixed": null,
+      "reason": "added",
+      "references": [
+        "internal/views/calendar.go:432"
+      ],
+      "dynamic": [],
+      "sameSource": [
+        "js.calendar.sync.unread_events"
+      ],
+      "proposal": "カレンダー警告／Go・JS対"
+    },
+    {
+      "key": "common.deselect",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "Deselect",
+      "old_translation": null,
+      "new_translation": "Deselect",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "added",
+      "references": [
+        "internal/views/contacts.templ:2303",
+        "internal/views/contacts_templ.go:5386",
+        "internal/views/maillist.templ:127",
+        "internal/views/maillist_templ.go:659"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "選択操作／メール・連絡先"
+    },
+    {
+      "key": "common.select",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "Select",
+      "old_translation": null,
+      "new_translation": "Select",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "added",
+      "references": [
+        "internal/views/contacts.templ:2300",
+        "internal/views/contacts_templ.go:5364",
+        "internal/views/maillist.templ:124",
+        "internal/views/maillist_templ.go:637"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "選択操作／メール・連絡先"
+    },
+    {
+      "key": "js.calendar.sync.unread_events",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "Last synced {time}. Gofer can't read some events, so changes to them don't show here: {events}",
+      "old_translation": null,
+      "new_translation": "Last synced {time}. Gofer can't read some events, so changes to them don't show here: {events}",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [
+        "{events}",
+        "{time}"
+      ],
+      "ja_args": [
+        "{events}",
+        "{time}"
+      ],
+      "fixed": null,
+      "reason": "added",
+      "references": [
+        "assets/js/app.js:18670"
+      ],
+      "dynamic": [],
+      "sameSource": [
+        "calendar.status.unread_events"
+      ],
+      "proposal": "カレンダー警告／Go・JS対"
+    },
+    {
+      "key": "js.mail.remote.block_failed",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "Couldn't block remote images",
+      "old_translation": null,
+      "new_translation": "Couldn't block remote images",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "added",
+      "references": [
+        "assets/js/app.js:29761"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "画像・Privacy／EF02確定分とEF39参照"
+    },
+    {
+      "key": "mail.remote.block_sender",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "Block remote images from this sender",
+      "old_translation": null,
+      "new_translation": "Block remote images from this sender",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "added",
+      "references": [
+        "internal/views/mailview.templ:1028",
+        "internal/views/mailview_templ.go:4682"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "画像・Privacy／EF02確定分とEF39参照"
+    },
+    {
+      "key": "security.event.detail.passkey_required",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "This account has to sign in with its passkey.",
+      "old_translation": null,
+      "new_translation": "This account has to sign in with its passkey.",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "added",
+      "references": [
+        "internal/handler/security_events.go:238"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "パスキー／EF31・40参照"
+    },
+    {
+      "key": "security.privacy.title",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "Privacy",
+      "old_translation": null,
+      "new_translation": "Privacy",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "added",
+      "references": [
+        "internal/views/password_security.templ:920",
+        "internal/views/password_security_templ.go:4447"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "画像・Privacy／EF02確定分とEF39参照"
+    },
+    {
+      "key": "security.privacy.description",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "Choose what senders can learn when you open their messages.",
+      "old_translation": null,
+      "new_translation": "Choose what senders can learn when you open their messages.",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "added",
+      "references": [
+        "internal/views/password_security.templ:921",
+        "internal/views/password_security_templ.go:4460"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "画像・Privacy／EF02確定分とEF39参照"
+    },
+    {
+      "key": "security.privacy.remote_images.title",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "Remote images",
+      "old_translation": null,
+      "new_translation": "Remote images",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "added",
+      "references": [
+        "internal/views/password_security.templ:924",
+        "internal/views/password_security.templ:927",
+        "internal/views/password_security_templ.go:4473",
+        "internal/views/password_security_templ.go:4494"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "画像・Privacy／EF02確定分とEF39参照"
+    },
+    {
+      "key": "security.privacy.remote_images.description",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "Images that a message loads from the web.",
+      "old_translation": null,
+      "new_translation": "Images that a message loads from the web.",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "added",
+      "references": [
+        "internal/views/password_security.templ:926",
+        "internal/views/password_security_templ.go:4486"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "画像・Privacy／EF02確定分とEF39参照"
+    },
+    {
+      "key": "security.privacy.remote_images.more",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "Always show lets senders know that you opened a message and when. Gofer downloads the images for you, so they see its server and not your browser. Messages in Spam always ask, and a message's menu can block its sender.",
+      "old_translation": null,
+      "new_translation": "Always show lets senders know that you opened a message and when. Gofer downloads the images for you, so they see its server and not your browser. Messages in Spam always ask, and a message's menu can block its sender.",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "added",
+      "references": [
+        "internal/views/password_security.templ:927",
+        "internal/views/password_security_templ.go:4494"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "画像・Privacy／EF02確定分とEF39参照"
+    },
+    {
+      "key": "security.privacy.remote_images.ask",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "Ask first",
+      "old_translation": null,
+      "new_translation": "Ask first",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "added",
+      "references": [],
+      "dynamic": [
+        "internal/views/password_security.templ:914",
+        "internal/views/password_security.templ:934",
+        "internal/views/password_security.templ:940"
+      ],
+      "sameSource": [],
+      "proposal": "画像・Privacy／EF02確定分とEF39参照"
+    },
+    {
+      "key": "security.privacy.remote_images.always",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "Always show",
+      "old_translation": null,
+      "new_translation": "Always show",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "added",
+      "references": [],
+      "dynamic": [
+        "internal/views/password_security.templ:914",
+        "internal/views/password_security.templ:934",
+        "internal/views/password_security.templ:940"
+      ],
+      "sameSource": [
+        "settings.panes.scrollbars.show"
+      ],
+      "proposal": "画像・Privacy／EF02確定分とEF39参照"
+    },
+    {
+      "key": "security.password.change_description_ai",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "Changing your password signs out every other browser and device, and the AI apps and access tokens in AI access stop working. This browser receives a fresh session.",
+      "old_translation": null,
+      "new_translation": "Changing your password signs out every other browser and device, and the AI apps and access tokens in AI access stop working. This browser receives a fresh session.",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "added",
+      "references": [
+        "internal/views/password_security.templ:1291",
+        "internal/views/password_security_templ.go:6700"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "失効通知／EF14・39参照"
+    },
+    {
+      "key": "server.text.the_zip_file_unpacks_to_far_more_than",
+      "kind": "added",
+      "old_source": null,
+      "new_source": "The ZIP file unpacks to far more than mail does, so Gofer didn't read it.",
+      "old_translation": null,
+      "new_translation": "The ZIP file unpacks to far more than mail does, so Gofer didn't read it.",
+      "old_entry": null,
+      "new_entry": null,
+      "old_status": "untranslated",
+      "new_status": "untranslated",
+      "old_args": [],
+      "new_args": [],
+      "ja_args": [],
+      "fixed": null,
+      "reason": "added",
+      "references": [
+        "internal/handler/server_text.go:1040"
+      ],
+      "dynamic": [],
+      "sameSource": [],
+      "proposal": "ZIP取込制限"
+    }
+  ],
+  "unchanged_count": 9014,
+  "old_translation_head": "c4ad4b7e4c23511f5681d82577cf75c3580130a2",
+  "candidate_head": "dba633c14304640a36d2a82e67356bff1b663a6f",
+  "candidate_tree": "e941706fd80fbfa932154020537a14b4d5076b02",
+  "candidate_progress_blob": "cd0e639d3392faa2a2e445b00ee03ec02e4f276c",
+  "full_audit_migration_blob": "131c2a2d28abb13f61b5a188a3273d1ec290a558",
+  "full_projection_blob": "6ca0de6be91467e73505fd5f41bd35727c8a379a",
+  "fixed_ef_count": 1508,
+  "fixed_ef_confirmed": 249,
+  "allocation_status": "未承認・固定EF外の別枠25件"
+}
