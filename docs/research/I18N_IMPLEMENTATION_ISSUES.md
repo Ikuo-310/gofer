@@ -180,6 +180,8 @@
 | I18N-170 | 連絡先復元後の書き戻し登録と成功 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-171 | フラグの色を解除しない場合にも一致と表示する英語原文 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
 | I18N-172 | アーカイブ成功応答の件数を読めない場合の単数表示 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
+| I18N-173 | 共有メールボックスの再検出待ちと初回未確認の共用案内 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
+| I18N-174 | 共有差出人の受理・拒否表示と実際の確認範囲 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -1263,3 +1265,13 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 - P7EF-02、v0.29.0、翻訳21bf607f。assets/js/app.js の archiveThread は成功応答のJSON読取失敗を空オブジェクトとして扱い、showMailArchivedToast は正の count がなければ1を使う。複数通でも英語で単数形になり、残存説明も欠落し得る。日本語の単数訳は数を明示しない。件数不明時は件数に依存しない通知を検討。
 - internal/handler/handler.go の threadScope は残存メール検索前に移動数を集計済みで、その検索失敗だけでは1に戻らない。I18N-068 は移動前のフォルダー検索失敗と不存在の混同。今回の成功応答の欠落とは原因が異なり、両台帳に同一原因なし。通常応答は件数付き。異常応答の実発生・実機・最新上流・上流Issue／PR重複は未確認。
+
+## I18N-173 共有メールボックスの再検出待ちと初回未確認の共用案内
+
+- EF03-G05・07、v0.29.0、翻訳89255038。internal/handler/shared_mailbox_choices.go の再検出は開始時刻を since に渡す。0件でエラーがなく、確認日時が開始時刻より古いまま最大45回のポーリングが終わると NotYet。internal/views/shared_mailbox_choices.templ の settings.shared_mailboxes.not_yet は過去に一度も確認していないと英語で案内する。前回確認済みでも今回の結果が間に合わない場合を含める表現を検討。日本語は今回の検出未完了として初回同期を可能性にとどめた。
+- I18N-047 は連絡先の部分失敗と履歴、I18N-077 はJMAP検出失敗の内部文言。今回は再検出の時刻判定と案内の差。両台帳に同一原因なし。実発生・実機・最新上流・上流Issue／PR重複未確認。
+
+## I18N-174 共有差出人の受理・拒否表示と実際の確認範囲
+
+- EF03-G09・EF04-G01、v0.29.0、翻訳89255038。internal/mail/jmap_sync.go の recordJMAPSharedSenders は対応アカウントの CapabilitySubmission があれば accepted を記録する。個別のFromアドレスの受理を問い合わせた結果とは限らない。internal/mail/smtp/sender_check.go の確認では MAIL FROM に続く RCPT TO での拒否も返り得る。internal/mail/shared_mailboxes.go の sharedSenderCheckState は段階を区別せず500以上を rejected にする。
+- internal/views/account_identities_shared.templ はどちらも差出人アドレスの判定として表示。送信機能の有無、宛先段階の失敗、差出人の判定を区別することを検討。配送成功は保証しない。I18N-007 の翻訳文による英語判定、I18N-078 の追加可否とは異なる。両台帳に同一原因なし。実機・各サーバーの応答・最新上流・上流Issue／PR重複未確認。
