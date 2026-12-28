@@ -318,7 +318,7 @@ func TestJapaneseTimeRelatedTranslations(t *testing.T) {
 		{T(ctx, "auth.session_expired"), "セッションの有効期限が切れました。もう一度サインインしてください。"},
 		{N(ctx, "js.compose.retry_in", 5), "Goferは5分後に再試行します。"},
 		{T(ctx, "js.settings.sync.polling_title", "minutes", 5), "定期確認（5分ごと）"},
-		{T(ctx, "server.pattern.carddav_discover_timeout", "tried", "DNS lookup"), "CardDAVの検出がタイムアウトしました。試行内容：DNS lookup。プロバイダーが指定する正確なCardDAVベースURLを入力して、もう一度お試しください。"},
+		{T(ctx, "server.pattern.carddav_discover_timeout", "tried", "DNS lookup"), "CardDAVの検出がタイムアウトしました。試行内容：DNS lookup。プロバイダーが指定する正確なCardDAVベースURLを入力してもう一度お試しください。"},
 	} {
 		if c.got != c.want {
 			t.Errorf("got %q, want %q", c.got, c.want)

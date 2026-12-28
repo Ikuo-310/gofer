@@ -84,7 +84,7 @@ func TestJapaneseTimeAndListLabels(t *testing.T) {
 		minutes int
 		want    string
 	}{
-		{5, "5分ごと"}, {60, "1時間ごと"}, {360, "6時間ごと"}, {1440, "1日1回"},
+		{5, "5分間隔"}, {60, "1時間間隔"}, {360, "6時間間隔"}, {1440, "1日1回"},
 	} {
 		if got := calendarSubscriptionRefreshLabel(ctx, c.minutes); got != c.want {
 			t.Errorf("subscription interval %d = %q, want %q", c.minutes, got, c.want)
