@@ -202,7 +202,13 @@ func TestUserMailRuleOnAge(t *testing.T) {
 	if err := f.imap.QueueAccount(t.Context(), f.accounts["alice"].ID); err != nil {
 		t.Fatal(err)
 	}
-	waitUserIMAP(t, func() bool { return archived("alice") == 1 })
+	waitUserIMAP(t, func() bool {
+		if archived("alice") != 1 {
+			return false
+		}
+		rec := f.request("alice", http.MethodGet, "/api/settings/rules/activity", "")
+		return rec.Code == http.StatusOK && strings.Contains(rec.Body.String(), "Daily check")
+	})
 	for owner, want := range map[string]string{"alice": "Daily check", "bob": "Changed 1 message when it was turned on"} {
 		if rec := f.request(owner, http.MethodGet, "/api/settings/rules/activity", ""); rec.Code != http.StatusOK || !strings.Contains(rec.Body.String(), want) {
 			t.Fatalf("%s's activity: %d %s", owner, rec.Code, rec.Body.String())

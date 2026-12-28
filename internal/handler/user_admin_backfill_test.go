@@ -144,6 +144,9 @@ func TestOwnedContactBackfillShutdownCancelsCacheWait(t *testing.T) {
 	if !f.admin.startOwnedContactBackfill(ctx, scope) {
 		t.Fatal("job not admitted")
 	}
+	f.h.contactBackfillMu.RLock()
+	jobID := f.h.contactBackfillJobID
+	f.h.contactBackfillMu.RUnlock()
 	joined := make(chan struct{})
 	go func() { f.h.WaitUserContactBackfills(); close(joined) }()
 	select {
@@ -152,8 +155,15 @@ func TestOwnedContactBackfillShutdownCancelsCacheWait(t *testing.T) {
 		t.Fatal("shutdown waited for unrelated cached store")
 	}
 	state := f.h.getContactBackfillState()
-	if state.InProgress || !strings.Contains(state.LastError, context.Canceled.Error()) {
+	if state.InProgress || state.FinishedAt.IsZero() || (state.LastError != "" && state.LastError != context.Canceled.Error()) {
 		t.Fatal("canceled status", state)
+	}
+	// A started job records Stopped without an error; an unstarted job is
+	// marked canceled by the dispatcher during shutdown.
+	if state.LastError == "" {
+		if job, ok := f.h.jobs.get(jobID); !ok || job.State != models.AdminJobStopped {
+			t.Fatal("started job was not stopped", job, ok)
+		}
 	}
 	close(release)
 	unlocked = true
