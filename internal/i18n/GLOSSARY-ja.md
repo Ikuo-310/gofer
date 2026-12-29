@@ -936,6 +936,23 @@ Gmail／Outlookの標準送信と手動の差出人用SMTPは別。独自SMTPは
 
 接続拒否時は例外追加を可能な対応として案内。本人が管理できる場合は設定リンク、できない場合は管理者への依頼を示す。拒否理由と案内の間は実装が空白を挿入（I18N-042・043）。
 
+### 起動時の設定・管理画面のリンク
+
+| 英語 | 日本語 | 適用条件 |
+|---|---|---|
+| Capacity (startup configuration) | 処理上限 | 同期・IDLE監視・同時オープンDBなどの起動時設定グループ。保存容量とは区別。 |
+| Features (startup configuration) | 機能 | 画像取得・フォント・Webhook・Web Push等の設定グループ。 |
+| Network access | ネットワークアクセス | ネットワーク接続元・信頼するプロキシ・HTTP許可の設定グループ。 |
+| Sign-in and mail providers | サインイン・メールプロバイダー | Goferへの外部サインインとメールボックス接続用OAuthの設定グループ。 |
+| Troubleshooting | トラブルシューティング | 起動時設定ではpprof・低速クエリ記録等の診断設定。 |
+| System health / Open System health | システムの状態 / システムの状態を開く | 管理画面のページ名／起動時設定からのリンク。 |
+| Network / Open Network | ネットワーク / ネットワークを開く | 管理画面のページ名／起動時設定からのリンク。 |
+| Open Sign-in | サインインを開く | 管理画面のサインインページへのリンク。サインイン実行ボタンとは別。 |
+| Environment (startup configuration source) | 環境変数 | 起動時設定値の由来バッジ。実際に採用された値と単なる設定有無は区別。 |
+| Any network | すべてのネットワーク | 起動時設定のCIDR未指定表示。認証モード・他のアクセス制限を無条件に解除する意味ではない。 |
+| Gofer's own (built-in app) | Gofer標準 | 組み込みOAuthアプリを使用する場合の設定値。 |
+| Created by Gofer (key) | Goferで生成 | 環境変数で鍵を指定していない場合の表示。既存の鍵ファイルを再利用する場合もある（I18N-197・198）。 |
+
 ### プロフィール画像の診断
 
 | 英語 | 日本語 | 適用条件 |
