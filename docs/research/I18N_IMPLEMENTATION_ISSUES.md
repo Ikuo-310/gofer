@@ -239,6 +239,8 @@
 | I18N-229 | 2段階認証変更時のプレビュー件数とセッション無効化の期限条件 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-230 | 無操作期限の短縮と次回利用時の更新間隔 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-231 | アカウント上限引き下げ後に追加に必要な削除件数 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-232 | 購読ポリシーの取得失敗でも管理者による更新停止と表示 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-233 | 翻訳サービスの許可状態を取得できない場合と全禁止の表示が同じ | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -1633,4 +1635,14 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 ## I18N-231 アカウント上限引き下げ後に追加に必要な削除件数
 
 - v0.30.0、翻訳f355343d。EF33-G08-04。settings.accounts.limit_reached の英語は1件削除を案内。handler/mail_allowlist.go の accountAdding と config/mail_allowlist.go の checkAccountLimit はローカルフォルダー・削除中を除外し、上限以上で追加を制限。5件から上限3件に変更した場合は2件以下まで減らす必要がある。上限未満という条件を示す候補。
+- 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-232 購読ポリシーの取得失敗でも管理者による更新停止と表示
+
+- v0.30.0、翻訳0419705a。EF34-G08。handler/locale.go は CalendarSubscriptionsForUser のエラーでも false を返し、views/calendar.templ は calendar.subscription.paused を表示する。表示時の取得失敗だけでは管理者の禁止やバックグラウンド更新の停止を断定できない。購読操作の拒否と表示時の確認不能を分ける候補。
+- 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-233 翻訳サービスの許可状態を取得できない場合と全禁止の表示が同じ
+
+- v0.30.0、翻訳0419705a。EF34-G10。handler/locale.go は TranslationProvidersForUser のエラーと許可サービス0件をともに false とし、views/settings.templ は settings.translation.not_allowed で管理者による禁止を示す。handler/translation.go の要求処理は拒否403と確認失敗503を区別する。設定画面でも確認不能を区別する候補。I18N-187のMCP OAuthや232の購読とは別経路。
 - 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認。
