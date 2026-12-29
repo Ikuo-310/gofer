@@ -196,6 +196,9 @@
 | I18N-186 | MCPアクセス失効成功後の表示更新失敗と操作失敗の共用 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-187 | MCP OAuth許可画面のポリシー確認失敗と管理者による禁止の共用 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-188 | MCPメールボックス選択肢取得失敗と未選択・利用不能の共用 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-189 | 診断操作権限の再チェック・再取得説明と中止操作の範囲 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-190 | ポリシーのセキュリティ管理権限のグループ所属変更への適用 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-191 | 管理APIの2段階認証確認応答と既存認証要件の強化 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -1064,6 +1067,8 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 - **関連**：I18N-107は再設定トークン発行時の共用エラーと無効化Actionの関連事項であり、権限名表示とは別経路。
 - **未確認**：実機・全到達条件・最新上流・上流Issue／PR重複。
 
+- **EF15＋16補足**：internal/handler/admin_service_accounts.go の一覧・詳細は AdminsRead、作成・トークン発行／無効化・役割変更・有効化／無効化・削除は AdminsManage を要求する。admin.permission.admins.read／manage の役割画面の説明にはサービスアカウントが明示されない。既存の拒否履歴の権限名と関連する同一権限の別表示経路。承認訳維持。実機・最新上流・上流Issue／PR重複未確認。
+
 ## I18N-133 ポリシー編集画面の保存値と接続時の実効値の差
 
 - **対象・静的確認**：G2296・G2307。ポリシー編集画面は編集中のポリシーの保存値を表示し、接続判定はユーザーごとの実効値を使う。サーバー一覧が空でもGmail・Outlookが指定されていればサーバー制限は有効で、ドメインとアカウント種別は別条件。英語説明が実際の接続可否を広く受け取らせる可能性がある。承認訳を維持。
@@ -1243,6 +1248,8 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 - **対象・静的確認**：D02 G02。federated_enrollment.goのrequireUserReadyForAuthenticationPolicyは一般ユーザーにサインイン時の設定を認める一方、管理者の準備状態を確認する。admin_service.goの共用エラーの対象と原文の範囲を照合する。
 - **未確認**：実機・全到達条件・最新上流・上流Issue／PR重複。
 
+- **EF15補足**：一般の管理APIの admin.CodeNeedsAuthenticator は adminAPIRefusals で409、admin.api.error.needs_authenticator として返される。要件未充足の共用エラーのAPI表示経路であり、I18N-164の準備条件に関連する。承認訳維持。通常到達条件・実機・最新上流・上流Issue／PR重複未確認。
+
 ## I18N-165 外部サインインID解除時のセッション失効が英語確認文にない
 
 - **対象・静的確認**：D03 G01の `security.apps.disconnect_confirm`。Google・Microsoft・汎用OIDCのID解除は認証バージョンを更新し、既存セッションを失効させて現在のブラウザーに新しいセッションを発行する。英語確認文は他セッションへの影響を明示しない。解除はメールボックスやメール用OAuth認証情報を操作しない。I18N-151は残る主要認証手段の条件で別論点。
@@ -1366,4 +1373,19 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 ## I18N-188 MCPメールボックス選択肢取得失敗と未選択・利用不能の共用
 
 - v0.30.0、翻訳090f738c。EF13-G02-02・03。internal/handler/mcp_mailboxes.go の mcpChosenMailboxes は全指定以外で候補取得エラーも返す。mcp_oauth.go／mcp_settings.go は同エラーを settings.mcp.mailbox_required として表示する。mcpMailboxLabels は候補取得エラーを無視して保存済みキーを mailbox_removed と表示し得る。未選択・削除や共有解除・一時的な取得失敗を区別することを検討。既存台帳のメールボックス一般の取得・不存在とはMCP固有の経路が異なる。
+- Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。
+
+## I18N-189 診断操作権限の再チェック・再取得説明と中止操作の範囲
+
+- v0.30.0、翻訳273be126。EF16-G02-01。internal/authz/authz.go の DiagnosticsOperate に対する admin.permission.diagnostics.operate は再チェックと再取得の実行を説明する。internal/handler/control_plane.go ではジョブ停止（AdminJobsPath/{id}/stop）、プロフィール画像の再取得中止（/admin/avatar-backfill/cancel）にも同じ権限を要求する。実行と中止の範囲を原文で説明することを検討。I18N-132の管理者操作拒否の権限名とは別の権限一覧の表示。
+- Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。
+
+## I18N-190 ポリシーのセキュリティ管理権限のグループ所属変更への適用
+
+- v0.30.0、翻訳273be126。EF16-G03-04。internal/authz/authz.go の PoliciesManageSecurity と admin.permission.policies.manage_security はポリシー内のセキュリティ設定の変更を説明する。internal/auth/admin_groups.go のグループ所属変更では policy.ProtectedGroups でセキュリティ設定を含むポリシーの適用対象を判定し、保護されたグループでは GroupsMembers に加えて同権限を要求する。internal/auth/admin_policy_changes.go の割り当て等にも適用される。設定の編集だけに限定されると受け取られる可能性がある。I18N-133の保存値と実効値の差とは別。
+- Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。
+
+## I18N-191 管理APIの2段階認証確認応答と既存認証要件の強化
+
+- v0.30.0、翻訳273be126。EF15-G01-04。internal/handler/admin_api_groups.go の writeAdminAPIConfirmation は TwoFactorConfirmationError を admin.api.confirm.two_step として返す。internal/auth/admin_policy_two_factor.go の guardTwoFactor は新規必須化だけでなく、既に必須のユーザーでパスキーのみが十分でなくなり認証アプリのコードが必要になる場合も newly に含める。英語原文は新たに必須になる場合のみを説明しており既存要件の強化も区別する候補。日本語はユーザー追加承認により両条件に対応。admin.api.error.two_step の通常生成経路は未特定。I18N-162などの個別要件・実効方針に対し、この項目はグループ変更時のAPI確認応答。
 - Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。
