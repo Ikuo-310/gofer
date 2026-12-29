@@ -204,6 +204,13 @@
 | I18N-194 | サービスアカウント管理欄の見出しと再有効化操作 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-195 | 無期限トークンの説明と利用条件 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-196 | 期限切れの管理APIトークンにも表示する無効化の説明 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-197 | 起動時の暗号化鍵生成の説明と既存鍵の再利用 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-198 | VAPID鍵生成の説明と保存済み鍵の再利用 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-199 | 初期セットアップトークンの発行時表示と再表示不可 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-200 | 起動時設定の環境変数バッジと実際の採用値の差 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-201 | Gmail API確認設定の未購読Outlookへの適用 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-202 | Microsoftサインインのテナント選択肢の説明不足 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-203 | 低速データベース処理のログしきい値と対象範囲 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -1423,3 +1430,39 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 - v0.30.0、翻訳cdaaf955。EF19-G04-04。internal/views/admin_service_accounts.templ は未失効なら期限切れでも無効化ボタンを表示し、internal/handler/admin_service_accounts.go も revoked_at 未設定で対象を選ぶ。既に期限切れ、またはアカウント無効でアクセスできない場合にも、操作によって直ちにアクセスできなくなると案内する。状態別の説明を検討。I18N-194のアカウント管理見出しとは別。
 - Codex静的確認。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+
+## I18N-197 起動時の暗号化鍵生成の説明と既存鍵の再利用
+
+- v0.30.0、翻訳968ba2fa。EF20-G05-06・G07-04。internal/server/shared_server.go の loadOrGenerateSecretKey・secretKeyAt は環境変数がなければ既存の32バイト鍵を再利用し、ファイルがなければ生成する。既存鍵が不正・読み取り不能なら置換せずエラー。configuration.go の generated 表示は環境変数未指定の場合に共用される。新規生成と保存済み鍵の利用を分ける説明を検討。
+- Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。
+
+## I18N-198 VAPID鍵生成の説明と保存済み鍵の再利用
+
+- v0.30.0、翻訳968ba2fa。EF21-G06-02・03、EF20-G07-04。internal/server/shared_server.go の loadVAPIDKeys と internal/server/configuration.go は環境変数の両鍵が揃えば採用する。片方だけならその値は採用せず、保存済みの両鍵を再利用できる場合は生成しない。I18N-137のテスト通知エラー経路とは別。
+- Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。
+
+## I18N-199 初期セットアップトークンの発行時表示と再表示不可
+
+- v0.30.0、翻訳968ba2fa。EF20-G05-07。internal/server/setup_notice.go の provisionInitialSetupToken は未初期化かつ新規発行時だけ自動生成トークンを出力し、既発行時は再表示できないと案内。環境変数未指定でも毎回ログに表示されるわけではない。条件を説明することを検討。
+- Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。
+
+## I18N-200 起動時設定の環境変数バッジと実際の採用値の差
+
+- v0.30.0、翻訳968ba2fa。EF20-G06-05・G07-01・G08-03、EF21-G07-03・04。internal/server/configuration.go の FromEnvironment は原則非空の環境変数の有無。internal/mailauth/service.go はMicrosoftクライアントID未設定時に組み込みIDを採用し指定された独自シークレットを使わないが、secret表示は設定済みになり得る。入力値の有無と採用値を区別する候補。
+- Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。
+
+## I18N-201 Gmail API確認設定の未購読Outlookへの適用
+
+- v0.30.0、翻訳968ba2fa。EF21-G01-02・03。internal/mail/user_gmail_poll.go は gmailAPIPollEnabled と gmailAPIActivePollInterval を用い、OAuthと同期有効等の条件を満たすGmailおよびWebhook未購読Outlookをポーリングする。購読済みOutlookは通常の確認を抑制。Gmail限定に読める設定説明の範囲を検討。
+- Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。
+
+## I18N-202 Microsoftサインインのテナント選択肢の説明不足
+
+- v0.30.0、翻訳968ba2fa。EF21-G03-04。internal/auth/microsoft_oauth.go の microsoftLoginTenantIsAudience は common、organizations、consumers に対応し、normalizeMicrosoftLoginTenant はテナントID・ドメインも扱う。英語原文の特定組織またはcommonだけでは他の対象設定が明示されない。メールボックスOAuthのテナントとは別。
+- Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。
+
+## I18N-203 低速データベース処理のログしきい値と対象範囲
+
+- v0.30.0、翻訳968ba2fa。EF20-G06-02。internal/storage/sqlite_driver.go の低速記録判定は elapsed < threshold の場合を除外し、しきい値以上を記録する。SQL文やトランザクションを扱い、英語原文の『slower than』と厳密な比較条件・対象範囲に差がある。
+- Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。

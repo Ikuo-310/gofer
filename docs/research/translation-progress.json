@@ -41032,6 +41032,346 @@
       "status": "reviewed",
       "source_sha256": "424a2551d356754c882d04ac16c63e6b50b80b159549d23231001f629455756e",
       "translation_sha256": "eb14c73551b33db0b6ed703c740db27cf243e23477e1a14d3ab8c38874e6618f"
+    },
+    "admin.configuration.description": {
+      "status": "reviewed",
+      "source_sha256": "2bc0929017306aba629683f13cbd2b7a3de7ea141471e0eec5d4677f63986914",
+      "translation_sha256": "3717d7a5ec019fc7be5dffdcbbd2ae594f8d5ceabd8cf6ead1313e903b03317a"
+    },
+    "admin.configuration.group.capacity": {
+      "status": "reviewed",
+      "source_sha256": "ae65d096550ff4eb2a643d022dad2f3f511876d7720f2cbe7a9f5a71c3e91f77",
+      "translation_sha256": "1d3283bc878108acfdd4aa5117b0884cace73ec8669c18985d8beb4d226d857a"
+    },
+    "admin.configuration.group.features": {
+      "status": "reviewed",
+      "source_sha256": "5697d03daef4de9cf8db7cb11755f71358a32b4acca94909a9d449f71040d2dd",
+      "translation_sha256": "b0e21b8e8a05a041b765e12dd4d3418aaef071281b6428463bc222ba710d0516"
+    },
+    "admin.configuration.group.network": {
+      "status": "reviewed",
+      "source_sha256": "0226fc91b55c9cfa32fdfb45eb373d5b353d610f87fc66a89b09263db8de499a",
+      "translation_sha256": "3c5fa2b83dc63819f55cf237ff4bbc85c47321030134da7a8382eaadff1ef591"
+    },
+    "admin.configuration.group.providers": {
+      "status": "reviewed",
+      "source_sha256": "7ffc7a54884b895607266bbf8c7b2e3841b500312fe030e045c5759ee19e40fe",
+      "translation_sha256": "8e2182b1e278a75227c603ebc1d365a99ff042a6d8bf0dee17bbeea71be98544"
+    },
+    "admin.configuration.group.server": {
+      "status": "reviewed",
+      "source_sha256": "aef7de28d52977f1b5cd0fecfdc151717610adf41e0aa33b4d9f7522a43337ef",
+      "translation_sha256": "e8b52972d98094ada100b776ea489c116f7a168498e8685c8c8a5caf77d2f81d"
+    },
+    "admin.configuration.group.troubleshooting": {
+      "status": "reviewed",
+      "source_sha256": "c3af076f92c5ed8dcb0d0b0d36dd120bc31b68264efea96cf8019ca19f1c13a3",
+      "translation_sha256": "7a259e9a8eba32089dbab8bca80bf11ef4b871e684f2d6979009a95512acb728"
+    },
+    "admin.configuration.link.capacity": {
+      "status": "reviewed",
+      "source_sha256": "38f36b6b046933a75d8e1859e711f5f5de5be83eaade8a45fb7a474a9b009a65",
+      "translation_sha256": "6f9222dfd44f8cf4b161b4a658ec238e179bf6ffca5bc67587ba81fae8defe1f"
+    },
+    "admin.configuration.link.network": {
+      "status": "reviewed",
+      "source_sha256": "e9db4eae79a04d81c31b279457ad2ed4f7085f107a8bc63bcd4a8f0d12d06f03",
+      "translation_sha256": "a0182dde38f57b6df4275fc6fc71bc9d26cc60c872e4e8c589f8c295a5c7363e"
+    },
+    "admin.configuration.link.providers": {
+      "status": "reviewed",
+      "source_sha256": "e087d2bfd503811a85088e90df6c95d4ecc4953cbc1e2e47bdfd3125d86255e7",
+      "translation_sha256": "de9a4f5a6cc67a93db899b3dd6994472bea1d981ecc7c2027bee154826cb2beb"
+    },
+    "admin.configuration.restart_note": {
+      "status": "reviewed",
+      "source_sha256": "a182e65d096cfbba57b9eba59594a0608a382cf1954213c9d4108ddad5547766",
+      "translation_sha256": "ef0a6311cb03266799426e1dd5057d480a738985a6c720bc63ba23d4ffd4f930"
+    },
+    "admin.configuration.setting.GOFER_ADDR": {
+      "status": "reviewed",
+      "source_sha256": "97327266d48a09c9aa76d1cc249b118cda60b2d6b6fea1a0811e1c4c5410dacc",
+      "translation_sha256": "2026c817f76caf06bea7bdc7ae366c3d8cff905a78ff11b046ad9d14a583d66d"
+    },
+    "admin.configuration.setting.GOFER_ALLOWED_CIDRS": {
+      "status": "reviewed",
+      "source_sha256": "823e8d7b3fb3f8ca214efceef30cc6a3e80db73a38e32dfb99002969d51df856",
+      "translation_sha256": "14aa13a84add7bbe06422d6baa57545895f44c37443651952f2ba7427008e3e7"
+    },
+    "admin.configuration.setting.GOFER_ALLOW_INSECURE_LAN": {
+      "status": "reviewed",
+      "source_sha256": "22b63c6bd3930749dde42b983e9772a1a803d8cda56c880e421d61f33b35baeb",
+      "translation_sha256": "683a2d0333ae89d7c6277a18d789fc9bea3aaa431e458c388671257c73c2e526"
+    },
+    "admin.configuration.setting.GOFER_ALLOW_UNAUTHENTICATED_REMOTE": {
+      "status": "reviewed",
+      "source_sha256": "79d825465529c38e8b2a16b5e505421315d0ea9df9de7f30a2afa576f90aaad7",
+      "translation_sha256": "e4d031601064e1a13e4905e3c1f20f5bb21276a27184dd19c46cce255b5828c8"
+    },
+    "admin.configuration.setting.GOFER_AUTH_ENABLED": {
+      "status": "reviewed",
+      "source_sha256": "7a810a81b3b8d9a74162809023e13b6d723d8ec08ccb580817e0e72247e30b77",
+      "translation_sha256": "b3cb2b3779c5d30d2f33742a1a8d0a1f6b90808e6a6cbf0ffbbfc1843531f658"
+    },
+    "admin.configuration.setting.GOFER_AUTH_MODE": {
+      "status": "reviewed",
+      "source_sha256": "fc55148d15c62c091512f21025fee430cf5cd4971c35606ce3bcd874942b9313",
+      "translation_sha256": "43bac2da0c3e6be51ec3b306a7ef891e9ae5bb6f39f78afa292e19610af31dc4"
+    },
+    "admin.configuration.setting.GOFER_BASE_URL": {
+      "status": "reviewed",
+      "source_sha256": "0e318fdbee8ce15b4b4d386c19d3c4d29a72eec950c66bac6d569e816642b46b",
+      "translation_sha256": "28e3d4398b86dbbbef7b767f2294c0ae6f4e12a59573623137b657563ee9b0f4"
+    },
+    "admin.configuration.setting.GOFER_DB_PATH": {
+      "status": "reviewed",
+      "source_sha256": "778fcee3c94ff4e7c48d64c263e7ebb0f6326d15787baafc0257613b130cb228",
+      "translation_sha256": "8c0bc79c008a2d5ed5b4cf408343c4cb0b836795aebf1d5c32eba163c3de28c7"
+    },
+    "admin.configuration.setting.GOFER_GOOGLE_FONTS": {
+      "status": "reviewed",
+      "source_sha256": "2ea60807e2bcccd7ca1f12d4f7fc40eafd4f3561b1911aa14516e904baf7e085",
+      "translation_sha256": "5bbe138258b5037a1d835c6a745798c2be2bdba6434b9f07db746968a892864c"
+    },
+    "admin.configuration.setting.GOFER_OPEN_BROWSER": {
+      "status": "reviewed",
+      "source_sha256": "50b536bac9808c7325cb7498508e86bad5adc5a35ea31bee6576c227e6cdc59f",
+      "translation_sha256": "8c07140d7480039c4d635c93563c7ddb3c18f46ab472c120e5316d14eb93edaa"
+    },
+    "admin.configuration.setting.GOFER_PPROF_ADDR": {
+      "status": "reviewed",
+      "source_sha256": "705e4c357a014c6a622b4f63e375e72a42f936d8caa30c336cb2d03d6428f25d",
+      "translation_sha256": "09ae39e201d34e51f02a314657f5def2ba54412d1a48bec0303788e5e10afbcf"
+    },
+    "admin.configuration.setting.GOFER_PREVENT_STORAGE_CONVERSION": {
+      "status": "reviewed",
+      "source_sha256": "b3b4b187fcb86117a79f07284bee0c860c35685c4e5a589c89437885b28d2115",
+      "translation_sha256": "11aed62cab622a660b79773f5b15908202447ad03075c951d9a5b3e5ec4f1741"
+    },
+    "admin.configuration.setting.GOFER_SECRET_KEY": {
+      "status": "reviewed",
+      "source_sha256": "db33cda32259d0dc1ae711a146baff9b61eefb6972fe570044366d00869d6978",
+      "translation_sha256": "a012db68f4d2ae4482f1ffef42b2f013f868118e3219f8122e596ce17f2150d0"
+    },
+    "admin.configuration.setting.GOFER_SETUP_TOKEN": {
+      "status": "reviewed",
+      "source_sha256": "1b99755fe9dd5671f661683af456f72bfac1fcf9e5c2529bb12cae36c48ec14d",
+      "translation_sha256": "2da8940eb13d9dd4bd10d4e30b74d10a1486de46258606171b26432c545276ea"
+    },
+    "admin.configuration.setting.GOFER_SHUTDOWN_TIMEOUT": {
+      "status": "reviewed",
+      "source_sha256": "09d955d8b2bcfda9aeb97943bd7db9ce70ae7f3b853a2a48be784e80afd10d21",
+      "translation_sha256": "f0aca682ca578dfb5926557f72a00a5330149c6e2906da777fbe14038f4de4ce"
+    },
+    "admin.configuration.setting.GOFER_SLOW_QUERY_MS": {
+      "status": "reviewed",
+      "source_sha256": "a6a835df1dd87d8286a16298e6e260a85be6b9e693f607d9aef159d0b9a2ad15",
+      "translation_sha256": "d45e947961f1e6fe7d3865dd9609adae2c21b43e9a41ea8f2d86f3fae51a896b"
+    },
+    "admin.configuration.setting.GOFER_TRUSTED_PROXY_CIDRS": {
+      "status": "reviewed",
+      "source_sha256": "93f5d1211ca9c2f6e8c0302fb50ea4b0aa066869db01f343cf065d4421c1c816",
+      "translation_sha256": "3f7e638c34da6b5f181839790779a0e0bb663ba658e52140ac309d1b3c2456b9"
+    },
+    "admin.configuration.setting.GOFER_USER_DB_MAX_OPEN": {
+      "status": "reviewed",
+      "source_sha256": "8f287d8706fe1a21cf946ee1830dd87c422a9c0ad92be495e2f25e235fcab02c",
+      "translation_sha256": "51465421a1a7d6043af53bad530bc7ffe2a8f55395ff8762c808b7c1d58d226c"
+    },
+    "admin.configuration.source.default": {
+      "status": "reviewed",
+      "source_sha256": "21b111cbfe6e8fca2d181c43f53ad548b22e38aca955b9824706a504b0a07a2d",
+      "translation_sha256": "3f0577f9b1e5732369bf3ca3825f553a60aced47776607b5c2ca43fff72b7c29"
+    },
+    "admin.configuration.source.environment": {
+      "status": "reviewed",
+      "source_sha256": "9e471951a1b4106e54be128a21112b02914fe98cc79b2c92b49ee80c5464487c",
+      "translation_sha256": "21f21b31b1341a2f409510f00683fee8d9d4e88213a016fd277b0d621b49ba8a"
+    },
+    "admin.configuration.value.any_network": {
+      "status": "reviewed",
+      "source_sha256": "759b99801d66ca7adbbd7a7eeff3d0c567af39388c00a57e0eb368c8b12f2763",
+      "translation_sha256": "803a1aa7c08363829d523758bcce50d0e17e0a471770713874ff254b0ce77dd7"
+    },
+    "admin.configuration.value.built_in": {
+      "status": "reviewed",
+      "source_sha256": "d7ba440dbb1cdb5465ee4ee3346d8d8eb89ecfb885c4f0412d053bf29d028ada",
+      "translation_sha256": "8f9e777ad741acf8c3a298fe09aec3989fbc01a42a1fedee9b086749723c9818"
+    },
+    "admin.configuration.value.generated": {
+      "status": "reviewed",
+      "source_sha256": "7831f4a504c729f79db92ecc1c2ceb452735c738c5947fe6b6974e483ac843d9",
+      "translation_sha256": "b5e71f511f268c1bf4e6c42c92b5790002e7627764431e660ba2a93868fed9c8"
+    },
+    "admin.configuration.value.none": {
+      "status": "reviewed",
+      "source_sha256": "dc937b59892604f5a86ac96936cd7ff09e25f18ae6b758e8014a24c7fa039e91",
+      "translation_sha256": "868310e193d1af0b9a0a16b18d5826a5490fe3f9410defa30dc115829fc1db4a"
+    },
+    "admin.configuration.value.not_set": {
+      "status": "reviewed",
+      "source_sha256": "4895f73177ab5d67c30c183a49d2477e014a2ef69b65150762d17e877f4f5b95",
+      "translation_sha256": "6213305916949e4cb658c65cce44c82b2db645dce0b3d4a4e8dc6783abc4ba9a"
+    },
+    "admin.configuration.value.off": {
+      "status": "reviewed",
+      "source_sha256": "ca7981b46ecf2c1787b6d76d81d9fd7fa0ca95842e2fcc2a452869891a9334d1",
+      "translation_sha256": "383bbb5e8490445a209b509cb1df049413a7b9a53a859c268ffbd3e841b46a9d"
+    },
+    "admin.configuration.value.on": {
+      "status": "reviewed",
+      "source_sha256": "130011756125313c72f2cab730db4347e2841526d236a89cb25f38789fa49229",
+      "translation_sha256": "3ac909bffc994b065cfcab040b7ea03c48e81a273ce8a227722d31e2318af3cc"
+    },
+    "admin.configuration.value.set": {
+      "status": "reviewed",
+      "source_sha256": "b6f6f3ad07b3c05fa0bbbbf2e3d257ff1e3e31a83efbe2c9369cd008594f94e0",
+      "translation_sha256": "a2b46531917ec74ff9b4863dbfae6871902975f48272462efc5000aee8267442"
+    },
+    "admin.configuration.value.unused": {
+      "status": "reviewed",
+      "source_sha256": "dccafe55abe3dd9828919e60e5d9eb7c4a5a166a3232f05476feb51671d40cb1",
+      "translation_sha256": "fa73ed85e86a3ca991eb8a67d8c81f71b45fe83fcd2236ecc4416ffbfe918c36"
+    },
+    "admin.configuration.setting.GOFER_AVATAR_PROVIDERS": {
+      "status": "reviewed",
+      "source_sha256": "7c08f00d9de82b3390cb6f03b84b22652dc232034201a4d0e174d8c81f647e9d",
+      "translation_sha256": "7ebc290c411219692c1cd428d3de11cd135d8922d2d576f8f4b55823234908f3"
+    },
+    "admin.configuration.setting.GOFER_GMAIL_ACTIVE_POLL_INTERVAL_SECONDS": {
+      "status": "reviewed",
+      "source_sha256": "4fefff544325436a66ac5790b02b73683468d725449ada2c3467d6dae29b1274",
+      "translation_sha256": "8ebd87f91de04f7cc3dcfe4505a1c7ad82ecb51b9bbe6fbd52e523e0e2148dd0"
+    },
+    "admin.configuration.setting.GOFER_GMAIL_API_POLL": {
+      "status": "reviewed",
+      "source_sha256": "354439aa2d969273c6533d4aa243936aeec5d257e0318b43d2ab570b16f50fd3",
+      "translation_sha256": "0bccef1880461a992c5924591c34b47333918bd5951e53e112ef7a4e7be20e50"
+    },
+    "admin.configuration.setting.GOFER_GOOGLE_LOGIN_CLIENT_ID": {
+      "status": "reviewed",
+      "source_sha256": "68a224d5541519316d4e47904db74de0643f86f9d78928ee1532443bbb16b07e",
+      "translation_sha256": "f33198a0af79df793426c524e85767244905565d88c816ab3eba1e7389818b51"
+    },
+    "admin.configuration.setting.GOFER_GOOGLE_LOGIN_CLIENT_SECRET": {
+      "status": "reviewed",
+      "source_sha256": "d8791cb1bb923a408aaee12d3ef9ed800585011563c0380c6edc85a6eb205b6c",
+      "translation_sha256": "3196ac041655f8e4b5be8d814e6487247d476a2e7d566e9e52a1b47811e6310c"
+    },
+    "admin.configuration.setting.GOFER_IDLE_MAX": {
+      "status": "reviewed",
+      "source_sha256": "46abfd2a4ba9d5a3c3fe0888cd1165b570a6e9a2cb7758b7de0dc9b1e5073b7c",
+      "translation_sha256": "76c4911354c1902bb38793496a74969e45293e083e9216531b272218ce7bd091"
+    },
+    "admin.configuration.setting.GOFER_IDLE_MAX_PER_MAILBOX": {
+      "status": "reviewed",
+      "source_sha256": "731dd023943f978c502fede52a17a54f4f0ff03b3e0103ee61987e4773d71ffe",
+      "translation_sha256": "0b97ff8a40ace7bf118f1ddaae2c93f23c1268cdae2640f0bb53597b4a668d44"
+    },
+    "admin.configuration.setting.GOFER_IDLE_MAX_PER_SERVER": {
+      "status": "reviewed",
+      "source_sha256": "bdac4222980feadd67cb65595e6f2406b7263f468801a630ae351eaef7f49bec",
+      "translation_sha256": "425df52ddd3b8ea502d97948860b88c1c61136c4e56e638aa27b1f99a52266c4"
+    },
+    "admin.configuration.setting.GOFER_MICROSOFT_LOGIN_CLIENT_ID": {
+      "status": "reviewed",
+      "source_sha256": "acba90a980af2ef93596b6c3b0089a0ea955a6ee59d104798141547178183f4a",
+      "translation_sha256": "bf8a64c8c8a7d0f9a41d99f1b9eabf87f8e5f51d8c67078fcbd94e9eb0405983"
+    },
+    "admin.configuration.setting.GOFER_MICROSOFT_LOGIN_CLIENT_SECRET": {
+      "status": "reviewed",
+      "source_sha256": "83d1a5102a07a310d1450ecae62faa8d54fd60c966fb8ac8c437d0591e3abf83",
+      "translation_sha256": "e565a1d905f8334a514f935e287633e922cf6bbe576311e92e0b2a42c1a894ed"
+    },
+    "admin.configuration.setting.GOFER_MICROSOFT_LOGIN_TENANT": {
+      "status": "reviewed",
+      "source_sha256": "a53846cfd4abfca5e7d4bdc3aa0bccd0ba21ee91f2804d5e095d636bddec09d4",
+      "translation_sha256": "ff8a4aa31d3dcb2810e34e8fd1aa473618ca204097c0818527bab2517b4d4d81"
+    },
+    "admin.configuration.setting.GOFER_OIDC_LOGIN_CLIENT_ID": {
+      "status": "reviewed",
+      "source_sha256": "a41c0a6f14d54301049d6a4060b46b28208c41c04c0dd95403d09280de2920e3",
+      "translation_sha256": "0a76230cacd29a2763d3199b424fedac17a59c57313f2a5bf85667c8565231c8"
+    },
+    "admin.configuration.setting.GOFER_OIDC_LOGIN_CLIENT_SECRET": {
+      "status": "reviewed",
+      "source_sha256": "f2c4ab77c63b5de371f07b5c3e7108ce0f711f7943ae01be292681c68b08dad9",
+      "translation_sha256": "52deebcf2b36cbcb7a7300d37bc6b508f52f3b7234a8ba97f987b20163e25cdc"
+    },
+    "admin.configuration.setting.GOFER_OIDC_LOGIN_ISSUER": {
+      "status": "reviewed",
+      "source_sha256": "60a5ce45aa295266b3dc1bcca2dc4f0ed1aa9f1d5bd7d3b24d341bf28e60bb0b",
+      "translation_sha256": "41233df5196b01b15823aa08b5800f94d2fe11f5efe6532dce05f66097685d7e"
+    },
+    "admin.configuration.setting.GOFER_OIDC_LOGIN_NAME": {
+      "status": "reviewed",
+      "source_sha256": "3e383578416a1ab8ec3b49f7511ce0528c6be0ea06960f70d1ff3dd84cd6a3cd",
+      "translation_sha256": "3ed07f1f95f04bad09db91e281ad69f5d7eff954ca981acd4cbd82987c7775f4"
+    },
+    "admin.configuration.setting.GOFER_OUTLOOK_WEBHOOKS": {
+      "status": "reviewed",
+      "source_sha256": "ca65a26c52de3f87629b2ea06e5f7ab776e614a55ed7bb2be7b1c8fc269cf816",
+      "translation_sha256": "fd57de25c44b299adf7e8ca6635240696c86202e9b1ffd15a9cb623a1fd35653"
+    },
+    "admin.configuration.setting.GOFER_OUTLOOK_WEBHOOKS_SKIP_ALLOWED_CIDRS": {
+      "status": "reviewed",
+      "source_sha256": "19eecf4038293ad75ec9e239e690206c7109d3320c184dbb1c057e529668bb2d",
+      "translation_sha256": "53ed194b1be6f4db56ebd3ff5b170934f7ea2f8f4b5cc8db38dc3d918105522a"
+    },
+    "admin.configuration.setting.GOFER_OUTLOOK_WEBHOOK_URL": {
+      "status": "reviewed",
+      "source_sha256": "fa7235d82de6bf6dbe49f49a6d2490be07f6a4e603a6a9d00fc5a78a74e766da",
+      "translation_sha256": "1a4b2a3bb55f64013ef333d1b14240107b0cae92a15216a8d7f66b91968c7b8a"
+    },
+    "admin.configuration.setting.GOFER_SYNC_MAX_CONCURRENT": {
+      "status": "reviewed",
+      "source_sha256": "edc47cd27b36c667cebf3b8d1651d5ff1bf6866496b4cb6bf0780c90cf81b275",
+      "translation_sha256": "6a691f281fa23cc18af740aabc85db04cb39ded48c6e3b8dd3ea3443d825f429"
+    },
+    "admin.configuration.setting.GOFER_SYNC_MAX_PER_SERVER": {
+      "status": "reviewed",
+      "source_sha256": "3f15635b4010d52cfb920320dc99033929db3f7a6e2c2dc4889cf1a572e52e8b",
+      "translation_sha256": "32fd90f48da76cc3bca73f838d8d48721dd45c3c8d5d52fc074186d46b18738d"
+    },
+    "admin.configuration.setting.GOFER_VAPID_PRIVATE_KEY": {
+      "status": "reviewed",
+      "source_sha256": "ddf28f2ef43f14a9e7fa4dfc0f858278cd79707760982cd0661f709874361542",
+      "translation_sha256": "3cfe467fa97d9d8335d1b66c3e61e2d771359b7652ee4c1384983341f4d5eba1"
+    },
+    "admin.configuration.setting.GOFER_VAPID_PUBLIC_KEY": {
+      "status": "reviewed",
+      "source_sha256": "b459481c4bd827cb8b2d9d10c8470cfa7481da337aed882b7d0cc64927e71990",
+      "translation_sha256": "f80c9ccd4b889635be970b5434a2aa6ecfce2121becaff36ba69069f241b23fb"
+    },
+    "admin.configuration.setting.GOFER_VAPID_SUBJECT": {
+      "status": "reviewed",
+      "source_sha256": "206333c1bacc1daa3750da8a6b072601f29669fb9d1a5c0e5d8ec574decc0ca1",
+      "translation_sha256": "97a620a5098b5f38c727ec9bf9e61bd9ecd93ff1c455a75f032f194ed94c1938"
+    },
+    "admin.configuration.setting.GOOGLE_OAUTH_CLIENT_ID": {
+      "status": "reviewed",
+      "source_sha256": "21ee1c40c06067e7c8ed133c8a1780dcac923b9b4cda2e3d88de34263f04be79",
+      "translation_sha256": "80e0f55d8d0719f4080a9447e62f9bd42de74e8496be078272f8d23d25c077a6"
+    },
+    "admin.configuration.setting.GOOGLE_OAUTH_CLIENT_SECRET": {
+      "status": "reviewed",
+      "source_sha256": "9ac8ef77b6d93a0554f7fb9ba713b5b095e38d25873e08bf3c1f64e861806ff7",
+      "translation_sha256": "aa541ab513b180ab1128cdfa56eebd00b52e5f338c18b752af539e1d33fb5a05"
+    },
+    "admin.configuration.setting.MICROSOFT_OAUTH_CLIENT_ID": {
+      "status": "reviewed",
+      "source_sha256": "dad9ae42f159dc6d326937ef4f7c078614c944e9793af33e7e7be3ceaff976e8",
+      "translation_sha256": "f138a3e2982595739ae7ed6f626e8963594c3e918e0675bc793947610f29de58"
+    },
+    "admin.configuration.setting.MICROSOFT_OAUTH_CLIENT_SECRET": {
+      "status": "reviewed",
+      "source_sha256": "0124c0ab728d56f8e5a1141c6d572072e453414f21cf825d3dfd6129827865c6",
+      "translation_sha256": "fff3285194460baf0dfd97bf18aa817dcab86f752590e4041634b7b8d39ac366"
+    },
+    "admin.configuration.setting.MICROSOFT_OAUTH_TENANT": {
+      "status": "reviewed",
+      "source_sha256": "d8e6a31426bd140f5ec38df485a2f98a7c1fb1c6f981a3df3d6687f6cf248a7d",
+      "translation_sha256": "b12dff2ed6ac910042a6d846dbfb089074611528460bd1b48e5dc7abc87f7c2b"
     }
   }
 }
