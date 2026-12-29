@@ -188,6 +188,10 @@
 | I18N-178 | 事前保存の対象外説明とフォルダー追加・上限超過取得の例外 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
 | I18N-179 | 保存結果通知の集計から外れるサイズ上限超過分 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
 | I18N-180 | メール事前保存の連続失敗とサーバー無応答の断定 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
+| I18N-181 | 経過期間ルールの定期確認時期と対象範囲 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
+| I18N-182 | コピー先の取得エラーとフォルダー不存在の共用表示 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
+| I18N-183 | ユーザー設定の接続先維持とOAuth向け変更案内 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
+| I18N-184 | IMAPログイン制限の待機時間と数分の案内 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -880,6 +884,8 @@ I18N-040〜044はCodex静的調査・ChatGPT独立コード確認済み。実機
 - **Codex静的確認**：`internal/storage/mail_rules_apply.go` の `mailRuleRunner.run` は個々の操作の失敗を記録し、同じルール内の残りの操作を続け、失敗を含むメールの `failed` を加算する。`internal/storage/mail_rules_run.go` の `RunMailRuleNow` は変更結果の有無に応じて変更済みまたは未変更を数え、別途 `failed` を加算するため、失敗数はそれらと重なり得る。`internal/views/mail_rules.go` の `MailRuleRunDoneNotice` は変更数0なら失敗数を確認せず「変更なし」だけを返す。変更数がある場合は未変更数と失敗数を続けて表示するため、同じメールが複数の数に含まれ得る。
 - **翻訳・未確認**：G1376〜G1378は失敗を含む場合に変更の有無や原因を過度に断定しない承認済み訳を維持する。結果内訳の明示と失敗表示は製品側で検討する。Codexの静的確認のみで、実機再現・実表示、全到達条件・影響範囲、最新上流、既存上流Issue／PRとの重複、ChatGPTの独立実装確認は未確認。製品コード・英語原文の変更や上流提出は行っていない。
 
+- EF11補足（v0.30.0）。MailRuleRunDoneNotice の TurnOn 分岐は変更0でも失敗件数を追記するが、done.nothing は移動済み・変更不要と理由を限定するため全件失敗時の案内に注意。通常の手動実行とは分岐が異なる。実機未確認。
+
 ## I18N-104 自動既読タイマーとメールを閉じる操作
 
 - **発見・基準**：P7C-43、v0.28.0。翻訳HEAD 3d0ecdea3f75c0d3d5d9455947600427fe33e4fe。G1603の原文と動作の照合。
@@ -1317,3 +1323,23 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 - v0.30.0、翻訳dba633c1。EF09-G06。internal/mail/kept_content.go の keptContentRetry はサイズ超過エラー、該当行なし、APIの404・410等を除く失敗を一時扱いにする。keepContentRun は一時失敗5回連続で Stopped を立て、応答の有無を直接は判定しない。assets/js/app.js は stopped_detail でサーバー無応答と案内する。応答を伴う失敗も含め、原因を限定しない案内を検討。次回同期に伴う処理と個別の再試行可能時刻も異なる。I18N-030は同期スキップ理由、今回の対象は事前保存の停止判定。
 - 両台帳に同一原因なし。実機・全到達条件・最新上流・上流Issue／PR重複未確認。製品実装・原文は未変更。
+
+## I18N-181 経過期間ルールの定期確認時期と対象範囲
+
+- EF11＋12、v0.30.0、翻訳3a991a48。internal/handler/mail_rule_ages.go と internal/storage/mail_rule_ages.go では同期後に対象アカウントを確認。BeginMailRuleAgeCheck は初回は日時登録のみ、次回は原則24時間以上経過後。処理前に日時を記録するため途中失敗でも即時再試行は保証されない。個別有効化中や転送中の除外もある。rules.age.note_more の全フォルダーには例外があり、共有先は明示指定が必要で下書きは指定時も除外。定刻や残件処理の保証と読める原文の条件補足を検討。I18N-103の失敗件数とは別。
+- 両台帳に同一原因なし。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-182 コピー先の取得エラーとフォルダー不存在の共用表示
+
+- EF11＋12、v0.30.0、翻訳3a991a48。internal/storage/mail_rule_accounts.go の transferNeedless は otherFolder の全エラーでパス有無に応じ copy_folder_gone／copy_chosen_folder_gone を返す。選択不可、非アクティブ、DB読取失敗でも不存在と表示し得る。I18N-068はアーカイブ等の用途検索、067は転送通知集計。ルールのコピー先検索で原因を区別することを検討。
+- 両台帳に同一原因なし。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-183 ユーザー設定の接続先維持とOAuth向け変更案内
+
+- EF11＋12、v0.30.0、翻訳3a991a48。internal/handler/profile_transfer.go は ErrPasswordForNewServer と ErrOAuthServersFixed を同じ AccountsKeptServers に集約し、profile_transfer.templ は接続先変更とパスワード入力を案内。後者では変更不可。標準Gmail・Outlookの replaceProfileAccount は表示名中心の更新であり、当該エラーの通常到達は未確認。到達時の理由別案内を検討。I18N-111の旧JMAP接続先欠落とは別。
+- 両台帳に同一原因なし。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-184 IMAPログイン制限の待機時間と数分の案内
+
+- EF11＋12、v0.30.0、翻訳3a991a48。internal/mail/imap/login_cooldown.go の待機は初回5分から倍増し最大1時間。共用の LoginCooldownMessage は数分と案内する。連続制限時の時間表現を検討。I18N-176のIDLE監視数調整とは別。既訳2件を維持。
+- 両台帳に同一原因なし。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
