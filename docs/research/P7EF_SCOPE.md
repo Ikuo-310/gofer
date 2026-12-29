@@ -535,3 +535,9 @@ EF32。admin_policy_pages.go の動的選択肢と policy/settings.go を照合�
 EF33。IMAPとiCloud、DAV専用、各プロバイダーを区別。許可外の既存接続は拒否、メール保持。上限0は制限なし。ローカルフォルダー・削除中を除外（I18N-231）。OAuthのapp.jsは理由別、server_text.goはDAV固定、種類名と上限件数は別引数。設定画面は実効上限を表示。定期確認は保存間隔と下限の大きい方。メール・カレンダー・連絡先の経路とIMAP IDLEの即時同期を区別。I18N-217は変更の影響人数。設定のhelpとdetailの間は共用処理で空白。
 
 承認66訳逐語一致、辞書63・進捗66のみ。全9039キーの引数出現数、原文・訳文SHA-256各8700件、validate・report・進捗自動テスト合格。reviewed 8656、intentional_english 44、translated 0、untranslated 332、context_needed 7。確定8700/9039、EF1194/1508。Go・製品JSは日本語期待値の静的確認のみ。ビルド・CI・ブラウザー・実機・実リモート通信なし。工程4のDot監査・同期待ち。
+
+### P7EF-32＋33 新工程4 Dot最終独立監査 — PASS（Push前）
+
+Codexの翻訳HEAD 0419705a6cb004a1323fe161e4a7cd147f7ea9c1（親f355343d）、調査HEAD 5de5ce49b120a40ed0b01e58eeb6291bdcb36ea3（親56ac9b20）および報告Blobを確認。初回表とユーザー承認8修正から期待値を独立再構成し66訳逐語一致、辞書63・進捗66のみ、正式サービス名・規格名のGmail/JMAP/Outlook理由付きintentional_english、対象外・メタデータ・固定JSON・用語集・既存研究本文維持。全9,039キー引数出現数、原文・訳文SHA-256各8,700件（計17,400件）、台帳231件索引・見出しID／名称一致・昇順・既存本文維持、正規validate・report・進捗自動テスト、両候補差分チェックPASS。全6 worktree clean、C50保全stash維持。初回維持58/66（87.88%）・13/16（81.25%）、ユーザー指摘8、Codex追加改訳0。
+
+現行用語集fe37b8fcと規範（両AGENTS 6c3f1462、翻訳CONTRIBUTING 77847885、調査CONTRIBUTING 909e957c、JA_WORKFLOW 88a8de8d、JA_TRANSLATION_GUIDELINES 6647c596）および対象実装を直接参照した。I18N-230のtouchSessionにおける更新間隔（利用時に常に即更新とは限らない）と絶対期限、最低パスワード文字数、I18N-231のアカウント上限低下時に上限未満まで削除が必要な条件・ローカルフォルダー等の除外、最短同期間隔の実効値を照合。「日間」と「分間隔」、Goferへのユーザーアカウントと接続先のアカウントの訳し分け、画面文脈に応じて具体化する最終横断レビュー候補を確認。admin.policies.days.one/otherとセキュリティ履歴保存日数の専用ポリシー行の通常表示経路は未特定。レビュー確定8,700/9,039、EF1,194/1,508。実機・全到達条件・最新上流・上流Issue／PR重複未確認。Goテスト・製品JS統合テスト・ビルド・CI・ブラウザー・実機操作未実施。非強制atomic Pushの前後で実リモートを照合する。
