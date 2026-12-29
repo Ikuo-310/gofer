@@ -39621,6 +39621,451 @@
       "status": "reviewed",
       "source_sha256": "61102f51fa149a501ab783e339b3a46b96843d540744a34fc9c5ef4e1b465f89",
       "translation_sha256": "c842dbe42fbaaeee42878fa34b621de06db4e46092b4f704bf6b55cf672a4dc9"
+    },
+    "mcp.consent.allow": {
+      "status": "reviewed",
+      "source_sha256": "e213c161d5cefa520c8dd4155c9569076d9a40406111465136a6f1b207045761",
+      "translation_sha256": "2113d7e34b4bfe7e4b037213cee3031eaaf3f8573374223852b24ee1cab35c84"
+    },
+    "mcp.consent.bad_redirect": {
+      "status": "reviewed",
+      "source_sha256": "96948a3b7d37ef5cea2236c36b071149e317b77e4865b2358c9a5f62caacf997",
+      "translation_sha256": "9a890edac5c64d139f94c71415347eddc80ec4cb9832994c89903e424410a857"
+    },
+    "mcp.consent.cannot_title": {
+      "status": "reviewed",
+      "source_sha256": "c6c4ed266137c6b718dfcbefe99412969bbd091f019e320c5b525e942643a2b1",
+      "translation_sha256": "d06dddc88c8f01cff4b1f7befce423bc6f26232f9f0b6f0206e74626891ec376"
+    },
+    "mcp.consent.deny": {
+      "status": "reviewed",
+      "source_sha256": "05a2d7332eb9d8bf164487c743a2e93c21b16bb2061a93e3ee2ceb508eadb753",
+      "translation_sha256": "11095d97586fe8337dbb33875f7f68a4014a7d3ada9674b9226de4b0985a222d"
+    },
+    "mcp.consent.description": {
+      "status": "reviewed",
+      "source_sha256": "bad26e349f0c0c6c2d79cdcbbbdd5fa844b1535e50f01e886c7ce6e680c76634",
+      "translation_sha256": "b00e5f2642023a7a4867ae1bbe8df100f294a56d2cc5de0b447a74c3a74922de"
+    },
+    "mcp.consent.heading": {
+      "status": "reviewed",
+      "source_sha256": "8e772be0791ab752b10da9a5797dfd216706914d4aea30e17f5d76c22ce31c2a",
+      "translation_sha256": "4fdefe87be7f702029fc0e41dc01254b8253f2edfd4b74c0b0de6b05a80ae0cd"
+    },
+    "mcp.consent.new_app": {
+      "status": "reviewed",
+      "source_sha256": "0df930f18823d4da30c7075ecd4dc133172b3db52ddc461af02945f126c04a9b",
+      "translation_sha256": "3f98fd0841c733fccf1b4aa94dfdd154721ebc14bd074d62142326125a5efa7c"
+    },
+    "mcp.consent.not_signed_in": {
+      "status": "reviewed",
+      "source_sha256": "8bb1e6e5acae176080ff8fb09100708146e720f4c5b9e4c98b869026db1eebca",
+      "translation_sha256": "fc3b6d794578d72233a4dd0cda0cb7d6969ff20cc98de23ac18a02159990e23c"
+    },
+    "mcp.consent.place_label": {
+      "status": "reviewed",
+      "source_sha256": "4205e73e53555071546fda9b46d3ad1d2d231e2eee2e24b78ad6a7cf4e3c956e",
+      "translation_sha256": "42060ce6fe3318d79708b8b32f233b731c4d345f9369ed19b28e16b33c1f9855"
+    },
+    "mcp.consent.revoke_hint": {
+      "status": "reviewed",
+      "source_sha256": "1841416961af0a7133cc9800359b32f5052a669bfdcb73f1792f05cedaea1b0c",
+      "translation_sha256": "272ecd1d1a54e9be62f4b72169886303997e4fe8348e81f755721ce8436e742d"
+    },
+    "mcp.consent.scopes": {
+      "status": "reviewed",
+      "source_sha256": "8fc1d46931e22a92470dd017fd42b34f049c9917c19803a687b698605b5841f0",
+      "translation_sha256": "20e2c17e15fc50e1162f55aeed1d08cebbf8e60bdf0848ac3227df294f0c903e"
+    },
+    "mcp.consent.title": {
+      "status": "reviewed",
+      "source_sha256": "f289bb481c4382c233b8cced5a43ecbe8ff5fb04f26e23933b1d579d460869de",
+      "translation_sha256": "eb2f709cbe3e0d0ec6f1d6fc5d02eb02acfe1631b9644d2d6323c41e5136f620"
+    },
+    "mcp.consent.unknown_client": {
+      "status": "reviewed",
+      "source_sha256": "629280ed98d51ff73dabf2182a76e76d8412e8c33d96e20574fa4021d4e5e743",
+      "translation_sha256": "d8253fa0d3b8791bab6e990b2e3c06a723f7198a7f616b48f72bea33441836da"
+    },
+    "mcp.consent.verify_note": {
+      "status": "reviewed",
+      "source_sha256": "d0d36c25d490d85d416dd845d5ff3b09113a24013b5699caf9faa8b4b88712cb",
+      "translation_sha256": "0260f8e6cac7af870cff99627e0b158099d4c51e6db6ec80e13e027bcc112325"
+    },
+    "settings.mcp.mailbox_own": {
+      "status": "reviewed",
+      "source_sha256": "82db726cc425fd09b3ee533ecdda8c23afff1a0b7c4662dd2ecbb6c4f6c77480",
+      "translation_sha256": "c06fae2375cb9cecd09381d5d374f7313ef86bedd6cef10c91ab7033864ebad4"
+    },
+    "settings.mcp.mailbox_removed": {
+      "status": "reviewed",
+      "source_sha256": "031e44ee7e03ac7be9d9a6779aaba191ebc3953b65d65fc67fd08ba7e342056c",
+      "translation_sha256": "286a28550e4867433ee3c10717c40f3baf7805ec15fb4d5aab70fdf1112b4ce5"
+    },
+    "settings.mcp.mailbox_required": {
+      "status": "reviewed",
+      "source_sha256": "4df144e37fae9bb62618c55d853cad3c71e2f88515cc5a749cc86346e295bafe",
+      "translation_sha256": "ab27b64773ca8a16abf717c750b3ca1065bd542850d68dd4e8e9329a4231690d"
+    },
+    "settings.mcp.mailbox_shared": {
+      "status": "reviewed",
+      "source_sha256": "676c98e38d63d0cc4868de6803b5f724daa66fd3ed06f641a746ca92698556fd",
+      "translation_sha256": "4cedb8cec7ef21a4055b0f8c39a640199c992f23002a90ca75aaa19316bf1533"
+    },
+    "settings.mcp.mailboxes": {
+      "status": "reviewed",
+      "source_sha256": "b23105d5c31bb25af64e1d4cfa4d7719fe27168203488eaaf8509b5c97b92b1b",
+      "translation_sha256": "94ab7dfefebff37ddad90188abf6675770625aa65e1f488265055a1a0031c225"
+    },
+    "settings.mcp.mailboxes_all": {
+      "status": "reviewed",
+      "source_sha256": "3a7249f5f5ec089718f4ff6a3a1479f6a8c178d1d3ff5b8886119c69e579c7b3",
+      "translation_sha256": "352a122dbcb7e0d5a034483572730aeec1c7deb6d8553e404b3cbab36995f648"
+    },
+    "settings.mcp.mailboxes_all_description": {
+      "status": "reviewed",
+      "source_sha256": "4d3045076ad68ce60cbf3bc0a6f5bbfabfca9919740cb770db3972426b653522",
+      "translation_sha256": "5891a74f6d68820ecf76bcc4ccbe2e2685ba265a662e187a66f351d34569e798"
+    },
+    "settings.mcp.scope.accounts.manage": {
+      "status": "reviewed",
+      "source_sha256": "daeaf38abf62835106bf48ba7be2445217691c7445098f85b4d5c1e1168b57cf",
+      "translation_sha256": "86e9d3717e0c035785b63e5c8e5a9b11b925c38f3d3e2d138496b6fdde0e9db3"
+    },
+    "settings.mcp.scope.accounts.manage.description": {
+      "status": "reviewed",
+      "source_sha256": "934a78a46f6cce276bd6c52ae8f2e2e89ef174cb82d806ac0a207ba363b2b3c9",
+      "translation_sha256": "7f34c12d2d74897a5789705edc7846b27eec0408e0302d4f100cc7af9337d046"
+    },
+    "settings.mcp.scope.mail.organize": {
+      "status": "reviewed",
+      "source_sha256": "6ec223ed27da14a7ea2c956d1b3cca8beeb8b0a75305a926a1143fbe6bca0e47",
+      "translation_sha256": "43652e33b93cbcd8ff767bce9eb4469885a3c3c1d46700eaab7efeec89abf8fb"
+    },
+    "settings.mcp.scope.mail.organize.description": {
+      "status": "reviewed",
+      "source_sha256": "e4d0fa8323372288b07b6a5c026489a86cf250d80c0dbcb1325151513b8ebfce",
+      "translation_sha256": "7b31601630c029aaefa9645da8f00d8c57c0550d6bec420c092ff72ac1debed9"
+    },
+    "settings.mcp.scope.mail.read": {
+      "status": "reviewed",
+      "source_sha256": "13fe41772f623373bb8644891dc6c90f4a43b8b23891e2ed04685f9fd69918a4",
+      "translation_sha256": "4e49457f2338ac4c1aa2174fb4f55a423c4c656f7b744ae8d1795c8e36f5016f"
+    },
+    "settings.mcp.scope.mail.read.description": {
+      "status": "reviewed",
+      "source_sha256": "22ece5e792758ad6c96897f9c25da07361a4ac279f7dce23e16c4dc3a012b04b",
+      "translation_sha256": "36869669f1a5002e315922d7dfc6cca5c4d5face735371494de1eca0962dc60b"
+    },
+    "settings.mcp.scope.mail.send": {
+      "status": "reviewed",
+      "source_sha256": "41eea4baefa84df26215bfeb4ac275e70a598acc97a72d6950543720045b12d5",
+      "translation_sha256": "3fb6a4064ab27b4a12d48f000cffbe2114ac8fcb780f004b7cd6060565efd94e"
+    },
+    "settings.mcp.scope.mail.send.description": {
+      "status": "reviewed",
+      "source_sha256": "d0ce4fdb01687bda43becbae214a72a72b56b37fee44261b148ce3734c1a097e",
+      "translation_sha256": "ad54020336c66b11672e1b67e4c013285aaaa34feb83cab95fa1d8b885997a25"
+    },
+    "settings.mcp.scope.settings.manage": {
+      "status": "reviewed",
+      "source_sha256": "38468512f69fca78689711edd63fc25ad8762306928b588c17eb097ac550d204",
+      "translation_sha256": "d2200f500fc4e3ff44492ffd9e97481358ffabe0eb1bead287883c96b89adf27"
+    },
+    "settings.mcp.scope.settings.manage.description": {
+      "status": "reviewed",
+      "source_sha256": "0a9410690283706f58f4f4e177c1f1e91a92d2a2fc2ae5641c1c5608b2d069ae",
+      "translation_sha256": "198c74f1246c706b1beda83077868389f681e1ea76b7c07edf834aeb42daad42"
+    },
+    "settings.mcp.scope_required": {
+      "status": "reviewed",
+      "source_sha256": "8aeef081696295b9ab788cc20788589c7cd35d633d7f6d8c158e57e423be8f91",
+      "translation_sha256": "884a1cf43030360ebe4a549b520be0c2cf806b12c21b0d8b2526f24b1c178a4c"
+    },
+    "settings.mcp.scopes": {
+      "status": "reviewed",
+      "source_sha256": "e4d4e49f164b7c706db87effa7b57e47fa27e5a8cb028b35dbf810dc81efd00d",
+      "translation_sha256": "20e2c17e15fc50e1162f55aeed1d08cebbf8e60bdf0848ac3227df294f0c903e"
+    },
+    "settings.mcp.not_allowed": {
+      "status": "reviewed",
+      "source_sha256": "5f3b8f09928f619eb475ad84d65e8ca37d96941a3b970ee2fddef8ed896608e6",
+      "translation_sha256": "5fe5d78444f7c33ea4bff0d76056ccc08d1df7433b4006cd3b191edab6be53cc"
+    },
+    "settings.mcp.scope.calendar.read": {
+      "status": "reviewed",
+      "source_sha256": "8bfae9d469a519ebf0536a4ddcbf3f3493d0f74241e91c5437ebe63089a482e4",
+      "translation_sha256": "cf4f5af727d36b76ffa870c77890b736ac728791205c3913ec0aab3e3b6352ee"
+    },
+    "settings.mcp.scope.calendar.read.description": {
+      "status": "reviewed",
+      "source_sha256": "f5c6a90c2172589f6c7a8dffcf3c62c1d0e54c0cd73ca1e7d1319a42c06e3b7e",
+      "translation_sha256": "4da665ecbd90b8290cb488bd6e4d4ed32eeda7685ab6f6d0130be60bb18b1bad"
+    },
+    "settings.mcp.scope.calendar.manage": {
+      "status": "reviewed",
+      "source_sha256": "64c9ffffbd1f2b183ef7fa4581c79752d332c1b542230aabf37f1404976c056c",
+      "translation_sha256": "dad8304b17f5a0af9ed0d2b19a3cea2650557ab84c663276735dab7d551c1036"
+    },
+    "settings.mcp.scope.calendar.manage.description": {
+      "status": "reviewed",
+      "source_sha256": "5fa53498750108d0ad408fd7e02cf1ddd912532e7c7e2e065576d072bcfe77c7",
+      "translation_sha256": "1d8f181f0f53122190b3166463e9801329bec695f5b12dcfa9f5a2ed9b6fbb85"
+    },
+    "settings.mcp.scope.contacts.read": {
+      "status": "reviewed",
+      "source_sha256": "d7d454715f36b13e2736ef3427b7a2f3dfe99899d7be4f65202ae1f4ed394199",
+      "translation_sha256": "62d498ab9ef4a48512f3ebd3180246513fc8b6ef830c2dad45fd3794cafbf7b7"
+    },
+    "settings.mcp.scope.contacts.read.description": {
+      "status": "reviewed",
+      "source_sha256": "8a029c6270e9f4cfb0d2c1dd2035e2f07090f9bb50a3201c1a8fa6be5404bf4b",
+      "translation_sha256": "673b086a3ec4be4554ed02b798008c25fe630e9948f2a4139051b152766a0175"
+    },
+    "settings.mcp.scope.contacts.manage": {
+      "status": "reviewed",
+      "source_sha256": "2d2203b66bfbfa07432fdaebec9b4b2577f7de2a56d4ea65d5a6dd5476a20818",
+      "translation_sha256": "110d3b48e4d0848616b0ec3b9546fb8abe4088e1cdc10b5f36d0913128f89d2d"
+    },
+    "settings.mcp.scope.contacts.manage.description": {
+      "status": "reviewed",
+      "source_sha256": "e06cd929f62d27cbf7440d9cc8258c8c9084a198dc27423af15429351847aa02",
+      "translation_sha256": "8e0fd77cab4127029a5bcff220a684ab30983008384c6bce392196a5f4485fa0"
+    },
+    "mcp.consent.bad_request": {
+      "status": "reviewed",
+      "source_sha256": "5add5707d8a319a016be1cf864136c2c02c60a456b2943e14d93fabbda30002f",
+      "translation_sha256": "022cb5e66d98791ca12fb17063a4a45a26c48a4aa43794662417a344806a99f9"
+    },
+    "mcp.consent.not_allowed": {
+      "status": "reviewed",
+      "source_sha256": "703eb9df662a99a56ae296fcaa57b9af11dcdf7d65725c2826e475ac1e70a879",
+      "translation_sha256": "be9d2b23c007b172939fb0ab2dbb89466c061738862188ca9a9ab0316c6303c0"
+    },
+    "mcp.consent.place_app": {
+      "status": "reviewed",
+      "source_sha256": "afe539f0efac27fc52eefdcc0edb2f52f68ea0ed0cabeb19731aa03f0a9a6e09",
+      "translation_sha256": "52314266a623c0ecc9a58cea82fedcd641789e77f57794cdbaf96721c0b9f069"
+    },
+    "mcp.consent.accounts_note": {
+      "status": "reviewed",
+      "source_sha256": "7a28521ee5a3bf34774c8808fcf1b9465061f790109937b30e265865a69b8fc6",
+      "translation_sha256": "9c7f02552207df21442a76d1a83348c2529ac9a71f48b17ef7ef55a7b628acf0"
+    },
+    "settings.mcp.allowed_on": {
+      "status": "reviewed",
+      "source_sha256": "ef77ff9d87eb8db58c44c7678f81cb30e6bd865acc908721c17c346b48669b85",
+      "translation_sha256": "9a5a63c7f5e1e72a0bb157e4ed13ac7412a9f966f8faf9a7e4e6594569f899dd"
+    },
+    "settings.mcp.apps": {
+      "status": "reviewed",
+      "source_sha256": "c023d120dd17bd620b5eec0f3e322f28243ca9b144ff678d38d0f6056a9d028e",
+      "translation_sha256": "3358f71e81feec1e1cebdd11af07911f5fbf7ae3dc268c6e25fdf349a7aedb30"
+    },
+    "settings.mcp.apps_description": {
+      "status": "reviewed",
+      "source_sha256": "891fca0f702a620c3102f36af412aabfb3ca7f9b7c66d06c87f50fac11382b57",
+      "translation_sha256": "a17fe4caf5ce98ab493947fd73c0b85ddfc3faf3a74125691020761d26626095"
+    },
+    "settings.mcp.copy_endpoint": {
+      "status": "reviewed",
+      "source_sha256": "8af863209413ce82217cd73422dea52c7285ad2cd4a44068542d89ccef7412e9",
+      "translation_sha256": "76cd0c0c39ee623cf89b1346db17568cf0983090f4d6e7900cc19219a624fc70"
+    },
+    "settings.mcp.create": {
+      "status": "reviewed",
+      "source_sha256": "97f90edd337b9b236dde491f2ee5f6ac36d33929ca13b6c938903cedf4524aed",
+      "translation_sha256": "99089955b25500c9b71bb0f043519b8d56730f16382d613edbd5b5d92b11c5aa"
+    },
+    "settings.mcp.create_detail": {
+      "status": "reviewed",
+      "source_sha256": "ae7f0008c9741c7c8e1b13a78a38f8330d9aa4c4b280862555a8ad6908d978f2",
+      "translation_sha256": "4ae953f7406d29562b349d1f8ae586cdbea55b7d7e852de38188ff82d437e715"
+    },
+    "settings.mcp.create_failed": {
+      "status": "reviewed",
+      "source_sha256": "57d81ef333d40a7689e5a256f58ef51973ab0e817639c76383c3fc961029b091",
+      "translation_sha256": "0d1f4f4a1bbce6054d0e2defd1dd2fcf5dedc90758c6b637944d462a7429fbc0"
+    },
+    "settings.mcp.created": {
+      "status": "reviewed",
+      "source_sha256": "76ea75f3f22de33acba4059bd0632c5a664c68b596010d49478399fdaf12c7c9",
+      "translation_sha256": "ba6eb862a2e29d0578c116a3ada0fc70a2fb58886024c1714ed10bc2847cd525"
+    },
+    "settings.mcp.created_note": {
+      "status": "reviewed",
+      "source_sha256": "5d4b70f4cb6be7d1f4d0918ea91c1c653b3c2d3c87a858d330dfa3915ed70276",
+      "translation_sha256": "d8a6f6bec59c31a51aa01c2487120576975d10c74facbfc8d1eaff2882f66ab8"
+    },
+    "settings.mcp.description": {
+      "status": "reviewed",
+      "source_sha256": "880c99fa59b979fe535ca7143223673131a96394e823fe1853482e39d7881c46",
+      "translation_sha256": "409cf0a8031a76d8b20b325ed814a9ce1cdfb87166b1fa94ab2c900bf87c8a5d"
+    },
+    "settings.mcp.endpoint": {
+      "status": "reviewed",
+      "source_sha256": "8be89710b2f1d0c515eaff86dd4f049ec2447de5bfdb07d02d9720ff7fe017e1",
+      "translation_sha256": "b644256b8e5bed92aff328a03bfa595d72ef3bc21792689861b15dafa07c18a9"
+    },
+    "settings.mcp.endpoint_description_oauth": {
+      "status": "reviewed",
+      "source_sha256": "12139323c6f0fd852ae34b306ad1d1920d6d20bbc34717fc80f3b97b504d01ba",
+      "translation_sha256": "1566ef52c5507ae0fe05e63a2f9fc5c82bda5439f50fa8a230f90a1ce11b94c3"
+    },
+    "settings.mcp.expired": {
+      "status": "reviewed",
+      "source_sha256": "fa64ea1e82e1206f828ab2a02917c7e92accb98e3b95881a1b4ad52b914b66e3",
+      "translation_sha256": "eb14c73551b33db0b6ed703c740db27cf243e23477e1a14d3ab8c38874e6618f"
+    },
+    "settings.mcp.expires_on": {
+      "status": "reviewed",
+      "source_sha256": "60c4f38a0460f47d597ba9d2ae8c141b9a6bee73af21ad7e2007d3031ed652b0",
+      "translation_sha256": "61b58159218fbdd096ada12466d30a907896abfb3eb9977cf3d2fcdef769668c"
+    },
+    "settings.mcp.last_used": {
+      "status": "reviewed",
+      "source_sha256": "d64d04eb66ad381afdaa26c84ce772cc450659d799db80d8537045d3091da843",
+      "translation_sha256": "f3d27d2513978a0219af70e4b3b2f86168adb431ac58cf78a703b118847798fc"
+    },
+    "settings.mcp.load_failed": {
+      "status": "reviewed",
+      "source_sha256": "760cc1a83445682d99f564a61696bf6dbf4b6243f01c9a31ffc2398197dc6eb8",
+      "translation_sha256": "0487b9e5100fc9b1b4686aa778651ec9473cb7b2f55414ab8a00586a1192764f"
+    },
+    "settings.mcp.loading": {
+      "status": "reviewed",
+      "source_sha256": "ba3bbbe10d8bef66441c88536ce7b8e724e2829b59a3da658654f4961cd61ae5",
+      "translation_sha256": "6dc96d99ab72b3b3dfee70333b25b3609086fe7f0dbb3e96cd4be1582b9e11f5"
+    },
+    "settings.mcp.name_required": {
+      "status": "reviewed",
+      "source_sha256": "4f2da420ec3b7390b24ede83a4847e2a8555c177040d9dbdad6ee746eb757362",
+      "translation_sha256": "62be84e95d49e0b189389f6c417a688dc39c57dd3a912bffd6195f97654bbbab"
+    },
+    "settings.mcp.name_too_long": {
+      "status": "reviewed",
+      "source_sha256": "183c484a76964d850485b6c80686ce5b66abb4e14902024fc651809ff695bf7e",
+      "translation_sha256": "8cb58350af0b1ed4bb1bcc21f3b5ebeec4b1e6f464ac38da49ecd35037ed30a3"
+    },
+    "settings.mcp.never_used": {
+      "status": "reviewed",
+      "source_sha256": "dd57c2813b0bcaeb4aa150b3c2750fc1a9b227f4ad6aa48365608d70f4db17b7",
+      "translation_sha256": "fa73ed85e86a3ca991eb8a67d8c81f71b45fe83fcd2236ecc4416ffbfe918c36"
+    },
+    "settings.mcp.no_apps": {
+      "status": "reviewed",
+      "source_sha256": "f748a85583c7ca4323792c737447f8fa209f2579f69f130e998c034b114c125f",
+      "translation_sha256": "1bdf3e2f5b5e84b68aa0e231eff4de6850418fc93ab4d6df173bb4433365d4ac"
+    },
+    "settings.mcp.no_tokens": {
+      "status": "reviewed",
+      "source_sha256": "65f8d97acad472fd3831e8ca5f06835c5a876b9d1e437809c671c7682d637b96",
+      "translation_sha256": "9c3e97cd6c8172785b0e4c96ab06a707424a3dd86c7b79011d5ac871f0cc38bd"
+    },
+    "settings.mcp.revoke": {
+      "status": "reviewed",
+      "source_sha256": "87e6d00bbf53ec5ae251de23ace84d5cf01c69deae04cfff08a5fe353a9853bb",
+      "translation_sha256": "7c6a6d4cefd224d9b581beddd1c8fc4d6d4ff7b490feef3beb22a194a8525d97"
+    },
+    "settings.mcp.revoke_app_detail": {
+      "status": "reviewed",
+      "source_sha256": "41bacc6056d48e3fb6c64d47669de0190928f99327ca114c39053562f92e00f6",
+      "translation_sha256": "30873bb1c15862f8dd6b258fc972d4b6cc21e98bd015d84ca9b03c45fde927a3"
+    },
+    "settings.mcp.revoke_failed": {
+      "status": "reviewed",
+      "source_sha256": "55b90e3fb6ef4a4a0e0ea1a58e3a45039f5efcb6e6266f6fabf7554f374aa948",
+      "translation_sha256": "7eaf43192c781a2a53c1c7e6c8a3635026b778a06227dfd8720fe912adcabdf8"
+    },
+    "settings.mcp.revoke_label": {
+      "status": "reviewed",
+      "source_sha256": "94939ee44b2839d2eebe1a2e9cf5f712bc35e28a31231cdf1a3e104aa8c10963",
+      "translation_sha256": "b712edbbc4ababc68978de43f6eb99ca51cdb63fa4d5403be94bbe3d4916e580"
+    },
+    "settings.mcp.revoke_token_detail": {
+      "status": "reviewed",
+      "source_sha256": "98fe3c58a9b8bb6b047d320d81f21301fbba09df88fe0a301985a6f8e72acf2e",
+      "translation_sha256": "17a3e3cd74146b9eb5e2bf8cc5ac1c15760bae7af6cf6f058215862bf1a87096"
+    },
+    "settings.mcp.revoke_token_title": {
+      "status": "reviewed",
+      "source_sha256": "f0e141baafa2c502337fe96a2ef3446ad75d73e68cf2fb5bd38971fbfbec7862",
+      "translation_sha256": "63a677e7d4d81cab22773abbb76ac8343774214c781f8761143eccf07d7abb8c"
+    },
+    "settings.mcp.revoked": {
+      "status": "reviewed",
+      "source_sha256": "4bb47f186df233e48b09d241ee4defb821add0c35ac8311469fe1522c6813dd5",
+      "translation_sha256": "1e8d201304a5f74b04ece458c29f59d482fb9e7508ad93520cb64ecd4eacdf09"
+    },
+    "settings.mcp.sign_out": {
+      "status": "reviewed",
+      "source_sha256": "48f0d3d397d49f135f116d947a805b49f084f637154a8e9913e7233a11dc16a0",
+      "translation_sha256": "7c23a49225382d4adb4ac3e365842732409679822c2ae73802ae7ee2c44be795"
+    },
+    "settings.mcp.sign_out_failed": {
+      "status": "reviewed",
+      "source_sha256": "358850e4c4bd20c09d27bb5a70932f83a5b887833efa67ee67d5597086c9369c",
+      "translation_sha256": "84355fbdb234c2d412659f4f4353030950439cbf508d178013893cc336fd1946"
+    },
+    "settings.mcp.sign_out_label": {
+      "status": "reviewed",
+      "source_sha256": "16f81fc2a85f18b2b1bef99036688ac67351fc96aa82b345e5441ab5b761c02c",
+      "translation_sha256": "87ccbc74a4469740a3337d3c8a9e922c3dbde5d894eeb2392cafa1849d368194"
+    },
+    "settings.mcp.sign_out_title": {
+      "status": "reviewed",
+      "source_sha256": "8111ea20297a8f064db68cac3c81c6ea209c1854fecda6208417124cfdae68d6",
+      "translation_sha256": "7d7ce7bd2590d3881816c82c5eed63581f770d8f5295758ac0a9cce82bfe3f78"
+    },
+    "settings.mcp.title": {
+      "status": "reviewed",
+      "source_sha256": "c128ffaf9a645ac135b92abd3f9acf9ba7469570d6ae54b446079ca75dd1966b",
+      "translation_sha256": "9d0038e75a39b339d33db028399c89952c3ee5994ef8af74ac47c3ca8f0a6805"
+    },
+    "settings.mcp.token_name": {
+      "status": "reviewed",
+      "source_sha256": "dcd1d5223f73b3a965c07e3ff5dbee3eedcfedb806686a05b9b3868a2c3d6d50",
+      "translation_sha256": "7ec26292414bccefa35290004928d8cf8f5e19d2bfb8b0c0322ee9e8b2854349"
+    },
+    "settings.mcp.token_name_placeholder": {
+      "status": "reviewed",
+      "source_sha256": "e1d05ffc4928a675b7d9f4fde0229be5c9803b10f0d0ae961f08ca092fc6e21e",
+      "translation_sha256": "4815b26e1419cd079c0f8548956dcfd9c4cdf17e46c29c64747df5c1dc8db12d"
+    },
+    "settings.mcp.tokens": {
+      "status": "reviewed",
+      "source_sha256": "a039dfb9628b53ddaebcfe8ef0793e3fdf19867601295f00d192acef59050869",
+      "translation_sha256": "e829e44ffb65154eb7206db046700173122970e188d3018e1faa8047deec2e9d"
+    },
+    "settings.mcp.tokens_description": {
+      "status": "reviewed",
+      "source_sha256": "da2b6395e656889c30621e8002064b10d2d963e5576c487184660e0f8547445c",
+      "translation_sha256": "44481f5c17dafb15c1ef77bf6a579fb6e3c3f03b74ae67717de4a260a183d5ba"
+    },
+    "settings.mcp.verify_description": {
+      "status": "reviewed",
+      "source_sha256": "5ca1c90ac479c39245892df9870405aeb3bb399a7b3e04c930219a35230acca4",
+      "translation_sha256": "b0e11394649663336f33664bd77eeba5aaba3fa4480aa0fc6139cf1820946472"
+    },
+    "settings.mcp.verify_title": {
+      "status": "reviewed",
+      "source_sha256": "d7d105e5977d057d362dd26f62aef279218f11e5405d1d1f21a72b62010095eb",
+      "translation_sha256": "0f3bf763cc426d2b658f71815de64627573424b9df3c5a341e6a9b63702b7e6a"
+    },
+    "admin.policy.setting.ai_access": {
+      "status": "reviewed",
+      "source_sha256": "fdc6a595ad9adaafaee7b0cc86f03eeba7da57e1b0306bf48a9cb2686d3154f5",
+      "translation_sha256": "1b60d952580b0b0ee576dc3aece58157b72b820f8f320369a1dee3de6cac8501"
+    },
+    "admin.policy.setting.ai_access.detail": {
+      "status": "reviewed",
+      "source_sha256": "0821211352f7e2eaafd1e8052066ba7ebeff7d224dc82c77ac15137ce43faaeb",
+      "translation_sha256": "6a07493ab088cb780954ff67532a323a25e9f7ae79bfa3b2130b62b9b0a967b5"
+    },
+    "admin.policy.setting.ai_access.help": {
+      "status": "reviewed",
+      "source_sha256": "9122604fed21c3c32867622f7033a597d26b807bd7708bd1fc53cd5238522c35",
+      "translation_sha256": "06ec2ae89adee26e906ed6f791b620e8f08edf5ebaef5e60f1c9046fc251b174"
     }
   }
 }

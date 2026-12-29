@@ -192,6 +192,10 @@
 | I18N-182 | コピー先の取得エラーとフォルダー不存在の共用表示 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
 | I18N-183 | ユーザー設定の接続先維持とOAuth向け変更案内 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
 | I18N-184 | IMAPログイン制限の待機時間と数分の案内 | 静的確認、実機・最新上流・上流Issue／PR重複未確認 |
+| I18N-185 | MCPトークン名の文字数制限とUTF-8バイト数の差 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-186 | MCPアクセス失効成功後の表示更新失敗と操作失敗の共用 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-187 | MCP OAuth許可画面のポリシー確認失敗と管理者による禁止の共用 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-188 | MCPメールボックス選択肢取得失敗と未選択・利用不能の共用 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -1343,3 +1347,23 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 - EF11＋12、v0.30.0、翻訳3a991a48。internal/mail/imap/login_cooldown.go の待機は初回5分から倍増し最大1時間。共用の LoginCooldownMessage は数分と案内する。連続制限時の時間表現を検討。I18N-176のIDLE監視数調整とは別。既訳2件を維持。
 - 両台帳に同一原因なし。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-185 MCPトークン名の文字数制限とUTF-8バイト数の差
+
+- v0.30.0、翻訳090f738c。EF14-G04-02。internal/views/settings_mcp.templ は名前入力に maxlength=80 を設定し、internal/handler/mcp_settings.go の handleCreateMCPToken は空白除去後の len(name)>80 を判定する。HTML側の入力長とUTF-8バイト数は一致せず、日本語等のマルチバイト文字は80文字未満でも拒否される。たとえば3バイト文字27字は81バイト。上限単位を揃えるか明示することを検討。既存の参加者表示名長の制限とは別機能。
+- Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。
+
+## I18N-186 MCPアクセス失効成功後の表示更新失敗と操作失敗の共用
+
+- v0.30.0、翻訳090f738c。EF14-G05-03・G06-01。internal/handler/mcp_settings.go の handleRevokeMCPGrant と handleRevokeMCPToken は RevokeOAuthGrant／RevokeMCPToken 後に mcpSettingsData を取得し、処理エラーまたは取得エラーでそれぞれ settings.mcp.sign_out_failed／revoke_failed を表示する。失効成功後でも一覧取得に失敗すると操作失敗と案内され得る。操作結果と表示更新失敗を分けることを検討。I18N-158の認証バージョン失効とは別経路。
+- Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。
+
+## I18N-187 MCP OAuth許可画面のポリシー確認失敗と管理者による禁止の共用
+
+- v0.30.0、翻訳090f738c。EF13-G07-02。internal/handler/mcp_oauth.go は mcpAllowed がエラーまたはfalseのいずれでも mcp.consent.not_allowed を表示する。管理者設定による禁止と設定の確認エラーを区別しない。アクセスを拒否する安全側の動作は維持し、原因を断定しない案内または原因別表示を検討。I18N-158の認証バージョン更新とは別。
+- Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。
+
+## I18N-188 MCPメールボックス選択肢取得失敗と未選択・利用不能の共用
+
+- v0.30.0、翻訳090f738c。EF13-G02-02・03。internal/handler/mcp_mailboxes.go の mcpChosenMailboxes は全指定以外で候補取得エラーも返す。mcp_oauth.go／mcp_settings.go は同エラーを settings.mcp.mailbox_required として表示する。mcpMailboxLabels は候補取得エラーを無視して保存済みキーを mailbox_removed と表示し得る。未選択・削除や共有解除・一時的な取得失敗を区別することを検討。既存台帳のメールボックス一般の取得・不存在とはMCP固有の経路が異なる。
+- Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。
