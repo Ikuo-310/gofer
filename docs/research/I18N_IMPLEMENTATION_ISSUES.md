@@ -237,6 +237,8 @@
 | I18N-227 | サインイン方法の変更確認と招待受諾前のユーザー | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-228 | 2段階認証の確認画面と既存認証要件の強化 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-229 | 2段階認証変更時のプレビュー件数とセッション無効化の期限条件 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-230 | 無操作期限の短縮と次回利用時の更新間隔 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-231 | アカウント上限引き下げ後に追加に必要な削除件数 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -1622,3 +1624,13 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 - v0.30.0、翻訳380689e3。EF31-G06-14〜17。internal/auth/admin_policy_two_factor.go の previewTwoFactor は revoked_at IS NULL に加え idle_expires_at と absolute_expires_at が now より後のセッションに限定して件数を算出する。一方 guardTwoFactor の無効化SQLは revoked_at IS NULL と認証状態を条件にするが同じ期限条件はなく、期限切れ行も更新・監査件数へ計上し得る。I18N-157のユーザー無効化経路とは別。表示件数と更新・監査件数の条件を揃える候補。
 - Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-230 無操作期限の短縮と次回利用時の更新間隔
+
+- v0.30.0、翻訳f355343d。EF32。admin.policy.setting.session_idle_timeout.detail の英語は次回利用時と説明。auth/session_repository.go の touchSession は5分と（無操作期限−最終利用日時）の10分の1の短い方が経過するまで書き込みを省く。次回の期限更新時と明示する候補。履歴削除の166、2段階認証変更時の229とは別。
+- 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-231 アカウント上限引き下げ後に追加に必要な削除件数
+
+- v0.30.0、翻訳f355343d。EF33-G08-04。settings.accounts.limit_reached の英語は1件削除を案内。handler/mail_allowlist.go の accountAdding と config/mail_allowlist.go の checkAccountLimit はローカルフォルダー・削除中を除外し、上限以上で追加を制限。5件から上限3件に変更した場合は2件以下まで減らす必要がある。上限未満という条件を示す候補。
+- 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認。
