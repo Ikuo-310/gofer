@@ -232,6 +232,11 @@
 | I18N-222 | 提供ポリシーなしの表示と所有者のない接続 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-223 | 個人プロキシの全保存件数と禁止の影響範囲 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-224 | 既定プロキシの名前取得失敗と解除通知の混同 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-225 | ポリシー共用リストの空状態説明とセキュリティ例外 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-226 | ポリシーの2段階認証説明とパスキー単独許可 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-227 | サインイン方法の変更確認と招待受諾前のユーザー | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-228 | 2段階認証の確認画面と既存認証要件の強化 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-229 | 2段階認証変更時のプレビュー件数とセッション無効化の期限条件 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -1592,3 +1597,28 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 - v0.30.0、翻訳4f727133。EF29。handler/admin_policy_lists.go は ProxyListDefault 成功後、空IDのほか一覧取得失敗・該当なしでも outboundProxyName が空となり no_default_saved を表示し得る。解除は入力IDで区別し、名前不明時は一般の保存通知を使う。I18N-043の再接続結果とは別。
 - 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-225 ポリシー共用リストの空状態説明とセキュリティ例外
+
+- v0.30.0、翻訳380689e3。EF30-G03-03。internal/views/admin_policy_lists.templ の adminPolicyListDialog は名前付きポリシーの設定済みリストすべてに admin.policies.list.set_detail を表示する。internal/policy/server_exceptions.go は空の例外リストでは通常の制限を超える許可なし、internal/handler/admin_policy_lists.go のプロキシ分岐も別処理。空で制限なしという英語説明はドメイン・サーバー等の許可リストに限定すべき（Gmail/Outlookの許可指定は別途考慮）。I18N-133・221の適用経路／プロキシ選択と異なり共用説明の範囲。承認訳では許可リストによる制限に限定。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-226 ポリシーの2段階認証説明とパスキー単独許可
+
+- v0.30.0、翻訳380689e3。EF31-G02-03。internal/handler/admin_policy_pages.go の adminPolicyChoices は必須時に認証アプリが常に必要な選択肢とパスキーのみでも可の選択肢を提供する。internal/auth/assurance_policy.go の PasskeyCountsAsSecondFactor は実効方針・個別設定等に従う。admin.policy.setting.mfa_required.help は認証アプリが必要なユーザーと説明するが、パスキーで要件を満たす場合もある。I18N-109・162の個別設定・実効要件とは別の設定項目説明。承認訳では2段階認証の必須化とした。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-227 サインイン方法の変更確認と招待受諾前のユーザー
+
+- v0.30.0、翻訳380689e3。EF31-G05-02・G06-03。internal/auth/admin_policy_sign_in_methods.go の signInMethodPeople は active と pending を抽出。usableSignInMethods は pending についてパスワード・Googleを招待受諾時に設定可能な方法に含め、提供中の方法との積を取る。guardSignInMethods は失う方法・セッション・残る手段から影響人数・サインイン不可人数を算出。既存テスト TestTakingAWayToSignInAsksFirstAndCanSignPeopleOut は招待待ちを含む影響3人、サインイン不可2人、セッション2件を期待。原文は使用中・設定済みと断定する。承認訳は利用可能な方法の制限とした。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-228 2段階認証の確認画面と既存認証要件の強化
+
+- v0.30.0、翻訳380689e3。EF31-G06-11〜17。internal/auth/admin_policy_two_factor.go の guardTwoFactor は新規必須化だけでなくパスキーのみで充足できなくなる場合も newly に含める。twoFactorGroup.weakSessions はパスキー許可時には多要素・フィッシング耐性の認証状態を除外し、認証アプリ必須時とは異なる。internal/views/admin_two_factor_confirm.templ のタイトル・説明・件数は新規必須化や認証アプリ不使用を前提とする。I18N-191は管理API確認応答で、今回の管理画面は別表示経路。承認訳は認証要件の強化と要件未充足を明記。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-229 2段階認証変更時のプレビュー件数とセッション無効化の期限条件
+
+- v0.30.0、翻訳380689e3。EF31-G06-14〜17。internal/auth/admin_policy_two_factor.go の previewTwoFactor は revoked_at IS NULL に加え idle_expires_at と absolute_expires_at が now より後のセッションに限定して件数を算出する。一方 guardTwoFactor の無効化SQLは revoked_at IS NULL と認証状態を条件にするが同じ期限条件はなく、期限切れ行も更新・監査件数へ計上し得る。I18N-157のユーザー無効化経路とは別。表示件数と更新・監査件数の条件を揃える候補。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
