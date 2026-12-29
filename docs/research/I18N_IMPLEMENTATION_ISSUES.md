@@ -199,6 +199,9 @@
 | I18N-189 | 診断操作権限の再チェック・再取得説明と中止操作の範囲 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-190 | ポリシーのセキュリティ管理権限のグループ所属変更への適用 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-191 | 管理APIの2段階認証確認応答と既存認証要件の強化 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-192 | 役割の説明とグループ限定時の権限差 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-193 | サービスアカウント無効時にも数える有効トークン | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-194 | サービスアカウント管理欄の見出しと再有効化操作 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -491,6 +494,7 @@ I18N-034・035とも製品コード・英語辞書は未変更。上流提出は
 - **確認状況**：Codex静的調査・ChatGPT独立コード確認済み。実機再現、全影響範囲、最新上流、既存Issue／PRとの重複は未確認。
 
 I18N-042・044も取得対象の異なるエラーキーの共用という問題構造は共通するが、別の取得処理として独立管理する。
+- **v0.30.0 静的補足**：EF17-G07-02。v0.30.0のinternal/handlerで全16参照を確認。admin_users.go 4、admin_user_page.go 4、admin_administrators.go 4、admin_overview.go 1、admin_roles.go 3。概要の管理者一覧と役割ページの一覧・認証方針・役割取得にも共用。旧記録を残し「管理画面の情報を取得できませんでした。」へ改訳、context_neededを解除。英語の対象限定は残る。
 
 ## I18N-039 ユーザー名入力案内の制約記載漏れ
 
@@ -503,6 +507,7 @@ I18N-037〜039は一般的な製品異常系の再現試験を日本語化工程
 
 
 - **C57関連事項**：管理者初期設定のG2068も `setup_owner.go` から同じ `PrepareUsername` を使用し、先頭・末尾の制約が案内に含まれない。既存reviewedの `admin.invite.username_help` は承認によりG2068と同一の案内に統一。
+- **v0.30.0 静的補足**：EF18-G04-05。internal/auth/service_accounts.go の作成時もPrepareUsernameを利用。名前は前後の空白を除き3〜32文字、記号は内部のみ。英語と承認訳は先頭・末尾の英数字条件を省略。説明・トークン名のUnicode文字数検証とは別。
 
 ## I18N-040 認証アプリ未登録者の集計範囲と表示文言の不一致
 
@@ -1225,6 +1230,7 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 - **対象・静的確認**：D01 G06。admin_user_status.goは本人の無効化を拒否する。repository.goから呼ぶadmin_roles.goのrequireAnotherSuperAdministratorは対象がSuper administratorの場合に別の有効なSuper administratorと有効な認証アプリ登録を確認する。原文administratorの役割範囲とは異なる。
 - **未確認**：実機・全到達条件・最新上流・上流Issue／PR重複。
+- **v0.30.0 静的補足**：EF17-G07-01。auth.admin.users.last_admin は管理者の無効化拒否用。現行原文ではSuper administratorを明示。admin_roles.goでは降格時も別の有効な最高管理者と有効な認証アプリ登録を要求する。別の管理者への役割付与だけで条件を満たすかは登録状態による。
 
 ## I18N-161 再設定方法の空配列によるコピー文面の選択
 
@@ -1389,3 +1395,18 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 - v0.30.0、翻訳273be126。EF15-G01-04。internal/handler/admin_api_groups.go の writeAdminAPIConfirmation は TwoFactorConfirmationError を admin.api.confirm.two_step として返す。internal/auth/admin_policy_two_factor.go の guardTwoFactor は新規必須化だけでなく、既に必須のユーザーでパスキーのみが十分でなくなり認証アプリのコードが必要になる場合も newly に含める。英語原文は新たに必須になる場合のみを説明しており既存要件の強化も区別する候補。日本語はユーザー追加承認により両条件に対応。admin.api.error.two_step の通常生成経路は未特定。I18N-162などの個別要件・実効方針に対し、この項目はグループ変更時のAPI確認応答。
 - Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。
+
+## I18N-192 役割の説明とグループ限定時の権限差
+
+- v0.30.0、翻訳00dfaae4。EF17-G01・G03・G05・G06。internal/views/admin_roles.templ と admin_administrators.templ の役割説明は共通。internal/authz/authz.go の RoleAllows は役割自体を判定し、グループ限定時は everyoneOnly の権限が使えない。監査担当者の「すべての情報」は管理者・診断・メールセキュリティ等の全体閲覧に及ばず、ユーザー管理者も GroupsManage が使えない。対象を絞っても監査担当者に変更権限は付かない。限定時の除外を明示する候補。I18N-132の拒否履歴、189の中止操作、190の保護グループ追加権限とは別。
+- Codex静的確認。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-193 サービスアカウント無効時にも数える有効トークン
+
+- v0.30.0、翻訳00dfaae4。EF18-G07-02〜03。internal/auth/service_accounts.go の serviceAccountSelect は未失効で無期限または期限内のトークンを数える。認証時はさらに users.status が active であることが必要。internal/views/admin_service_accounts.templ の working は無効なアカウントでも正数になり得る。利用可否とトークン自体の状態を区別する候補。I18N-158のMCP認証バージョンとは別。
+- Codex静的確認。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-194 サービスアカウント管理欄の見出しと再有効化操作
+
+- v0.30.0、翻訳00dfaae4。EF18-G09-01。internal/views/admin_service_accounts.templ の Disable or delete は無効時にも共用され、無効化の代わりに有効化を表示する。状態に応じた見出しを検討。トークン集計とは別。
+- Codex静的確認。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
