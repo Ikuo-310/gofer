@@ -202,6 +202,8 @@
 | I18N-192 | 役割の説明とグループ限定時の権限差 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-193 | サービスアカウント無効時にも数える有効トークン | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-194 | サービスアカウント管理欄の見出しと再有効化操作 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-195 | 無期限トークンの説明と利用条件 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-196 | 期限切れの管理APIトークンにも表示する無効化の説明 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -1405,8 +1407,19 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 - v0.30.0、翻訳00dfaae4。EF18-G07-02〜03。internal/auth/service_accounts.go の serviceAccountSelect は未失効で無期限または期限内のトークンを数える。認証時はさらに users.status が active であることが必要。internal/views/admin_service_accounts.templ の working は無効なアカウントでも正数になり得る。利用可否とトークン自体の状態を区別する候補。I18N-158のMCP認証バージョンとは別。
 - Codex静的確認。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+- **EF19-G07補足**：削除確認にも同じ集計値を使用。0件でも失効済み・期限切れの行は残り得る。削除は全件に及ぶ。
 
 ## I18N-194 サービスアカウント管理欄の見出しと再有効化操作
 
 - v0.30.0、翻訳00dfaae4。EF18-G09-01。internal/views/admin_service_accounts.templ の Disable or delete は無効時にも共用され、無効化の代わりに有効化を表示する。状態に応じた見出しを検討。トークン集計とは別。
+- Codex静的確認。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-195 無期限トークンの説明と利用条件
+
+- v0.30.0、翻訳cdaaf955。EF19-G03-06。internal/views/token_dialogs.templ の lifetime.never_help は管理APIとMCPで共用。期限を設定しなくても、internal/auth/service_accounts.go はアカウントの無効時に認証を拒否する。MCPでは認証バージョンの変更や実効ポリシーによっても利用不能になる。期限失効がないことと利用可能性を区別する説明を検討。I18N-158の認証変更経路や193の件数表示とは別。
+- Codex静的確認。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-196 期限切れの管理APIトークンにも表示する無効化の説明
+
+- v0.30.0、翻訳cdaaf955。EF19-G04-04。internal/views/admin_service_accounts.templ は未失効なら期限切れでも無効化ボタンを表示し、internal/handler/admin_service_accounts.go も revoked_at 未設定で対象を選ぶ。既に期限切れ、またはアカウント無効でアクセスできない場合にも、操作によって直ちにアクセスできなくなると案内する。状態別の説明を検討。I18N-194のアカウント管理見出しとは別。
 - Codex静的確認。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
