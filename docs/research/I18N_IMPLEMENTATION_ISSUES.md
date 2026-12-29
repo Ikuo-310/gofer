@@ -214,6 +214,13 @@
 | I18N-204 | 待受アドレスとリバースプロキシ経由外の到達性の断定 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-205 | 接続の暗号化表示が公開URLのスキームに依存 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-206 | 送信の集計で結果不明と送信中を明示しない英語表示 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-207 | 全員確認を示唆する最古日時と未収集・確認失敗の扱い | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-208 | 保存容量の合計に含まれる計測時点の違いと未計測分 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-209 | 組み込みサインイン手段の常時利用可能表示と個別の利用条件 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-210 | パスキーの対象ドメイン表示とHTTPでの利用条件の差 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-211 | 汎用OIDCプロバイダーを組織アカウントに限定した見出し | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-212 | サインインとメール接続の設定済み表示が確認する範囲 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-213 | Outlookの組み込みID明示時に接続方法表示が実設定と異なる可能性 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -1483,4 +1490,39 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 ## I18N-206 送信の集計で結果不明と送信中を明示しない英語表示
 
 - v0.30.0、翻訳e4bc61df。EF23-G03・07。storage/user_health.go は failed と ambiguous、pending と sending をそれぞれ合算。admin_system_health.templ の失敗・待ちの英語表示と admin_diagnostics_operations.templ の未送信バッジからは結果不明や進行中の内訳が分からない。日本語では両状態を併記。I18N-138の操作取消結果とは別。
+- 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-207 全員確認を示唆する最古日時と未収集・確認失敗の扱い
+
+- v0.30.0、翻訳f23e236c。EF24-G01・02・04・11。storage/user_health.go の MIN(collected_at) はNULLを除き、未確認数は行なしのみ。初回失敗行は確認失敗に入り、一覧では未確認も表示し得る。handler/health_collector.go は失敗時に前値を保持。admin_system_health.templ と admin_diagnostics.templ の every person は全員の成功を保証しない。
+- 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-208 保存容量の合計に含まれる計測時点の違いと未計測分
+
+- v0.30.0、翻訳f23e236c。EF24-G06・08。handler/admin_system_health.go はシステムDBを都度計測し、storage/user_health.go は保存済みのDB・ファイル容量を合計する。最古の storage_at は未計測者を含まず、全体で未計測分とゼロを区別できない。health_collector.go のファイル走査は読取エラーを飛ばす。I18N-014の表示語順とは別。
+- 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-209 組み込みサインイン手段の常時利用可能表示と個別の利用条件
+
+- v0.30.0、翻訳f23e236c。EF25-G01。handler/admin_sign_in.go はパスワードと認証アプリのコードに常に available を表示。policy/settings.go の SignInMethods はパスワードを除外でき、認証アプリは開始手段ではない。サーバー機能と本人の利用可否の違いを検討。I18N-109の毎回のコード要求とは別。
+- 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-210 パスキーの対象ドメイン表示とHTTPでの利用条件の差
+
+- v0.30.0、翻訳f23e236c。EF25-G04。auth/sign_in_setup.go の PasskeyDomain は passkeyRelyingPartyID でホスト名を取得。auth/passkey_webauthn.go の canonicalWebAuthnRelyingParty はさらにループバック外のHTTPを拒否。許可されたLANのHTTPでも対象ドメインが表示され得る。I18N-205の暗号化表示とは別。
+- 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-211 汎用OIDCプロバイダーを組織アカウントに限定した見出し
+
+- v0.30.0、翻訳f23e236c。EF25-G05。auth/sign_in_setup.go と auth/generic_oidc.go はHTTPSのIssuerとアプリ設定を使い、組織所属の判定を見出しの条件にしていない。組織以外でも同じ英語見出し。I18N-156の操作結果やI18N-202のMicrosoftテナントとは別。
+- 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-212 サインインとメール接続の設定済み表示が確認する範囲
+
+- v0.30.0、翻訳f23e236c。EF25-G06・07。auth/sign_in_setup.go の Ready と handler/admin_sign_in.go のメール接続カードは設定項目やクライアント構成で判定。外部での認証成功やリダイレクトURI登録を検証しない。I18N-200の設定元バッジとは別。
+- 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-213 Outlookの組み込みID明示時に接続方法表示が実設定と異なる可能性
+
+- v0.30.0、翻訳f23e236c。EF25-G03・05。mailauth/service.go はID未指定時にシークレットを破棄する。一方で組み込みIDと同じIDを明示しシークレットも指定すると MicrosoftDeviceCode はfalse。handler/admin_sign_in.go はID一致のみでデバイスコード方式と表示する。I18N-200のID未指定時とは条件が異なる。
 - 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認。
