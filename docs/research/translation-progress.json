@@ -44704,6 +44704,446 @@
       "status": "reviewed",
       "source_sha256": "6d7cf1131631c845c15cde1f97e904dd91293a755f19db595946ef502c60661f",
       "translation_sha256": "e3109eb3491b259d046d3b98b01ae04f3e2e1f4267462da3c7b1e71414fc0b5d"
+    },
+    "admin.reset.copy_label": {
+      "status": "reviewed",
+      "source_sha256": "4ab96e00a696d25b71b9ab9299835c673c0534f5f8919102bea77e198d7edde4",
+      "translation_sha256": "96b5aa20fee4a7b00d238a9e1ff65a6da90818c21145c16f25e21e3a75f1c7a5"
+    },
+    "admin.reset.copy_text_ways.one": {
+      "status": "reviewed",
+      "source_sha256": "49d34fe0409422d59f8cead738cb11b811f9caa4816155b4e969a659e5739300",
+      "translation_sha256": "92df042ee23e07e8b9db1c139609a781c72ee237ff1d1bee158dfa4db835b7ee"
+    },
+    "admin.reset.copy_text_ways.other": {
+      "status": "reviewed",
+      "source_sha256": "49652aefe0e44da1ced1a66f1f00a537279c54e9c8929a25cf29ab8c8449f55a",
+      "translation_sha256": "96d665949e2077d80adb5fa6ca32e8659886a154635e1e6e310a69f15dde83e5"
+    },
+    "admin.reset.created": {
+      "status": "reviewed",
+      "source_sha256": "c16e88c679b95ec9c458e2918e3208da624b96c2b7912e03eeda2ba62ca45351",
+      "translation_sha256": "f13061ed653629da493210eef10884bd5d76594904fc0a5a33cf7d87a01f36e5"
+    },
+    "admin.reset.detail": {
+      "status": "reviewed",
+      "source_sha256": "92c7a289ebf7deffa584dc34825f45435880dc17928b7d7b2f94edee32b92395",
+      "translation_sha256": "f3b42ab338cf0cb426348fcbfeb5e8af830789f52eed4f73a5b49ad1aa8b0590"
+    },
+    "admin.reset.details": {
+      "status": "reviewed",
+      "source_sha256": "da0d145686cfb69a1d8eaea6679629bbed2a179eb608b167322275310cd5c32e",
+      "translation_sha256": "15f9b995665447ad607cb78cf1edd9352e1975eeaf268e635cc8072b89078942"
+    },
+    "admin.reset.generate": {
+      "status": "reviewed",
+      "source_sha256": "e54a96dacf5efc051f32b611687778eeb33d35741904827d46a2681226ca8eb6",
+      "translation_sha256": "5abe078a5ee60c697c697b95a0c6292d6f59ec1a93a70e57a1004fd3ffd8c99e"
+    },
+    "admin.reset.generate_title": {
+      "status": "reviewed",
+      "source_sha256": "a4aaf055bf8d4673409dc406ce96bc5609733f304756f2f9de3442a7c1317adc",
+      "translation_sha256": "b777d28d4f7bbdfa74fa4723a2e947930dbaf1e5cd825949435ada0deb2ab8f6"
+    },
+    "admin.reset.issue_title": {
+      "status": "reviewed",
+      "source_sha256": "aa37a8a1343e9179cdbe4ca40208178b46fbe65890d367f6bd67b62215229851",
+      "translation_sha256": "b777d28d4f7bbdfa74fa4723a2e947930dbaf1e5cd825949435ada0deb2ab8f6"
+    },
+    "admin.reset.ways.one": {
+      "status": "reviewed",
+      "source_sha256": "38485cd140277afc58c260bb3ca6c138f34c1a62d8e66c1ebb59519cbedfc512",
+      "translation_sha256": "4720cbdfd7f7b9f154354a0e48cb39166bc0545fb7298b4b550416e9e951a3f6"
+    },
+    "admin.reset.ways.other": {
+      "status": "reviewed",
+      "source_sha256": "7b7eccf21939b0ae377c4900e948adc2843a38759144c77e0233c31d86756208",
+      "translation_sha256": "f78636a32c7401e389653fb68cec232892695a0e2b10aedf02caee9beb8d00e2"
+    },
+    "admin.reset.ways_none": {
+      "status": "reviewed",
+      "source_sha256": "a6322db70c16659502f687818bec3930d93485748404e5071d6b6839b8cfbe8a",
+      "translation_sha256": "3c9b460abdad8f109155bf33310f2af6391e7eeb1852b047f1d635827833cc94"
+    },
+    "auth.admin.administrators.last_super": {
+      "status": "reviewed",
+      "source_sha256": "9bf7f484aa6c0073570757dd7d78438db51e0f2b92ea6b79e642fc9ffcb9a41b",
+      "translation_sha256": "9e279405eec6cc4a89c9d84a9d8c0eb8bac062d6d0f885c5cebd646a3a453524"
+    },
+    "auth.admin.administrators.role_changed": {
+      "status": "reviewed",
+      "source_sha256": "3db9437bab611594fdea80b517e9fc26971872cf4c08e6884e43b6666c3778d7",
+      "translation_sha256": "c1e6250e7ec1095b802d893240b8d7674f83f19358f51ce25977e9922400f22b"
+    },
+    "auth.admin.administrators.role_failed": {
+      "status": "reviewed",
+      "source_sha256": "d69ec7b6850108557588a70770b2c77a634e00df38dee22eda454ac87e657631",
+      "translation_sha256": "f245b5c54962ac70f277ae7886ce793fc19e6c312231928d635d8de7d5645c9b"
+    },
+    "auth.admin.administrators.role_invalid": {
+      "status": "reviewed",
+      "source_sha256": "9bc67d2149dd079c04c820545fee4e3624d0b7eb57b826671e37afb4e1350b37",
+      "translation_sha256": "730207f7b67d9538e18f8a3c28626cea080c998486929026eadb50eba8b3333d"
+    },
+    "auth.admin.verify.administrator_role": {
+      "status": "reviewed",
+      "source_sha256": "3483df2d715ed8aef5f950ecc2c367e03bab199e016d5641ea8ad9c2840507e0",
+      "translation_sha256": "bd4030f70d7f1241db5132bcbb8ea8515cbd1eb7e538b9e49e4ee224f955d4b5"
+    },
+    "auth.field.password_short": {
+      "status": "reviewed",
+      "source_sha256": "bd0e7253aabee611cef92a377cad54825aeface00c84898deba89c73bf77a5af",
+      "translation_sha256": "e33f26287b4812bd18a26217e6b20b778bec391e5fc8d7dfc1d7d8a4a39a1b52"
+    },
+    "auth.login.method_not_allowed": {
+      "status": "reviewed",
+      "source_sha256": "643fcbf2038ebcba875f427d32811ffc845f1ce06a321164bec01d8e1f52361e",
+      "translation_sha256": "6bf10b460e77c41fc719f60df2e28309c4ba00e8da5fe7d44348081ca6fde70e"
+    },
+    "auth.reset.provider_failed": {
+      "status": "reviewed",
+      "source_sha256": "f6fbe6243ab3ec6d7f3af475af5be69db10bbb23c459778ef2e7df603a6a27c9",
+      "translation_sha256": "b7ecd45436aebbef930ea42f723a1f4cb7f92e6659f8c08ea1b7cb9adba9b976"
+    },
+    "auth.reset.provider_taken": {
+      "status": "reviewed",
+      "source_sha256": "d2b577d7ba6e317d304f5daf7f7addcec8cf55a766e2a951194d1982a7cbdf67",
+      "translation_sha256": "e5e414dc2727a8bc97716611de2946141e9385942a02f695abe54ad938a57adc"
+    },
+    "auth.setup.method_not_allowed": {
+      "status": "reviewed",
+      "source_sha256": "b3899c63a0fba81e448e70a11c338a75f32a516ba9c6adba103dbf0ab62bf411",
+      "translation_sha256": "2128397f10a6b542859b6a8bed4c49adad10ebfe8f1b3417b5e0fa26a9d4bca8"
+    },
+    "signin.change.help": {
+      "status": "reviewed",
+      "source_sha256": "44165c28664d7efe4ba15b7f03e75988c3256f2b07d1d7a133e4adaa108ef37a",
+      "translation_sha256": "49fa6f56cefc6b785ee5e55dafacbeca8c8a978bfd125860f242aa2c91c4189f"
+    },
+    "signin.password_help": {
+      "status": "reviewed",
+      "source_sha256": "c2cc48cf05fa016940f376feffabaa6a30172c96733f2bab62c73690b86ee401",
+      "translation_sha256": "2de975e30cf64ed7327582290a0c00da0fd1d7a4049d00938ee9f7a9d6fb11ac"
+    },
+    "signin.redeem.done_passkey": {
+      "status": "reviewed",
+      "source_sha256": "21d225b3f9f5ddcc7377a29f4b1a8690f0fc658dec6a730afe86f3c0b747f08c",
+      "translation_sha256": "a03fba44e31255ff4fcf2b7163ec5e1f48bd74eca9f0adefc150d0b6a75dd068"
+    },
+    "signin.redeem.done_passkey_title": {
+      "status": "reviewed",
+      "source_sha256": "dcd91a1072001642a4ccfe41625426c2af90e71a4deaa2ab6bbebf564c2cf80b",
+      "translation_sha256": "5896e6e810024e040fabe13ac5f23369883af9f6cc357bb7a425347c2548fabc"
+    },
+    "signin.redeem.done_provider": {
+      "status": "reviewed",
+      "source_sha256": "c13822d94d54824505cd717509dfbb43bdc4c2f11843fa8e78ea8fcea259aa8e",
+      "translation_sha256": "f1567962f0bec0bb6121c14d15fd166fabe5dd5ce403319ce71934bf623746eb"
+    },
+    "signin.redeem.done_provider_title": {
+      "status": "reviewed",
+      "source_sha256": "60ef3ee04f30b28f94bfa4084fc2e38de99241f01dd3b721b972d895375dc270",
+      "translation_sha256": "d5f8c410def6c952bc1668bcc2ae5dd9a7f36d2b90e9a0bab692a1f597aeb483"
+    },
+    "signin.redeem.passkey_name": {
+      "status": "reviewed",
+      "source_sha256": "e452422fa7df8f23c7dce5dbb982798e478c28a1037731a2f7f3bd89222f0a60",
+      "translation_sha256": "3df5f18af29e08f1e92570de4757b3a96e7c0395023743e7b8ec07dd41594f86"
+    },
+    "signin.redeem.passkey_note": {
+      "status": "reviewed",
+      "source_sha256": "6787b3cc38fe45f60c9798aa65a65f266344dde3af40232d7eb83c7e4011b891",
+      "translation_sha256": "0f1fec6f19d4cf002a4a885cb82aa3c6a5173a878f9a8343663df9e3be5ae830"
+    },
+    "signin.redeem.provider_note": {
+      "status": "reviewed",
+      "source_sha256": "660c58ca6021e9f84a5d9ee15e05899a1b9936e0eeffc1b14ad722cb36ec7a5d",
+      "translation_sha256": "b76748eae1d1fd99c5bf89f90637d48fc0d5bfadc1f5145183f911e00827f92e"
+    },
+    "signin.redeem.title_any": {
+      "status": "reviewed",
+      "source_sha256": "63d3d0ed8937fb6f8093cb3a61df9e1b55d683010c029ab46946f084ed545d7a",
+      "translation_sha256": "b2203945bebab8af293f7a58da7bb997f05b68885474b79b256d5e944f7befa5"
+    },
+    "signin.redeem.ways_note": {
+      "status": "reviewed",
+      "source_sha256": "01261b90c2e9fe918490bb8766471068a5f19ccdca54a1fc230653f39369fba6",
+      "translation_sha256": "c3cf9eed0d07be19cab0e318ac47da385378914460a2a58c916ab9cd34949f5f"
+    },
+    "signin.redeem.with_passkey": {
+      "status": "reviewed",
+      "source_sha256": "798dbeab6c2f26c885c3f0006e25a86010af2e7d548c1a8bebf6d80df5473d56",
+      "translation_sha256": "56f08430809a26c1863444d92101a162edd54b0025404352397f70bf4571e2db"
+    },
+    "signin.redeem.with_provider": {
+      "status": "reviewed",
+      "source_sha256": "d02bbf627fd25424e76ac5fdc26a760a04249c92286cd7bcebec1feeb81a0a88",
+      "translation_sha256": "62b540093d61a5efadca959e171b04780865ed0e70ed331adcdcad1fc521fade"
+    },
+    "signin.leaving.app": {
+      "status": "reviewed",
+      "source_sha256": "2fb5427463830a702f0d62c4c5a9dc916f70f893383b0e65f73a6129d14f1980",
+      "translation_sha256": "e827f863e3021aa01ad40ee2b4b7e46cdfdc459050482473750ab4ce77fb7339"
+    },
+    "signin.leaving.hint": {
+      "status": "reviewed",
+      "source_sha256": "3d2c044508c68deff4d04c0bc32d44bad0aa4bf267c5ccb9be20548517b389cb",
+      "translation_sha256": "a495cc553cfc6f96eb0cf768494d2837b74fac16645348efe5f45f941071ebed"
+    },
+    "signin.leaving.title": {
+      "status": "reviewed",
+      "source_sha256": "4ce8b484b8ec42c870c8da6fed0ab4b8d2b3c5f39cc66c268d9ed3941ccf4342",
+      "translation_sha256": "87daf129f3aae25f78fbcb0a2c418a56cc9db6674718cb4f612afde805fd1aaf"
+    },
+    "admin.jobs.description": {
+      "status": "reviewed",
+      "source_sha256": "8e296ca970ffd24739fd2a11bd9be008c0fa87a8e291113c35fddbe4cea576c1",
+      "translation_sha256": "ec1d778519bb251f112d5411846d012f9d5d7fbcf6f901277d4f8403bb4fe791"
+    },
+    "admin.jobs.finished": {
+      "status": "reviewed",
+      "source_sha256": "7804f7a79a9eee323b6e89d3f8287c7d36076f4d76291646295f435b0dec736e",
+      "translation_sha256": "1cd3092b8a92c68a41021fec4225b6d5882ecfba20ebd2e9a984ee93b59d3df0"
+    },
+    "admin.jobs.finished_at": {
+      "status": "reviewed",
+      "source_sha256": "64cf31f3384c840ba647ba216c29a5b30b2b7bd4ba6f37a1641708f6fb943470",
+      "translation_sha256": "e986d038a5ecb938d063312762b7d86e7ab3e72fd777ac19e9450ece1bb308d5"
+    },
+    "admin.jobs.finished_detail": {
+      "status": "reviewed",
+      "source_sha256": "9b228a5599815f4bb6f4d835e231e91d15c13800772bbfc0880ef88d25e2a1c2",
+      "translation_sha256": "2361132c5dcddb81c5a8b7739ee739e42a2aad3a34dec814aaf4dd821c55b0b5"
+    },
+    "admin.jobs.for_everyone": {
+      "status": "reviewed",
+      "source_sha256": "3df54afb81cf0c07af4eb207aff51035685e6b45c8790240d77e77608b568258",
+      "translation_sha256": "ae0b01bb803fb9c6a5aa1a7471e07ce237db1555d90c7bc33ee04f03e804eed6"
+    },
+    "admin.jobs.for_person": {
+      "status": "reviewed",
+      "source_sha256": "99980d1613d63e646fec2925293bfc83acffaeeea678cbdbb1ff741473e58040",
+      "translation_sha256": "3b86bda3f86e9b1a635f6b1dbda6565dd9565005a91c28f82072032294794eb7"
+    },
+    "admin.jobs.kind.avatar_check": {
+      "status": "reviewed",
+      "source_sha256": "06cc0784f09e495c52ecb1b345ee7a996851dc6c9efe11faead24a5f97111e2c",
+      "translation_sha256": "c1eade940d22fcff82b1a9ef3e142d1fc7547bf9c6875f1500de0bb8514ffe7f"
+    },
+    "admin.jobs.kind.bulk_change": {
+      "status": "reviewed",
+      "source_sha256": "1cc94e446a39a7f188cbb93c913c048f89777c6bcc5ed935805a212cb82aa999",
+      "translation_sha256": "0b1e3372f728d63733871e7624475e74a847dc3ffb4fc3c91e863da750f7efea"
+    },
+    "admin.jobs.kind.contact_check": {
+      "status": "reviewed",
+      "source_sha256": "8dcb4bc13635755fca01d2b65a03f7cc45bbd37c602c05ee5b9409d186383586",
+      "translation_sha256": "5f010556779667d263d871329468547030e8f78214cc1eab59dcd0e15f8a9def"
+    },
+    "admin.jobs.kind.health_check": {
+      "status": "reviewed",
+      "source_sha256": "b407735a54a2cff7737023e3975a31b4517fddb959809210d534869a460455e3",
+      "translation_sha256": "9e33f5c17facffa7e802e170d15216b27554d2918882bf71aa263d8c2525b476"
+    },
+    "admin.jobs.kind.mail_export": {
+      "status": "reviewed",
+      "source_sha256": "f66e9511eaa96722f317bc71c7365ad12430ea824996864ee4fc56b380a2e7c6",
+      "translation_sha256": "d029eed058e190edc8664f652e47249d9059caf66b4cea0553c39f3045ced4c5"
+    },
+    "admin.jobs.kind.mail_import": {
+      "status": "reviewed",
+      "source_sha256": "0eadd7173a5b308a5ebaacb8abb755da87d257d4a5fa4c4297c82036f7d1c3cd",
+      "translation_sha256": "928ec984c2a03785807000f2371e5ef2fead1c9ad6ec675a08196044b5c931e5"
+    },
+    "admin.jobs.kind.mail_transfer": {
+      "status": "reviewed",
+      "source_sha256": "5a338699a6705b038cd188a3d98ee8cea0825a000786043270c70e76edddcd13",
+      "translation_sha256": "3d456aee5f4f816fe3e81e383fad80a709662156acb5d7c063150950d7c2e8d3"
+    },
+    "admin.jobs.kind.refusal_check": {
+      "status": "reviewed",
+      "source_sha256": "712a2c7e46e6306d5c2a065d9195059f8a8b49f36f241eb54e33b8368a9dfe7d",
+      "translation_sha256": "c26bddedf4de36baf3f370756f90befab5bd2f5dcfb2212c8b115ba47f11bd6a"
+    },
+    "admin.jobs.none_finished": {
+      "status": "reviewed",
+      "source_sha256": "6fe596a508a623aa7bb53335dd80d70a2229ea44e294ec819533172e09382885",
+      "translation_sha256": "9a2ad0f8e380ec24aebca29d12059c0bc61d777f05825a04b4b9a63d159c05d5"
+    },
+    "admin.jobs.none_running": {
+      "status": "reviewed",
+      "source_sha256": "b1ef1bfe026c193dce89155215b7a5a5f3797b7b176c103abdb87b5b686835a6",
+      "translation_sha256": "9ede1b910416f83e9b8e5911ed67e823598b843f87b8e6be7df887a0b92fe275"
+    },
+    "admin.jobs.not_running": {
+      "status": "reviewed",
+      "source_sha256": "349796e63a2e6700f25381448e5a482fd83a7eae3a5f49fc43970e0661e7ae61",
+      "translation_sha256": "e175ac6b5aad34d4a05dd71d668ef3365a6e0a9093ebe241e78f4bee7967e49c"
+    },
+    "admin.jobs.paused_at": {
+      "status": "reviewed",
+      "source_sha256": "9eaef33c7df96777a4118c38f9c9520a95d494ce7a556ca4b8231c2c2c71ab85",
+      "translation_sha256": "dc8e5aa3322c9083fc1c2d3c1fcee9c9dbcada83dd5bc1ca68cbf7e6f5ae3e85"
+    },
+    "admin.jobs.started_by": {
+      "status": "reviewed",
+      "source_sha256": "dedb85cacdd91f490e90cfd78056da991f61583f952877f7b111d093fb62d2fa",
+      "translation_sha256": "14eb94e11c4107a322189892d8daf88b19f7110cba1bae0415854a941d187fd1"
+    },
+    "admin.jobs.started_by_gofer": {
+      "status": "reviewed",
+      "source_sha256": "668d606e85cb7632ad085ae5631a33e8493b8610f3529f2df84f80a5c74a7c90",
+      "translation_sha256": "b03b74d0a1bc04e1ffd26e2b9cfd5345a605f36c6e5bcebb5ea8f9d598b35dc1"
+    },
+    "admin.jobs.state.done": {
+      "status": "reviewed",
+      "source_sha256": "11a6767d5674c7e45f7e00dc525762275b3a48491ad6045427d2609cc496c516",
+      "translation_sha256": "1031639454032f27aee34d14d86df41c568e65621bb6b7bd802bde092551b870"
+    },
+    "admin.jobs.state.failed": {
+      "status": "reviewed",
+      "source_sha256": "031a8f0f659df890dfd53c92e45295b0f14c997185bae46e168831e403b273f7",
+      "translation_sha256": "37d266e0ab124f44141e5892ea39271b392d87f9d264e5d41f45f3289dc820a8"
+    },
+    "admin.jobs.state.paused": {
+      "status": "reviewed",
+      "source_sha256": "e159b06187d369a0615f66ce577582b5c983d4ea59b3a62b702049f61753f0bf",
+      "translation_sha256": "dcb721fdf7fb7ed955dcfe11c746a7907471d707c95151fbfba60728f66b18fb"
+    },
+    "admin.jobs.running": {
+      "status": "reviewed",
+      "source_sha256": "f4ccae29e1bb0c20a124570a1b43f4347ea94bba9f84ffdfddd9c7445b126128",
+      "translation_sha256": "d82113a7a9c6a0f048dc38cf216fcdf1ea0e9b57b37dc32745c8444798f9dde8"
+    },
+    "admin.jobs.state.running": {
+      "status": "reviewed",
+      "source_sha256": "f4ccae29e1bb0c20a124570a1b43f4347ea94bba9f84ffdfddd9c7445b126128",
+      "translation_sha256": "d82113a7a9c6a0f048dc38cf216fcdf1ea0e9b57b37dc32745c8444798f9dde8"
+    },
+    "admin.jobs.state.stopped": {
+      "status": "reviewed",
+      "source_sha256": "1a4f630ac1b69fd00728fa8a672ded71d0eae8516cb23e78f94529113399b79b",
+      "translation_sha256": "d9f728ee77770be3e72ae650cbba737d92a11a59a7bfa57239adbe78269c890f"
+    },
+    "admin.jobs.state.stopping": {
+      "status": "reviewed",
+      "source_sha256": "a71ee1d4ac5c2b7a820bdc4c3ac45e38885f52b41b4bfd3f5cd1328ce600f940",
+      "translation_sha256": "2b5ea92d100bdf8c1ad72e1766ff50dabebc4ac06fec848ec803eef37101f1fc"
+    },
+    "admin.jobs.stop": {
+      "status": "reviewed",
+      "source_sha256": "cae7d57bc067a514b8e34c9589631a95c7dc051638ddd2a190773269279a99df",
+      "translation_sha256": "db861bf78396eedb1b09167da25714b2323053c1a90a161f927be7ba5cf06090"
+    },
+    "admin.jobs.stop_detail.avatar_check": {
+      "status": "reviewed",
+      "source_sha256": "9a51352d95232f09f5dea15c44f446abb0d7e91497f574d0b5a4b331b3c5b92a",
+      "translation_sha256": "dd73f0b607ab5a618c5a47bac170deaf4f3624055dfb436f61c8fe33c9f24622"
+    },
+    "admin.jobs.stop_detail.bulk_change": {
+      "status": "reviewed",
+      "source_sha256": "e35910905cfe5f84d21c64c042042509f9f8ce66a37b80bbf1b255784f5271e3",
+      "translation_sha256": "2e9e9af1039e3824ff21b83f60b9013511e26bb9f07bbb7b8ca845dd27586e12"
+    },
+    "admin.jobs.stop_detail.contact_check": {
+      "status": "reviewed",
+      "source_sha256": "e832291989c94d9ac3597f35b83bc7a5f0df604d9639e17b88b48d2a65c91d0f",
+      "translation_sha256": "d69f5f62156d96a59fc7086534a4246abb06f302e4feef9ecaf53e8a22d753c9"
+    },
+    "admin.jobs.stop_detail.mail_export": {
+      "status": "reviewed",
+      "source_sha256": "b541d004e3c4c963eaf3ee52b747755a0353b8323d0364e5a6e5fd3915f6f25a",
+      "translation_sha256": "279a67364ebb47ce42c5c0deaf8d6046f883bc20382f8c985fcd5fdb58f3d4ea"
+    },
+    "admin.jobs.stop_detail.mail_import": {
+      "status": "reviewed",
+      "source_sha256": "9b4c5d409a207f61c4c91cb542a5dcad6792105d8eda459dcaea480b5557cea4",
+      "translation_sha256": "7233929ff012a25146195f3709aad6c2397e472ad38b2d8f77e358143a6ed03f"
+    },
+    "admin.jobs.stop_detail.mail_transfer": {
+      "status": "reviewed",
+      "source_sha256": "39ce2a10416bf5337b708b3d31410077c63273b8452b58787ec09357a2cc1556",
+      "translation_sha256": "38f7d6a063a4417a304ccbeb99c24732d570bd33ecbe3ec3903fe9f273d3b54a"
+    },
+    "admin.jobs.stop_detail.other": {
+      "status": "reviewed",
+      "source_sha256": "709acd0de295e86cc20e9d8cf146f6df998be92099f39d146acdde4812c61ce5",
+      "translation_sha256": "089b14755d14693f5a43da734df5c30997c01f07fdc8c97bbaa5ce54183b4c78"
+    },
+    "admin.jobs.stop_failed": {
+      "status": "reviewed",
+      "source_sha256": "62bdb0dd7dcc1a3e8b1b7d47e0fe9345e2bded078dfe30d6bf383245a67a71f0",
+      "translation_sha256": "f751c1b0c57a1b8c931345a6b66b0079b1a846944281d78617dca8cad052c169"
+    },
+    "admin.jobs.stop_title": {
+      "status": "reviewed",
+      "source_sha256": "94823cab3fbd24e263c65ae3f52a731cef2b7bee9874f4b902de991554ee1233",
+      "translation_sha256": "a7cb8735582297f63d1687c1dd7ee3171fa26add9524ba51d674b807becb516c"
+    },
+    "admin.jobs.stopping": {
+      "status": "reviewed",
+      "source_sha256": "698cee8539056b2433f6a4fa121f42806f6fa510185b7fe139ad8938813b4eb7",
+      "translation_sha256": "f7a3460836313e94865522f552daa996aa30098ac43be6bb5cf2e07db9c3bafe"
+    },
+    "jobs.export.not_allowed": {
+      "status": "reviewed",
+      "source_sha256": "1781f433529473430daabdc8a8c325f8d3762ce14bef218b49c910d90f7ac919",
+      "translation_sha256": "dafcaf8f7a219ed7953161891d64840b7720ab6a68f9e7840f0580547a31ed7a"
+    },
+    "jobs.import.not_allowed": {
+      "status": "reviewed",
+      "source_sha256": "21c6684485226168a1b2d39a3296603770f54296b270302281f94173be3b7926",
+      "translation_sha256": "9d6f13289aefe7b5fee83d2415d3156887fff79d1280bfb2c1cc6fe9c37f67a4"
+    },
+    "admin.users.bulk.background": {
+      "status": "reviewed",
+      "source_sha256": "7ecf3badcad282c4e4bae701cb34bd3187a79a9584e60f409a87ce08a2c5d9a5",
+      "translation_sha256": "43288e55fe8578422d7d2fc2c5a34786e115e3a46f32e986eebed21818d7e809"
+    },
+    "admin.users.bulk.job.already_running": {
+      "status": "reviewed",
+      "source_sha256": "bb5e49dcbc7e186d5a4fb54f71c58d5e427df6954e9d36a5bb5cc6649c23d73a",
+      "translation_sha256": "e181e79cd04fece08ef644bc197dcc5cc1596e4118b6d92d378a61a3213fb8ea"
+    },
+    "admin.users.bulk.job.failed": {
+      "status": "reviewed",
+      "source_sha256": "45bb519b1f2ce85a88e112b3a63c161d01012b370b8f6bb68e628c799282bb00",
+      "translation_sha256": "a526cb7e81fcb89dc852405b932c3a1df7bc910de713101333d4eafe58b8f839"
+    },
+    "admin.users.bulk.job.region": {
+      "status": "reviewed",
+      "source_sha256": "d0ab2106b8bcf0408452f1e3cdc527add0bdb5f2aca2b9b043bfed2b84eb14b6",
+      "translation_sha256": "76fb42d1a7220d8022fbff007a289acaf675c29f0957d6f6688bcd51107ba907"
+    },
+    "admin.users.bulk.job.see_result": {
+      "status": "reviewed",
+      "source_sha256": "544aae0aeb6161e86839ae0e873bf707c615b5a9268811f0811b7c9558f23a7d",
+      "translation_sha256": "a940f4b15192ef82b9881730ace33b6b1702013e1055446f31c354ae8692794d"
+    },
+    "admin.users.bulk.job.started": {
+      "status": "reviewed",
+      "source_sha256": "49a044608d28da174c80bfd777fa4999d3025ce28449767923123dfb63fa0366",
+      "translation_sha256": "b66fbf47dceea7da592dcfadb56a92c12639ef3b80e63e6353449381fedc7438"
+    },
+    "admin.users.bulk.job.summary": {
+      "status": "reviewed",
+      "source_sha256": "56508e79a59efed3b9de19ff38715ae901f0d9c1e575b3ca86d108f098fc9b9f",
+      "translation_sha256": "ab6a9f0d2b35c1b87ce76086a51b7627f7ebd16e9bf87c63c7bbbb8362e45ac5"
+    },
+    "admin.users.bulk.job.title.one": {
+      "status": "reviewed",
+      "source_sha256": "77fddbe4074081fae8899cd405baeda8998cff2e7576fe94fbb8b93958960694",
+      "translation_sha256": "4c8a6b7c6c03402ad0c728c5ebe5ad62dd7e75862d5a97cb426bbdeeefafc51c"
+    },
+    "admin.users.bulk.job.title.other": {
+      "status": "reviewed",
+      "source_sha256": "a26a1faa0dc079a73fca11b515e5024d27bcb8da72ac4d65b0a10f74adc91d0d",
+      "translation_sha256": "cc969023701fb608b0d01523174ba02a96e7afb21b925066564b0175199d9059"
+    },
+    "admin.users.bulk.reason.stopped": {
+      "status": "reviewed",
+      "source_sha256": "65f4819501095039692e6b603d8100523c46f1f34a01fbb2e3878b04d441112a",
+      "translation_sha256": "1bfe6c60792b3b24a9e9ba3159b709f0d90dd9a3cb10fe448198953ec9e84c32"
     }
   }
 }

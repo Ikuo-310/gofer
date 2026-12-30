@@ -250,6 +250,11 @@
 | I18N-240 | セキュリティ変更履歴の分類範囲 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-241 | セキュリティ概要のリンクのない集計項目 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-242 | 他セッション無効化時のWeb PushとAIアクセスの影響・表示条件 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-243 | 終了済みジョブの再起動後の保持条件と説明の差 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-244 | 中止要求不成立時の終了済み断定 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-245 | ユーザー一括操作の失敗原因と共用エラー | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-246 | 絞り込み済みのユーザー一括操作の対象表示 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-247 | 管理ジョブ一覧での保存英文エラーの未翻訳表示 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -1051,6 +1056,8 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 ## I18N-120 接続拒否対象と英語原文・見出しの差
 
+- EF41 の許可リスト確認ジョブも CheckMailboxTransports 等の接続許可条件を扱う。メールサーバーだけでなくアカウント種別、ドメイン、プロバイダー、DAV等の条件も含む。
+
 - EF37-G08-05・06の管理概要経路：handler/health_collector.go の refusedMailboxes は storage/mail_allowlist.go の CheckMailboxTransports を用い、アカウント種別・アドレスまたはDAVのログイン・プロバイダー・IMAP/SMTP/JMAP/CardDAV/CalDAV接続先などを判定する。auth/admin_user_repository.go は拒否件数が正のユーザー数を集計。メールサーバー限定の原文と異なる。承認訳では接続が許可されていないメールボックスとした。
 
 - **対象・静的確認**：C58 G2128と別枠 `admin.user.mailbox_allowlist`。`admin_user_mailboxes.go` はドメイン・プロバイダー以外の拒否をサーバー用キーに渡し、`mail_allowlist.go` のアカウント種別拒否も含む。英語原文はサーバーに限定し、英語見出しもサーバー許可リストを示すが、実際はドメイン・プロバイダー・種別も対象となる。承認済み日本語訳は対象を限定しない。
@@ -1286,6 +1293,8 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 ## I18N-161 再設定方法の空配列によるコピー文面の選択
 
+- EF40 の再設定方法取得失敗時はCredentialResetWaysがゼロ値を返す。許可方法なし・パスワードのみ・取得失敗とコピー文面の選択（admin_users.go、admin_users.templ）を区別する関連経路。
+
 - **対象・静的確認**：D02 G01。adminResetWaysは取得失敗、方法なし、パスワードのみで空の方法配列を返し、adminUserCredentialResetCopyTextは空配列でパスワード再設定文面を選ぶ。発行後の表示経路と利用可能な方法の差を検討する。I18N-107は発行時の共用エラーで別経路。
 - **未確認**：実機・全到達条件・最新上流・上流Issue／PR重複。
 
@@ -1434,6 +1443,8 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 - Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。
 
 ## I18N-189 診断操作権限の再チェック・再取得説明と中止操作の範囲
+
+- EF41 の管理者ジョブ中止は診断操作権限、本人の一括操作中止は別経路。権限説明と実際の中止範囲を区別。
 
 - EF38-G08-02 管理者操作拒否の権限句でも診断の実行・中止を明示。
 
@@ -1713,4 +1724,29 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 ## I18N-242 他セッション無効化時のWeb PushとAIアクセスの影響・表示条件
 
 - v0.30.0、翻訳8610f0bb。EF39-G09-01・02。password_security.templ の AI付き文面は handler.go の SignOutEndsAIAccess（mcpEnabled()、h.auth != nil）で選ぶ。auth/security_session_management.go の RevokeOtherSecuritySessions は現在を維持し他の有効セッションと他端末のWeb Push購読、MCP OAuth許可・トークン・未使用コードを処理する。MCP無効化に表示フラグによる条件分岐はない。AIなし文面の認証済み通常到達は未特定で、両原文にはWeb Pushへの影響説明なし。I18N-155・158・166の別経路と区別。旧保留理由・再判定はP7EF_SCOPE.md。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-243 終了済みジョブの再起動後の保持条件と説明の差
+
+- v0.30.0、翻訳a18f3d74。EF41-G01-04 admin.jobs.finished_detail。handler/admin_jobs.go L440–514 はメモリー上の管理ジョブとディスクに保存されたメールのエクスポート／インポート／コピー・移動ジョブを合成する。handler/mail_jobs.go L19–32、189–220 に保存と原則7日間の保持、管理一覧は終了後24時間以内という条件。再起動ですべて消える英語原文と異なるため一部のジョブに限定した承認訳とした。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-244 中止要求不成立時の終了済み断定
+
+- v0.30.0、翻訳a18f3d74。EF41-G03-03 admin.jobs.not_running。handler/admin_jobs.go L375–403 は実行中かつCanStopの場合に中止を処理し、不成立時に共用エラーを表示。models/admin_jobs.go L59–63 では中止処理中・一時停止中も実行中一覧に分類される。終了済みとは限らないため現在中止できないという承認訳にした。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-245 ユーザー一括操作の失敗原因と共用エラー
+
+- v0.30.0、翻訳a18f3d74。EF41-G08-03 admin.users.bulk.job.failed。handler/admin_users_bulk_job.go のadminUsersBulkJobRefusalはサインイン方法・ポリシー影響以外を共通エラーへ送る。admin/bulk.go L382–426ではユーザー取得だけでなくグループ更新自体の失敗もあり、開始直後からの失敗もあり得る。原因や途中終了を断定しない承認訳を採用。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-246 絞り込み済みのユーザー一括操作の対象表示
+
+- v0.30.0、翻訳a18f3d74。handler/admin_users_bulk_job.go は検索・状態・グループ等の絞り込みに基づき対象IDを取得し、startBulkで登録する。管理ジョブ一覧の対象なしの表示はadmin.jobs.for_everyone（対象：すべてのユーザー）と共用。絞り込み対象と全体実行を区別する製品側分岐が必要な候補。承認訳維持。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-247 管理ジョブ一覧での保存英文エラーの未翻訳表示
+
+- v0.30.0、翻訳a18f3d74。handler/admin_jobs.go はメールジョブのinfo.ErrorをAdminJob.Errorにそのまま格納し、views/admin_jobs.templで直接表示する。利用者向け一覧はi18n.Storedを通る。I18N-146とは表示経路が異なる。承認訳維持。
 - Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
