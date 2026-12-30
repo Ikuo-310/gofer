@@ -244,6 +244,12 @@
 | I18N-234 | 管理者招待の役割と権限の説明範囲 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-235 | ユーザー一覧の件数・容量限定説明と確認状況表示 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-236 | アドレス帳の同期失敗なし表示と未収集・確認失敗 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-237 | 履歴保存期間の確定と履歴削除の実行順序 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-238 | ポリシー変更時のセッション無効化履歴の共用 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-239 | セキュリティ概要のサインイン失敗表示と全失敗イベント集計 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-240 | セキュリティ変更履歴の分類範囲 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-241 | セキュリティ概要のリンクのない集計項目 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-242 | 他セッション無効化時のWeb PushとAIアクセスの影響・表示条件 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -1112,6 +1118,8 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 ## I18N-132 管理者操作拒否の権限名と実際の権限範囲の差
 
+- EF38-G08-01の admins.read は管理者だけでなくサービスアカウント閲覧にも適用される。承認訳では両対象を明記。
+
 - **対象・静的確認**：G2271・G2278・G2279。拒否履歴に表示する英語の権限名は、admins.manageがサービスアカウント管理にも、users.accessがセッション無効化にも、users.credentialsが再設定トークンの発行・無効化およびパスワード変更要求にも使われる範囲を十分に表さない。承認訳はこれらの範囲に対応。
 - **関連**：I18N-107は再設定トークン発行時の共用エラーと無効化Actionの関連事項であり、権限名表示とは別経路。
 - **未確認**：実機・全到達条件・最新上流・上流Issue／PR重複。
@@ -1427,10 +1435,14 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 ## I18N-189 診断操作権限の再チェック・再取得説明と中止操作の範囲
 
+- EF38-G08-02 管理者操作拒否の権限句でも診断の実行・中止を明示。
+
 - v0.30.0、翻訳273be126。EF16-G02-01。internal/authz/authz.go の DiagnosticsOperate に対する admin.permission.diagnostics.operate は再チェックと再取得の実行を説明する。internal/handler/control_plane.go ではジョブ停止（AdminJobsPath/{id}/stop）、プロフィール画像の再取得中止（/admin/avatar-backfill/cancel）にも同じ権限を要求する。実行と中止の範囲を原文で説明することを検討。I18N-132の管理者操作拒否の権限名とは別の権限一覧の表示。
 - Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。
 
 ## I18N-190 ポリシーのセキュリティ管理権限のグループ所属変更への適用
+
+- EF38-G08-06 の管理者操作拒否に使う権限句もポリシー内のセキュリティ設定の変更とした。保護グループの所属変更にも適用され得る点は本項の関連経路。
 
 - v0.30.0、翻訳273be126。EF16-G03-04。internal/authz/authz.go の PoliciesManageSecurity と admin.permission.policies.manage_security はポリシー内のセキュリティ設定の変更を説明する。internal/auth/admin_groups.go のグループ所属変更では policy.ProtectedGroups でセキュリティ設定を含むポリシーの適用対象を判定し、保護されたグループでは GroupsMembers に加えて同権限を要求する。internal/auth/admin_policy_changes.go の割り当て等にも適用される。設定の編集だけに限定されると受け取られる可能性がある。I18N-133の保存値と実効値の差とは別。
 - Codex独立監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。英語辞書・製品コード変更なし。
@@ -1446,6 +1458,8 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 - Codex静的確認。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
 
 ## I18N-193 サービスアカウント無効時にも数える有効トークン
+
+- EF38-G06-02・03・04の削除履歴は metadata.tokens を参照し、有効トークン（未失効、期限内または無期限）の件数が0なら件数なしの文面を選ぶ。削除対象の全トークン数とは区別する。
 
 - v0.30.0、翻訳00dfaae4。EF18-G07-02〜03。internal/auth/service_accounts.go の serviceAccountSelect は未失効で無期限または期限内のトークンを数える。認証時はさらに users.status が active であることが必要。internal/views/admin_service_accounts.templ の working は無効なアカウントでも正数になり得る。利用可否とトークン自体の状態を区別する候補。I18N-158のMCP認証バージョンとは別。
 - Codex静的確認。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
@@ -1669,4 +1683,34 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 ## I18N-236 アドレス帳の同期失敗なし表示と未収集・確認失敗
 
 - v0.30.0、翻訳6ee4125e。EF37-G05-04。storage/user_health.go の既収集の失敗件数、views/admin_diagnostics_contacts.templ の対象ユーザー一覧が空のとき admin.contacts.people_empty を表示する。未収集・確認失敗などを含む全員の同期成功は保証できない。I18N-207の全員確認表示、124の選択ユーザー別同期一覧とは異なる空状態の表示経路。確認済み集計に限定した承認訳を採用。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-237 履歴保存期間の確定と履歴削除の実行順序
+
+- v0.30.0、翻訳8610f0bb。EF38-G09-01。admin_security_events.go と admin_audit_export.go は保存期間を確定した後、wakeAuthenticationEventRetention を呼ぶ。削除完了後に保存する順序ではない。セキュリティ・管理者操作履歴で共用する admin.retention.confirm_submit の原文は順序が逆。I18N-166のセッション履歴期限条件とは対象が異なる。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-238 ポリシー変更時のセッション無効化履歴の共用
+
+- v0.30.0、翻訳8610f0bb。EF38-G05-01・02。auth/admin_policy_two_factor.go と admin_policy_sign_in_methods.go はいずれも policy.sessions_ended を記録。後者は reason=sign_in_methods を保存するが views/admin_audit_activity.go は両者で同じ文を表示する。英語は2段階認証未使用に限定する。I18N-229の期限条件とは異なる履歴表示経路。認証要件を満たさなくなったセッションとした。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-239 セキュリティ概要のサインイン失敗表示と全失敗イベント集計
+
+- v0.30.0、翻訳8610f0bb。EF39-G01-02・G05-04。auth/admin_security_overview.go は auth_events の success=0 と期間で集計し種別を絞らない。auth/password_change.go では現在のパスワード誤入力を AuthEventCredentialChanged の失敗として記録するため、サインイン以外のセキュリティ関連操作も含む。試行制限は reason=throttled の内訳。原文と集計を一致させる候補。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-240 セキュリティ変更履歴の分類範囲
+
+- v0.30.0、翻訳8610f0bb。EF39-G01-01・G05-01・02。handler/admin_security_overview.go は audit.Filter{Action:"security."} を指定し最大5件、views/admin_security_overview.templ の全件リンクも ?kind=security。policy.・instance. 等の認証関連設定変更は別分類。既存のフィルター「メールのセキュリティ」に合わせる。I18N-130の管理者操作履歴範囲とは別の概要画面。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-241 セキュリティ概要のリンクのない集計項目
+
+- v0.30.0、翻訳8610f0bb。EF39-G01-02。admin_security_overview.go のセッション内訳には Href がなく、閲覧権限によりサインイン失敗等へのリンクもない。views/admin_security_overview.templ は Href の有無でリンクを分岐。各行が詳細へ進めるという原文との差。承認訳はリンクのある項目に限定。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-242 他セッション無効化時のWeb PushとAIアクセスの影響・表示条件
+
+- v0.30.0、翻訳8610f0bb。EF39-G09-01・02。password_security.templ の AI付き文面は handler.go の SignOutEndsAIAccess（mcpEnabled()、h.auth != nil）で選ぶ。auth/security_session_management.go の RevokeOtherSecuritySessions は現在を維持し他の有効セッションと他端末のWeb Push購読、MCP OAuth許可・トークン・未使用コードを処理する。MCP無効化に表示フラグによる条件分岐はない。AIなし文面の認証済み通常到達は未特定で、両原文にはWeb Pushへの影響説明なし。I18N-155・158・166の別経路と区別。旧保留理由・再判定はP7EF_SCOPE.md。
 - Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
