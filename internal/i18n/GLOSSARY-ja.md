@@ -115,6 +115,7 @@ Gofer、Gmail、Outlook、iCloud、IMAP、SMTP、JMAP、CalDAV、CardDAV、OAuth
 | Follow theme | テーマに合わせる | 本文を現在のライト／ダークモードに合わせる。メール単位の切替も可 |
 | Has recipient / Min characters | 宛先（To）あり / 最低文字数 | 下書きの自動保存。宛先はTo、文字数は宛先・件名・本文の空白を除く。文字数・添付・宛先のいずれかで保存し既存下書きも更新 |
 | From / To / Cc / Bcc | 差出人 / 宛先 / Cc / Bcc | 表示はCc・Bcc。RFCヘッダー、検索構文、識別子、アドレス値は原形維持。同一表記キーは `intentional_english` |
+| Envelope sender | エンベロープ送信者 / エンベロープ送信元 | メールソースの詳細ラベル／ドメインの差を説明する警告（UI-JA-002） |
 | Remote images | 外部画像 | メールの外部から読み込む画像。必要に応じてプライバシーへの影響を明示 |
 | Mark folder as read / Mark a folder as read | フォルダー内をすべて既読にする | フォルダー内メールの一括操作 |
 
@@ -331,7 +332,7 @@ Gofer、Gmail、Outlook、iCloud、IMAP、SMTP、JMAP、CalDAV、CardDAV、OAuth
 | Fit / Zoom level | 全体表示 / 表示倍率・1時間あたり{size}px | 空き時間帯を縮小する全体表示／均等な時間軸の倍率（1日全体を収める段階も含む） |
 | Show as (calendar availability) | 空き状況 | 予定の空き状況。参加者の出欠と区別 |
 | Busy (calendar availability) | 予定あり | 空き状況の時間枠を使用 |
-| Free (calendar availability) | 空き時間 | 予定は存在しても時間枠を空ける |
+| Free (calendar availability) | 予定なし | 予定は存在しても時間枠を空ける。予定そのものがないという意味ではない |
 | Away (calendar availability) | 不在 | |
 | Tentative (calendar availability) | 仮の予定 | 予定の空き状況。参加者の「未定」と区別 |
 | Working elsewhere (calendar availability) | 別の場所で勤務 | |
