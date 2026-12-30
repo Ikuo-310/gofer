@@ -30,3 +30,7 @@ validate.cjs、git diff --check 合格。9,387件の両SHA・引数と固定354�
 - docs/research/JA_WORKFLOW.md 8579c686333588c899cab2d207f7925390a205f4 L1–232（現行工程 L7–65）
 - docs/research/JA_TRANSLATION_GUIDELINES.md 14e97f7947372003253b7b24bf9bddefa1455933 L1–283（機能・エラー・承認 L83–256）
 - Gofer/internal/i18n/GLOSSARY-ja.md 54be2d0fefa1fe93c1cbd7a518492d924d788bcf L1–1036（表示・設定 L649–724、認証・管理 L725–1036）
+
+## 工程4 Dot独立監査 — PASS
+
+2026-12-30、ユーザー承認69訳（G02-01の1変更）を会話の確定値から再構成して承認JSON・固定scope・候補辞書へ逐語照合。辞書・進捗各69キー、対象外9,318キー、変更6ファイル、全9,387原文／訳文SHA・プレースホルダー、旧9,033確定訳、固定354キー全バッチ承認訳、旧進捗・C50 stashを確認。検索語データ属性、検索語頭・漢字部分一致、失敗案内と一致なしの区別を実装で再確認。validate.cjs・Git差分チェックPASS。reviewed 9,340、intentional_english 47、確定9,387／9,387、master差分354/354。全7 worktree clean、旧翻訳・PR専用master無変更。研究ブランチのみ同期。製品自動テスト・ビルド・Actions・実機確認なし。PR提出準備は別工程。
