@@ -1,0 +1,771 @@
+{
+  "batch": "M04",
+  "source": {
+    "kind": "commit",
+    "commit": "64df13065af1ab2a52bf356ec4a87dd964677e12",
+    "english_blob": "993f1f267db27cb07072696874b8f182d1f2f17a",
+    "english_catalog_sha256": "ab341421b513a45aa0f276d98af6de41a0de9f6ea23c12836fccd87222f6138d",
+    "branch": "i18n/japanese-upstream"
+  },
+  "scope_count": 84,
+  "groups": [
+    {
+      "id": "M04-G01",
+      "title": "管理者の会議サーバーポリシー",
+      "keys": [
+        {
+          "key": "admin.policy.setting.jitsi",
+          "kind": "added",
+          "english": "Jitsi meetings",
+          "id": "M04-G01-01",
+          "japanese": "Jitsi会議",
+          "usage": "管理ポリシーの設定名"
+        },
+        {
+          "key": "admin.policy.setting.jitsi.detail",
+          "kind": "added",
+          "english": "Turned off, Jitsi is gone from people's settings and from the event form. Links already in events still work.",
+          "id": "M04-G01-02",
+          "japanese": "無効にするとユーザー設定と予定作成画面にJitsiが表示されなくなります。既存の予定の会議リンクは引き続き使用できます。",
+          "usage": "Jitsiの許可解除による影響"
+        },
+        {
+          "key": "admin.policy.setting.jitsi.help",
+          "kind": "added",
+          "english": "Whether people can make Jitsi meetings for their calendar events.",
+          "id": "M04-G01-03",
+          "japanese": "カレンダーの予定にJitsi会議を作成できるかどうかを指定します。",
+          "usage": "Jitsi利用ポリシーの説明"
+        },
+        {
+          "key": "admin.policies.meeting_servers.none",
+          "kind": "added",
+          "english": "None",
+          "id": "M04-G01-04",
+          "japanese": "なし",
+          "usage": "管理ポリシーの会議サーバーなしの表示"
+        },
+        {
+          "key": "admin.policies.meeting_servers.remove_confirm",
+          "kind": "added",
+          "english": "Remove {server}? People can't choose it for new events any more. Links already in events still work, but Gofer stops showing this name on them.",
+          "id": "M04-G01-05",
+          "japanese": "「{server}」を削除しますか？新規予定では選択できなくなります。既存の予定のリンクは引き続き使用できますがGoferではこのサーバー名が表示されなくなります。",
+          "usage": "管理者登録サーバーの削除確認"
+        },
+        {
+          "key": "admin.policies.meeting_servers.set_detail",
+          "kind": "added",
+          "english": "This policy sets the list for the people it's assigned to. Left empty, it gives them no servers.",
+          "id": "M04-G01-06",
+          "japanese": "このポリシーが割り当てられたユーザーに適用する会議サーバーの一覧を設定します。一覧が空の場合は会議サーバーが提供されません。",
+          "usage": "管理者提供サーバーの空リストの意味"
+        },
+        {
+          "key": "admin.policy.setting.meeting_servers",
+          "kind": "added",
+          "english": "Meeting servers",
+          "id": "M04-G01-07",
+          "japanese": "会議サーバー",
+          "usage": "管理者提供サーバーのポリシー名"
+        },
+        {
+          "key": "admin.policy.setting.meeting_servers.detail",
+          "kind": "added",
+          "english": "People see them in Settings, under Online meetings, and can't change or remove them.",
+          "id": "M04-G01-08",
+          "japanese": "ユーザーは「設定」の「オンライン会議」で確認できます。変更や削除はできません。",
+          "usage": "管理者登録サーバーのユーザー側の扱い"
+        },
+        {
+          "key": "admin.policy.setting.meeting_servers.help",
+          "kind": "added",
+          "english": "Servers you give people to hold their online meetings on.",
+          "id": "M04-G01-09",
+          "japanese": "ユーザーにオンライン会議用のサーバーを提供します。",
+          "usage": "管理者が利用者用サーバーを指定する設定"
+        },
+        {
+          "key": "admin.policy.setting.own_meeting_servers",
+          "kind": "added",
+          "english": "People's own meeting servers",
+          "id": "M04-G01-10",
+          "japanese": "ユーザー自身の会議サーバー",
+          "usage": "ユーザーによるサーバー追加の許可設定名"
+        },
+        {
+          "key": "admin.policy.setting.own_meeting_servers.detail",
+          "kind": "added",
+          "english": "Turned off, the servers people added can't be chosen for new events. They stay saved, and links already in events still work.",
+          "id": "M04-G01-11",
+          "japanese": "無効にするとユーザーが追加した会議サーバーは新規予定で選択できなくなります。サーバーの設定は保存されたままで既存の予定のリンクも引き続き使用できます。",
+          "usage": "個人登録サーバーの利用禁止時の影響"
+        },
+        {
+          "key": "admin.policy.setting.own_meeting_servers.help",
+          "kind": "added",
+          "english": "Whether people can add meeting servers of their own.",
+          "id": "M04-G01-12",
+          "japanese": "ユーザーが自分で会議サーバーを追加できるかどうかを指定します。",
+          "usage": "個人登録サーバーの許可設定説明"
+        }
+      ]
+    },
+    {
+      "id": "M04-G02",
+      "title": "予定のオンライン会議選択",
+      "keys": [
+        {
+          "key": "calendar.create.no_online_meeting",
+          "kind": "added",
+          "english": "No online meeting",
+          "id": "M04-G02-01",
+          "japanese": "オンライン会議なし",
+          "usage": "予定作成時の会議を作らない選択肢"
+        },
+        {
+          "key": "calendar.create.online_meeting",
+          "kind": "added",
+          "english": "Online meeting",
+          "id": "M04-G02-02",
+          "japanese": "オンライン会議",
+          "usage": "予定フォームの会議サービス選択欄"
+        },
+        {
+          "key": "js.calendar.create.no_online_meeting",
+          "kind": "added",
+          "english": "No online meeting",
+          "id": "M04-G02-03",
+          "japanese": "オンライン会議なし",
+          "usage": "カレンダー変更時にJSで再生成する選択肢"
+        }
+      ]
+    },
+    {
+      "id": "M04-G03",
+      "title": "作成・署名マクロの案内",
+      "keys": [
+        {
+          "key": "compose.format.macro",
+          "kind": "added",
+          "english": "Insert macro",
+          "id": "M04-G03-01",
+          "japanese": "マクロを挿入",
+          "usage": "メール作成・署名の書式ツールバー"
+        },
+        {
+          "key": "settings.signatures.macro_hint",
+          "kind": "added",
+          "english": "Macros fill in things like the sender’s name, the recipients or the date in each message.",
+          "id": "M04-G03-02",
+          "japanese": "マクロを使用すると各メールに差出人の名前・宛先・日付などが自動的に入力されます。",
+          "usage": "署名編集でのマクロ機能説明"
+        }
+      ]
+    },
+    {
+      "id": "M04-G04",
+      "title": "メール作成用マクロ",
+      "keys": [
+        {
+          "key": "js.compose.macro.address",
+          "kind": "added",
+          "english": "Your address",
+          "id": "M04-G04-01",
+          "japanese": "差出人のメールアドレス",
+          "usage": "選択中の差出人アドレスを挿入"
+        },
+        {
+          "key": "js.compose.macro.cc",
+          "kind": "added",
+          "english": "Cc",
+          "id": "M04-G04-02",
+          "japanese": "Cc",
+          "usage": "Ccの名前（なければアドレス）を挿入・ヘッダー名維持",
+          "intentional_english": true,
+          "reason": "確定用語集によるRFCヘッダー名の維持"
+        },
+        {
+          "key": "js.compose.macro.name",
+          "kind": "added",
+          "english": "Your name",
+          "id": "M04-G04-03",
+          "japanese": "差出人の名前",
+          "usage": "選択中の差出人名を挿入"
+        },
+        {
+          "key": "js.compose.macro.original_sender",
+          "kind": "added",
+          "english": "Original sender",
+          "id": "M04-G04-04",
+          "japanese": "元のメールの差出人",
+          "usage": "返信・転送元の差出人名またはアドレスを挿入"
+        },
+        {
+          "key": "js.compose.macro.recipients",
+          "kind": "added",
+          "english": "To and Cc",
+          "id": "M04-G04-05",
+          "japanese": "宛先（To）とCc",
+          "usage": "ToとCcの名前またはアドレスを重複なく挿入"
+        },
+        {
+          "key": "js.compose.macro.reply_to",
+          "kind": "added",
+          "english": "Reply-To",
+          "id": "M04-G04-06",
+          "japanese": "Reply-To",
+          "usage": "返信先のメールアドレスを挿入・ヘッダー名維持",
+          "intentional_english": true,
+          "reason": "確定用語集によるRFCヘッダー名の維持"
+        },
+        {
+          "key": "js.compose.macro.subject",
+          "kind": "added",
+          "english": "Subject",
+          "id": "M04-G04-07",
+          "japanese": "件名",
+          "usage": "現在のメールの件名を挿入"
+        },
+        {
+          "key": "js.compose.macro.to",
+          "kind": "added",
+          "english": "To",
+          "id": "M04-G04-08",
+          "japanese": "宛先",
+          "usage": "Toの名前（なければアドレス）を挿入"
+        }
+      ]
+    },
+    {
+      "id": "M04-G05",
+      "title": "マクロの日付・時刻書式",
+      "keys": [
+        {
+          "key": "js.compose.macro.date",
+          "kind": "added",
+          "english": "Date",
+          "id": "M04-G05-01",
+          "japanese": "日付",
+          "usage": "標準の日付形式で挿入"
+        },
+        {
+          "key": "js.compose.macro.date_long",
+          "kind": "added",
+          "english": "Long date",
+          "id": "M04-G05-02",
+          "japanese": "長い日付形式",
+          "usage": "月名・曜日などを含む長い形式の日付を挿入"
+        },
+        {
+          "key": "js.compose.macro.date_other",
+          "kind": "added",
+          "english": "Other date format…",
+          "id": "M04-G05-03",
+          "japanese": "その他の日付形式…",
+          "usage": "任意の日付書式の入力を開く"
+        },
+        {
+          "key": "js.compose.macro.date_time",
+          "kind": "added",
+          "english": "Date and time",
+          "id": "M04-G05-04",
+          "japanese": "日時",
+          "usage": "日付と時刻を挿入"
+        },
+        {
+          "key": "js.compose.macro.format.codes",
+          "kind": "added",
+          "english": "%Y is the year, %m the month, %d the day, %H the hour and %M the minute. %B and %A write the month and the weekday in words, and %I with %p is the 12-hour clock.",
+          "id": "M04-G05-05",
+          "japanese": "%Yは年、%mは月、%dは日、%Hは時、%Mは分を表します。%Bと%Aは月名と曜日名を表し、%Iと%pを組み合わせると12時間制で表示されます。",
+          "usage": "書式指定コードの説明（コードは変更しない）"
+        },
+        {
+          "key": "js.compose.macro.format.confirm",
+          "kind": "added",
+          "english": "Insert",
+          "id": "M04-G05-06",
+          "japanese": "挿入",
+          "usage": "任意書式を確定してマクロを挿入するボタン"
+        },
+        {
+          "key": "js.compose.macro.format.label",
+          "kind": "added",
+          "english": "Format",
+          "id": "M04-G05-07",
+          "japanese": "書式",
+          "usage": "任意の日付書式の入力ラベル"
+        },
+        {
+          "key": "js.compose.macro.format.now",
+          "kind": "added",
+          "english": "Right now it shows: {date}",
+          "id": "M04-G05-08",
+          "japanese": "現在の表示例：{date}",
+          "usage": "入力した書式による現在日時のプレビュー"
+        },
+        {
+          "key": "js.compose.macro.format.title",
+          "kind": "added",
+          "english": "Date format",
+          "id": "M04-G05-09",
+          "japanese": "日付形式",
+          "usage": "任意書式入力ダイアログのタイトル"
+        },
+        {
+          "key": "js.compose.macro.time",
+          "kind": "added",
+          "english": "Time",
+          "id": "M04-G05-10",
+          "japanese": "時刻",
+          "usage": "現在時刻または送信予定時刻を挿入"
+        }
+      ]
+    },
+    {
+      "id": "M04-G06",
+      "title": "マクロ展開エラー",
+      "keys": [
+        {
+          "key": "js.compose.macro.empty",
+          "kind": "added",
+          "english": "“{macro}” is empty because the From you picked has no name. Add a name there, or take “{macro}” out of the message.",
+          "id": "M04-G06-01",
+          "japanese": "選択した差出人に名前が設定されていないため「{macro}」が空になっています。差出人の名前を設定するかメール本文から「{macro}」を削除してください。",
+          "usage": "選択差出人に名前がない場合の送信拒否"
+        },
+        {
+          "key": "js.compose.macro.empty_field",
+          "kind": "added",
+          "english": "“{macro}” in the message is empty because the “{macro}” field is. Fill it in, or take “{macro}” out of the message.",
+          "id": "M04-G06-02",
+          "japanese": "メール本文の「{macro}」は「{macro}」欄が空のため値がありません。この欄に入力するかメール本文から「{macro}」を削除してください。",
+          "usage": "To・Cc・件名未入力による送信拒否（3変数維持）"
+        },
+        {
+          "key": "js.compose.macro.empty_original",
+          "kind": "added",
+          "english": "“{macro}” is empty because Gofer knows no original sender for this message. Take “{macro}” out of the message.",
+          "id": "M04-G06-03",
+          "japanese": "元のメールの差出人が特定できないため「{macro}」が空になっています。メール本文から「{macro}」を削除してください。",
+          "usage": "元メールの差出人が取得できない場合の送信拒否"
+        },
+        {
+          "key": "js.compose.macro.empty_recipients",
+          "kind": "added",
+          "english": "“{macro}” is empty because nobody is in To or Cc. Add someone there, or take “{macro}” out of the message.",
+          "id": "M04-G06-04",
+          "japanese": "宛先（To）とCcのどちらにも指定がないため「{macro}」が空になっています。宛先（To）かCcを指定するかメール本文から「{macro}」を削除してください。",
+          "usage": "ToとCcが両方空の場合の送信拒否"
+        }
+      ]
+    },
+    {
+      "id": "M04-G07",
+      "title": "メール本文・添付・一覧・配色設定",
+      "keys": [
+        {
+          "key": "mail.body_style.text",
+          "kind": "added",
+          "english": "Plain text",
+          "id": "M04-G07-01",
+          "japanese": "プレーンテキスト",
+          "usage": "メール本文の表示切替タブ"
+        },
+        {
+          "key": "mail.body_style.text_label",
+          "kind": "added",
+          "english": "Show plain text",
+          "id": "M04-G07-02",
+          "japanese": "メール本文をプレーンテキストで表示",
+          "usage": "本文表示切替のアクセシブル名"
+        },
+        {
+          "key": "settings.list.highlight_unread.description",
+          "kind": "added",
+          "english": "Give unread messages a light background color in the list.",
+          "id": "M04-G07-03",
+          "japanese": "メール一覧で未読メールの背景に淡い色を付けます。",
+          "usage": "未読一覧の背景色による識別設定"
+        },
+        {
+          "key": "settings.list.highlight_unread.title",
+          "kind": "added",
+          "english": "Highlight unread messages",
+          "id": "M04-G07-04",
+          "japanese": "未読メールを強調表示",
+          "usage": "未読の背景色設定のスイッチ"
+        },
+        {
+          "key": "settings.messages.attachment_position.bottom",
+          "kind": "added",
+          "english": "Bottom",
+          "id": "M04-G07-05",
+          "japanese": "下",
+          "usage": "添付ファイルの表示位置の選択肢"
+        },
+        {
+          "key": "settings.messages.attachment_position.description",
+          "kind": "added",
+          "english": "Show attachments above or below the message.",
+          "id": "M04-G07-06",
+          "japanese": "添付ファイルをメール本文の上または下に表示します。",
+          "usage": "添付ファイル配置設定の説明"
+        },
+        {
+          "key": "settings.messages.attachment_position.title",
+          "kind": "added",
+          "english": "Attachment position",
+          "id": "M04-G07-07",
+          "japanese": "添付ファイルの表示位置",
+          "usage": "設定項目の見出し"
+        },
+        {
+          "key": "settings.messages.attachment_position.top",
+          "kind": "added",
+          "english": "Top",
+          "id": "M04-G07-08",
+          "japanese": "上",
+          "usage": "添付ファイルの表示位置の選択肢"
+        },
+        {
+          "key": "settings.messages.style.text",
+          "kind": "added",
+          "english": "Plain text",
+          "id": "M04-G07-09",
+          "japanese": "プレーンテキスト",
+          "usage": "メール本文の既定表示形式の選択肢"
+        },
+        {
+          "key": "settings.theme.color.unread",
+          "kind": "added",
+          "english": "Unread",
+          "id": "M04-G07-10",
+          "japanese": "未読",
+          "usage": "カスタムテーマの未読背景色の項目名"
+        },
+        {
+          "key": "settings.theme.hint.unread",
+          "kind": "added",
+          "english": "Unread messages in the list",
+          "id": "M04-G07-11",
+          "japanese": "メール一覧の未読メール",
+          "usage": "未読背景色の用途ヒント"
+        },
+        {
+          "key": "settings.messages.style.description",
+          "kind": "changed",
+          "english": "Follow theme matches the color mode. Dark and Light recolor every message; Original shows it as the sender made it. Plain text shows only its words, without images or formatting.",
+          "old_english": "Follow theme matches the color mode. Dark and Light recolor every message; Original shows it as the sender made it.",
+          "old_japanese": "「テーマに合わせる」は現在のカラーモードに合わせます。「ダーク」と「ライト」はすべてのメールの配色を変更し、「オリジナル」は送信者が作成したとおりに表示します。",
+          "old_progress": {
+            "status": "reviewed",
+            "source_sha256": "0b933990be761416b57a8bea8af3dbafef26f32d45c250590fabc27dacf14ab7",
+            "translation_sha256": "b0dba4ad8decad37e3dc65543a6f5f6d6e5e85fcadc8dbc1e22b8ab2c169d621"
+          },
+          "id": "M04-G07-12",
+          "japanese": "「テーマに合わせる」は現在のカラーモードに合わせます。「ダーク」と「ライト」はすべてのメールの配色を変更し、「オリジナル」は送信者が作成したとおりに表示します。「プレーンテキスト」は画像や書式を除いてテキストのみを表示します。",
+          "usage": "原文変更：メール本文の既定表示設定にプレーンテキストを追加"
+        }
+      ]
+    },
+    {
+      "id": "M04-G08",
+      "title": "会議サーバー登録・変更・削除",
+      "keys": [
+        {
+          "key": "settings.meetings.actions",
+          "kind": "added",
+          "english": "More actions for {server}",
+          "id": "M04-G08-01",
+          "japanese": "「{server}」のその他の操作",
+          "usage": "各会議サーバー行のメニューボタンのアクセシブル名"
+        },
+        {
+          "key": "settings.meetings.add",
+          "kind": "added",
+          "english": "Add server",
+          "id": "M04-G08-02",
+          "japanese": "サーバーを追加",
+          "usage": "登録済み会議サーバーの追加操作・ダイアログ"
+        },
+        {
+          "key": "settings.meetings.add_detail",
+          "kind": "added",
+          "english": "You choose it by its name when you create an event.",
+          "id": "M04-G08-03",
+          "japanese": "予定を作成する際にこの名前で選択します。",
+          "usage": "追加時に入力する表示名の用途"
+        },
+        {
+          "key": "settings.meetings.address",
+          "kind": "added",
+          "english": "Server address",
+          "id": "M04-G08-04",
+          "japanese": "サーバーアドレス",
+          "usage": "会議サーバーのURL入力欄"
+        },
+        {
+          "key": "settings.meetings.edit",
+          "kind": "added",
+          "english": "Edit",
+          "id": "M04-G08-05",
+          "japanese": "編集",
+          "usage": "登録済みサーバー設定の編集"
+        },
+        {
+          "key": "settings.meetings.edit_detail",
+          "kind": "added",
+          "english": "A new name also shows in events you already have. If you change the address, their links stay on the old one, and Gofer stops showing this name on them.",
+          "id": "M04-G08-06",
+          "japanese": "名前を変更すると既存の予定にも新しい名前が表示されます。アドレスを変更しても既存の予定のリンクは以前のアドレスのままで、Goferではこのサーバー名が表示されなくなります。",
+          "usage": "表示名の変更と接続先URL変更の影響差"
+        },
+        {
+          "key": "settings.meetings.edit_label",
+          "kind": "added",
+          "english": "Edit {server}",
+          "id": "M04-G08-07",
+          "japanese": "「{server}」を編集",
+          "usage": "管理者画面の編集ボタンのアクセシブル名"
+        },
+        {
+          "key": "settings.meetings.edit_title",
+          "kind": "added",
+          "english": "Edit server",
+          "id": "M04-G08-08",
+          "japanese": "サーバーの編集",
+          "usage": "会議サーバー編集ダイアログ"
+        },
+        {
+          "key": "settings.meetings.remove",
+          "kind": "added",
+          "english": "Remove",
+          "id": "M04-G08-09",
+          "japanese": "削除",
+          "usage": "登録済み会議サーバーの削除"
+        },
+        {
+          "key": "settings.meetings.remove_detail",
+          "kind": "added",
+          "english": "You can't choose it for new events any more. Links already in events still work, but Gofer stops showing this name on them.",
+          "id": "M04-G08-10",
+          "japanese": "新規予定では選択できなくなります。既存の予定のリンクは引き続き使用できますがGoferではこのサーバー名が表示されなくなります。",
+          "usage": "個人登録サーバーの削除確認"
+        },
+        {
+          "key": "settings.meetings.remove_title",
+          "kind": "added",
+          "english": "Remove {server}?",
+          "id": "M04-G08-11",
+          "japanese": "「{server}」を削除しますか？",
+          "usage": "削除確認ダイアログ見出し"
+        }
+      ]
+    },
+    {
+      "id": "M04-G09",
+      "title": "会議サーバーの選択・設定",
+      "keys": [
+        {
+          "key": "settings.meetings.description",
+          "kind": "added",
+          "english": "Services that make a meeting link for your calendar events. Google Meet and Microsoft Teams come with their own calendars and need no setup.",
+          "id": "M04-G09-01",
+          "japanese": "カレンダーの予定に会議リンクを作成するサービスを設定します。Google MeetとMicrosoft Teamsはそれぞれのカレンダーで利用できるため設定は不要です。",
+          "usage": "オンライン会議設定全体の説明"
+        },
+        {
+          "key": "settings.meetings.event_title",
+          "kind": "added",
+          "english": "Event title in room names",
+          "id": "M04-G09-02",
+          "japanese": "会議室名に予定のタイトルを使用",
+          "usage": "会議リンクの会議室名にタイトルを含めるスイッチ"
+        },
+        {
+          "key": "settings.meetings.event_title_description",
+          "kind": "added",
+          "english": "Start the room's name with the event's title.",
+          "id": "M04-G09-03",
+          "japanese": "会議室名の先頭に予定のタイトルを付けます。",
+          "usage": "会議室名の生成規則"
+        },
+        {
+          "key": "settings.meetings.event_title_more",
+          "kind": "added",
+          "english": "Anyone who sees the link can read the title in it. Room names always end in random letters and digits, so nobody can guess them.",
+          "id": "M04-G09-04",
+          "japanese": "リンクを見た人はリンク内の予定のタイトルを読むことができます。会議室名の末尾には常にランダムな英数字が付くため推測できません。",
+          "usage": "予定のタイトルがリンクに露出する注意"
+        },
+        {
+          "key": "settings.meetings.name",
+          "kind": "added",
+          "english": "Name",
+          "id": "M04-G09-05",
+          "japanese": "名前",
+          "usage": "会議サービスの表示名入力欄"
+        },
+        {
+          "key": "settings.meetings.name_placeholder",
+          "kind": "added",
+          "english": "Work",
+          "id": "M04-G09-06",
+          "japanese": "仕事用",
+          "usage": "サーバー表示名の入力例"
+        },
+        {
+          "key": "settings.meetings.none",
+          "kind": "added",
+          "english": "No servers yet.",
+          "id": "M04-G09-07",
+          "japanese": "会議サーバーはまだありません。",
+          "usage": "サーバー一覧が空の表示"
+        },
+        {
+          "key": "settings.meetings.provided",
+          "kind": "added",
+          "english": "From your administrator",
+          "id": "M04-G09-08",
+          "japanese": "管理者から提供",
+          "usage": "管理者設定の変更不可サーバーのバッジ"
+        },
+        {
+          "key": "settings.meetings.servers",
+          "kind": "added",
+          "english": "Your servers",
+          "id": "M04-G09-09",
+          "japanese": "会議サーバー",
+          "usage": "会議サーバー一覧の見出し（管理者提供も含む）"
+        },
+        {
+          "key": "settings.meetings.servers_description",
+          "kind": "added",
+          "english": "Each one is a choice under Online meeting when you create an event.",
+          "id": "M04-G09-10",
+          "japanese": "予定を作成する際に「オンライン会議」で各サーバーを選択できます。",
+          "usage": "利用者が会議サーバーを選ぶ場所"
+        },
+        {
+          "key": "settings.meetings.servers_more",
+          "kind": "added",
+          "english": "Gofer makes the link itself and never contacts the server.",
+          "id": "M04-G09-11",
+          "japanese": "Goferは会議リンクを生成するだけで会議サーバーとの通信は行いません。",
+          "usage": "Jitsiリンクの生成方式（外部APIに接続しない）"
+        },
+        {
+          "key": "settings.meetings.servers_provided_description",
+          "kind": "added",
+          "english": "Your administrator chooses them. Each one is a choice under Online meeting when you create an event.",
+          "id": "M04-G09-12",
+          "japanese": "管理者がサーバーを指定します。予定を作成する際に「オンライン会議」で各サーバーを選択できます。",
+          "usage": "管理者提供サーバーのみ利用可能な場合の説明"
+        },
+        {
+          "key": "settings.meetings.title",
+          "kind": "added",
+          "english": "Online meetings",
+          "id": "M04-G09-13",
+          "japanese": "オンライン会議",
+          "usage": "設定セクションの見出し"
+        },
+        {
+          "key": "settings.meetings.type",
+          "kind": "added",
+          "english": "Type",
+          "id": "M04-G09-14",
+          "japanese": "種類",
+          "usage": "Jitsi等の会議サービスの種類選択欄"
+        }
+      ]
+    },
+    {
+      "id": "M04-G10",
+      "title": "会議サーバーの入力エラー",
+      "keys": [
+        {
+          "key": "settings.meetings.error.address",
+          "kind": "added",
+          "english": "Enter the server's web address, such as https://meet.example.com.",
+          "id": "M04-G10-01",
+          "japanese": "『https://meet.example.com』のように会議サーバーのWebアドレスを入力してください。",
+          "usage": "JitsiサーバーURLの入力検証",
+          "initial_japanese": "『https://meet.example.com』のようにサーバーのWebアドレスを入力してください。"
+        },
+        {
+          "key": "settings.meetings.error.address_taken",
+          "kind": "added",
+          "english": "Another server has this address.",
+          "id": "M04-G10-02",
+          "japanese": "このアドレスはすでに別の会議サーバーで使用されています。",
+          "usage": "サーバーURL重複による登録拒否",
+          "initial_japanese": "このアドレスはすでに別のサーバーで使用されています。"
+        },
+        {
+          "key": "settings.meetings.error.full",
+          "kind": "added",
+          "english": "You can have up to {count} servers.",
+          "id": "M04-G10-03",
+          "japanese": "会議サーバーは{count}件まで登録できます。",
+          "usage": "登録可能サーバー数の上限",
+          "initial_japanese": "サーバーは{count}件まで登録できます。"
+        },
+        {
+          "key": "settings.meetings.error.gone",
+          "kind": "added",
+          "english": "This server was removed in the meantime. You can add it again.",
+          "id": "M04-G10-04",
+          "japanese": "この会議サーバーはすでに削除されています。再度追加できます。",
+          "usage": "編集対象が他の操作で削除された場合",
+          "initial_japanese": "このサーバーはすでに削除されています。再度追加できます。"
+        },
+        {
+          "key": "settings.meetings.error.name",
+          "kind": "added",
+          "english": "Enter a name of up to {count} characters.",
+          "id": "M04-G10-05",
+          "japanese": "{count}文字以内の名前を入力してください。",
+          "usage": "表示名の長さ・入力検証"
+        },
+        {
+          "key": "settings.meetings.error.name_taken",
+          "kind": "added",
+          "english": "Another server has this name.",
+          "id": "M04-G10-06",
+          "japanese": "この名前はすでに別の会議サーバーで使用されています。",
+          "usage": "表示名の重複拒否",
+          "initial_japanese": "この名前はすでに別のサーバーで使用されています。"
+        },
+        {
+          "key": "settings.meetings.error.not_allowed",
+          "kind": "added",
+          "english": "Your administrator doesn't let you add meeting servers.",
+          "id": "M04-G10-07",
+          "japanese": "管理者の設定により会議サーバーの追加は許可されていません。",
+          "usage": "本人による会議サーバー追加禁止"
+        },
+        {
+          "key": "settings.meetings.error.provided",
+          "kind": "added",
+          "english": "Your administrator already gives you this server.",
+          "id": "M04-G10-08",
+          "japanese": "この会議サーバーはすでに管理者から提供されています。",
+          "usage": "管理者提供済みURLと個人設定の重複拒否",
+          "initial_japanese": "このサーバーはすでに管理者から提供されています。"
+        }
+      ]
+    }
+  ],
+  "approved": "2026-12-30 18:58 JST",
+  "user_changes": [
+    "M04-G10-01",
+    "M04-G10-02",
+    "M04-G10-03",
+    "M04-G10-04",
+    "M04-G10-06",
+    "M04-G10-08"
+  ]
+}
