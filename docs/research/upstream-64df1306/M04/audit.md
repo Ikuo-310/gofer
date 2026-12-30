@@ -41,3 +41,7 @@ validate.cjs、git diff --check 合格。全9,387件の両SHAと引数、固定3
 - docs/research/JA_WORKFLOW.md 8579c686333588c899cab2d207f7925390a205f4 L1–232（現行工程 L7–65）
 - docs/research/JA_TRANSLATION_GUIDELINES.md 14e97f7947372003253b7b24bf9bddefa1455933 L1–283（機能・エラー・承認 L83–256）
 - Gofer/internal/i18n/GLOSSARY-ja.md 54be2d0fefa1fe93c1cbd7a518492d924d788bcf L1–1036（ヘッダー L117,133、予定 L206–419、表示設定 L649–724）
+
+## 工程4 Dot独立監査 — PASS
+
+2026-12-30、ユーザー承認84訳（G10の6変更）を会話の確定値から再構成し、承認JSON・固定scope・候補辞書へ逐語照合。辞書82キー、進捗84キー、対象外9,303キー、変更ファイル6件、全9,387原文／確定訳文SHAとプレースホルダー、日付書式コード、旧9,033確定訳・旧進捗・C50 stash維持を確認。Cc／Reply-Toの意図的英語維持と承認理由、settings.messages.style.descriptionの保留解除・原文SHA維持を確認。会議サーバー表示名のUnicode文字数判定と予定タイトルのASCII正規化を実装で再照合。validate.cjs・Git差分チェックPASS。reviewed 9,271、intentional_english 47、確定9,318／9,387、差分285/354。全7 worktree clean、旧翻訳・PR専用master無変更。研究ブランチのみ同期する。製品自動テスト・ビルド・Actions・実機確認なし。
