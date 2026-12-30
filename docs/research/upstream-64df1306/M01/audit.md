@@ -46,3 +46,7 @@ validate.cjs 合格。9,387件で reviewed 9,064、intentional_english 45、確�
 - docs/research/JA_WORKFLOW.md 8579c686333588c899cab2d207f7925390a205f4 L1–232（現行工程 L7–65）
 - docs/research/JA_TRANSLATION_GUIDELINES.md 14e97f7947372003253b7b24bf9bddefa1455933 L1–283（機能・エラー・承認 L83–256）
 - Gofer/internal/i18n/GLOSSARY-ja.md 54be2d0fefa1fe93c1cbd7a518492d924d788bcf L1–1036（接続 L420–599、認証・管理 L725–1036）
+
+## 工程4 Dot独立監査 — PASS
+
+2026-12-30、ユーザー承認76訳（4変更）と工程3の反映結果を独立入力・逐語照合。変更ファイル集合6件、候補辞書・進捗各76キー、対象外9,311キー、固定source・全9,387原文／訳文SHA・プレースホルダー、旧9,033確定訳、旧進捗、規範Blob一致、C50 stashを確認。validate.cjs・Git差分チェックPASS。reviewed 9,064、intentional_english 45、確定9,109／9,387、M01 76/354。旧翻訳とPR専用masterは無変更・clean。M01監査記録を保全し、研究ブランチのみを同期対象とする。製品自動テスト・ビルド・Actions・実機確認は行わない。
