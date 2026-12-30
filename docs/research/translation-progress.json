@@ -32261,12 +32261,14 @@
       "translation_sha256": "ee2e7af19b766163d2700f13cf5dc82f9081c5af503817aec31ffebbd1d8c603"
     },
     "settings.section.security-open.description": {
-      "status": "context_needed",
-      "reason": "v0.30.0 再レビュー待ち。認証なしでも接続先と送信者に伝わる情報を設定。旧訳と登録ハッシュは移行表に保存。"
+      "status": "reviewed",
+      "source_sha256": "ca1713c059826ceb051c24ae4bded98e87ecf85649378a529c8996c2a027e1b9",
+      "translation_sha256": "f1bb798579838e470131b61a95d300f17d359b379be05148cd3ecd4664d1ba89"
     },
     "settings.section.security.description": {
-      "status": "context_needed",
-      "reason": "v0.30.0 再レビュー待ち。認証ありのセキュリティ概要にプライバシーを追加。旧訳と登録ハッシュは移行表に保存。"
+      "status": "reviewed",
+      "source_sha256": "eb1a46203967aebb30f20bd32f0b73efb1d454b19aba4570df62d1e472feaaa2",
+      "translation_sha256": "8dce274175ba9c4281ca72aced900deb348d4d03128901ddd49146d19c7c518b"
     },
     "settings.section.sync.description": {
       "status": "reviewed",
@@ -34104,8 +34106,9 @@
       "translation_sha256": "8df60d09752b3f00a2114be61d0fee084a598a4d06d4f58113e5f63831707d6a"
     },
     "admin.mfa.preview_note": {
-      "status": "context_needed",
-      "reason": "v0.30.0 再レビュー待ち。有効なパスキーがあれば先にそれでサインインして認証アプリを設定。旧訳と登録ハッシュは移行表に保存。"
+      "status": "reviewed",
+      "source_sha256": "eee5f6461c8ecefe333e968fb21c8c932fba3302caceaa4886b61681dab4c267",
+      "translation_sha256": "c7d3c81e0144fa48a90072669d217c533fdb1cac6aecbb770008f7b09c542dfd"
     },
     "admin.mfa.preview_title": {
       "status": "reviewed",
@@ -34323,8 +34326,9 @@
       "translation_sha256": "8afdb85be26189528016fe12bcd2e31154482b1574e9a4f0d1ad6263481867a3"
     },
     "admin.users.bulk.detail.sign-out": {
-      "status": "context_needed",
-      "reason": "v0.30.0 再レビュー待ち。一括サインアウトでAIアプリとアクセストークンも失効。旧訳と登録ハッシュは移行表に保存。"
+      "status": "reviewed",
+      "source_sha256": "9a8f539951a3164d70a5af59bbc1421188288e6b8650394ae8910a3bb55e04ec",
+      "translation_sha256": "6cd8cfa27339da0b3b97250bbfcd963c96f8a783d4835f19a7120af85cc03dd9"
     },
     "admin.users.bulk.done.add-to-group.one": {
       "status": "reviewed",
@@ -34902,8 +34906,9 @@
       "translation_sha256": "3f0577f9b1e5732369bf3ca3825f553a60aced47776607b5c2ca43fff72b7c29"
     },
     "admin.proxies.edit_detail": {
-      "status": "context_needed",
-      "reason": "v0.30.0 再レビュー待ち。種類・ホスト・ポート変更時は保存パスワードの再入力が必要。旧訳と登録ハッシュは移行表に保存。"
+      "status": "reviewed",
+      "source_sha256": "c9f0ca026ddc2460a324fd78b98574619f399146bf9a8d161c1dfe53a6c8ad7e",
+      "translation_sha256": "1e178db73232e98be7aa172dd78461673115f791668fb1d6ebb621cef0a85067"
     },
     "admin.proxies.edit_title": {
       "status": "reviewed",
@@ -37266,8 +37271,9 @@
       "translation_sha256": "559d37e32f9f53b5ac0cb5473d8140afbe1c5c79c2d3c7d526edf182f466860d"
     },
     "admin.users.sign_out_detail": {
-      "status": "context_needed",
-      "reason": "v0.30.0 再レビュー待ち。単独サインアウトでもAIアプリとアクセストークンが失効。旧訳と登録ハッシュは移行表に保存。"
+      "status": "reviewed",
+      "source_sha256": "592922717435e588025ff4ede165ffcb0360bedb67aeb3b7e5f2a0d262fc3df1",
+      "translation_sha256": "4072fbdbb71f0ab3bffc483e435c22a729da06fa6d83655226901431f2169683"
     },
     "admin.users.bulk.detail.remove-from-group": {
       "status": "reviewed",
@@ -45144,6 +45150,101 @@
       "status": "reviewed",
       "source_sha256": "65f4819501095039692e6b603d8100523c46f1f34a01fbb2e3878b04d441112a",
       "translation_sha256": "1bfe6c60792b3b24a9e9ba3159b709f0d90dd9a3cb10fe448198953ec9e84c32"
+    },
+    "auth.login.passkey_required": {
+      "status": "reviewed",
+      "source_sha256": "aa96144522b14ba3b92bb31e5ef287bb026a9d160e60aa9db78d6f3eb9ae7cd2",
+      "translation_sha256": "4f20014b03a64d7a366ef493787f1f30932a9ef0713efe19405bf7ae870777d9"
+    },
+    "security.event.detail.passkey_required": {
+      "status": "reviewed",
+      "source_sha256": "e61a0febe54787048af68832c130152f96b52d174c6ab0a320669597d7eba098",
+      "translation_sha256": "41bbedeb37fb79f8d603daf6c4782b916c21dd2e3e2b5cfd1e4e6c3d627ed5ca"
+    },
+    "admin.proxies.password_needed": {
+      "status": "reviewed",
+      "source_sha256": "fc1be41223a3f439ee3ecd56350c6a87a5a6a5f0c91d471c48e9285a8f9f303b",
+      "translation_sha256": "376d80e0239116ddffe7819ab714a4ce790752e8cb0cd2bdf9d2942f0518568a"
+    },
+    "auth.admin.users.signed_out_ai": {
+      "status": "reviewed",
+      "source_sha256": "ea26bb3c56d6f8654f89dd0728ba172bb2bd924e328e6dd9c479047f45980b36",
+      "translation_sha256": "d526af182e9dbb4c1fa2336eaabd8638d19c3ca067188b33b97b0af76bdbc7bf"
+    },
+    "security.password.change_description_ai": {
+      "status": "reviewed",
+      "source_sha256": "d4ca06b93b5096e33540f18c54e35b2c1ddc3088c484fa3ee605b306d09539b6",
+      "translation_sha256": "0ce0727b7e37042a0a1d5a85effc5909bdcce15f0af7a39d7d49efec79cb4bac"
+    },
+    "calendar.status.unread_events": {
+      "status": "reviewed",
+      "source_sha256": "4607248edf691f788a62d88099b92474fba1b3d60d628ed9b3156a426c6e8631",
+      "translation_sha256": "510ae676b1eeaa3febeeca618697da62e323e0468a73e5b608820c3ac6b9d99f"
+    },
+    "js.calendar.sync.unread_events": {
+      "status": "reviewed",
+      "source_sha256": "4607248edf691f788a62d88099b92474fba1b3d60d628ed9b3156a426c6e8631",
+      "translation_sha256": "510ae676b1eeaa3febeeca618697da62e323e0468a73e5b608820c3ac6b9d99f"
+    },
+    "common.select": {
+      "status": "reviewed",
+      "source_sha256": "2a78025de6aae5e7ff88e5a951bb3a78ddd67388913529cf9e2dd9653e62b02d",
+      "translation_sha256": "e721d064de4863b29d2b5fd328338b20a076e3636d48d7ff1f13a2bda2b3685f"
+    },
+    "common.deselect": {
+      "status": "reviewed",
+      "source_sha256": "142174c194577c239b0d667823c49d00fbc1f4c97564cd4a8ecdcf3ceaa87a86",
+      "translation_sha256": "618a09c130d312bf0ff5d8548bdcecb9610f30f4052f142602a3c779cabf164f"
+    },
+    "security.privacy.title": {
+      "status": "reviewed",
+      "source_sha256": "54a57c3147c49f33de5898b87084ad2b14c4ab308f762454bf92aca907478ad5",
+      "translation_sha256": "fd55785d8031515305c604cf5f7ccf1f8a0fa8412f8d23522b557e8d562de469"
+    },
+    "security.privacy.description": {
+      "status": "reviewed",
+      "source_sha256": "98e08b2a1f97e70f9467b26eed077204595758eeb5f73b386092fdd479e2568a",
+      "translation_sha256": "75a3f046590e0fceff9e40fee399fb0c370c1d2898ed8cf86e33b99a2ea9d9dc"
+    },
+    "security.privacy.remote_images.title": {
+      "status": "reviewed",
+      "source_sha256": "218df82f5a1aee574760d2543f43db739552fab0ae8234f8ec3f6b98eb308cfe",
+      "translation_sha256": "d69aa64e42bfa022d3ea539a5008b46d391d0e404d7f2c91aad3496eaa0691a1"
+    },
+    "security.privacy.remote_images.description": {
+      "status": "reviewed",
+      "source_sha256": "119b7b51544dd8ae9c284afa3283b845e0db518d98fe6924a047ec8ad99fd539",
+      "translation_sha256": "4ccd422fa506f082c9db8edd5e2ecf5ba798a4a6d475208d6b55b35ea644b8ee"
+    },
+    "security.privacy.remote_images.ask": {
+      "status": "reviewed",
+      "source_sha256": "4a9e8cf39abb59f1792cd4332a1dbc88491ebb708b83d6f6190ff6216afe7985",
+      "translation_sha256": "1e5c8e23a52ee1ddecce3ceecdfd0c3482cc41000e5ba23dffc3314aee109b82"
+    },
+    "security.privacy.remote_images.always": {
+      "status": "reviewed",
+      "source_sha256": "281b63ba336e010226e199222d6cac13518733ed23c1bfcc819e788f5cb09593",
+      "translation_sha256": "eafc0f9c266b399d9af1ccbc550a1b53d1871f16a044d526345a5a6cccdade0a"
+    },
+    "security.privacy.remote_images.more": {
+      "status": "reviewed",
+      "source_sha256": "2fec391c7a87392b876ce2bc5cabfe7a2bb25e7ea43014e981696025fea3fded",
+      "translation_sha256": "a066dc03cbf7d464ec6da08c31103bfbb6013902a1aae009630e014021f325d2"
+    },
+    "mail.remote.block_sender": {
+      "status": "reviewed",
+      "source_sha256": "853472e825a36d8bdf277621b4200b000f07aa518a2301814fd71fc0ed043e8f",
+      "translation_sha256": "b474b855d70cd2046566f41505e2a50fd1d2bb36ccd4839f21c33d6090121e5d"
+    },
+    "js.mail.remote.block_failed": {
+      "status": "reviewed",
+      "source_sha256": "92323b58e0d378e0a9bffa62a5a3ec566114985d874f2e5b7fac9e95dbfc626c",
+      "translation_sha256": "654773e22874c2ceb9b0b5b01fb2838d78deb196f0f53f37900996c6d5c67fda"
+    },
+    "server.text.the_zip_file_unpacks_to_far_more_than": {
+      "status": "reviewed",
+      "source_sha256": "1215e3c581b0f9120f5bab283d02d7c34fb9c31fc3c55489d554745ae3428f4e",
+      "translation_sha256": "1b753dba25f696c1c5a7c881cf78d27d3edbfbca7cb62c7a7c11a981981c75e3"
     }
   }
 }

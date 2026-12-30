@@ -255,6 +255,11 @@
 | I18N-245 | ユーザー一括操作の失敗原因と共用エラー | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-246 | 絞り込み済みのユーザー一括操作の対象表示 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-247 | 管理ジョブ一覧での保存英文エラーの未翻訳表示 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-248 | プロキシ編集時の保存済みパスワード再入力条件 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-249 | 管理者によるサインアウト時のWeb Push購読削除と確認文 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-250 | Web Push購読のみ終了した場合の個別サインアウト結果通知 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-251 | 外部画像の迷惑メール例外・保存済み画像再利用と説明の断定 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-252 | ZIP展開サイズ超過時のエラー文の翻訳経路欠落 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -1273,6 +1278,8 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 ## I18N-158 ユーザー無効化とMCPアクセスへの影響
 
+- v0.30.0 別枠 G03-04 のパスワード変更では認証バージョン更新、新規セッション発行、MCPアクセス失効を確認。現在のWeb Push購読は新規セッションに引き継がれる。
+
 - **対象・静的確認**：D01 G02〜G04。repository.goは無効化時にauth_versionを更新し、mcp_tokens.goとmcp_oauth.goは保存された版との差によりトークン・OAuth許可の利用を拒否する。再有効化は旧版を復元しない。管理者による全セッション無効化とsecurity_session_management.goの本人側MCPアクセス失効は別経路。E移管対象security.sessions.revoke_others_confirmは変更しない。
 - **未確認**：実機・全到達条件・最新上流・上流Issue／PR重複。
 
@@ -1723,6 +1730,8 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 ## I18N-242 他セッション無効化時のWeb PushとAIアクセスの影響・表示条件
 
+- v0.30.0 別枠 G03-01・02の管理者によるサインアウトでは全端末Web Push購読を削除する（I18N-249・250）。G03-04のパスワード変更では現在の購読引継ぎと他端末購読削除を区別。
+
 - v0.30.0、翻訳8610f0bb。EF39-G09-01・02。password_security.templ の AI付き文面は handler.go の SignOutEndsAIAccess（mcpEnabled()、h.auth != nil）で選ぶ。auth/security_session_management.go の RevokeOtherSecuritySessions は現在を維持し他の有効セッションと他端末のWeb Push購読、MCP OAuth許可・トークン・未使用コードを処理する。MCP無効化に表示フラグによる条件分岐はない。AIなし文面の認証済み通常到達は未特定で、両原文にはWeb Pushへの影響説明なし。I18N-155・158・166の別経路と区別。旧保留理由・再判定はP7EF_SCOPE.md。
 - Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
 
@@ -1749,4 +1758,29 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 ## I18N-247 管理ジョブ一覧での保存英文エラーの未翻訳表示
 
 - v0.30.0、翻訳a18f3d74。handler/admin_jobs.go はメールジョブのinfo.ErrorをAdminJob.Errorにそのまま格納し、views/admin_jobs.templで直接表示する。利用者向け一覧はi18n.Storedを通る。I18N-146とは表示経路が異なる。承認訳維持。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-248 プロキシ編集時の保存済みパスワード再入力条件
+
+- v0.30.0、翻訳40849d30。V030-G02-01。config/outbound_proxies.go L88–110 は保存済みパスワードを保持する場合で種類・ホスト・ポートが変更されたときに再入力を要求。未設定・削除・ユーザー名なしでは不要。views/outbound_proxies.templ L130 は共用説明。英語原文の条件不足を承認訳で補った。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-249 管理者によるサインアウト時のWeb Push購読削除と確認文
+
+- v0.30.0、翻訳40849d30。V030-G03-01・02。auth/admin_user_sessions.go L91–113 は storage.EndOtherWebPush(ctx,tx,targetUserID,"")、有効セッション無効化、revokeMCPAccess を実行。storage/push.go L107以下は全購読を削除する。admin/bulk.go L638–642 は購読のみ終了の場合も変更済みと数える。I18N-242の本人操作とは別の管理者経路。承認訳にWeb Push通知停止を追加。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-250 Web Push購読のみ終了した場合の個別サインアウト結果通知
+
+- v0.30.0、翻訳40849d30。handler/admin_users.go L616–624 はRevokedSessionsが0ならnot_signed_inまたはRevokedAIAccessが正ならsigned_out_aiを通知。EndedPushDevicesによる分岐がなく購読のみ終了した結果が説明されない。I18N-249とは確認文と結果通知の違い。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-251 外部画像の迷惑メール例外・保存済み画像再利用と説明の断定
+
+- v0.30.0、翻訳40849d30。V030-G06-07。storage/repository.go L9996–10027のShowsRemoteContentForUserでは個別メール許可・差出人許可が全般のAlways設定・迷惑メール判定より先。迷惑メールも明示許可があれば表示。保存済み画像再利用時は毎回外部アクセスが起こるとは限らない。英語のalways askおよび開封通知の断定の範囲と異なる。承認訳は全般の自動表示の対象外・伝わる場合があると表現。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-252 ZIP展開サイズ超過時のエラー文の翻訳経路欠落
+
+- v0.30.0、翻訳40849d30。V030-G07-01。handler/mail_import_routes.go L104–135 は展開サイズ超過時に英文をMailImportUploadForm(message)へ直接渡す。views/mail_import.templ L97–98及び生成Goは直接描画。handler/server_text.go L1040には対応キーが登録されるものの当該経路で通らない。辞書訳を確定し製品側修正は未実施。
 - Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
