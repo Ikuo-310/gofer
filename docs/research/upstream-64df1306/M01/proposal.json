@@ -1,0 +1,693 @@
+{
+  "batch": "M01",
+  "source": {
+    "kind": "commit",
+    "commit": "64df13065af1ab2a52bf356ec4a87dd964677e12",
+    "english_blob": "993f1f267db27cb07072696874b8f182d1f2f17a",
+    "english_catalog_sha256": "ab341421b513a45aa0f276d98af6de41a0de9f6ea23c12836fccd87222f6138d",
+    "branch": "i18n/japanese-upstream"
+  },
+  "scope_count": 76,
+  "groups": [
+    {
+      "id": "M01-G01",
+      "title": "管理画面・グループ割り当て",
+      "keys": [
+        {
+          "key": "admin.api.refused.group_in_use",
+          "kind": "added",
+          "english": "The group can't be deleted: it's gone already, or new people who join with their mail account are put in it.",
+          "id": "M01-G01-01",
+          "japanese": "グループはすでに削除されているか、メールアカウントで新規登録するユーザーの割り当て先になっているため削除できません。",
+          "usage": "管理APIのグループ削除拒否"
+        },
+        {
+          "key": "admin.groups.error.new_people",
+          "kind": "added",
+          "english": "This group can't be deleted: new people who join with an address at {domain} are put in it. Choose another group for them under Sign-in first.",
+          "id": "M01-G01-02",
+          "japanese": "このグループは{domain}のメールアドレスで新規登録するユーザーの割り当て先になっているため削除できません。「サインイン」で別のグループを指定してください。",
+          "usage": "管理画面のグループ削除拒否と変更場所"
+        },
+        {
+          "key": "admin.sign_in.mail_accounts",
+          "kind": "added",
+          "english": "Mail accounts",
+          "id": "M01-G01-03",
+          "japanese": "メールアカウント",
+          "usage": "サインイン設定の認証方法名"
+        },
+        {
+          "key": "admin.sign_in.mail_accounts_per_person",
+          "kind": "added",
+          "english": "Turned on for each person, on the Mailboxes tab of their page",
+          "id": "M01-G01-04",
+          "japanese": "各ユーザーの詳細ページの「メールアカウント」タブで個別に有効にします",
+          "usage": "認証方法を有効にする場所の説明"
+        }
+      ]
+    },
+    {
+      "id": "M01-G02",
+      "title": "サーバー変更の監査履歴",
+      "keys": [
+        {
+          "key": "admin.audit.action.security.mail_login_server_added",
+          "kind": "added",
+          "english": "Approved {server} for signing in with addresses at {target}",
+          "id": "M01-G02-01",
+          "japanese": "ドメイン{target}のメールアドレスによるサインインに使用するメールサーバーとして{server}を許可",
+          "usage": "許可先追加の監査履歴"
+        },
+        {
+          "key": "admin.audit.action.security.mail_login_server_changed",
+          "kind": "added",
+          "english": "Changed the approved server for signing in with addresses at {target} to {server}",
+          "id": "M01-G02-02",
+          "japanese": "ドメイン{target}のメールアドレスによるサインインに使用するメールサーバーを{server}に変更",
+          "usage": "許可先変更の監査履歴"
+        },
+        {
+          "key": "admin.audit.action.security.mail_login_server_removed",
+          "kind": "added",
+          "english": "Removed {server}, the approved server for signing in with addresses at {target}",
+          "id": "M01-G02-03",
+          "japanese": "ドメイン{target}のメールアドレスによるサインインに使用するメールサーバー{server}の許可を解除",
+          "usage": "許可先解除の監査履歴"
+        }
+      ]
+    },
+    {
+      "id": "M01-G03",
+      "title": "メールサーバーの登録・一覧",
+      "keys": [
+        {
+          "key": "admin.mail_servers.add",
+          "kind": "added",
+          "english": "Add server",
+          "id": "M01-G03-01",
+          "japanese": "サーバーを追加",
+          "usage": "一覧の追加ボタン・追加確認ボタン"
+        },
+        {
+          "key": "admin.mail_servers.add_detail",
+          "kind": "added",
+          "english": "Passwords typed with an address of the domain are sent to this server.",
+          "id": "M01-G03-02",
+          "japanese": "このドメインのメールアドレスでサインインするときに入力したパスワードはこのメールサーバーに送信されます。",
+          "usage": "登録先のパスワード送信についての注意"
+        },
+        {
+          "key": "admin.mail_servers.add_title",
+          "kind": "added",
+          "english": "Add a mail server people sign in with",
+          "id": "M01-G03-03",
+          "japanese": "サインインに使用するメールサーバーを追加",
+          "usage": "追加ダイアログのタイトル"
+        },
+        {
+          "key": "admin.mail_servers.added",
+          "kind": "added",
+          "english": "The mail server of {domain} was added.",
+          "id": "M01-G03-04",
+          "japanese": "ドメイン{domain}のメールサーバーを追加しました",
+          "usage": "登録成功の通知"
+        },
+        {
+          "key": "admin.mail_servers.detail",
+          "kind": "added",
+          "english": "The approved mail server for each address domain.",
+          "id": "M01-G03-05",
+          "japanese": "メールアドレスのドメインごとにサインインに使用できるメールサーバーを指定します。",
+          "usage": "一覧・設定セクションの説明"
+        },
+        {
+          "key": "admin.mail_servers.domain",
+          "kind": "added",
+          "english": "Address domain",
+          "id": "M01-G03-06",
+          "japanese": "メールアドレスのドメイン",
+          "usage": "ドメイン入力欄のラベル"
+        },
+        {
+          "key": "admin.mail_servers.domain_help",
+          "kind": "added",
+          "english": "The part after the @. Subdomains need a server of their own.",
+          "id": "M01-G03-07",
+          "japanese": "メールアドレスの@より後ろの部分です。サブドメインは個別にメールサーバーを指定してください。",
+          "usage": "ドメイン入力方法の説明"
+        },
+        {
+          "key": "admin.mail_servers.empty",
+          "kind": "added",
+          "english": "No mail server is approved yet.",
+          "id": "M01-G03-08",
+          "japanese": "許可済みのメールサーバーはまだありません",
+          "usage": "許可先一覧の空表示"
+        },
+        {
+          "key": "admin.mail_servers.failed",
+          "kind": "added",
+          "english": "The mail servers couldn't be read or changed. Try again.",
+          "id": "M01-G03-09",
+          "japanese": "メールサーバーの情報を取得または変更できませんでした。再試行してください。",
+          "usage": "一覧取得・変更の共用エラー"
+        },
+        {
+          "key": "admin.mail_servers.gone",
+          "kind": "added",
+          "english": "This domain has no mail server any more.",
+          "id": "M01-G03-10",
+          "japanese": "このドメインに許可されたメールサーバーはありません",
+          "usage": "既に解除されたドメインの通知"
+        },
+        {
+          "key": "admin.mail_servers.title",
+          "kind": "added",
+          "english": "Mail servers people sign in with",
+          "id": "M01-G03-11",
+          "japanese": "サインインに使用するメールサーバー",
+          "usage": "管理サインイン画面のセクション名"
+        }
+      ]
+    },
+    {
+      "id": "M01-G04",
+      "title": "登録済みメールサーバーの編集",
+      "keys": [
+        {
+          "key": "admin.mail_servers.changed",
+          "kind": "added",
+          "english": "The mail server of {domain} was saved.",
+          "id": "M01-G04-01",
+          "japanese": "ドメイン{domain}のメールサーバーを保存しました",
+          "usage": "編集保存後の通知"
+        },
+        {
+          "key": "admin.mail_servers.edit",
+          "kind": "added",
+          "english": "Edit",
+          "id": "M01-G04-02",
+          "japanese": "編集",
+          "usage": "一覧の編集ボタン"
+        },
+        {
+          "key": "admin.mail_servers.edit_detail",
+          "kind": "added",
+          "english": "People keep signing in at the server their mail account is on now, and at this one once they move their account to it.",
+          "id": "M01-G04-03",
+          "japanese": "ユーザーは現在利用中のメールサーバーで引き続きGoferにサインインできます。アカウントの接続先を今回指定するメールサーバーへ変更するとそのサーバーで認証します。",
+          "usage": "許可先変更後の既存アカウントの認証先"
+        },
+        {
+          "key": "admin.mail_servers.edit_label",
+          "kind": "added",
+          "english": "Edit the mail server of {domain}",
+          "id": "M01-G04-04",
+          "japanese": "ドメイン{domain}のメールサーバーを編集",
+          "usage": "編集ボタンのアクセシブル名"
+        },
+        {
+          "key": "admin.mail_servers.edit_people.one",
+          "kind": "added",
+          "english": "{count} person signs in with an address of this domain. Nobody is signed out.",
+          "id": "M01-G04-05",
+          "japanese": "このドメインのメールアドレスでサインインするユーザーが{count}人います。サインアウトされるユーザーはいません。",
+          "usage": "編集時の人数と既存セッションの維持"
+        },
+        {
+          "key": "admin.mail_servers.edit_people.other",
+          "kind": "added",
+          "english": "{count} people sign in with an address of this domain. Nobody is signed out.",
+          "id": "M01-G04-06",
+          "japanese": "このドメインのメールアドレスでサインインするユーザーが{count}人います。サインアウトされるユーザーはいません。",
+          "usage": "同じ表示の複数形"
+        },
+        {
+          "key": "admin.mail_servers.edit_title",
+          "kind": "added",
+          "english": "Mail server of {domain}",
+          "id": "M01-G04-07",
+          "japanese": "ドメイン{domain}のメールサーバー",
+          "usage": "編集ダイアログの見出し"
+        },
+        {
+          "key": "admin.mail_servers.edit_waiting.one",
+          "kind": "added",
+          "english": "{count} person is waiting for their first sign-in, which will be at the server saved here.",
+          "id": "M01-G04-08",
+          "japanese": "初回のサインイン待ちのユーザーが{count}人います。初回はここで保存するメールサーバーで認証します。",
+          "usage": "登録待ちユーザーと変更後の認証先"
+        },
+        {
+          "key": "admin.mail_servers.edit_waiting.other",
+          "kind": "added",
+          "english": "{count} people are waiting for their first sign-in, which will be at the server saved here.",
+          "id": "M01-G04-09",
+          "japanese": "初回のサインイン待ちのユーザーが{count}人います。初回はここで保存するメールサーバーで認証します。",
+          "usage": "同じ表示の複数形"
+        }
+      ]
+    },
+    {
+      "id": "M01-G05",
+      "title": "接続設定の検出・入力確認",
+      "keys": [
+        {
+          "key": "admin.mail_servers.error.domain",
+          "kind": "added",
+          "english": "Enter a domain, such as example.com.",
+          "id": "M01-G05-01",
+          "japanese": "『example.com』のようにドメインを入力してください",
+          "usage": "不正ドメインの入力エラー"
+        },
+        {
+          "key": "admin.mail_servers.error.exists",
+          "kind": "added",
+          "english": "This domain already has a mail server.",
+          "id": "M01-G05-02",
+          "japanese": "このドメインのメールサーバーはすでに登録されています",
+          "usage": "同一ドメインへの重複登録エラー"
+        },
+        {
+          "key": "admin.mail_servers.error.group",
+          "kind": "added",
+          "english": "This group is gone. Choose another one.",
+          "id": "M01-G05-03",
+          "japanese": "このグループはすでに存在しません。別のグループを選択してください。",
+          "usage": "存在しないグループの入力エラー"
+        },
+        {
+          "key": "admin.mail_servers.error.jmap",
+          "kind": "added",
+          "english": "Enter the server's name or its https:// address.",
+          "id": "M01-G05-04",
+          "japanese": "メールサーバーのホスト名またはhttps://で始まるアドレスを入力してください",
+          "usage": "JMAP接続先の入力エラー"
+        },
+        {
+          "key": "admin.mail_servers.error.server",
+          "kind": "added",
+          "english": "Enter the server's name and a port from 1 to 65535.",
+          "id": "M01-G05-05",
+          "japanese": "メールサーバーのホスト名と1〜65535のポート番号を入力してください",
+          "usage": "IMAP/SMTP等の入力エラー"
+        },
+        {
+          "key": "admin.mail_servers.find",
+          "kind": "added",
+          "english": "Find settings",
+          "id": "M01-G05-06",
+          "japanese": "設定を検出",
+          "usage": "メールサーバー設定の自動検出ボタン"
+        },
+        {
+          "key": "admin.mail_servers.found",
+          "kind": "added",
+          "english": "Settings found. Check them before you save.",
+          "id": "M01-G05-07",
+          "japanese": "設定が見つかりました。保存する前に確認してください。",
+          "usage": "自動検出成功の案内"
+        },
+        {
+          "key": "admin.mail_servers.not_found",
+          "kind": "added",
+          "english": "No settings found for {domain}. Enter them below.",
+          "id": "M01-G05-08",
+          "japanese": "{domain}の設定が見つかりませんでした。以下の項目を入力してください。",
+          "usage": "自動検出失敗と手動入力案内"
+        }
+      ]
+    },
+    {
+      "id": "M01-G06",
+      "title": "メール接続設定・ユーザー名",
+      "keys": [
+        {
+          "key": "admin.mail_servers.imap",
+          "kind": "added",
+          "english": "IMAP server",
+          "id": "M01-G06-01",
+          "japanese": "IMAPサーバー",
+          "usage": "IMAPホスト入力欄"
+        },
+        {
+          "key": "admin.mail_servers.jmap",
+          "kind": "added",
+          "english": "JMAP server",
+          "id": "M01-G06-02",
+          "japanese": "JMAPサーバー",
+          "usage": "JMAPのURL・ホスト入力欄"
+        },
+        {
+          "key": "admin.mail_servers.smtp",
+          "kind": "added",
+          "english": "SMTP server",
+          "id": "M01-G06-03",
+          "japanese": "SMTPサーバー",
+          "usage": "SMTPホスト入力欄"
+        },
+        {
+          "key": "admin.mail_servers.type",
+          "kind": "added",
+          "english": "Type",
+          "id": "M01-G06-04",
+          "japanese": "種類",
+          "usage": "IMAP/JMAPの種類選択"
+        },
+        {
+          "key": "admin.mail_servers.unencrypted",
+          "kind": "added",
+          "english": "Unencrypted",
+          "id": "M01-G06-05",
+          "japanese": "暗号化なし",
+          "usage": "TLS・STARTTLSと並ぶ通信方式"
+        },
+        {
+          "key": "admin.mail_servers.username",
+          "kind": "added",
+          "english": "Username",
+          "id": "M01-G06-06",
+          "japanese": "ユーザー名",
+          "usage": "外部メールサーバーでの認証ユーザー名"
+        },
+        {
+          "key": "admin.mail_servers.username_address",
+          "kind": "added",
+          "english": "Whole address ({username})",
+          "id": "M01-G06-07",
+          "japanese": "メールアドレス全体（{username}）",
+          "usage": "アドレス全体を認証名に使用する選択肢"
+        },
+        {
+          "key": "admin.mail_servers.username_local",
+          "kind": "added",
+          "english": "Part before the @ ({username})",
+          "id": "M01-G06-08",
+          "japanese": "@より前の部分（{username}）",
+          "usage": "ローカルパートを認証名に使用する選択肢"
+        },
+        {
+          "key": "admin.mail_servers.username_row",
+          "kind": "added",
+          "english": "Username like {username}",
+          "id": "M01-G06-09",
+          "japanese": "ユーザー名の例：{username}",
+          "usage": "許可先一覧の認証ユーザー名の例"
+        }
+      ]
+    },
+    {
+      "id": "M01-G07",
+      "title": "認証・管理権限の説明",
+      "keys": [
+        {
+          "key": "admin.mail_servers.info",
+          "kind": "added",
+          "english": "Administrators who can reset how people sign in, such as help desk, can turn signing in on for a mail account on its approved server. For any other server they also need to be allowed to change mail security. Administrators who can invite people can set them up with a mail account on one of these servers. People with a mail account on one of these servers can also turn it on for themselves, in the account's menu in their settings. Adding a server here signs nobody in by itself, unless you let new people join.",
+          "id": "M01-G07-01",
+          "japanese": "ヘルプデスクなどユーザーのサインイン方法を再設定できる管理者は、許可されたメールサーバー上のメールアカウントをサインインに使用できるように設定できます。それ以外のメールサーバーを使用するにはメールのセキュリティ設定を変更する権限も必要です。ユーザーの招待権限を持つ管理者は、これらのメールサーバー上のメールアカウントでサインインするようユーザーを招待できます。これらのメールサーバー上のメールアカウントを持つユーザーも、アカウント設定のメニューから自分でサインインに使用できるように設定できます。新規ユーザーの登録を許可しない限り、ここでメールサーバーを追加しただけでは誰もサインインできるようにはなりません。",
+          "usage": "管理者の権限、本人による有効化、新規登録の例外を説明する情報ポップアップ"
+        }
+      ]
+    },
+    {
+      "id": "M01-G08",
+      "title": "新規ユーザーの参加・登録",
+      "keys": [
+        {
+          "key": "admin.mail_servers.new_people",
+          "kind": "added",
+          "english": "Let new people join",
+          "id": "M01-G08-01",
+          "japanese": "新規ユーザーの登録を許可",
+          "usage": "自主登録の有効化スイッチ"
+        },
+        {
+          "key": "admin.mail_servers.new_people_detail",
+          "kind": "added",
+          "english": "Anyone with a mailbox at this domain can use this Gofer.",
+          "id": "M01-G08-02",
+          "japanese": "このドメインにメールボックスを持つユーザーは誰でもGoferを利用できます。",
+          "usage": "登録許可スイッチの補助説明"
+        },
+        {
+          "key": "admin.mail_servers.new_people_group",
+          "kind": "added",
+          "english": "Group for new people",
+          "id": "M01-G08-03",
+          "japanese": "新規ユーザーの所属グループ",
+          "usage": "登録時の割り当て先選択"
+        },
+        {
+          "key": "admin.mail_servers.new_people_group_none",
+          "kind": "added",
+          "english": "None",
+          "id": "M01-G08-04",
+          "japanese": "なし",
+          "usage": "所属グループ未指定の選択肢"
+        },
+        {
+          "key": "admin.mail_servers.new_people_info",
+          "kind": "added",
+          "english": "They sign in with their address and mail password. The first time, Gofer creates their profile and adds the mail account. People who were deleted, or whose invitation was revoked, can't join this way until you invite them again. Someone who already has the mailbox in Gofer doesn't get a second profile.",
+          "id": "M01-G08-05",
+          "japanese": "メールアドレスとメールアカウントのパスワードでサインインします。初回サインイン時にGoferがユーザーアカウントを作成しメールアカウントを追加します。削除済みのユーザーや招待を取り消されたユーザーは再度招待されるまでこの方法では登録できません。すでにそのメールボックスをGoferに登録しているユーザーに新しいユーザーアカウントは作成されません。",
+          "usage": "自主登録時のアカウント作成・登録禁止・重複防止説明"
+        },
+        {
+          "key": "admin.mail_servers.new_people_row",
+          "kind": "added",
+          "english": "New people can join",
+          "id": "M01-G08-06",
+          "japanese": "新規ユーザーの登録が可能",
+          "usage": "許可先一覧の登録許可状態"
+        },
+        {
+          "key": "admin.mail_servers.new_people_row_group",
+          "kind": "added",
+          "english": "New people can join, in the group {group}",
+          "id": "M01-G08-07",
+          "japanese": "新規ユーザーの登録が可能（所属グループ：{group}）",
+          "usage": "許可先一覧の割り当て先付き状態"
+        }
+      ]
+    },
+    {
+      "id": "M01-G09",
+      "title": "利用人数・登録待ち人数",
+      "keys": [
+        {
+          "key": "admin.mail_servers.people.one",
+          "kind": "added",
+          "english": "{count} person signs in with an address of this domain",
+          "id": "M01-G09-01",
+          "japanese": "このドメインのメールアドレスでサインインするユーザーが{count}人います",
+          "usage": "許可先一覧の認証手段登録済みユーザー数"
+        },
+        {
+          "key": "admin.mail_servers.people.other",
+          "kind": "added",
+          "english": "{count} people sign in with an address of this domain",
+          "id": "M01-G09-02",
+          "japanese": "このドメインのメールアドレスでサインインするユーザーが{count}人います",
+          "usage": "同じ表示の複数形"
+        },
+        {
+          "key": "admin.mail_servers.waiting.one",
+          "kind": "added",
+          "english": "{count} person is waiting for their first sign-in",
+          "id": "M01-G09-03",
+          "japanese": "初回のサインイン待ちのユーザーが{count}人います",
+          "usage": "許可先一覧の登録待ち人数"
+        },
+        {
+          "key": "admin.mail_servers.waiting.other",
+          "kind": "added",
+          "english": "{count} people are waiting for their first sign-in",
+          "id": "M01-G09-04",
+          "japanese": "初回のサインイン待ちのユーザーが{count}人います",
+          "usage": "同じ表示の複数形"
+        }
+      ]
+    },
+    {
+      "id": "M01-G10",
+      "title": "既存利用者のポリシー拒否",
+      "keys": [
+        {
+          "key": "admin.mail_servers.refused.domain",
+          "kind": "added",
+          "english": "No policy lets people add mail accounts with addresses at {domain}.",
+          "id": "M01-G10-01",
+          "japanese": "ドメイン{domain}のメールアカウントの追加を許可するポリシーがありません。",
+          "usage": "許可するポリシーがない：ドメイン"
+        },
+        {
+          "key": "admin.mail_servers.refused.private",
+          "kind": "added",
+          "english": "{server} is on a private network, and no policy allows it.",
+          "id": "M01-G10-02",
+          "japanese": "{server}はプライベートネットワーク上にありますが接続を許可するポリシーがありません。",
+          "usage": "許可するポリシーがない：プライベート接続"
+        },
+        {
+          "key": "admin.mail_servers.refused.server",
+          "kind": "added",
+          "english": "No policy lets people connect to {server}.",
+          "id": "M01-G10-03",
+          "japanese": "{server}への接続を許可するポリシーがありません。",
+          "usage": "許可するポリシーがない：メールサーバー"
+        },
+        {
+          "key": "admin.mail_servers.refused.type",
+          "kind": "added",
+          "english": "No policy lets people add {type} accounts.",
+          "id": "M01-G10-04",
+          "japanese": "種類が{type}のメールアカウントの追加を許可するポリシーがありません。",
+          "usage": "許可するポリシーがない：アカウント種類"
+        },
+        {
+          "key": "admin.mail_servers.refused.unencrypted",
+          "kind": "added",
+          "english": "No policy allows an unencrypted connection to {server}.",
+          "id": "M01-G10-05",
+          "japanese": "{server}への暗号化されていない接続を許可するポリシーがありません。",
+          "usage": "許可するポリシーがない：暗号化なし"
+        }
+      ]
+    },
+    {
+      "id": "M01-G11",
+      "title": "新規登録者のポリシー拒否",
+      "keys": [
+        {
+          "key": "admin.mail_servers.refused_new.domain",
+          "kind": "added",
+          "english": "The policies for new people don't let them add mail accounts with addresses at {domain}.",
+          "id": "M01-G11-01",
+          "japanese": "新規ユーザーに適用されるポリシーではドメイン{domain}のメールアカウントの追加が許可されていません。",
+          "usage": "新規登録者のドメイン制限"
+        },
+        {
+          "key": "admin.mail_servers.refused_new.private",
+          "kind": "added",
+          "english": "{server} is on a private network, and the policies for new people don't allow it.",
+          "id": "M01-G11-02",
+          "japanese": "{server}はプライベートネットワーク上にありますが新規ユーザーに適用されるポリシーでは接続が許可されていません。",
+          "usage": "新規登録者のプライベート接続制限"
+        },
+        {
+          "key": "admin.mail_servers.refused_new.server",
+          "kind": "added",
+          "english": "The policies for new people don't let them connect to {server}.",
+          "id": "M01-G11-03",
+          "japanese": "新規ユーザーに適用されるポリシーでは{server}への接続が許可されていません。",
+          "usage": "新規登録者のメールサーバー制限"
+        },
+        {
+          "key": "admin.mail_servers.refused_new.sign_in",
+          "kind": "added",
+          "english": "The policies for new people don't let them sign in with a mail account.",
+          "id": "M01-G11-04",
+          "japanese": "新規ユーザーに適用されるポリシーではメールアカウントでのサインインが許可されていません。",
+          "usage": "新規登録者のサインイン方法制限"
+        },
+        {
+          "key": "admin.mail_servers.refused_new.type",
+          "kind": "added",
+          "english": "The policies for new people don't let them add {type} accounts.",
+          "id": "M01-G11-05",
+          "japanese": "新規ユーザーに適用されるポリシーでは種類が{type}のメールアカウントの追加が許可されていません。",
+          "usage": "新規登録者のアカウント種類制限"
+        },
+        {
+          "key": "admin.mail_servers.refused_new.unencrypted",
+          "kind": "added",
+          "english": "The policies for new people don't allow an unencrypted connection to {server}.",
+          "id": "M01-G11-06",
+          "japanese": "新規ユーザーに適用されるポリシーでは{server}への暗号化されていない接続が許可されていません。",
+          "usage": "新規登録者の暗号化なし通信の制限"
+        }
+      ]
+    },
+    {
+      "id": "M01-G12",
+      "title": "メールサーバーの許可解除",
+      "keys": [
+        {
+          "key": "admin.mail_servers.remove",
+          "kind": "added",
+          "english": "Remove",
+          "id": "M01-G12-01",
+          "japanese": "許可を解除",
+          "usage": "一覧と確認ダイアログの許可解除ボタン"
+        },
+        {
+          "key": "admin.mail_servers.remove_detail",
+          "kind": "added",
+          "english": "Turning signing in on for more mail accounts of this domain will need an administrator who can change mail security.",
+          "id": "M01-G12-02",
+          "japanese": "このドメインの他のメールアカウントでもサインインできるようにするにはメールのセキュリティ設定を変更する権限を持つ管理者が必要になります。",
+          "usage": "許可解除後の新たな認証設定の権限"
+        },
+        {
+          "key": "admin.mail_servers.remove_label",
+          "kind": "added",
+          "english": "Remove the mail server of {domain}",
+          "id": "M01-G12-03",
+          "japanese": "ドメイン{domain}のメールサーバーの許可を解除",
+          "usage": "許可解除ボタンのアクセシブル名"
+        },
+        {
+          "key": "admin.mail_servers.remove_people.one",
+          "kind": "added",
+          "english": "{count} person signs in with an address of this domain, and still can.",
+          "id": "M01-G12-04",
+          "japanese": "このドメインのメールアドレスでサインインするユーザーが{count}人います。これらのユーザーは引き続きサインインできます。",
+          "usage": "既に認証を設定したユーザーへの影響説明"
+        },
+        {
+          "key": "admin.mail_servers.remove_people.other",
+          "kind": "added",
+          "english": "{count} people sign in with an address of this domain, and still can.",
+          "id": "M01-G12-05",
+          "japanese": "このドメインのメールアドレスでサインインするユーザーが{count}人います。これらのユーザーは引き続きサインインできます。",
+          "usage": "同じ表示の複数形"
+        },
+        {
+          "key": "admin.mail_servers.remove_title",
+          "kind": "added",
+          "english": "Remove the mail server of {domain}?",
+          "id": "M01-G12-06",
+          "japanese": "ドメイン{domain}のメールサーバーの許可を解除しますか？",
+          "usage": "許可解除確認ダイアログのタイトル"
+        },
+        {
+          "key": "admin.mail_servers.remove_waiting.one",
+          "kind": "added",
+          "english": "{count} person is waiting for their first sign-in, and can't sign in until this domain has an approved server again.",
+          "id": "M01-G12-07",
+          "japanese": "初回のサインイン待ちのユーザーが{count}人います。このドメインに対して再びメールサーバーが許可されるまではサインインできません。",
+          "usage": "登録待ちユーザーへの影響説明"
+        },
+        {
+          "key": "admin.mail_servers.remove_waiting.other",
+          "kind": "added",
+          "english": "{count} people are waiting for their first sign-in, and can't sign in until this domain has an approved server again.",
+          "id": "M01-G12-08",
+          "japanese": "初回のサインイン待ちのユーザーが{count}人います。このドメインに対して再びメールサーバーが許可されるまではサインインできません。",
+          "usage": "同じ表示の複数形"
+        },
+        {
+          "key": "admin.mail_servers.removed",
+          "kind": "added",
+          "english": "The mail server of {domain} was removed.",
+          "id": "M01-G12-09",
+          "japanese": "ドメイン{domain}のメールサーバーの許可を解除しました",
+          "usage": "許可解除成功通知"
+        }
+      ]
+    }
+  ]
+}
