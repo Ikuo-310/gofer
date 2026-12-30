@@ -1020,3 +1020,17 @@ Gmail／Outlookの標準送信と手動の差出人用SMTPは別。独自SMTPは
 | Active | 待機中・処理中 | 待機中と処理中の合計を表示する場合 |
 | Oldest pending | 未処理操作の最長経過時間 | 最古の未完了操作の作成からの経過。待機・処理中・失敗・結果不明等を含み、処理できず保留した操作は除く |
 | Messages in no folder pruned | フォルダー未所属メールの削除数 | 保持期間整理で削除した所属フォルダーのないメール本体の数。フォルダー・処理記録の削除と区別 |
+
+### サーバー・アカウントの指示対象（H02）
+
+| 英語・指示対象 | 日本語 | 適用条件 |
+|---|---|---|
+| This server / on the server (Gofer) | Gofer | Gofer自身の設定・処理・保存。ログは「Goferのログ」。 |
+| Gofer server (network endpoint) | Goferサーバー | 通信元・通信先・到達条件・アドレスを示す場合。 |
+| Mail server | メールサーバー | 接続先のメールサービス。Gofer内の処理や保存データと区別。 |
+| Remote server / provider server (including DAV) | 接続先サーバー | アドレス帳・カレンダー等も含む外部接続先。Gofer内のみの削除と区別。 |
+| Account (Gofer user) | ユーザーアカウント | Goferへのサインイン用。接続用アカウントと区別。 |
+| Account (connected service) | アカウント | メール・アドレス帳・カレンダー等の接続用。必要に応じて種類を明示。設定画面を指すAccountsは「アカウント設定」。 |
+| Linked sign-in account | サインインID | 外部認証用に関連付けられたID。関連付け済みでも現在のポリシーで使用できるとは限らない（I18N-119）。 |
+
+画面や文脈で指示対象が明確な既存訳は維持する。機械的な一括置換は行わない。
