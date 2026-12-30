@@ -241,6 +241,9 @@
 | I18N-231 | アカウント上限引き下げ後に追加に必要な削除件数 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-232 | 購読ポリシーの取得失敗でも管理者による更新停止と表示 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 | I18N-233 | 翻訳サービスの許可状態を取得できない場合と全禁止の表示が同じ | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-234 | 管理者招待の役割と権限の説明範囲 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-235 | ユーザー一覧の件数・容量限定説明と確認状況表示 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
+| I18N-236 | アドレス帳の同期失敗なし表示と未収集・確認失敗 | 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認 |
 
 ## I18N-001 メール作成画面のCJKラベル折り返し
 
@@ -1042,6 +1045,8 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 ## I18N-120 接続拒否対象と英語原文・見出しの差
 
+- EF37-G08-05・06の管理概要経路：handler/health_collector.go の refusedMailboxes は storage/mail_allowlist.go の CheckMailboxTransports を用い、アカウント種別・アドレスまたはDAVのログイン・プロバイダー・IMAP/SMTP/JMAP/CardDAV/CalDAV接続先などを判定する。auth/admin_user_repository.go は拒否件数が正のユーザー数を集計。メールサーバー限定の原文と異なる。承認訳では接続が許可されていないメールボックスとした。
+
 - **対象・静的確認**：C58 G2128と別枠 `admin.user.mailbox_allowlist`。`admin_user_mailboxes.go` はドメイン・プロバイダー以外の拒否をサーバー用キーに渡し、`mail_allowlist.go` のアカウント種別拒否も含む。英語原文はサーバーに限定し、英語見出しもサーバー許可リストを示すが、実際はドメイン・プロバイダー・種別も対象となる。承認済み日本語訳は対象を限定しない。
 - **未確認**：実機表示、各拒否の通常到達条件、最新上流、既存上流Issue／PRとの重複。
 
@@ -1574,6 +1579,8 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 ## I18N-219 ポリシー割り当て説明と既定ポリシーの強制適用の関係
 
+- EF36-G03-01・04・G07-01の一覧・既定・削除説明も同じ例外を考慮する。policy/resolve.go の既定強制値は全名前付きポリシーより優先。削除後はそのポリシーから採用されていた設定が再解決され、強制適用や上位値は維持される。承認訳で説明範囲を明確化。
+
 - v0.30.0、翻訳4246f51a。EF27-G01・04。views/admin_target_policies.templ の割り当てダイアログは上位のポリシーのみを例外として説明。一覧の order_note は既定の強制適用も明示。policy/resolve.go ではこの強制値が最優先。I18N-133のメール接続判定とは別。
 - 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認。
 
@@ -1614,6 +1621,8 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 ## I18N-227 サインイン方法の変更確認と招待受諾前のユーザー
 
+- EF36-G05-03・04の変更拒否経路：handler/admin_sign_in_methods_confirm.go の adminSignInMethodsRefusal は Preview.People（失う方法がある人数）を用い、全方法を失う人数ではない。登録待ちも対象。従来使用中とは断定せず利用できるサインイン方法が制限されるとした。
+
 - v0.30.0、翻訳380689e3。EF31-G05-02・G06-03。internal/auth/admin_policy_sign_in_methods.go の signInMethodPeople は active と pending を抽出。usableSignInMethods は pending についてパスワード・Googleを招待受諾時に設定可能な方法に含め、提供中の方法との積を取る。guardSignInMethods は失う方法・セッション・残る手段から影響人数・サインイン不可人数を算出。既存テスト TestTakingAWayToSignInAsksFirstAndCanSignPeopleOut は招待待ちを含む影響3人、サインイン不可2人、セッション2件を期待。原文は使用中・設定済みと断定する。承認訳は利用可能な方法の制限とした。
 - Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
 
@@ -1646,3 +1655,18 @@ G2247関連事項：RevokeEnrollmentTokenはCredentialResetトークンの無効
 
 - v0.30.0、翻訳0419705a。EF34-G10。handler/locale.go は TranslationProvidersForUser のエラーと許可サービス0件をともに false とし、views/settings.templ は settings.translation.not_allowed で管理者による禁止を示す。handler/translation.go の要求処理は拒否403と確認失敗503を区別する。設定画面でも確認不能を区別する候補。I18N-187のMCP OAuthや232の購読とは別経路。
 - 静的確認、実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-234 管理者招待の役割と権限の説明範囲
+
+- v0.30.0、翻訳6ee4125e。EF37-G01-01。views/admin_users.templ の管理者招待には役割選択がある。authz/authz.go の roles には監査担当者・運用担当者等、一般ユーザー管理やセキュリティ変更を行えない役割がある。原文はすべての管理者の権限を一律に説明する。I18N-192のグループ限定時の権限差とは別の招待画面の説明。役割に応じて行うと承認訳で明示。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-235 ユーザー一覧の件数・容量限定説明と確認状況表示
+
+- v0.30.0、翻訳6ee4125e。EF37-G04-07。views/admin_users.templ のメール・保存容量列と admin_users_query.go の確認日時・計測日時のツールチップは件数や容量のほか未確認・確認失敗等も表示する。admin.users.privacy は件数・容量のみとする。メールやアドレスを表示しない点と確認状況の表示を区別して説明する候補。I18N-207・208は最古日時や合計集計の経路であり、ここでは一覧のプライバシー説明。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
+
+## I18N-236 アドレス帳の同期失敗なし表示と未収集・確認失敗
+
+- v0.30.0、翻訳6ee4125e。EF37-G05-04。storage/user_health.go の既収集の失敗件数、views/admin_diagnostics_contacts.templ の対象ユーザー一覧が空のとき admin.contacts.people_empty を表示する。未収集・確認失敗などを含む全員の同期成功は保証できない。I18N-207の全員確認表示、124の選択ユーザー別同期一覧とは異なる空状態の表示経路。確認済み集計に限定した承認訳を採用。
+- Codex独立機能監査・Dot静的照合。実機・全到達条件・最新上流・上流Issue／PR重複未確認。
