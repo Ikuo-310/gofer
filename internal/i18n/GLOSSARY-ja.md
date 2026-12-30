@@ -48,14 +48,14 @@ Goferの日本語UIで使う標準訳と適用条件。多義語は原文キー�
 
 | 英語 | 日本語 | 適用条件 |
 |---|---|---|
-| Months (duration) | ヶ月 | 期間の月数は「12ヶ月」。メールの経過期間の入力欄・検索用表記には「日・ヶ月・年」を使う。暦月や他の文脈には機械的に適用しない。 |
-| Time of day | 時刻 | |
-| Duration | 時間 / 所要時間 | 長さ。必要に応じて「分間」 |
+| Months (duration) | ヶ月 | 月数は「ヶ月」。数値入力の単位は「日・週・ヶ月・年」、抽象的な単位名は「日・週・月・年」。メールの経過期間の入力欄・検索用表記には「日・ヶ月・年」を使う。暦月や他の文脈には機械的に適用しない。 |
+| Time of day | 時刻 | 時計の時刻は「10時30分」。相対的な時点は「15分後」「1時間前」「1日前」。既存の期限表記などには機械的に適用しない |
+| Duration | 時間 / 所要時間 | 継続期間は「30日間」「1週間」「3ヶ月」「10分間」「2時間」。数値の設定値は「15分」も可 |
 | Elapsed time | 経過時間 | 相対表示は「5分前」など |
 | Validity period | 有効期間 | トークン・招待などの有効な長さ |
 | Expiration / expires | 有効期限 / 期限切れ | 期限の日時／失効した状態 |
 | Retry in | N分後に再試行 | |
-| Every N minutes | N分ごと | 繰り返し間隔 |
+| Every N minutes | N分ごと | 動作の説明では「5分ごとに確認します」など。定期確認の設定名・間隔表示と区別 |
 | Date / date range | 日付 / 日付範囲 | |
 | Time range | 時刻範囲 | 時計上の範囲。所要時間と区別 |
 | Count | 件数 / 通 / 人 / 個 | 集計対象に応じて選択。グループ・パスキー・セッション・メールアカウント・イベントは「件」、メンバー・ユーザー・管理者は「人」、未使用・未無効化のリカバリーコードは「個」 |
@@ -354,7 +354,7 @@ Gofer、Gmail、Outlook、iCloud、IMAP、SMTP、JMAP、CalDAV、CardDAV、OAuth
 | Meeting availability | オンライン会議の利用可否 | Meet／Teamsの利用可否。参加者・予定の空き状況と区別。カレンダー選択前の案内・表示失敗・要求不正にも適用 |
 | Choose a calendar before checking meeting availability. | オンライン会議の利用可否を確認する前に、カレンダーを選択してください。 | Meet／Teamsの利用可否の確認前 |
 | Microsoft Teams meeting | Microsoft Teams会議 | 予定のオンライン会議の参加先 |
-| Repeat frequency / repeat interval | 繰り返し周期 / 繰り返し間隔 | 周期は日・週・月・年、間隔は1〜99の数値。「2週間ごと」は周期が週、間隔が2 |
+| Repeat frequency / repeat interval | 繰り返し周期 / 繰り返し間隔 | 周期は日・週・月・年、間隔は1〜99の数値。繰り返しは「2日ごと」「2週間ごと」「2ヶ月ごと」。「2週間ごと」は周期が週、間隔が2 |
 | choose a valid repeat frequency | 正しい繰り返し周期を選択してください | 周期値の入力検証 |
 | invalid series confirmation | 繰り返し予定の日付リセットの確認内容が正しくありません | 個別変更した日付のリセット確認欄の値を検証。日時の検証と区別。同じ表記を確認案内・操作名にも適用 |
 | Calendar OAuth is not configured | カレンダーのOAuth認証が設定されていません | Gmail／OutlookのOAuth基盤の未設定。CalDAVなどの認証と区別 |
@@ -546,7 +546,7 @@ Gmail／Outlookの標準送信と手動の差出人用SMTPは別。独自SMTPは
 | 英語 | 日本語 | 適用条件 |
 |---|---|---|
 | Sync / synchronization | 同期 / 同期処理 | |
-| Sync interval / Sync Frequency | 同期間隔 | 周期・定期確認の間隔。「5分ごと」など |
+| Sync interval / Sync Frequency | 同期間隔 | 同期・定期確認の間隔表示は「5分間隔」「1時間間隔」など |
 | Polling | 定期確認 / 定期的な確認 / 定期的に確認する / ポーリング | 機能名・設定項目名／説明文中の名詞／説明文中の動作／技術診断・技術的な説明 |
 | Account Sync Mode | アカウントの同期方式 | アカウント単位の同期方法・対象。同期間隔と区別 |
 | Real-time | リアルタイム | IMAP IDLEのフォルダー同期 |
