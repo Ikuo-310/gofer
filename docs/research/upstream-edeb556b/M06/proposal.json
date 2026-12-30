@@ -1,0 +1,313 @@
+{
+  "batch": "M06",
+  "source": {
+    "kind": "commit",
+    "commit": "edeb556be44e4b24f0c914043ceceed0dea0561c",
+    "english_blob": "0c245451ae70b2fad5cac54246ac0cacf9031fd8",
+    "english_catalog_sha256": "e40710e427e92baa854af21c97bd16b50ca3d3742361ce0bb726b18121fce534",
+    "branch": "i18n/japanese-upstream"
+  },
+  "scope_count": 30,
+  "groups": [
+    {
+      "id": "M06-G01",
+      "title": "Outlook認証・共有メールの許可",
+      "keys": [
+        {
+          "key": "server.msg.microsoft_graph_auth_is_not_configured",
+          "kind": "changed",
+          "english": "Outlook sign-in is not set up.",
+          "old_english": "Microsoft Graph auth is not configured",
+          "old_japanese": "Microsoft Graphの認証が設定されていません",
+          "id": "M06-G01-01",
+          "japanese": "Outlookへのサインインが設定されていません。",
+          "usage": "Outlook接続テスト：認証未設定",
+          "old_progress": {
+            "status": "reviewed",
+            "source_sha256": "f1b2dfe2a014d70df7a93bd2de4582087160d65deff6f3f22a4e745dae5bcb6d",
+            "translation_sha256": "47414344630286a6f8d45a24c1bdc5f0bd4480669ac94b05fca92900062d6ed2"
+          }
+        },
+        {
+          "key": "server.msg.microsoft_graph_mail",
+          "kind": "changed",
+          "english": "Outlook mail",
+          "old_english": "Microsoft Graph mail",
+          "old_japanese": "Microsoft Graphによるメールアクセス",
+          "id": "M06-G01-02",
+          "japanese": "Outlookメール",
+          "usage": "Outlook接続テストの名称・メールアクセス",
+          "old_progress": {
+            "status": "reviewed",
+            "source_sha256": "19f924a8145ceb72afd5265ef515b5581ae5ac9f6681deca85b237a1e39594d2",
+            "translation_sha256": "75fb7cde84f670c1fb83ed643105f42b4a004872df78f4aa0c48ef07779d82f0"
+          }
+        },
+        {
+          "key": "server.msg.microsoft_graph_mail_access_successful",
+          "kind": "changed",
+          "english": "Gofer can access your Outlook mail.",
+          "old_english": "Microsoft Graph mail access successful",
+          "old_japanese": "Microsoft Graphによるメールアクセスに成功しました",
+          "id": "M06-G01-03",
+          "japanese": "GoferはOutlookメールにアクセスできます。",
+          "usage": "Outlook接続テスト成功",
+          "old_progress": {
+            "status": "reviewed",
+            "source_sha256": "c24d6988e50277e3bf40de655f285ec7f61203cd5679bad43c5d63e9d78da393",
+            "translation_sha256": "511631b34c8169dc4db1a0d5a0c6e10db9306eec718d1cc30230cd5aa97975b8"
+          }
+        },
+        {
+          "key": "settings.add_account.outlook_note",
+          "kind": "changed",
+          "english": "Microsoft will ask you to let Gofer read, organize and send your mail.",
+          "old_english": "You will be redirected to Microsoft to grant Gofer Microsoft Graph access for reading, organizing, and sending email.",
+          "old_japanese": "Microsoftの認可画面で、GoferがMicrosoft Graphを使用してメールの読み取り、整理、送信を行うことを許可します。",
+          "id": "M06-G01-04",
+          "japanese": "Goferがメールの読み取り、整理、送信を行うことをMicrosoftの認可画面で許可します。",
+          "usage": "Outlookアカウント追加時の認可案内",
+          "old_progress": {
+            "status": "reviewed",
+            "source_sha256": "1556e9116276ab5dc8a3b037a318f0d24a0eff7ef28e1e578a38b077acea2ebc",
+            "translation_sha256": "b9e49566d1152a92e749b9e3a35616c154c0c70cc7b89cc9374832cb4cd5de9f"
+          }
+        },
+        {
+          "key": "settings.wizard.outlook_api_description",
+          "kind": "changed",
+          "english": "Gofer syncs and sends mail through Outlook. You can also allow SMTP for your own mail.",
+          "old_english": "Outlook mail is read through Microsoft Graph delta sync, and messages and drafts are sent through Microsoft Graph. IMAP and SMTP server settings are not used for this account.",
+          "old_japanese": "OutlookはMicrosoft Graphで接続され、標準のメール送信にもMicrosoft Graphを使用します。このアカウントの接続設定ではIMAPとSMTPのサーバー設定を使用しません。",
+          "id": "M06-G01-05",
+          "japanese": "GoferはOutlook経由でメールの同期と送信を行います。自分のメールの送信にはSMTPも使用できます。",
+          "usage": "アカウント追加ウィザードの接続方式",
+          "old_progress": {
+            "status": "reviewed",
+            "source_sha256": "e5fe0e4b729d3f57e85990ee8e197ab905645684943355aca75294b39eda369d",
+            "translation_sha256": "328c63bb56d9312b9414f2b3d38667ad0aae302a36347180c9fc520a65d7b0ae"
+          }
+        },
+        {
+          "key": "settings.shared_mailboxes.outlook",
+          "kind": "added",
+          "english": "Personal Microsoft accounts cannot use shared mailboxes. For a work or school account, sign in and add each mailbox by address. Sending requires Send As permission.",
+          "id": "M06-G01-06",
+          "japanese": "個人用Microsoftアカウントでは共有メールボックスを使用できません。職場または学校のアカウントでサインインし、共有メールボックスのアドレスを1件ずつ追加してください。送信には差出人として送信する権限（Send As）が必要です。",
+          "usage": "Microsoft 365での利用条件"
+        },
+        {
+          "key": "settings.shared_mailboxes.allow",
+          "kind": "added",
+          "english": "Allow shared mail",
+          "id": "M06-G01-07",
+          "japanese": "共有メールへのアクセスを許可",
+          "usage": "Microsoft 365の共有メール権限追加・再認可ボタン"
+        },
+        {
+          "key": "settings.shared_mailboxes.personal",
+          "kind": "added",
+          "english": "Sign in again for personal mail only",
+          "id": "M06-G01-08",
+          "japanese": "自分のメールのみで再サインイン",
+          "usage": "共有メール権限を要求せず既存アカウントを再認証"
+        },
+        {
+          "key": "js.accounts.connect_error.outlook_shared_refused",
+          "kind": "added",
+          "english": "Microsoft didn’t finish signing in with shared mail. If your organization no longer allows it, open the account’s Shared mailboxes and choose “Sign in again for personal mail only”.",
+          "id": "M06-G01-09",
+          "japanese": "共有メールへのアクセスを許可した状態でMicrosoftへのサインインを完了できませんでした。組織がアクセスを許可しなくなった場合はアカウント設定の「共有メールボックス」を開き「自分のメールのみで再サインイン」を選択してください。",
+          "usage": "共有メール権限を取得できない再認証時の案内"
+        }
+      ]
+    },
+    {
+      "id": "M06-G02",
+      "title": "共有メールボックスの登録・管理",
+      "keys": [
+        {
+          "key": "settings.shared_mailboxes.description",
+          "kind": "changed",
+          "english": "Manage shared mailboxes from the account menu in Accounts. IMAP and JMAP find them during sync. For Microsoft 365, add each address there. Each mailbox has its own folders and unread counts.",
+          "old_english": "Mailboxes an account can open besides its own, such as a group's, are found as it syncs. Each gets its own place in the sidebar, keeps its own Sent and Drafts, and can get a From address. Choose which ones to use from the account's menu in Accounts.",
+          "old_japanese": "アカウントが自身のメールボックス以外にもアクセスできる場合（グループのメールボックスなど）は同期時に検出します。それぞれサイドバーに個別表示され、独自の送信済み・下書きフォルダーを使用します。差出人情報の追加も可能です。使用する共有メールボックスはアカウント設定で対象のアカウントのメニューから選択できます。",
+          "id": "M06-G02-01",
+          "japanese": "アカウント設定で対象のアカウントのメニューから共有メールボックスを管理します。IMAPとJMAPでは同期時に検出します。Microsoft 365では共有メールボックスのアドレスを1件ずつ追加します。それぞれ独自のフォルダーと未読件数を持ちます。",
+          "usage": "共有メールボックス機能全体の設定説明",
+          "old_progress": {
+            "status": "reviewed",
+            "source_sha256": "6695024c40a32717760425649b9cce813b432253d425b1aefa7d0f84fd5e53b8",
+            "translation_sha256": "4979377fbbf6d052209221753d23482300e896ccba16f7379941b19752bcebba"
+          }
+        },
+        {
+          "key": "settings.shared_mailboxes.address",
+          "kind": "added",
+          "english": "Shared mailbox address",
+          "id": "M06-G02-02",
+          "japanese": "共有メールボックスのアドレス",
+          "usage": "追加欄のプレースホルダー"
+        },
+        {
+          "key": "settings.shared_mailboxes.add",
+          "kind": "added",
+          "english": "Check and add",
+          "id": "M06-G02-03",
+          "japanese": "確認して追加",
+          "usage": "アクセスを確認し登録する操作"
+        },
+        {
+          "key": "settings.shared_mailboxes.no_access",
+          "kind": "added",
+          "english": "Check the address and your access to this shared mailbox.",
+          "id": "M06-G02-04",
+          "japanese": "共有メールボックスのアドレスとアクセス権限を確認してください。",
+          "usage": "アドレス・権限の確認失敗"
+        },
+        {
+          "key": "settings.shared_mailboxes.timeout",
+          "kind": "added",
+          "english": "The mailbox check timed out. Try again.",
+          "id": "M06-G02-05",
+          "japanese": "メールボックスの確認がタイムアウトしました。再試行してください。",
+          "usage": "共有メールボックス追加のタイムアウト"
+        },
+        {
+          "key": "settings.shared_mailboxes.throttle",
+          "kind": "added",
+          "english": "Microsoft is limiting requests. Try again later.",
+          "id": "M06-G02-06",
+          "japanese": "Microsoftがリクエストを制限しています。しばらくしてから再試行してください。",
+          "usage": "Microsoft側の要求制限"
+        },
+        {
+          "key": "settings.shared_mailboxes.check_failed",
+          "kind": "added",
+          "english": "Couldn’t check the mailbox. Try again.",
+          "id": "M06-G02-07",
+          "japanese": "メールボックスを確認できませんでした。再試行してください。",
+          "usage": "追加時の確認失敗"
+        },
+        {
+          "key": "mail.shared_mailboxes.stale",
+          "kind": "added",
+          "english": "Mail may be out of date",
+          "id": "M06-G02-08",
+          "japanese": "メールが最新の状態ではない可能性があります",
+          "usage": "共有メールボックスの同期不完全時の警告"
+        },
+        {
+          "key": "settings.shared_mailboxes.remove",
+          "kind": "added",
+          "english": "Remove from Gofer",
+          "id": "M06-G02-09",
+          "japanese": "Goferへの登録を解除",
+          "usage": "Microsoft側のデータを削除せず共有メールボックスを登録一覧から除外"
+        },
+        {
+          "key": "settings.shared_mailboxes.remove_name",
+          "kind": "added",
+          "english": "Remove {mailbox} from Gofer",
+          "id": "M06-G02-10",
+          "japanese": "「{mailbox}」のGoferへの登録を解除",
+          "usage": "登録解除ボタンのアクセシブル名"
+        }
+      ]
+    },
+    {
+      "id": "M06-G03",
+      "title": "下書き・送信・フォルダー操作",
+      "keys": [
+        {
+          "key": "js.compose.from.not_saved",
+          "kind": "added",
+          "english": "Enter a valid address to save this draft.",
+          "id": "M06-G03-01",
+          "japanese": "この下書きを保存するには有効なメールアドレスを入力してください。",
+          "usage": "一度限りの差出人アドレスが無効で保存できないとき"
+        },
+        {
+          "key": "compose.outlook.identity",
+          "kind": "added",
+          "english": "That From address is unavailable. Choose another address.",
+          "id": "M06-G03-02",
+          "japanese": "この差出人アドレスは使用できません。別のアドレスを選択してください。",
+          "usage": "Outlookの差出人アドレスが使用できない"
+        },
+        {
+          "key": "compose.outlook.consent",
+          "kind": "added",
+          "english": "Allow shared mail again before sending from this mailbox.",
+          "id": "M06-G03-03",
+          "japanese": "このメールボックスから送信するには共有メールへのアクセスを再度許可してください。",
+          "usage": "共有メール権限不足による送信拒否（登録時にも共用）"
+        },
+        {
+          "key": "compose.outlook.off",
+          "kind": "added",
+          "english": "This shared mailbox is off or no longer available. Choose another address.",
+          "id": "M06-G03-04",
+          "japanese": "この共有メールボックスは無効になっているか使用できなくなっています。別のアドレスを選択してください。",
+          "usage": "無効・利用不能の共有メールボックスから送信を試みた場合"
+        },
+        {
+          "key": "compose.outlook.draft",
+          "kind": "added",
+          "english": "This draft belongs to another mailbox or has changed. Reopen it and choose a From address.",
+          "id": "M06-G03-05",
+          "japanese": "この下書きは別のメールボックスにあるか内容が変更されています。下書きを開き直して差出人アドレスを選択してください。",
+          "usage": "下書きの所属先・状態不一致"
+        },
+        {
+          "key": "compose.outlook.sender_mismatch",
+          "kind": "added",
+          "english": "The saved sender doesn’t match the delivery settings. Reopen the draft and choose a From address.",
+          "id": "M06-G03-06",
+          "japanese": "保存された差出人が送信設定と一致しません。下書きを開き直して差出人アドレスを選択してください。",
+          "usage": "差出人と送信先設定の不整合"
+        },
+        {
+          "key": "compose.outlook.busy",
+          "kind": "added",
+          "english": "The shared mailbox is temporarily unavailable. Try again later.",
+          "id": "M06-G03-07",
+          "japanese": "共有メールボックスを一時的に使用できません。しばらくしてから再試行してください。",
+          "usage": "一時的な共有メールボックス利用不能"
+        },
+        {
+          "key": "compose.outlook.lookup",
+          "kind": "added",
+          "english": "Couldn’t check the sender. Try again.",
+          "id": "M06-G03-08",
+          "japanese": "差出人を確認できませんでした。再試行してください。",
+          "usage": "差出人情報取得失敗"
+        },
+        {
+          "key": "compose.outlook.save",
+          "kind": "added",
+          "english": "Couldn’t save the new draft. The previous draft is still available.",
+          "id": "M06-G03-09",
+          "japanese": "新しい下書きを保存できませんでした。以前の下書きは残っています。",
+          "usage": "差出人変更時等の新規下書き保存失敗"
+        },
+        {
+          "key": "mail.move.outlook_mailbox",
+          "kind": "added",
+          "english": "You can only move messages and folders within the same Outlook mailbox.",
+          "id": "M06-G03-10",
+          "japanese": "メールとフォルダーは同じOutlookメールボックス内でのみ移動できます。",
+          "usage": "Outlookメールボックス間移動の拒否"
+        },
+        {
+          "key": "server.text.shared_mail_consent_folders",
+          "kind": "added",
+          "english": "Allow shared mail again before changing this mailbox's folders.",
+          "id": "M06-G03-11",
+          "japanese": "このメールボックスのフォルダーを変更するには共有メールへのアクセスを再度許可してください。",
+          "usage": "共有メール権限不足でフォルダー操作を拒否"
+        }
+      ]
+    }
+  ]
+}
