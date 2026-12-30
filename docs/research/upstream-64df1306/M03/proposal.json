@@ -1,0 +1,474 @@
+{
+  "batch": "M03",
+  "source": {
+    "kind": "commit",
+    "commit": "64df13065af1ab2a52bf356ec4a87dd964677e12",
+    "english_blob": "993f1f267db27cb07072696874b8f182d1f2f17a",
+    "english_catalog_sha256": "ab341421b513a45aa0f276d98af6de41a0de9f6ea23c12836fccd87222f6138d",
+    "branch": "i18n/japanese-upstream"
+  },
+  "scope_count": 53,
+  "groups": [
+    {
+      "id": "M03-G01",
+      "title": "本人のサインイン解除・アカウント変更",
+      "keys": [
+        {
+          "key": "js.settings.account.mail_sign_in_off",
+          "kind": "added",
+          "english": "This account no longer signs you in to Gofer",
+          "id": "M03-G01-01",
+          "japanese": "このメールアカウントはGoferへのサインインに使用できなくなりました",
+          "usage": "サインインへの使用を解除した際の通知"
+        },
+        {
+          "key": "settings.account.mail_sign_in.already_off",
+          "kind": "added",
+          "english": "You don't sign in to Gofer with this account.",
+          "id": "M03-G01-02",
+          "japanese": "このメールアカウントはGoferへのサインインに使用されていません。",
+          "usage": "解除済みのアカウントを解除しようとした場合"
+        },
+        {
+          "key": "settings.account.mail_sign_in.changed",
+          "kind": "added",
+          "english": "This account no longer signs you in to Gofer, because its server or username was changed. An administrator can turn it on again.",
+          "id": "M03-G01-03",
+          "japanese": "メールサーバーまたはユーザー名が変更されたためこのメールアカウントはGoferへのサインインに使用できなくなりました。管理者が再度有効にできます。",
+          "usage": "変更後のアカウントカード（管理者による再有効化が必要）"
+        },
+        {
+          "key": "settings.account.mail_sign_in.changed_again",
+          "kind": "added",
+          "english": "This account no longer signs you in to Gofer, because its server or username was changed. You can turn it on again in its menu, with Use to sign in.",
+          "id": "M03-G01-04",
+          "japanese": "メールサーバーまたはユーザー名が変更されたためこのメールアカウントはGoferへのサインインに使用できなくなりました。メニューから「サインインに使用する」を選択すると再度有効にできます。",
+          "usage": "変更後のアカウントカード（本人が再有効化可能）"
+        },
+        {
+          "key": "settings.account.mail_sign_in.delete",
+          "kind": "added",
+          "english": "You'll no longer be able to sign in to Gofer with {address}.",
+          "id": "M03-G01-05",
+          "japanese": "{address}でGoferにサインインできなくなります。",
+          "usage": "認証に使用中のメールアカウント削除時の警告"
+        },
+        {
+          "key": "settings.account.mail_sign_in.delete_only_way",
+          "kind": "added",
+          "english": "This account is your only way to sign in to Gofer, so you can't delete it yet. Add a passkey in Settings, Security first, or ask an administrator for a reset token.",
+          "id": "M03-G01-06",
+          "japanese": "このメールアカウントはGoferへの唯一のサインイン方法のためまだ削除できません。先に「設定」の「セキュリティ」でパスキーを登録するか管理者に再設定トークンの発行を依頼してください。",
+          "usage": "他の認証手段がない場合の削除制限"
+        },
+        {
+          "key": "settings.account.mail_sign_in.edit",
+          "kind": "added",
+          "english": "You sign in to Gofer with this account. If you change its server, port, encryption or username, that stops working until an administrator turns it on again.",
+          "id": "M03-G01-07",
+          "japanese": "このメールアカウントはGoferへのサインインに使用されています。メールサーバー・ポート・暗号化方式・ユーザー名を変更すると管理者が再度有効にするまでサインインに使用できなくなります。",
+          "usage": "認証に使用しているアカウントの編集時の警告"
+        },
+        {
+          "key": "settings.account.mail_sign_in.edit_only_way",
+          "kind": "added",
+          "english": "This account is your only way to sign in to Gofer, so its server, port, encryption and username can't change yet. Add a passkey in Settings, Security first, or ask an administrator for a reset token.",
+          "id": "M03-G01-08",
+          "japanese": "このメールアカウントはGoferへの唯一のサインイン方法のためメールサーバー・ポート・暗号化方式・ユーザー名はまだ変更できません。先に「設定」の「セキュリティ」でパスキーを登録するか管理者に再設定トークンの発行を依頼してください。",
+          "usage": "唯一の認証手段の接続条件変更制限"
+        },
+        {
+          "key": "settings.account.mail_sign_in.off_detail",
+          "kind": "added",
+          "english": "{address} will no longer sign you in to Gofer, and your other devices where you used it are signed out now. The account and its mail stay.",
+          "id": "M03-G01-09",
+          "japanese": "{address}でGoferにサインインできなくなり、この方法でサインインした他のデバイスのセッションは直ちに無効化されます。メールアカウントとそのメールは残ります。",
+          "usage": "本人による認証解除の確認（現在のセッションは維持）"
+        },
+        {
+          "key": "settings.account.mail_sign_in.off_only_way",
+          "kind": "added",
+          "english": "This account is your only way to sign in to Gofer, so you can't stop using it yet. Add a passkey in Settings, Security first, or ask an administrator for a reset token.",
+          "id": "M03-G01-10",
+          "japanese": "このメールアカウントはGoferへの唯一のサインイン方法のためまだ使用を解除できません。先に「設定」の「セキュリティ」でパスキーを登録するか管理者に再設定トークンの発行を依頼してください。",
+          "usage": "唯一の認証手段の解除制限"
+        },
+        {
+          "key": "settings.account.mail_sign_in.off_title",
+          "kind": "added",
+          "english": "Stop signing in with this account?",
+          "id": "M03-G01-11",
+          "japanese": "このメールアカウントのサインインへの使用を解除しますか？",
+          "usage": "本人による認証解除の確認ダイアログ"
+        }
+      ]
+    },
+    {
+      "id": "M03-G02",
+      "title": "本人のメールアカウント認証設定",
+      "keys": [
+        {
+          "key": "js.settings.account.mail_sign_in_on",
+          "kind": "added",
+          "english": "You can now sign in to Gofer with this account",
+          "id": "M03-G02-01",
+          "japanese": "このメールアカウントでGoferにサインインできるようになりました",
+          "usage": "サインイン設定成功の通知"
+        },
+        {
+          "key": "settings.account.mail_sign_in.approved_server",
+          "kind": "added",
+          "english": "Your administrator approved {server} for this address. If you move the account there, you can keep signing in with it.",
+          "id": "M03-G02-02",
+          "japanese": "管理者はこのメールアドレスの認証先として{server}を許可しています。アカウント設定で接続先をこのメールサーバーに変更すれば引き続きサインインに使用できます。",
+          "usage": "認証先との不一致時の案内（接続設定の変更）"
+        },
+        {
+          "key": "settings.account.mail_sign_in.not_approved",
+          "kind": "added",
+          "english": "This account isn't on the mail server approved for its address, so only an administrator can turn this on.",
+          "id": "M03-G02-03",
+          "japanese": "このメールアカウントはメールアドレスのドメインに対して許可されたメールサーバーを使用していないため管理者だけが有効にできます。",
+          "usage": "許可先外の場合の本人による有効化拒否"
+        },
+        {
+          "key": "settings.account.mail_sign_in.on_detail",
+          "kind": "added",
+          "english": "You can sign in to Gofer with {address} and this account's password. Your other ways to sign in stay.",
+          "id": "M03-G02-04",
+          "japanese": "{address}とこのメールアカウントのパスワードでGoferにサインインできます。他のサインイン方法は引き続き使用できます。",
+          "usage": "本人による認証追加確認"
+        },
+        {
+          "key": "settings.account.mail_sign_in.on_title",
+          "kind": "added",
+          "english": "Sign in to Gofer with this account?",
+          "id": "M03-G02-05",
+          "japanese": "このメールアカウントをGoferへのサインインに使用しますか？",
+          "usage": "有効化確認ダイアログのタイトル"
+        },
+        {
+          "key": "settings.account.mail_sign_in.policy",
+          "kind": "added",
+          "english": "Your administrator doesn't allow you to sign in with a mail account.",
+          "id": "M03-G02-06",
+          "japanese": "管理者の設定によりメールアカウントでのサインインは許可されていません。",
+          "usage": "適用ポリシーによる拒否"
+        },
+        {
+          "key": "settings.account.mail_sign_in.refused_password",
+          "kind": "added",
+          "english": "The mail server refuses the password saved for this account, so nothing was changed. Update it in the account first, with Edit.",
+          "id": "M03-G02-07",
+          "japanese": "メールサーバーがこのメールアカウントの保存済みパスワードを受け付けなかったため設定は変更されていません。先にアカウント設定の「編集」でパスワードを更新してください。",
+          "usage": "保存済みパスワードの認証失敗時の対処"
+        },
+        {
+          "key": "settings.account.mail_sign_in.replaces",
+          "kind": "added",
+          "english": "This takes the place of {address}, which will no longer sign you in. Your other devices where you used it are signed out now.",
+          "id": "M03-G02-08",
+          "japanese": "{address}に代わってこのメールアカウントがサインインに使用されます。これまでのメールアカウントはサインインに使用できなくなり、その方法でサインインした他のデバイスのセッションは直ちに無効化されます。",
+          "usage": "既存のメール認証を置き換える警告"
+        },
+        {
+          "key": "settings.account.mail_sign_in.server",
+          "kind": "added",
+          "english": "The password you type is sent to",
+          "id": "M03-G02-09",
+          "japanese": "入力したパスワードの送信先",
+          "usage": "認証先メールサーバーの表示ラベル"
+        },
+        {
+          "key": "settings.account.mail_sign_in.taken",
+          "kind": "added",
+          "english": "Someone else already signs in with this address. Ask an administrator about it.",
+          "id": "M03-G02-10",
+          "japanese": "このメールアドレスはすでに他のユーザーのサインインに使用されています。管理者にお問い合わせください。",
+          "usage": "メール認証用アドレスの競合"
+        },
+        {
+          "key": "settings.account.mail_sign_in.two_factor",
+          "kind": "added",
+          "english": "You don't use two-factor sign-in. With it, the password alone wouldn't be enough.",
+          "id": "M03-G02-11",
+          "japanese": "サインイン時に2段階認証を使用していません。2段階認証を使用していればパスワードだけではサインインできません。",
+          "usage": "2段階認証が設定されていない場合の追加警告"
+        },
+        {
+          "key": "settings.account.mail_sign_in.verify",
+          "kind": "added",
+          "english": "Verify it's you on the Security page first. You'll come back to your accounts, where you can open this again.",
+          "id": "M03-G02-12",
+          "japanese": "先に「セキュリティ」ページで本人確認してください。本人確認後はアカウント設定に戻るので再度このダイアログを開いてください。",
+          "usage": "追加本人確認が必要な場合の案内"
+        },
+        {
+          "key": "settings.account.mail_sign_in.whole_profile",
+          "kind": "added",
+          "english": "Anyone who knows this account's password can open everything you have in Gofer, your other accounts included.",
+          "id": "M03-G02-13",
+          "japanese": "このメールアカウントのパスワードを知っている人は、他のアカウントを含むGofer内のすべての情報にアクセスできます。",
+          "usage": "メール認証に伴う全ユーザーデータへのアクセス警告"
+        },
+        {
+          "key": "settings.account.mail_sign_in.works",
+          "kind": "added",
+          "english": "You can sign in to Gofer with {address} and this account's password.",
+          "id": "M03-G02-14",
+          "japanese": "{address}とこのメールアカウントのパスワードでGoferにサインインできます。",
+          "usage": "認証に使用中のアカウントカード"
+        }
+      ]
+    },
+    {
+      "id": "M03-G03",
+      "title": "セキュリティ履歴",
+      "keys": [
+        {
+          "key": "security.event.detail.mail_account_changed",
+          "kind": "added",
+          "english": "The mail account used to sign in was changed or removed.",
+          "id": "M03-G03-01",
+          "japanese": "サインインに使用していたメールアカウントが変更または削除されました。",
+          "usage": "セキュリティ履歴の失敗理由（接続先変更／削除）"
+        },
+        {
+          "key": "security.event.detail.mail_account_in_use",
+          "kind": "added",
+          "english": "The mailbox is one of this person's accounts, but signing in with it isn't turned on.",
+          "id": "M03-G03-02",
+          "japanese": "このメールボックスはユーザーの登録済みアカウントの1つですがサインインへの使用は有効になっていません。",
+          "usage": "登録済みメールボックスでの認証未許可"
+        },
+        {
+          "key": "security.event.detail.mail_account_not_allowed",
+          "kind": "added",
+          "english": "The allowed mail lists don't let this person have the mail account.",
+          "id": "M03-G03-03",
+          "japanese": "このユーザーは許可リストの制限によりこのメールアカウントを使用できません。",
+          "usage": "許可リストによる認証・登録拒否の履歴"
+        },
+        {
+          "key": "security.event.detail.mail_address_kept_out",
+          "kind": "added",
+          "english": "This address can't join by itself. An administrator has to invite it.",
+          "id": "M03-G03-04",
+          "japanese": "このメールアドレスで自主登録できません。管理者による招待が必要です。",
+          "usage": "削除や招待取消後の自主登録拒否"
+        },
+        {
+          "key": "security.event.detail.mail_server_not_approved",
+          "kind": "added",
+          "english": "No mail server is approved for the address's domain any more.",
+          "id": "M03-G03-05",
+          "japanese": "このメールアドレスのドメインで許可されたメールサーバーがなくなりました。",
+          "usage": "認証先メールサーバーの許可解除"
+        },
+        {
+          "key": "security.event.detail.mail_server_unavailable",
+          "kind": "added",
+          "english": "The mail server couldn't check the password.",
+          "id": "M03-G03-06",
+          "japanese": "メールサーバーでパスワードを確認できませんでした。",
+          "usage": "認証先の応答不能等の履歴"
+        },
+        {
+          "key": "security.event.title.ai_token_changed",
+          "kind": "added",
+          "english": "AI access token changed",
+          "id": "M03-G03-07",
+          "japanese": "AIアクセストークンを変更",
+          "usage": "既存トークンの設定変更履歴"
+        },
+        {
+          "key": "security.event.title.mail_sign_in_off",
+          "kind": "added",
+          "english": "Sign-in with a mail account turned off",
+          "id": "M03-G03-08",
+          "japanese": "メールアカウントでのサインインを無効化",
+          "usage": "メール認証解除のセキュリティ履歴"
+        },
+        {
+          "key": "security.event.title.mail_sign_in_on",
+          "kind": "added",
+          "english": "Sign-in with a mail account turned on",
+          "id": "M03-G03-09",
+          "japanese": "メールアカウントでのサインインを有効化",
+          "usage": "メール認証有効化のセキュリティ履歴"
+        }
+      ]
+    },
+    {
+      "id": "M03-G04",
+      "title": "本人確認・セキュリティ設定・セッション",
+      "keys": [
+        {
+          "key": "security.local.mail_account",
+          "kind": "added",
+          "english": "Mail account",
+          "id": "M03-G04-01",
+          "japanese": "メールアカウント",
+          "usage": "ローカルサインインの登録済みメールアドレスの項目名"
+        },
+        {
+          "key": "security.local.mail_account_note",
+          "kind": "added",
+          "english": "You can also sign in with this address and that mail account's password.",
+          "id": "M03-G04-02",
+          "japanese": "このメールアドレスとメールアカウントのパスワードでもサインインできます。",
+          "usage": "ローカルサインイン設定の認証方法案内"
+        },
+        {
+          "key": "security.verify.title_rest",
+          "kind": "added",
+          "english": "Verify it’s you to see the rest",
+          "id": "M03-G04-03",
+          "japanese": "その他の設定を表示するには本人確認が必要です",
+          "usage": "プライバシー設定が先に表示されている場合の本人確認見出し"
+        },
+        {
+          "key": "server.session.mail_account",
+          "kind": "added",
+          "english": "Mail account",
+          "id": "M03-G04-04",
+          "japanese": "メールアカウント",
+          "usage": "セッションの認証方法・管理者のサインイン方法の表示名"
+        },
+        {
+          "key": "security.verify.description",
+          "kind": "changed",
+          "english": "Your password, passkeys, sessions and other security settings are hidden until you verify. This keeps them safe if someone else uses your device.",
+          "old_english": "For your protection, Gofer has not loaded your security details yet. Verify this session to request and view them.",
+          "old_japanese": "安全のためセキュリティ設定に進むには本人確認が必要です。",
+          "old_progress": {
+            "status": "reviewed",
+            "source_sha256": "323b845d757d136c7a9fb42c9b2753b9435503fbfac85d4fbd5a36ce581ae2f3",
+            "translation_sha256": "1b5cca4b6d98e6dd82e7933ef6c01a11a30be404aa299ed2d7cad1def22dff40"
+          },
+          "id": "M03-G04-05",
+          "japanese": "本人確認を行うまでパスワード・パスキー・セッションなどのセキュリティ設定は表示されません。他の人がこのデバイスを使用してもセキュリティ設定を見られないようにするためです。",
+          "usage": "本人確認前のセキュリティ設定非表示の説明（原文変更）"
+        }
+      ]
+    },
+    {
+      "id": "M03-G05",
+      "title": "AIアクセストークンの編集・削除",
+      "keys": [
+        {
+          "key": "settings.mcp.edit",
+          "kind": "added",
+          "english": "Edit",
+          "id": "M03-G05-01",
+          "japanese": "編集",
+          "usage": "有効なAIアクセストークンの編集ボタン"
+        },
+        {
+          "key": "settings.mcp.edit_label",
+          "kind": "added",
+          "english": "Edit {name}",
+          "id": "M03-G05-02",
+          "japanese": "「{name}」を編集",
+          "usage": "トークン編集ボタンのアクセシブル名"
+        },
+        {
+          "key": "settings.mcp.edit_title",
+          "kind": "added",
+          "english": "Edit the token {name}",
+          "id": "M03-G05-03",
+          "japanese": "トークン「{name}」の編集",
+          "usage": "トークン編集ダイアログのタイトル"
+        },
+        {
+          "key": "settings.mcp.edit_detail",
+          "kind": "added",
+          "english": "The token stays the same, and changes count right away. Some AI clients only notice new permissions after you reconnect them.",
+          "id": "M03-G05-04",
+          "japanese": "トークンの値は変わりません。変更は直ちに反映されます。AIクライアントによっては新しい権限を反映するために再接続が必要です。",
+          "usage": "名前・許可操作・対象メールボックスの編集説明"
+        },
+        {
+          "key": "settings.mcp.edit_expiry",
+          "kind": "added",
+          "english": "It expires on {date}. To use one for longer, make a new token.",
+          "id": "M03-G05-05",
+          "japanese": "有効期限：{date}。それより長く使用するには新しいトークンを発行してください。",
+          "usage": "編集時の既存有効期限と延長不可の案内"
+        },
+        {
+          "key": "settings.mcp.edit_no_expiry",
+          "kind": "added",
+          "english": "It doesn’t expire.",
+          "id": "M03-G05-06",
+          "japanese": "有効期限はありません。",
+          "usage": "無期限トークンの編集時の表示"
+        },
+        {
+          "key": "settings.mcp.edit_failed",
+          "kind": "added",
+          "english": "The token could not be changed.",
+          "id": "M03-G05-07",
+          "japanese": "トークンを変更できませんでした。",
+          "usage": "編集失敗の通知"
+        },
+        {
+          "key": "settings.mcp.edit_ended",
+          "kind": "added",
+          "english": "This token no longer works, so it can’t be changed.",
+          "id": "M03-G05-08",
+          "japanese": "このトークンはすでに使用できないため変更できません。",
+          "usage": "無効化済みまたは期限切れ等のトークンの変更拒否"
+        },
+        {
+          "key": "settings.mcp.remove",
+          "kind": "added",
+          "english": "Remove",
+          "id": "M03-G05-09",
+          "japanese": "削除",
+          "usage": "無効化済み・期限切れトークンを一覧から除去するボタン"
+        },
+        {
+          "key": "settings.mcp.remove_label",
+          "kind": "added",
+          "english": "Remove {name}",
+          "id": "M03-G05-10",
+          "japanese": "「{name}」を削除",
+          "usage": "一覧から削除するボタンのアクセシブル名"
+        },
+        {
+          "key": "settings.mcp.remove_title",
+          "kind": "added",
+          "english": "Remove the token {name}?",
+          "id": "M03-G05-11",
+          "japanese": "トークン「{name}」を削除しますか？",
+          "usage": "使用できないトークンを一覧から削除する確認"
+        },
+        {
+          "key": "settings.mcp.remove_detail",
+          "kind": "added",
+          "english": "It no longer works. This only takes it off this list; your security activity still shows that it was made.",
+          "id": "M03-G05-12",
+          "japanese": "このトークンはすでに使用できません。一覧から削除するだけで発行したことはセキュリティの履歴に残ります。",
+          "usage": "一覧からの削除と発行履歴保持の説明"
+        },
+        {
+          "key": "settings.mcp.remove_failed",
+          "kind": "added",
+          "english": "The token could not be removed.",
+          "id": "M03-G05-13",
+          "japanese": "トークンを削除できませんでした。",
+          "usage": "一覧からの削除失敗の通知"
+        },
+        {
+          "key": "settings.mcp.mailbox_removed_detail",
+          "kind": "added",
+          "english": "Its account was removed or the mailbox is turned off.",
+          "id": "M03-G05-14",
+          "japanese": "アカウントが削除されたかメールボックスが無効になっています。",
+          "usage": "トークン設定の利用できなくなったメールボックスの補足"
+        }
+      ]
+    }
+  ]
+}
