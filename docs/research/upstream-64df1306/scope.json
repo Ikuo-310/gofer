@@ -1,0 +1,2419 @@
+{
+  "source": {
+    "kind": "commit",
+    "commit": "64df13065af1ab2a52bf356ec4a87dd964677e12",
+    "english_blob": "993f1f267db27cb07072696874b8f182d1f2f17a",
+    "english_catalog_sha256": "ab341421b513a45aa0f276d98af6de41a0de9f6ea23c12836fccd87222f6138d",
+    "branch": "i18n/japanese-upstream"
+  },
+  "scope_count": 354,
+  "batches": [
+    {
+      "id": "M01",
+      "title": "管理者：メールサーバーによるサインイン設定",
+      "count": 76,
+      "groups": [
+        {
+          "id": "M01-G01",
+          "title": "管理画面・グループ割り当て",
+          "keys": [
+            {
+              "key": "admin.api.refused.group_in_use",
+              "kind": "added",
+              "english": "The group can't be deleted: it's gone already, or new people who join with their mail account are put in it.",
+              "id": "M01-G01-01"
+            },
+            {
+              "key": "admin.groups.error.new_people",
+              "kind": "added",
+              "english": "This group can't be deleted: new people who join with an address at {domain} are put in it. Choose another group for them under Sign-in first.",
+              "id": "M01-G01-02"
+            },
+            {
+              "key": "admin.sign_in.mail_accounts",
+              "kind": "added",
+              "english": "Mail accounts",
+              "id": "M01-G01-03"
+            },
+            {
+              "key": "admin.sign_in.mail_accounts_per_person",
+              "kind": "added",
+              "english": "Turned on for each person, on the Mailboxes tab of their page",
+              "id": "M01-G01-04"
+            }
+          ]
+        },
+        {
+          "id": "M01-G02",
+          "title": "サーバー変更の監査履歴",
+          "keys": [
+            {
+              "key": "admin.audit.action.security.mail_login_server_added",
+              "kind": "added",
+              "english": "Approved {server} for signing in with addresses at {target}",
+              "id": "M01-G02-01"
+            },
+            {
+              "key": "admin.audit.action.security.mail_login_server_changed",
+              "kind": "added",
+              "english": "Changed the approved server for signing in with addresses at {target} to {server}",
+              "id": "M01-G02-02"
+            },
+            {
+              "key": "admin.audit.action.security.mail_login_server_removed",
+              "kind": "added",
+              "english": "Removed {server}, the approved server for signing in with addresses at {target}",
+              "id": "M01-G02-03"
+            }
+          ]
+        },
+        {
+          "id": "M01-G03",
+          "title": "メールサーバーの登録・一覧",
+          "keys": [
+            {
+              "key": "admin.mail_servers.add",
+              "kind": "added",
+              "english": "Add server",
+              "id": "M01-G03-01"
+            },
+            {
+              "key": "admin.mail_servers.add_detail",
+              "kind": "added",
+              "english": "Passwords typed with an address of the domain are sent to this server.",
+              "id": "M01-G03-02"
+            },
+            {
+              "key": "admin.mail_servers.add_title",
+              "kind": "added",
+              "english": "Add a mail server people sign in with",
+              "id": "M01-G03-03"
+            },
+            {
+              "key": "admin.mail_servers.added",
+              "kind": "added",
+              "english": "The mail server of {domain} was added.",
+              "id": "M01-G03-04"
+            },
+            {
+              "key": "admin.mail_servers.detail",
+              "kind": "added",
+              "english": "The approved mail server for each address domain.",
+              "id": "M01-G03-05"
+            },
+            {
+              "key": "admin.mail_servers.domain",
+              "kind": "added",
+              "english": "Address domain",
+              "id": "M01-G03-06"
+            },
+            {
+              "key": "admin.mail_servers.domain_help",
+              "kind": "added",
+              "english": "The part after the @. Subdomains need a server of their own.",
+              "id": "M01-G03-07"
+            },
+            {
+              "key": "admin.mail_servers.empty",
+              "kind": "added",
+              "english": "No mail server is approved yet.",
+              "id": "M01-G03-08"
+            },
+            {
+              "key": "admin.mail_servers.failed",
+              "kind": "added",
+              "english": "The mail servers couldn't be read or changed. Try again.",
+              "id": "M01-G03-09"
+            },
+            {
+              "key": "admin.mail_servers.gone",
+              "kind": "added",
+              "english": "This domain has no mail server any more.",
+              "id": "M01-G03-10"
+            },
+            {
+              "key": "admin.mail_servers.title",
+              "kind": "added",
+              "english": "Mail servers people sign in with",
+              "id": "M01-G03-11"
+            }
+          ]
+        },
+        {
+          "id": "M01-G04",
+          "title": "登録済みメールサーバーの編集",
+          "keys": [
+            {
+              "key": "admin.mail_servers.changed",
+              "kind": "added",
+              "english": "The mail server of {domain} was saved.",
+              "id": "M01-G04-01"
+            },
+            {
+              "key": "admin.mail_servers.edit",
+              "kind": "added",
+              "english": "Edit",
+              "id": "M01-G04-02"
+            },
+            {
+              "key": "admin.mail_servers.edit_detail",
+              "kind": "added",
+              "english": "People keep signing in at the server their mail account is on now, and at this one once they move their account to it.",
+              "id": "M01-G04-03"
+            },
+            {
+              "key": "admin.mail_servers.edit_label",
+              "kind": "added",
+              "english": "Edit the mail server of {domain}",
+              "id": "M01-G04-04"
+            },
+            {
+              "key": "admin.mail_servers.edit_people.one",
+              "kind": "added",
+              "english": "{count} person signs in with an address of this domain. Nobody is signed out.",
+              "id": "M01-G04-05"
+            },
+            {
+              "key": "admin.mail_servers.edit_people.other",
+              "kind": "added",
+              "english": "{count} people sign in with an address of this domain. Nobody is signed out.",
+              "id": "M01-G04-06"
+            },
+            {
+              "key": "admin.mail_servers.edit_title",
+              "kind": "added",
+              "english": "Mail server of {domain}",
+              "id": "M01-G04-07"
+            },
+            {
+              "key": "admin.mail_servers.edit_waiting.one",
+              "kind": "added",
+              "english": "{count} person is waiting for their first sign-in, which will be at the server saved here.",
+              "id": "M01-G04-08"
+            },
+            {
+              "key": "admin.mail_servers.edit_waiting.other",
+              "kind": "added",
+              "english": "{count} people are waiting for their first sign-in, which will be at the server saved here.",
+              "id": "M01-G04-09"
+            }
+          ]
+        },
+        {
+          "id": "M01-G05",
+          "title": "接続設定の検出・入力確認",
+          "keys": [
+            {
+              "key": "admin.mail_servers.error.domain",
+              "kind": "added",
+              "english": "Enter a domain, such as example.com.",
+              "id": "M01-G05-01"
+            },
+            {
+              "key": "admin.mail_servers.error.exists",
+              "kind": "added",
+              "english": "This domain already has a mail server.",
+              "id": "M01-G05-02"
+            },
+            {
+              "key": "admin.mail_servers.error.group",
+              "kind": "added",
+              "english": "This group is gone. Choose another one.",
+              "id": "M01-G05-03"
+            },
+            {
+              "key": "admin.mail_servers.error.jmap",
+              "kind": "added",
+              "english": "Enter the server's name or its https:// address.",
+              "id": "M01-G05-04"
+            },
+            {
+              "key": "admin.mail_servers.error.server",
+              "kind": "added",
+              "english": "Enter the server's name and a port from 1 to 65535.",
+              "id": "M01-G05-05"
+            },
+            {
+              "key": "admin.mail_servers.find",
+              "kind": "added",
+              "english": "Find settings",
+              "id": "M01-G05-06"
+            },
+            {
+              "key": "admin.mail_servers.found",
+              "kind": "added",
+              "english": "Settings found. Check them before you save.",
+              "id": "M01-G05-07"
+            },
+            {
+              "key": "admin.mail_servers.not_found",
+              "kind": "added",
+              "english": "No settings found for {domain}. Enter them below.",
+              "id": "M01-G05-08"
+            }
+          ]
+        },
+        {
+          "id": "M01-G06",
+          "title": "メール接続設定・ユーザー名",
+          "keys": [
+            {
+              "key": "admin.mail_servers.imap",
+              "kind": "added",
+              "english": "IMAP server",
+              "id": "M01-G06-01"
+            },
+            {
+              "key": "admin.mail_servers.jmap",
+              "kind": "added",
+              "english": "JMAP server",
+              "id": "M01-G06-02"
+            },
+            {
+              "key": "admin.mail_servers.smtp",
+              "kind": "added",
+              "english": "SMTP server",
+              "id": "M01-G06-03"
+            },
+            {
+              "key": "admin.mail_servers.type",
+              "kind": "added",
+              "english": "Type",
+              "id": "M01-G06-04"
+            },
+            {
+              "key": "admin.mail_servers.unencrypted",
+              "kind": "added",
+              "english": "Unencrypted",
+              "id": "M01-G06-05"
+            },
+            {
+              "key": "admin.mail_servers.username",
+              "kind": "added",
+              "english": "Username",
+              "id": "M01-G06-06"
+            },
+            {
+              "key": "admin.mail_servers.username_address",
+              "kind": "added",
+              "english": "Whole address ({username})",
+              "id": "M01-G06-07"
+            },
+            {
+              "key": "admin.mail_servers.username_local",
+              "kind": "added",
+              "english": "Part before the @ ({username})",
+              "id": "M01-G06-08"
+            },
+            {
+              "key": "admin.mail_servers.username_row",
+              "kind": "added",
+              "english": "Username like {username}",
+              "id": "M01-G06-09"
+            }
+          ]
+        },
+        {
+          "id": "M01-G07",
+          "title": "認証・管理権限の説明",
+          "keys": [
+            {
+              "key": "admin.mail_servers.info",
+              "kind": "added",
+              "english": "Administrators who can reset how people sign in, such as help desk, can turn signing in on for a mail account on its approved server. For any other server they also need to be allowed to change mail security. Administrators who can invite people can set them up with a mail account on one of these servers. People with a mail account on one of these servers can also turn it on for themselves, in the account's menu in their settings. Adding a server here signs nobody in by itself, unless you let new people join.",
+              "id": "M01-G07-01"
+            }
+          ]
+        },
+        {
+          "id": "M01-G08",
+          "title": "新規ユーザーの参加・登録",
+          "keys": [
+            {
+              "key": "admin.mail_servers.new_people",
+              "kind": "added",
+              "english": "Let new people join",
+              "id": "M01-G08-01"
+            },
+            {
+              "key": "admin.mail_servers.new_people_detail",
+              "kind": "added",
+              "english": "Anyone with a mailbox at this domain can use this Gofer.",
+              "id": "M01-G08-02"
+            },
+            {
+              "key": "admin.mail_servers.new_people_group",
+              "kind": "added",
+              "english": "Group for new people",
+              "id": "M01-G08-03"
+            },
+            {
+              "key": "admin.mail_servers.new_people_group_none",
+              "kind": "added",
+              "english": "None",
+              "id": "M01-G08-04"
+            },
+            {
+              "key": "admin.mail_servers.new_people_info",
+              "kind": "added",
+              "english": "They sign in with their address and mail password. The first time, Gofer creates their profile and adds the mail account. People who were deleted, or whose invitation was revoked, can't join this way until you invite them again. Someone who already has the mailbox in Gofer doesn't get a second profile.",
+              "id": "M01-G08-05"
+            },
+            {
+              "key": "admin.mail_servers.new_people_row",
+              "kind": "added",
+              "english": "New people can join",
+              "id": "M01-G08-06"
+            },
+            {
+              "key": "admin.mail_servers.new_people_row_group",
+              "kind": "added",
+              "english": "New people can join, in the group {group}",
+              "id": "M01-G08-07"
+            }
+          ]
+        },
+        {
+          "id": "M01-G09",
+          "title": "利用人数・登録待ち人数",
+          "keys": [
+            {
+              "key": "admin.mail_servers.people.one",
+              "kind": "added",
+              "english": "{count} person signs in with an address of this domain",
+              "id": "M01-G09-01"
+            },
+            {
+              "key": "admin.mail_servers.people.other",
+              "kind": "added",
+              "english": "{count} people sign in with an address of this domain",
+              "id": "M01-G09-02"
+            },
+            {
+              "key": "admin.mail_servers.waiting.one",
+              "kind": "added",
+              "english": "{count} person is waiting for their first sign-in",
+              "id": "M01-G09-03"
+            },
+            {
+              "key": "admin.mail_servers.waiting.other",
+              "kind": "added",
+              "english": "{count} people are waiting for their first sign-in",
+              "id": "M01-G09-04"
+            }
+          ]
+        },
+        {
+          "id": "M01-G10",
+          "title": "既存利用者のポリシー拒否",
+          "keys": [
+            {
+              "key": "admin.mail_servers.refused.domain",
+              "kind": "added",
+              "english": "No policy lets people add mail accounts with addresses at {domain}.",
+              "id": "M01-G10-01"
+            },
+            {
+              "key": "admin.mail_servers.refused.private",
+              "kind": "added",
+              "english": "{server} is on a private network, and no policy allows it.",
+              "id": "M01-G10-02"
+            },
+            {
+              "key": "admin.mail_servers.refused.server",
+              "kind": "added",
+              "english": "No policy lets people connect to {server}.",
+              "id": "M01-G10-03"
+            },
+            {
+              "key": "admin.mail_servers.refused.type",
+              "kind": "added",
+              "english": "No policy lets people add {type} accounts.",
+              "id": "M01-G10-04"
+            },
+            {
+              "key": "admin.mail_servers.refused.unencrypted",
+              "kind": "added",
+              "english": "No policy allows an unencrypted connection to {server}.",
+              "id": "M01-G10-05"
+            }
+          ]
+        },
+        {
+          "id": "M01-G11",
+          "title": "新規登録者のポリシー拒否",
+          "keys": [
+            {
+              "key": "admin.mail_servers.refused_new.domain",
+              "kind": "added",
+              "english": "The policies for new people don't let them add mail accounts with addresses at {domain}.",
+              "id": "M01-G11-01"
+            },
+            {
+              "key": "admin.mail_servers.refused_new.private",
+              "kind": "added",
+              "english": "{server} is on a private network, and the policies for new people don't allow it.",
+              "id": "M01-G11-02"
+            },
+            {
+              "key": "admin.mail_servers.refused_new.server",
+              "kind": "added",
+              "english": "The policies for new people don't let them connect to {server}.",
+              "id": "M01-G11-03"
+            },
+            {
+              "key": "admin.mail_servers.refused_new.sign_in",
+              "kind": "added",
+              "english": "The policies for new people don't let them sign in with a mail account.",
+              "id": "M01-G11-04"
+            },
+            {
+              "key": "admin.mail_servers.refused_new.type",
+              "kind": "added",
+              "english": "The policies for new people don't let them add {type} accounts.",
+              "id": "M01-G11-05"
+            },
+            {
+              "key": "admin.mail_servers.refused_new.unencrypted",
+              "kind": "added",
+              "english": "The policies for new people don't allow an unencrypted connection to {server}.",
+              "id": "M01-G11-06"
+            }
+          ]
+        },
+        {
+          "id": "M01-G12",
+          "title": "メールサーバーの許可解除",
+          "keys": [
+            {
+              "key": "admin.mail_servers.remove",
+              "kind": "added",
+              "english": "Remove",
+              "id": "M01-G12-01"
+            },
+            {
+              "key": "admin.mail_servers.remove_detail",
+              "kind": "added",
+              "english": "Turning signing in on for more mail accounts of this domain will need an administrator who can change mail security.",
+              "id": "M01-G12-02"
+            },
+            {
+              "key": "admin.mail_servers.remove_label",
+              "kind": "added",
+              "english": "Remove the mail server of {domain}",
+              "id": "M01-G12-03"
+            },
+            {
+              "key": "admin.mail_servers.remove_people.one",
+              "kind": "added",
+              "english": "{count} person signs in with an address of this domain, and still can.",
+              "id": "M01-G12-04"
+            },
+            {
+              "key": "admin.mail_servers.remove_people.other",
+              "kind": "added",
+              "english": "{count} people sign in with an address of this domain, and still can.",
+              "id": "M01-G12-05"
+            },
+            {
+              "key": "admin.mail_servers.remove_title",
+              "kind": "added",
+              "english": "Remove the mail server of {domain}?",
+              "id": "M01-G12-06"
+            },
+            {
+              "key": "admin.mail_servers.remove_waiting.one",
+              "kind": "added",
+              "english": "{count} person is waiting for their first sign-in, and can't sign in until this domain has an approved server again.",
+              "id": "M01-G12-07"
+            },
+            {
+              "key": "admin.mail_servers.remove_waiting.other",
+              "kind": "added",
+              "english": "{count} people are waiting for their first sign-in, and can't sign in until this domain has an approved server again.",
+              "id": "M01-G12-08"
+            },
+            {
+              "key": "admin.mail_servers.removed",
+              "kind": "added",
+              "english": "The mail server of {domain} was removed.",
+              "id": "M01-G12-09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "title": "管理者：招待・ユーザーのメール認証",
+      "count": 72,
+      "groups": [
+        {
+          "id": "M02-G01",
+          "title": "招待・ユーザー変更の監査履歴",
+          "keys": [
+            {
+              "key": "admin.audit.action.invitation.mail_account",
+              "kind": "added",
+              "english": "Changed the invitation for {target} to the mail account {address} ({server})",
+              "id": "M02-G01-01"
+            },
+            {
+              "key": "admin.audit.action.user.invited_with_mail",
+              "kind": "added",
+              "english": "Invited {target} to join with the mail account {address} ({server})",
+              "id": "M02-G01-02"
+            },
+            {
+              "key": "admin.audit.action.user.joined_with_mail",
+              "kind": "added",
+              "english": "{target} joined with the mail account {address} ({server})",
+              "id": "M02-G01-03"
+            },
+            {
+              "key": "admin.audit.action.user.mail_login_off",
+              "kind": "added",
+              "english": "Stopped {target} signing in with the mail account {address} ({server})",
+              "id": "M02-G01-04"
+            },
+            {
+              "key": "admin.audit.action.user.mail_login_on",
+              "kind": "added",
+              "english": "Let {target} sign in with the mail account {address} ({server})",
+              "id": "M02-G01-05"
+            }
+          ]
+        },
+        {
+          "id": "M02-G02",
+          "title": "本人確認・サインイン・参加制限",
+          "keys": [
+            {
+              "key": "admin.delete.kept_out",
+              "kind": "added",
+              "english": "Their mail addresses can't join by themselves on a domain that lets new people join. To let them back in, invite them.",
+              "id": "M02-G02-01"
+            },
+            {
+              "key": "auth.admin.verify.mail_sign_in",
+              "kind": "added",
+              "english": "Verify this administrator session before changing how someone signs in.",
+              "id": "M02-G02-02"
+            },
+            {
+              "key": "auth.field.mail_setup_address",
+              "kind": "added",
+              "english": "Enter a full mail address, such as name@example.com.",
+              "id": "M02-G02-03"
+            },
+            {
+              "key": "auth.field.mail_setup_lists",
+              "kind": "added",
+              "english": "The allowed mail lists don't let this person have this mail account.",
+              "id": "M02-G02-04"
+            },
+            {
+              "key": "auth.field.mail_setup_method",
+              "kind": "added",
+              "english": "This person's policies don't let them sign in with a mail account.",
+              "id": "M02-G02-05"
+            },
+            {
+              "key": "auth.field.mail_setup_no_server",
+              "kind": "added",
+              "english": "No mail server is approved for this address's domain.",
+              "id": "M02-G02-06"
+            },
+            {
+              "key": "auth.field.mail_setup_taken",
+              "kind": "added",
+              "english": "This address already signs someone else in, or is waiting to.",
+              "id": "M02-G02-07"
+            },
+            {
+              "key": "auth.primary.mail",
+              "kind": "added",
+              "english": "Your mail account password was accepted.",
+              "id": "M02-G02-08"
+            },
+            {
+              "key": "signin.username_or_email",
+              "kind": "added",
+              "english": "Username or email address",
+              "id": "M02-G02-09"
+            }
+          ]
+        },
+        {
+          "id": "M02-G03",
+          "title": "招待の状態・有効期限・取消",
+          "keys": [
+            {
+              "key": "admin.invite.address",
+              "kind": "added",
+              "english": "Mail address",
+              "id": "M02-G03-01"
+            },
+            {
+              "key": "admin.invite.domains",
+              "kind": "added",
+              "english": "Domains with an approved server: {domains}",
+              "id": "M02-G03-02"
+            },
+            {
+              "key": "admin.invite.link_note",
+              "kind": "added",
+              "english": "Gofer shows the new invitation only once. It expires after 24 hours.",
+              "id": "M02-G03-03"
+            },
+            {
+              "key": "admin.invite.revoke_detail_mail",
+              "kind": "added",
+              "english": "{user} will no longer be able to join by signing in with {address}. You can invite them again later.",
+              "id": "M02-G03-04"
+            },
+            {
+              "key": "admin.invite.since",
+              "kind": "added",
+              "english": "Since {date}",
+              "id": "M02-G03-05"
+            },
+            {
+              "key": "admin.invite.state.mail",
+              "kind": "added",
+              "english": "Waiting for first sign-in",
+              "id": "M02-G03-06"
+            }
+          ]
+        },
+        {
+          "id": "M02-G04",
+          "title": "メールアカウントでの招待・案内",
+          "keys": [
+            {
+              "key": "admin.invite.copy_text_mail",
+              "kind": "added",
+              "english": "Sign in to Gofer with your mail account\nOpen: {url}\nMail address: {address}\nPassword: the password of your mail account",
+              "id": "M02-G04-01"
+            },
+            {
+              "key": "admin.invite.mail_note",
+              "kind": "added",
+              "english": "They sign in with this address and its password. Gofer adds the mail account the first time they do. There is no link to send, and nothing expires.",
+              "id": "M02-G04-02"
+            },
+            {
+              "key": "admin.invite.mail_ready",
+              "kind": "added",
+              "english": "They join by signing in with {address} and its password.",
+              "id": "M02-G04-03"
+            },
+            {
+              "key": "admin.invite.mail_ready_title",
+              "kind": "added",
+              "english": "{username} can sign in now",
+              "id": "M02-G04-04"
+            },
+            {
+              "key": "admin.invite.mail_send",
+              "kind": "added",
+              "english": "What to tell them",
+              "id": "M02-G04-05"
+            },
+            {
+              "key": "admin.invite.server_address",
+              "kind": "added",
+              "english": "{server} checks their password, with the whole address as the username.",
+              "id": "M02-G04-06"
+            },
+            {
+              "key": "admin.invite.server_local",
+              "kind": "added",
+              "english": "{server} checks their password, with the part before the @ as the username.",
+              "id": "M02-G04-07"
+            }
+          ]
+        },
+        {
+          "id": "M02-G05",
+          "title": "招待方式の選択・切り替え",
+          "keys": [
+            {
+              "key": "admin.invite.description_join",
+              "kind": "added",
+              "english": "They join with an invitation link, or by signing in with their mail account.",
+              "id": "M02-G05-01"
+            },
+            {
+              "key": "admin.invite.join",
+              "kind": "added",
+              "english": "How they join",
+              "id": "M02-G05-02"
+            },
+            {
+              "key": "admin.invite.join_detail",
+              "kind": "added",
+              "english": "{user} hasn't joined yet.",
+              "id": "M02-G05-03"
+            },
+            {
+              "key": "admin.invite.join_detail_active",
+              "kind": "added",
+              "english": "The current invitation for {user} will stop working.",
+              "id": "M02-G05-04"
+            },
+            {
+              "key": "admin.invite.join_detail_mail",
+              "kind": "added",
+              "english": "{user} can join by signing in with {address}.",
+              "id": "M02-G05-05"
+            },
+            {
+              "key": "admin.invite.join_link",
+              "kind": "added",
+              "english": "Invitation link",
+              "id": "M02-G05-06"
+            },
+            {
+              "key": "admin.invite.join_mail",
+              "kind": "added",
+              "english": "Their mail account",
+              "id": "M02-G05-07"
+            },
+            {
+              "key": "admin.invite.join_menu",
+              "kind": "added",
+              "english": "Change how they join",
+              "id": "M02-G05-08"
+            },
+            {
+              "key": "admin.invite.join_submit",
+              "kind": "added",
+              "english": "Invite",
+              "id": "M02-G05-09"
+            },
+            {
+              "key": "admin.invite.join_title",
+              "kind": "added",
+              "english": "Change how {user} joins",
+              "id": "M02-G05-10"
+            }
+          ]
+        },
+        {
+          "id": "M02-G06",
+          "title": "管理者によるサインインの許可・変更",
+          "keys": [
+            {
+              "key": "admin.user.mail_sign_in.again",
+              "kind": "added",
+              "english": "Turn on again",
+              "id": "M02-G06-01"
+            },
+            {
+              "key": "admin.user.mail_sign_in.on",
+              "kind": "added",
+              "english": "They can sign in with {address} and this account's password",
+              "id": "M02-G06-02"
+            },
+            {
+              "key": "admin.user.mail_sign_in.on_detail",
+              "kind": "added",
+              "english": "They can sign in to Gofer with {address} and this account's password. Their other ways to sign in stay.",
+              "id": "M02-G06-03"
+            },
+            {
+              "key": "admin.user.mail_sign_in.on_title",
+              "kind": "added",
+              "english": "Let {user} sign in with this mail account?",
+              "id": "M02-G06-04"
+            },
+            {
+              "key": "admin.user.mail_sign_in.replaces",
+              "kind": "added",
+              "english": "This takes the place of {address}, which will no longer sign them in.",
+              "id": "M02-G06-05"
+            },
+            {
+              "key": "admin.user.mail_sign_in.turned_on",
+              "kind": "added",
+              "english": "They can now sign in with {address}.",
+              "id": "M02-G06-06"
+            },
+            {
+              "key": "admin.user.mail_sign_in.use",
+              "kind": "added",
+              "english": "Use to sign in",
+              "id": "M02-G06-07"
+            }
+          ]
+        },
+        {
+          "id": "M02-G07",
+          "title": "サインインの状態・エラー",
+          "keys": [
+            {
+              "key": "admin.user.mail_sign_in.already_off",
+              "kind": "added",
+              "english": "This person doesn't sign in with a mail account.",
+              "id": "M02-G07-01"
+            },
+            {
+              "key": "admin.user.mail_sign_in.badge",
+              "kind": "added",
+              "english": "Signs in",
+              "id": "M02-G07-02"
+            },
+            {
+              "key": "admin.user.mail_sign_in.badge_changed",
+              "kind": "added",
+              "english": "Sign-in stopped",
+              "id": "M02-G07-03"
+            },
+            {
+              "key": "admin.user.mail_sign_in.changed",
+              "kind": "added",
+              "english": "The server or username of this account was changed, so it no longer signs them in.",
+              "id": "M02-G07-04"
+            },
+            {
+              "key": "admin.user.mail_sign_in.failed",
+              "kind": "added",
+              "english": "The change couldn't be made. Try again.",
+              "id": "M02-G07-05"
+            },
+            {
+              "key": "admin.user.mail_sign_in.gone",
+              "kind": "added",
+              "english": "This account was removed, so it no longer signs them in.",
+              "id": "M02-G07-06"
+            },
+            {
+              "key": "admin.user.mail_sign_in.row",
+              "kind": "added",
+              "english": "Sign-in",
+              "id": "M02-G07-07"
+            },
+            {
+              "key": "admin.user.mail_sign_in.see_policy",
+              "kind": "added",
+              "english": "See their policy",
+              "id": "M02-G07-08"
+            }
+          ]
+        },
+        {
+          "id": "M02-G08",
+          "title": "認証条件・セキュリティ警告",
+          "keys": [
+            {
+              "key": "admin.user.mail_sign_in.approved",
+              "kind": "added",
+              "english": "The approved server for {domain}",
+              "id": "M02-G08-01"
+            },
+            {
+              "key": "admin.user.mail_sign_in.needs_security",
+              "kind": "added",
+              "english": "This mail account isn't on a server approved for its address, so only an administrator who can change mail security can turn this on.",
+              "id": "M02-G08-02"
+            },
+            {
+              "key": "admin.user.mail_sign_in.no_answer",
+              "kind": "added",
+              "english": "The mail server couldn't check the saved password, so nothing was changed. Try again later.",
+              "id": "M02-G08-03"
+            },
+            {
+              "key": "admin.user.mail_sign_in.other_server",
+              "kind": "added",
+              "english": "This isn't the mailbox of this address on the approved server, {server}.",
+              "id": "M02-G08-04"
+            },
+            {
+              "key": "admin.user.mail_sign_in.policy",
+              "kind": "added",
+              "english": "Their policies don't let them sign in with a mail account.",
+              "id": "M02-G08-05"
+            },
+            {
+              "key": "admin.user.mail_sign_in.refused_password",
+              "kind": "added",
+              "english": "The mail server refuses the saved password, so nothing was changed. The person has to update it in the account first.",
+              "id": "M02-G08-06"
+            },
+            {
+              "key": "admin.user.mail_sign_in.server",
+              "kind": "added",
+              "english": "The password they type is sent to",
+              "id": "M02-G08-07"
+            },
+            {
+              "key": "admin.user.mail_sign_in.stale",
+              "kind": "added",
+              "english": "The account was changed in the meantime. Check where the password goes, then confirm again.",
+              "id": "M02-G08-08"
+            },
+            {
+              "key": "admin.user.mail_sign_in.taken",
+              "kind": "added",
+              "english": "Someone else already signs in with this address.",
+              "id": "M02-G08-09"
+            },
+            {
+              "key": "admin.user.mail_sign_in.two_factor",
+              "kind": "added",
+              "english": "They don't use two-factor sign-in. With it, the password alone wouldn't be enough.",
+              "id": "M02-G08-10"
+            },
+            {
+              "key": "admin.user.mail_sign_in.unencrypted",
+              "kind": "added",
+              "english": "The connection to this server isn't encrypted, so others on the way could read the password.",
+              "id": "M02-G08-11"
+            },
+            {
+              "key": "admin.user.mail_sign_in.unsuitable",
+              "kind": "added",
+              "english": "This account can't be used to sign in. It has to be an IMAP or JMAP account with a username and a saved password.",
+              "id": "M02-G08-12"
+            },
+            {
+              "key": "admin.user.mail_sign_in.whole_profile",
+              "kind": "added",
+              "english": "Anyone who knows this mail account's password can open everything they have in Gofer, their other accounts included.",
+              "id": "M02-G08-13"
+            }
+          ]
+        },
+        {
+          "id": "M02-G09",
+          "title": "管理者によるサインインの解除",
+          "keys": [
+            {
+              "key": "admin.user.mail_sign_in.off",
+              "kind": "added",
+              "english": "Not used to sign in",
+              "id": "M02-G09-01"
+            },
+            {
+              "key": "admin.user.mail_sign_in.off_again",
+              "kind": "added",
+              "english": "If the account is on the approved server for its address, they can turn this on again themselves. To prevent that, leave Mail account out of the sign-in methods in their policy.",
+              "id": "M02-G09-02"
+            },
+            {
+              "key": "admin.user.mail_sign_in.off_detail",
+              "kind": "added",
+              "english": "{address} will no longer sign them in, and the devices where they used it are signed out now. The mail account itself stays.",
+              "id": "M02-G09-03"
+            },
+            {
+              "key": "admin.user.mail_sign_in.off_title",
+              "kind": "added",
+              "english": "Stop {user} signing in with their mail account?",
+              "id": "M02-G09-04"
+            },
+            {
+              "key": "admin.user.mail_sign_in.only_way",
+              "kind": "added",
+              "english": "They have no other way to sign in, so they can't come back until you give them a reset token.",
+              "id": "M02-G09-05"
+            },
+            {
+              "key": "admin.user.mail_sign_in.stop",
+              "kind": "added",
+              "english": "Stop using to sign in",
+              "id": "M02-G09-06"
+            },
+            {
+              "key": "admin.user.mail_sign_in.turned_off",
+              "kind": "added",
+              "english": "{address} no longer signs them in.",
+              "id": "M02-G09-07"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "title": "本人のメール認証・セキュリティとAIトークン",
+      "count": 53,
+      "groups": [
+        {
+          "id": "M03-G01",
+          "title": "本人のサインイン解除・アカウント変更",
+          "keys": [
+            {
+              "key": "js.settings.account.mail_sign_in_off",
+              "kind": "added",
+              "english": "This account no longer signs you in to Gofer",
+              "id": "M03-G01-01"
+            },
+            {
+              "key": "settings.account.mail_sign_in.already_off",
+              "kind": "added",
+              "english": "You don't sign in to Gofer with this account.",
+              "id": "M03-G01-02"
+            },
+            {
+              "key": "settings.account.mail_sign_in.changed",
+              "kind": "added",
+              "english": "This account no longer signs you in to Gofer, because its server or username was changed. An administrator can turn it on again.",
+              "id": "M03-G01-03"
+            },
+            {
+              "key": "settings.account.mail_sign_in.changed_again",
+              "kind": "added",
+              "english": "This account no longer signs you in to Gofer, because its server or username was changed. You can turn it on again in its menu, with Use to sign in.",
+              "id": "M03-G01-04"
+            },
+            {
+              "key": "settings.account.mail_sign_in.delete",
+              "kind": "added",
+              "english": "You'll no longer be able to sign in to Gofer with {address}.",
+              "id": "M03-G01-05"
+            },
+            {
+              "key": "settings.account.mail_sign_in.delete_only_way",
+              "kind": "added",
+              "english": "This account is your only way to sign in to Gofer, so you can't delete it yet. Add a passkey in Settings, Security first, or ask an administrator for a reset token.",
+              "id": "M03-G01-06"
+            },
+            {
+              "key": "settings.account.mail_sign_in.edit",
+              "kind": "added",
+              "english": "You sign in to Gofer with this account. If you change its server, port, encryption or username, that stops working until an administrator turns it on again.",
+              "id": "M03-G01-07"
+            },
+            {
+              "key": "settings.account.mail_sign_in.edit_only_way",
+              "kind": "added",
+              "english": "This account is your only way to sign in to Gofer, so its server, port, encryption and username can't change yet. Add a passkey in Settings, Security first, or ask an administrator for a reset token.",
+              "id": "M03-G01-08"
+            },
+            {
+              "key": "settings.account.mail_sign_in.off_detail",
+              "kind": "added",
+              "english": "{address} will no longer sign you in to Gofer, and your other devices where you used it are signed out now. The account and its mail stay.",
+              "id": "M03-G01-09"
+            },
+            {
+              "key": "settings.account.mail_sign_in.off_only_way",
+              "kind": "added",
+              "english": "This account is your only way to sign in to Gofer, so you can't stop using it yet. Add a passkey in Settings, Security first, or ask an administrator for a reset token.",
+              "id": "M03-G01-10"
+            },
+            {
+              "key": "settings.account.mail_sign_in.off_title",
+              "kind": "added",
+              "english": "Stop signing in with this account?",
+              "id": "M03-G01-11"
+            }
+          ]
+        },
+        {
+          "id": "M03-G02",
+          "title": "本人のメールアカウント認証設定",
+          "keys": [
+            {
+              "key": "js.settings.account.mail_sign_in_on",
+              "kind": "added",
+              "english": "You can now sign in to Gofer with this account",
+              "id": "M03-G02-01"
+            },
+            {
+              "key": "settings.account.mail_sign_in.approved_server",
+              "kind": "added",
+              "english": "Your administrator approved {server} for this address. If you move the account there, you can keep signing in with it.",
+              "id": "M03-G02-02"
+            },
+            {
+              "key": "settings.account.mail_sign_in.not_approved",
+              "kind": "added",
+              "english": "This account isn't on the mail server approved for its address, so only an administrator can turn this on.",
+              "id": "M03-G02-03"
+            },
+            {
+              "key": "settings.account.mail_sign_in.on_detail",
+              "kind": "added",
+              "english": "You can sign in to Gofer with {address} and this account's password. Your other ways to sign in stay.",
+              "id": "M03-G02-04"
+            },
+            {
+              "key": "settings.account.mail_sign_in.on_title",
+              "kind": "added",
+              "english": "Sign in to Gofer with this account?",
+              "id": "M03-G02-05"
+            },
+            {
+              "key": "settings.account.mail_sign_in.policy",
+              "kind": "added",
+              "english": "Your administrator doesn't allow you to sign in with a mail account.",
+              "id": "M03-G02-06"
+            },
+            {
+              "key": "settings.account.mail_sign_in.refused_password",
+              "kind": "added",
+              "english": "The mail server refuses the password saved for this account, so nothing was changed. Update it in the account first, with Edit.",
+              "id": "M03-G02-07"
+            },
+            {
+              "key": "settings.account.mail_sign_in.replaces",
+              "kind": "added",
+              "english": "This takes the place of {address}, which will no longer sign you in. Your other devices where you used it are signed out now.",
+              "id": "M03-G02-08"
+            },
+            {
+              "key": "settings.account.mail_sign_in.server",
+              "kind": "added",
+              "english": "The password you type is sent to",
+              "id": "M03-G02-09"
+            },
+            {
+              "key": "settings.account.mail_sign_in.taken",
+              "kind": "added",
+              "english": "Someone else already signs in with this address. Ask an administrator about it.",
+              "id": "M03-G02-10"
+            },
+            {
+              "key": "settings.account.mail_sign_in.two_factor",
+              "kind": "added",
+              "english": "You don't use two-factor sign-in. With it, the password alone wouldn't be enough.",
+              "id": "M03-G02-11"
+            },
+            {
+              "key": "settings.account.mail_sign_in.verify",
+              "kind": "added",
+              "english": "Verify it's you on the Security page first. You'll come back to your accounts, where you can open this again.",
+              "id": "M03-G02-12"
+            },
+            {
+              "key": "settings.account.mail_sign_in.whole_profile",
+              "kind": "added",
+              "english": "Anyone who knows this account's password can open everything you have in Gofer, your other accounts included.",
+              "id": "M03-G02-13"
+            },
+            {
+              "key": "settings.account.mail_sign_in.works",
+              "kind": "added",
+              "english": "You can sign in to Gofer with {address} and this account's password.",
+              "id": "M03-G02-14"
+            }
+          ]
+        },
+        {
+          "id": "M03-G03",
+          "title": "セキュリティ履歴",
+          "keys": [
+            {
+              "key": "security.event.detail.mail_account_changed",
+              "kind": "added",
+              "english": "The mail account used to sign in was changed or removed.",
+              "id": "M03-G03-01"
+            },
+            {
+              "key": "security.event.detail.mail_account_in_use",
+              "kind": "added",
+              "english": "The mailbox is one of this person's accounts, but signing in with it isn't turned on.",
+              "id": "M03-G03-02"
+            },
+            {
+              "key": "security.event.detail.mail_account_not_allowed",
+              "kind": "added",
+              "english": "The allowed mail lists don't let this person have the mail account.",
+              "id": "M03-G03-03"
+            },
+            {
+              "key": "security.event.detail.mail_address_kept_out",
+              "kind": "added",
+              "english": "This address can't join by itself. An administrator has to invite it.",
+              "id": "M03-G03-04"
+            },
+            {
+              "key": "security.event.detail.mail_server_not_approved",
+              "kind": "added",
+              "english": "No mail server is approved for the address's domain any more.",
+              "id": "M03-G03-05"
+            },
+            {
+              "key": "security.event.detail.mail_server_unavailable",
+              "kind": "added",
+              "english": "The mail server couldn't check the password.",
+              "id": "M03-G03-06"
+            },
+            {
+              "key": "security.event.title.ai_token_changed",
+              "kind": "added",
+              "english": "AI access token changed",
+              "id": "M03-G03-07"
+            },
+            {
+              "key": "security.event.title.mail_sign_in_off",
+              "kind": "added",
+              "english": "Sign-in with a mail account turned off",
+              "id": "M03-G03-08"
+            },
+            {
+              "key": "security.event.title.mail_sign_in_on",
+              "kind": "added",
+              "english": "Sign-in with a mail account turned on",
+              "id": "M03-G03-09"
+            }
+          ]
+        },
+        {
+          "id": "M03-G04",
+          "title": "本人確認・セキュリティ設定・セッション",
+          "keys": [
+            {
+              "key": "security.local.mail_account",
+              "kind": "added",
+              "english": "Mail account",
+              "id": "M03-G04-01"
+            },
+            {
+              "key": "security.local.mail_account_note",
+              "kind": "added",
+              "english": "You can also sign in with this address and that mail account's password.",
+              "id": "M03-G04-02"
+            },
+            {
+              "key": "security.verify.title_rest",
+              "kind": "added",
+              "english": "Verify it’s you to see the rest",
+              "id": "M03-G04-03"
+            },
+            {
+              "key": "server.session.mail_account",
+              "kind": "added",
+              "english": "Mail account",
+              "id": "M03-G04-04"
+            },
+            {
+              "key": "security.verify.description",
+              "kind": "changed",
+              "english": "Your password, passkeys, sessions and other security settings are hidden until you verify. This keeps them safe if someone else uses your device.",
+              "old_english": "For your protection, Gofer has not loaded your security details yet. Verify this session to request and view them.",
+              "old_japanese": "安全のためセキュリティ設定に進むには本人確認が必要です。",
+              "old_progress": {
+                "status": "reviewed",
+                "source_sha256": "323b845d757d136c7a9fb42c9b2753b9435503fbfac85d4fbd5a36ce581ae2f3",
+                "translation_sha256": "1b5cca4b6d98e6dd82e7933ef6c01a11a30be404aa299ed2d7cad1def22dff40"
+              },
+              "id": "M03-G04-05"
+            }
+          ]
+        },
+        {
+          "id": "M03-G05",
+          "title": "AIアクセストークンの編集・削除",
+          "keys": [
+            {
+              "key": "settings.mcp.edit",
+              "kind": "added",
+              "english": "Edit",
+              "id": "M03-G05-01"
+            },
+            {
+              "key": "settings.mcp.edit_label",
+              "kind": "added",
+              "english": "Edit {name}",
+              "id": "M03-G05-02"
+            },
+            {
+              "key": "settings.mcp.edit_title",
+              "kind": "added",
+              "english": "Edit the token {name}",
+              "id": "M03-G05-03"
+            },
+            {
+              "key": "settings.mcp.edit_detail",
+              "kind": "added",
+              "english": "The token stays the same, and changes count right away. Some AI clients only notice new permissions after you reconnect them.",
+              "id": "M03-G05-04"
+            },
+            {
+              "key": "settings.mcp.edit_expiry",
+              "kind": "added",
+              "english": "It expires on {date}. To use one for longer, make a new token.",
+              "id": "M03-G05-05"
+            },
+            {
+              "key": "settings.mcp.edit_no_expiry",
+              "kind": "added",
+              "english": "It doesn’t expire.",
+              "id": "M03-G05-06"
+            },
+            {
+              "key": "settings.mcp.edit_failed",
+              "kind": "added",
+              "english": "The token could not be changed.",
+              "id": "M03-G05-07"
+            },
+            {
+              "key": "settings.mcp.edit_ended",
+              "kind": "added",
+              "english": "This token no longer works, so it can’t be changed.",
+              "id": "M03-G05-08"
+            },
+            {
+              "key": "settings.mcp.remove",
+              "kind": "added",
+              "english": "Remove",
+              "id": "M03-G05-09"
+            },
+            {
+              "key": "settings.mcp.remove_label",
+              "kind": "added",
+              "english": "Remove {name}",
+              "id": "M03-G05-10"
+            },
+            {
+              "key": "settings.mcp.remove_title",
+              "kind": "added",
+              "english": "Remove the token {name}?",
+              "id": "M03-G05-11"
+            },
+            {
+              "key": "settings.mcp.remove_detail",
+              "kind": "added",
+              "english": "It no longer works. This only takes it off this list; your security activity still shows that it was made.",
+              "id": "M03-G05-12"
+            },
+            {
+              "key": "settings.mcp.remove_failed",
+              "kind": "added",
+              "english": "The token could not be removed.",
+              "id": "M03-G05-13"
+            },
+            {
+              "key": "settings.mcp.mailbox_removed_detail",
+              "kind": "added",
+              "english": "Its account was removed or the mailbox is turned off.",
+              "id": "M03-G05-14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "title": "オンライン会議・メール作成マクロ・表示設定",
+      "count": 84,
+      "groups": [
+        {
+          "id": "M04-G01",
+          "title": "管理者の会議サーバーポリシー",
+          "keys": [
+            {
+              "key": "admin.policy.setting.jitsi",
+              "kind": "added",
+              "english": "Jitsi meetings",
+              "id": "M04-G01-01"
+            },
+            {
+              "key": "admin.policy.setting.jitsi.detail",
+              "kind": "added",
+              "english": "Turned off, Jitsi is gone from people's settings and from the event form. Links already in events still work.",
+              "id": "M04-G01-02"
+            },
+            {
+              "key": "admin.policy.setting.jitsi.help",
+              "kind": "added",
+              "english": "Whether people can make Jitsi meetings for their calendar events.",
+              "id": "M04-G01-03"
+            },
+            {
+              "key": "admin.policies.meeting_servers.none",
+              "kind": "added",
+              "english": "None",
+              "id": "M04-G01-04"
+            },
+            {
+              "key": "admin.policies.meeting_servers.remove_confirm",
+              "kind": "added",
+              "english": "Remove {server}? People can't choose it for new events any more. Links already in events still work, but Gofer stops showing this name on them.",
+              "id": "M04-G01-05"
+            },
+            {
+              "key": "admin.policies.meeting_servers.set_detail",
+              "kind": "added",
+              "english": "This policy sets the list for the people it's assigned to. Left empty, it gives them no servers.",
+              "id": "M04-G01-06"
+            },
+            {
+              "key": "admin.policy.setting.meeting_servers",
+              "kind": "added",
+              "english": "Meeting servers",
+              "id": "M04-G01-07"
+            },
+            {
+              "key": "admin.policy.setting.meeting_servers.detail",
+              "kind": "added",
+              "english": "People see them in Settings, under Online meetings, and can't change or remove them.",
+              "id": "M04-G01-08"
+            },
+            {
+              "key": "admin.policy.setting.meeting_servers.help",
+              "kind": "added",
+              "english": "Servers you give people to hold their online meetings on.",
+              "id": "M04-G01-09"
+            },
+            {
+              "key": "admin.policy.setting.own_meeting_servers",
+              "kind": "added",
+              "english": "People's own meeting servers",
+              "id": "M04-G01-10"
+            },
+            {
+              "key": "admin.policy.setting.own_meeting_servers.detail",
+              "kind": "added",
+              "english": "Turned off, the servers people added can't be chosen for new events. They stay saved, and links already in events still work.",
+              "id": "M04-G01-11"
+            },
+            {
+              "key": "admin.policy.setting.own_meeting_servers.help",
+              "kind": "added",
+              "english": "Whether people can add meeting servers of their own.",
+              "id": "M04-G01-12"
+            }
+          ]
+        },
+        {
+          "id": "M04-G02",
+          "title": "予定のオンライン会議選択",
+          "keys": [
+            {
+              "key": "calendar.create.no_online_meeting",
+              "kind": "added",
+              "english": "No online meeting",
+              "id": "M04-G02-01"
+            },
+            {
+              "key": "calendar.create.online_meeting",
+              "kind": "added",
+              "english": "Online meeting",
+              "id": "M04-G02-02"
+            },
+            {
+              "key": "js.calendar.create.no_online_meeting",
+              "kind": "added",
+              "english": "No online meeting",
+              "id": "M04-G02-03"
+            }
+          ]
+        },
+        {
+          "id": "M04-G03",
+          "title": "作成・署名マクロの案内",
+          "keys": [
+            {
+              "key": "compose.format.macro",
+              "kind": "added",
+              "english": "Insert macro",
+              "id": "M04-G03-01"
+            },
+            {
+              "key": "settings.signatures.macro_hint",
+              "kind": "added",
+              "english": "Macros fill in things like the sender’s name, the recipients or the date in each message.",
+              "id": "M04-G03-02"
+            }
+          ]
+        },
+        {
+          "id": "M04-G04",
+          "title": "メール作成用マクロ",
+          "keys": [
+            {
+              "key": "js.compose.macro.address",
+              "kind": "added",
+              "english": "Your address",
+              "id": "M04-G04-01"
+            },
+            {
+              "key": "js.compose.macro.cc",
+              "kind": "added",
+              "english": "Cc",
+              "id": "M04-G04-02"
+            },
+            {
+              "key": "js.compose.macro.name",
+              "kind": "added",
+              "english": "Your name",
+              "id": "M04-G04-03"
+            },
+            {
+              "key": "js.compose.macro.original_sender",
+              "kind": "added",
+              "english": "Original sender",
+              "id": "M04-G04-04"
+            },
+            {
+              "key": "js.compose.macro.recipients",
+              "kind": "added",
+              "english": "To and Cc",
+              "id": "M04-G04-05"
+            },
+            {
+              "key": "js.compose.macro.reply_to",
+              "kind": "added",
+              "english": "Reply-To",
+              "id": "M04-G04-06"
+            },
+            {
+              "key": "js.compose.macro.subject",
+              "kind": "added",
+              "english": "Subject",
+              "id": "M04-G04-07"
+            },
+            {
+              "key": "js.compose.macro.to",
+              "kind": "added",
+              "english": "To",
+              "id": "M04-G04-08"
+            }
+          ]
+        },
+        {
+          "id": "M04-G05",
+          "title": "マクロの日付・時刻書式",
+          "keys": [
+            {
+              "key": "js.compose.macro.date",
+              "kind": "added",
+              "english": "Date",
+              "id": "M04-G05-01"
+            },
+            {
+              "key": "js.compose.macro.date_long",
+              "kind": "added",
+              "english": "Long date",
+              "id": "M04-G05-02"
+            },
+            {
+              "key": "js.compose.macro.date_other",
+              "kind": "added",
+              "english": "Other date format…",
+              "id": "M04-G05-03"
+            },
+            {
+              "key": "js.compose.macro.date_time",
+              "kind": "added",
+              "english": "Date and time",
+              "id": "M04-G05-04"
+            },
+            {
+              "key": "js.compose.macro.format.codes",
+              "kind": "added",
+              "english": "%Y is the year, %m the month, %d the day, %H the hour and %M the minute. %B and %A write the month and the weekday in words, and %I with %p is the 12-hour clock.",
+              "id": "M04-G05-05"
+            },
+            {
+              "key": "js.compose.macro.format.confirm",
+              "kind": "added",
+              "english": "Insert",
+              "id": "M04-G05-06"
+            },
+            {
+              "key": "js.compose.macro.format.label",
+              "kind": "added",
+              "english": "Format",
+              "id": "M04-G05-07"
+            },
+            {
+              "key": "js.compose.macro.format.now",
+              "kind": "added",
+              "english": "Right now it shows: {date}",
+              "id": "M04-G05-08"
+            },
+            {
+              "key": "js.compose.macro.format.title",
+              "kind": "added",
+              "english": "Date format",
+              "id": "M04-G05-09"
+            },
+            {
+              "key": "js.compose.macro.time",
+              "kind": "added",
+              "english": "Time",
+              "id": "M04-G05-10"
+            }
+          ]
+        },
+        {
+          "id": "M04-G06",
+          "title": "マクロ展開エラー",
+          "keys": [
+            {
+              "key": "js.compose.macro.empty",
+              "kind": "added",
+              "english": "“{macro}” is empty because the From you picked has no name. Add a name there, or take “{macro}” out of the message.",
+              "id": "M04-G06-01"
+            },
+            {
+              "key": "js.compose.macro.empty_field",
+              "kind": "added",
+              "english": "“{macro}” in the message is empty because the “{macro}” field is. Fill it in, or take “{macro}” out of the message.",
+              "id": "M04-G06-02"
+            },
+            {
+              "key": "js.compose.macro.empty_original",
+              "kind": "added",
+              "english": "“{macro}” is empty because Gofer knows no original sender for this message. Take “{macro}” out of the message.",
+              "id": "M04-G06-03"
+            },
+            {
+              "key": "js.compose.macro.empty_recipients",
+              "kind": "added",
+              "english": "“{macro}” is empty because nobody is in To or Cc. Add someone there, or take “{macro}” out of the message.",
+              "id": "M04-G06-04"
+            }
+          ]
+        },
+        {
+          "id": "M04-G07",
+          "title": "メール本文・添付・一覧・配色設定",
+          "keys": [
+            {
+              "key": "mail.body_style.text",
+              "kind": "added",
+              "english": "Plain text",
+              "id": "M04-G07-01"
+            },
+            {
+              "key": "mail.body_style.text_label",
+              "kind": "added",
+              "english": "Show plain text",
+              "id": "M04-G07-02"
+            },
+            {
+              "key": "settings.list.highlight_unread.description",
+              "kind": "added",
+              "english": "Give unread messages a light background color in the list.",
+              "id": "M04-G07-03"
+            },
+            {
+              "key": "settings.list.highlight_unread.title",
+              "kind": "added",
+              "english": "Highlight unread messages",
+              "id": "M04-G07-04"
+            },
+            {
+              "key": "settings.messages.attachment_position.bottom",
+              "kind": "added",
+              "english": "Bottom",
+              "id": "M04-G07-05"
+            },
+            {
+              "key": "settings.messages.attachment_position.description",
+              "kind": "added",
+              "english": "Show attachments above or below the message.",
+              "id": "M04-G07-06"
+            },
+            {
+              "key": "settings.messages.attachment_position.title",
+              "kind": "added",
+              "english": "Attachment position",
+              "id": "M04-G07-07"
+            },
+            {
+              "key": "settings.messages.attachment_position.top",
+              "kind": "added",
+              "english": "Top",
+              "id": "M04-G07-08"
+            },
+            {
+              "key": "settings.messages.style.text",
+              "kind": "added",
+              "english": "Plain text",
+              "id": "M04-G07-09"
+            },
+            {
+              "key": "settings.theme.color.unread",
+              "kind": "added",
+              "english": "Unread",
+              "id": "M04-G07-10"
+            },
+            {
+              "key": "settings.theme.hint.unread",
+              "kind": "added",
+              "english": "Unread messages in the list",
+              "id": "M04-G07-11"
+            },
+            {
+              "key": "settings.messages.style.description",
+              "kind": "changed",
+              "english": "Follow theme matches the color mode. Dark and Light recolor every message; Original shows it as the sender made it. Plain text shows only its words, without images or formatting.",
+              "old_english": "Follow theme matches the color mode. Dark and Light recolor every message; Original shows it as the sender made it.",
+              "old_japanese": "「テーマに合わせる」は現在のカラーモードに合わせます。「ダーク」と「ライト」はすべてのメールの配色を変更し、「オリジナル」は送信者が作成したとおりに表示します。",
+              "old_progress": {
+                "status": "reviewed",
+                "source_sha256": "0b933990be761416b57a8bea8af3dbafef26f32d45c250590fabc27dacf14ab7",
+                "translation_sha256": "b0dba4ad8decad37e3dc65543a6f5f6d6e5e85fcadc8dbc1e22b8ab2c169d621"
+              },
+              "id": "M04-G07-12"
+            }
+          ]
+        },
+        {
+          "id": "M04-G08",
+          "title": "会議サーバー登録・変更・削除",
+          "keys": [
+            {
+              "key": "settings.meetings.actions",
+              "kind": "added",
+              "english": "More actions for {server}",
+              "id": "M04-G08-01"
+            },
+            {
+              "key": "settings.meetings.add",
+              "kind": "added",
+              "english": "Add server",
+              "id": "M04-G08-02"
+            },
+            {
+              "key": "settings.meetings.add_detail",
+              "kind": "added",
+              "english": "You choose it by its name when you create an event.",
+              "id": "M04-G08-03"
+            },
+            {
+              "key": "settings.meetings.address",
+              "kind": "added",
+              "english": "Server address",
+              "id": "M04-G08-04"
+            },
+            {
+              "key": "settings.meetings.edit",
+              "kind": "added",
+              "english": "Edit",
+              "id": "M04-G08-05"
+            },
+            {
+              "key": "settings.meetings.edit_detail",
+              "kind": "added",
+              "english": "A new name also shows in events you already have. If you change the address, their links stay on the old one, and Gofer stops showing this name on them.",
+              "id": "M04-G08-06"
+            },
+            {
+              "key": "settings.meetings.edit_label",
+              "kind": "added",
+              "english": "Edit {server}",
+              "id": "M04-G08-07"
+            },
+            {
+              "key": "settings.meetings.edit_title",
+              "kind": "added",
+              "english": "Edit server",
+              "id": "M04-G08-08"
+            },
+            {
+              "key": "settings.meetings.remove",
+              "kind": "added",
+              "english": "Remove",
+              "id": "M04-G08-09"
+            },
+            {
+              "key": "settings.meetings.remove_detail",
+              "kind": "added",
+              "english": "You can't choose it for new events any more. Links already in events still work, but Gofer stops showing this name on them.",
+              "id": "M04-G08-10"
+            },
+            {
+              "key": "settings.meetings.remove_title",
+              "kind": "added",
+              "english": "Remove {server}?",
+              "id": "M04-G08-11"
+            }
+          ]
+        },
+        {
+          "id": "M04-G09",
+          "title": "会議サーバーの選択・設定",
+          "keys": [
+            {
+              "key": "settings.meetings.description",
+              "kind": "added",
+              "english": "Services that make a meeting link for your calendar events. Google Meet and Microsoft Teams come with their own calendars and need no setup.",
+              "id": "M04-G09-01"
+            },
+            {
+              "key": "settings.meetings.event_title",
+              "kind": "added",
+              "english": "Event title in room names",
+              "id": "M04-G09-02"
+            },
+            {
+              "key": "settings.meetings.event_title_description",
+              "kind": "added",
+              "english": "Start the room's name with the event's title.",
+              "id": "M04-G09-03"
+            },
+            {
+              "key": "settings.meetings.event_title_more",
+              "kind": "added",
+              "english": "Anyone who sees the link can read the title in it. Room names always end in random letters and digits, so nobody can guess them.",
+              "id": "M04-G09-04"
+            },
+            {
+              "key": "settings.meetings.name",
+              "kind": "added",
+              "english": "Name",
+              "id": "M04-G09-05"
+            },
+            {
+              "key": "settings.meetings.name_placeholder",
+              "kind": "added",
+              "english": "Work",
+              "id": "M04-G09-06"
+            },
+            {
+              "key": "settings.meetings.none",
+              "kind": "added",
+              "english": "No servers yet.",
+              "id": "M04-G09-07"
+            },
+            {
+              "key": "settings.meetings.provided",
+              "kind": "added",
+              "english": "From your administrator",
+              "id": "M04-G09-08"
+            },
+            {
+              "key": "settings.meetings.servers",
+              "kind": "added",
+              "english": "Your servers",
+              "id": "M04-G09-09"
+            },
+            {
+              "key": "settings.meetings.servers_description",
+              "kind": "added",
+              "english": "Each one is a choice under Online meeting when you create an event.",
+              "id": "M04-G09-10"
+            },
+            {
+              "key": "settings.meetings.servers_more",
+              "kind": "added",
+              "english": "Gofer makes the link itself and never contacts the server.",
+              "id": "M04-G09-11"
+            },
+            {
+              "key": "settings.meetings.servers_provided_description",
+              "kind": "added",
+              "english": "Your administrator chooses them. Each one is a choice under Online meeting when you create an event.",
+              "id": "M04-G09-12"
+            },
+            {
+              "key": "settings.meetings.title",
+              "kind": "added",
+              "english": "Online meetings",
+              "id": "M04-G09-13"
+            },
+            {
+              "key": "settings.meetings.type",
+              "kind": "added",
+              "english": "Type",
+              "id": "M04-G09-14"
+            }
+          ]
+        },
+        {
+          "id": "M04-G10",
+          "title": "会議サーバーの入力エラー",
+          "keys": [
+            {
+              "key": "settings.meetings.error.address",
+              "kind": "added",
+              "english": "Enter the server's web address, such as https://meet.example.com.",
+              "id": "M04-G10-01"
+            },
+            {
+              "key": "settings.meetings.error.address_taken",
+              "kind": "added",
+              "english": "Another server has this address.",
+              "id": "M04-G10-02"
+            },
+            {
+              "key": "settings.meetings.error.full",
+              "kind": "added",
+              "english": "You can have up to {count} servers.",
+              "id": "M04-G10-03"
+            },
+            {
+              "key": "settings.meetings.error.gone",
+              "kind": "added",
+              "english": "This server was removed in the meantime. You can add it again.",
+              "id": "M04-G10-04"
+            },
+            {
+              "key": "settings.meetings.error.name",
+              "kind": "added",
+              "english": "Enter a name of up to {count} characters.",
+              "id": "M04-G10-05"
+            },
+            {
+              "key": "settings.meetings.error.name_taken",
+              "kind": "added",
+              "english": "Another server has this name.",
+              "id": "M04-G10-06"
+            },
+            {
+              "key": "settings.meetings.error.not_allowed",
+              "kind": "added",
+              "english": "Your administrator doesn't let you add meeting servers.",
+              "id": "M04-G10-07"
+            },
+            {
+              "key": "settings.meetings.error.provided",
+              "kind": "added",
+              "english": "Your administrator already gives you this server.",
+              "id": "M04-G10-08"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "title": "設定・管理画面の検索",
+      "count": 69,
+      "groups": [
+        {
+          "id": "M05-G01",
+          "title": "管理画面検索の別名・検索語",
+          "keys": [
+            {
+              "key": "admin.search.words.activity",
+              "kind": "added",
+              "english": "log, audit, history, events, sign-ins, failed",
+              "id": "M05-G01-01"
+            },
+            {
+              "key": "admin.search.words.administrators",
+              "kind": "added",
+              "english": "admin, owner, help desk, delegate",
+              "id": "M05-G01-02"
+            },
+            {
+              "key": "admin.search.words.avatars",
+              "kind": "added",
+              "english": "pictures, photos, logos",
+              "id": "M05-G01-03"
+            },
+            {
+              "key": "admin.search.words.branding",
+              "kind": "added",
+              "english": "branding, name, banner, announcement, login page",
+              "id": "M05-G01-04"
+            },
+            {
+              "key": "admin.search.words.configuration",
+              "kind": "added",
+              "english": "environment variables, server settings, GOFER, Docker",
+              "id": "M05-G01-05"
+            },
+            {
+              "key": "admin.search.words.groups",
+              "kind": "added",
+              "english": "teams, members, departments",
+              "id": "M05-G01-06"
+            },
+            {
+              "key": "admin.search.words.jobs",
+              "kind": "added",
+              "english": "background, running, queue, progress, stop",
+              "id": "M05-G01-07"
+            },
+            {
+              "key": "admin.search.words.max_accounts",
+              "kind": "added",
+              "english": "limit, maximum, quota",
+              "id": "M05-G01-08"
+            },
+            {
+              "key": "admin.search.words.network_address",
+              "kind": "added",
+              "english": "base URL, web address, HTTPS, encryption, port, listen",
+              "id": "M05-G01-09"
+            },
+            {
+              "key": "admin.search.words.network_clients",
+              "kind": "added",
+              "english": "IP addresses, allowed networks, trusted proxies, reverse proxy, local network, CIDR",
+              "id": "M05-G01-10"
+            },
+            {
+              "key": "admin.search.words.network_webhooks",
+              "kind": "added",
+              "english": "webhooks, push, notifications, real time",
+              "id": "M05-G01-11"
+            },
+            {
+              "key": "admin.search.words.policies",
+              "kind": "added",
+              "english": "rules, restrictions, permissions, allow, limits, defaults",
+              "id": "M05-G01-12"
+            },
+            {
+              "key": "admin.search.words.retention",
+              "kind": "added",
+              "english": "delete old events, keep, days, log",
+              "id": "M05-G01-13"
+            },
+            {
+              "key": "admin.search.words.roles",
+              "kind": "added",
+              "english": "permissions, rights, access, help desk",
+              "id": "M05-G01-14"
+            },
+            {
+              "key": "admin.search.words.service_accounts",
+              "kind": "added",
+              "english": "API, token, automation, scripts, bot",
+              "id": "M05-G01-15"
+            },
+            {
+              "key": "admin.search.words.sign_in",
+              "kind": "added",
+              "english": "login, OAuth, single sign-on, SSO, OpenID Connect, client ID, Google, Microsoft",
+              "id": "M05-G01-16"
+            },
+            {
+              "key": "admin.search.words.storage",
+              "kind": "added",
+              "english": "disk space, database, size, offline, download",
+              "id": "M05-G01-17"
+            },
+            {
+              "key": "admin.search.words.system_health",
+              "kind": "added",
+              "english": "status, performance, load, problems, database",
+              "id": "M05-G01-18"
+            },
+            {
+              "key": "admin.search.words.users",
+              "kind": "added",
+              "english": "people, invite, invitation, add user, reset password, suspend, delete user",
+              "id": "M05-G01-19"
+            }
+          ]
+        },
+        {
+          "id": "M05-G02",
+          "title": "設定検索の操作・結果",
+          "keys": [
+            {
+              "key": "js.settings.search.failed",
+              "kind": "added",
+              "english": "The settings could not be loaded. Type again to retry.",
+              "id": "M05-G02-01"
+            },
+            {
+              "key": "js.settings.search.none",
+              "kind": "added",
+              "english": "No settings found",
+              "id": "M05-G02-02"
+            },
+            {
+              "key": "js.settings.search.results.one",
+              "kind": "added",
+              "english": "{count} result",
+              "id": "M05-G02-03"
+            },
+            {
+              "key": "js.settings.search.results.other",
+              "kind": "added",
+              "english": "{count} results",
+              "id": "M05-G02-04"
+            },
+            {
+              "key": "settings.search.clear",
+              "kind": "added",
+              "english": "Clear search",
+              "id": "M05-G02-05"
+            },
+            {
+              "key": "settings.search.label",
+              "kind": "added",
+              "english": "Search settings",
+              "id": "M05-G02-06"
+            }
+          ]
+        },
+        {
+          "id": "M05-G03",
+          "title": "設定検索の用途別検索語",
+          "keys": [
+            {
+              "key": "settings.search.words.accounts",
+              "kind": "added",
+              "english": "add account, mailbox, server, folders, calendar, password, Gmail, Outlook, IMAP",
+              "id": "M05-G03-01"
+            },
+            {
+              "key": "settings.search.words.ai_access",
+              "kind": "added",
+              "english": "Claude, ChatGPT, assistant, connector, API",
+              "id": "M05-G03-02"
+            },
+            {
+              "key": "settings.search.words.application_sign_in",
+              "kind": "added",
+              "english": "Google, Microsoft, single sign-on, SSO, login",
+              "id": "M05-G03-03"
+            },
+            {
+              "key": "settings.search.words.authenticator_app",
+              "kind": "added",
+              "english": "2FA, two-factor, two-step, MFA, one-time code",
+              "id": "M05-G03-04"
+            },
+            {
+              "key": "settings.search.words.auto_create_contacts",
+              "kind": "added",
+              "english": "address book, collect addresses, add automatically",
+              "id": "M05-G03-05"
+            },
+            {
+              "key": "settings.search.words.color_mode",
+              "kind": "added",
+              "english": "dark mode, light mode, night, theme, system",
+              "id": "M05-G03-06"
+            },
+            {
+              "key": "settings.search.words.compose_format",
+              "kind": "added",
+              "english": "plain text, rich text, HTML, Markdown",
+              "id": "M05-G03-07"
+            },
+            {
+              "key": "settings.search.words.compose_windows",
+              "kind": "added",
+              "english": "write, new email, popup, window, full screen",
+              "id": "M05-G03-08"
+            },
+            {
+              "key": "settings.search.words.contact_sources",
+              "kind": "added",
+              "english": "senders, recipients",
+              "id": "M05-G03-09"
+            },
+            {
+              "key": "settings.search.words.desktop_notifications",
+              "kind": "added",
+              "english": "alerts, push, new mail notifications",
+              "id": "M05-G03-10"
+            },
+            {
+              "key": "settings.search.words.diagnostics",
+              "kind": "added",
+              "english": "problems, errors, logs, avatars",
+              "id": "M05-G03-11"
+            },
+            {
+              "key": "settings.search.words.email_links",
+              "kind": "added",
+              "english": "mailto, default mail app",
+              "id": "M05-G03-12"
+            },
+            {
+              "key": "settings.search.words.export_import",
+              "kind": "added",
+              "english": "backup, move, migrate, restore",
+              "id": "M05-G03-13"
+            },
+            {
+              "key": "settings.search.words.fonts",
+              "kind": "added",
+              "english": "typeface, Google Fonts, lettering",
+              "id": "M05-G03-14"
+            },
+            {
+              "key": "settings.search.words.group_conversations",
+              "kind": "added",
+              "english": "threads, conversation view, thread",
+              "id": "M05-G03-15"
+            },
+            {
+              "key": "settings.search.words.libraries",
+              "kind": "added",
+              "english": "licenses, credits, open source",
+              "id": "M05-G03-16"
+            },
+            {
+              "key": "settings.search.words.list_navigation",
+              "kind": "added",
+              "english": "infinite scroll, pages, pagination",
+              "id": "M05-G03-17"
+            },
+            {
+              "key": "settings.search.words.local_sign_in",
+              "kind": "added",
+              "english": "username, login",
+              "id": "M05-G03-18"
+            },
+            {
+              "key": "settings.search.words.mail_export",
+              "kind": "added",
+              "english": "backup, mbox, download",
+              "id": "M05-G03-19"
+            },
+            {
+              "key": "settings.search.words.mail_security",
+              "kind": "added",
+              "english": "exceptions, proxy, unencrypted, local network, certificate, blocked server",
+              "id": "M05-G03-20"
+            },
+            {
+              "key": "settings.search.words.mail_transfer",
+              "kind": "added",
+              "english": "migrate, transfer, move accounts",
+              "id": "M05-G03-21"
+            },
+            {
+              "key": "settings.search.words.message_style",
+              "kind": "added",
+              "english": "dark mode, plain text, original, HTML",
+              "id": "M05-G03-22"
+            },
+            {
+              "key": "settings.search.words.online_meetings",
+              "kind": "added",
+              "english": "Jitsi, video call, Google Meet, Teams, conference",
+              "id": "M05-G03-23"
+            },
+            {
+              "key": "settings.search.words.operations",
+              "kind": "added",
+              "english": "outbox, queue, sending, failed, waiting",
+              "id": "M05-G03-24"
+            },
+            {
+              "key": "settings.search.words.own_proxies",
+              "kind": "added",
+              "english": "proxy, SOCKS, VPN, Tor",
+              "id": "M05-G03-25"
+            },
+            {
+              "key": "settings.search.words.own_themes",
+              "kind": "added",
+              "english": "custom theme, colors, palette, logo",
+              "id": "M05-G03-26"
+            },
+            {
+              "key": "settings.search.words.pane_layout",
+              "kind": "added",
+              "english": "reading pane, preview, split view, columns, list only",
+              "id": "M05-G03-27"
+            },
+            {
+              "key": "settings.search.words.passkeys",
+              "kind": "added",
+              "english": "fingerprint, face, security key, biometric, passwordless",
+              "id": "M05-G03-28"
+            },
+            {
+              "key": "settings.search.words.prefetch_on_hover",
+              "kind": "added",
+              "english": "faster, speed, preload, data usage",
+              "id": "M05-G03-29"
+            },
+            {
+              "key": "settings.search.words.profile_export",
+              "kind": "added",
+              "english": "backup, settings, preferences",
+              "id": "M05-G03-30"
+            },
+            {
+              "key": "settings.search.words.recovery_codes",
+              "kind": "added",
+              "english": "backup codes, 2FA, lost phone",
+              "id": "M05-G03-31"
+            },
+            {
+              "key": "settings.search.words.remote_images",
+              "kind": "added",
+              "english": "tracking, pictures, external images, block images, privacy",
+              "id": "M05-G03-32"
+            },
+            {
+              "key": "settings.search.words.rules",
+              "kind": "added",
+              "english": "filters, automatic, sort, move",
+              "id": "M05-G03-33"
+            },
+            {
+              "key": "settings.search.words.sessions",
+              "kind": "added",
+              "english": "devices, sign out, log out, browsers",
+              "id": "M05-G03-34"
+            },
+            {
+              "key": "settings.search.words.sync_frequency",
+              "kind": "added",
+              "english": "check for new mail, refresh, interval, minutes",
+              "id": "M05-G03-35"
+            },
+            {
+              "key": "settings.search.words.sync_mode",
+              "kind": "added",
+              "english": "real time, push, instant, refresh",
+              "id": "M05-G03-36"
+            },
+            {
+              "key": "settings.search.words.text_weight",
+              "kind": "added",
+              "english": "bold, thin, light, heavy, font",
+              "id": "M05-G03-37"
+            },
+            {
+              "key": "settings.search.words.time_format",
+              "kind": "added",
+              "english": "24-hour, 12-hour, AM, PM, clock",
+              "id": "M05-G03-38"
+            },
+            {
+              "key": "settings.search.words.timezone",
+              "kind": "added",
+              "english": "time zone, UTC, clock, region",
+              "id": "M05-G03-39"
+            },
+            {
+              "key": "settings.search.words.unified_folders",
+              "kind": "added",
+              "english": "combined inbox, all inboxes, all accounts",
+              "id": "M05-G03-40"
+            },
+            {
+              "key": "settings.search.words.unified_tags",
+              "kind": "added",
+              "english": "labels, categories",
+              "id": "M05-G03-41"
+            },
+            {
+              "key": "settings.search.words.updates",
+              "kind": "added",
+              "english": "upgrade, new version, release",
+              "id": "M05-G03-42"
+            },
+            {
+              "key": "settings.search.words.visual_style",
+              "kind": "added",
+              "english": "theme, look, skin, design, Classic, Minimal, Express",
+              "id": "M05-G03-43"
+            },
+            {
+              "key": "settings.search.words.week_start",
+              "kind": "added",
+              "english": "Monday, Sunday, Saturday, calendar",
+              "id": "M05-G03-44"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

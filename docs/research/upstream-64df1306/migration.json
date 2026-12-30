@@ -1,0 +1,92 @@
+{
+  "source": {
+    "kind": "commit",
+    "commit": "64df13065af1ab2a52bf356ec4a87dd964677e12",
+    "english_blob": "993f1f267db27cb07072696874b8f182d1f2f17a",
+    "english_catalog_sha256": "ab341421b513a45aa0f276d98af6de41a0de9f6ea23c12836fccd87222f6138d",
+    "branch": "i18n/japanese-upstream"
+  },
+  "prior": {
+    "tag": "v0.30.0",
+    "translation_commit": "bc793558b86f38a9fd78d18fb038359f3df05c9c",
+    "research_commit": "a85db73fb96a27435860e4528d9e7896c56c5846",
+    "english_blob": "68a3c2e95e809d87c3bff09e3e41ca19bd6b1b8f",
+    "japanese_blob": "b2f54f4872442e2e56cdda83a5ca5608cf4874ab"
+  },
+  "counts": {
+    "old": 9039,
+    "new": 9387,
+    "retained": 9033,
+    "added": 352,
+    "removed": 4,
+    "changed": 2,
+    "retained_reviewed": 8988,
+    "retained_intentional_english": 45
+  },
+  "removed": [
+    {
+      "key": "calendar.event.meet_meeting",
+      "english": "This is a Google Meet meeting",
+      "japanese": "Google Meet会議です",
+      "progress": {
+        "status": "reviewed",
+        "source_sha256": "328f55d191271af9539cfaf5fe65555f0074b0ffa2919e6e529fb88cd45fc159",
+        "translation_sha256": "b56706fff2e2bec8cff2565a4ff98f13e78446cedf37a29355d7fc1b64fc9d06"
+      }
+    },
+    {
+      "key": "calendar.event.teams_meeting",
+      "english": "This is a Microsoft Teams meeting",
+      "japanese": "Microsoft Teams会議です",
+      "progress": {
+        "status": "reviewed",
+        "source_sha256": "626469d8079d8bd76f1cef3bae04535c4c2ef6ca1bb3a22ce82e9da2d45463d1",
+        "translation_sha256": "c3b22d204d7cad7f9b8a1194062dedfc592a1795810fc71bf51788e8caedaa8c"
+      }
+    },
+    {
+      "key": "calendar.meet.title",
+      "english": "Google Meet meeting",
+      "japanese": "Google Meetの会議",
+      "progress": {
+        "status": "reviewed",
+        "source_sha256": "38355df27620cec9a2b295fd0f0e9332b1f3e1cb7416637f14480b233cc98548",
+        "translation_sha256": "52c76b4daf9dbb5f76c0b7444f93a07123d95bd78670d128cc5cca6f5924f6d2"
+      }
+    },
+    {
+      "key": "server.calendar.teams_meeting",
+      "english": "Microsoft Teams meeting",
+      "japanese": "Microsoft Teams会議",
+      "progress": {
+        "status": "reviewed",
+        "source_sha256": "b9ccf14d477fb864b3f244bb69a1931f0e747594aef7518034daef2b9eff7553",
+        "translation_sha256": "91f75e60380e71027a96bc041790de589e731ae64b0248680fca83d2075d8a72"
+      }
+    }
+  ],
+  "changed": [
+    {
+      "key": "security.verify.description",
+      "english": "Your password, passkeys, sessions and other security settings are hidden until you verify. This keeps them safe if someone else uses your device.",
+      "old_english": "For your protection, Gofer has not loaded your security details yet. Verify this session to request and view them.",
+      "old_japanese": "安全のためセキュリティ設定に進むには本人確認が必要です。",
+      "old_progress": {
+        "status": "reviewed",
+        "source_sha256": "323b845d757d136c7a9fb42c9b2753b9435503fbfac85d4fbd5a36ce581ae2f3",
+        "translation_sha256": "1b5cca4b6d98e6dd82e7933ef6c01a11a30be404aa299ed2d7cad1def22dff40"
+      }
+    },
+    {
+      "key": "settings.messages.style.description",
+      "english": "Follow theme matches the color mode. Dark and Light recolor every message; Original shows it as the sender made it. Plain text shows only its words, without images or formatting.",
+      "old_english": "Follow theme matches the color mode. Dark and Light recolor every message; Original shows it as the sender made it.",
+      "old_japanese": "「テーマに合わせる」は現在のカラーモードに合わせます。「ダーク」と「ライト」はすべてのメールの配色を変更し、「オリジナル」は送信者が作成したとおりに表示します。",
+      "old_progress": {
+        "status": "reviewed",
+        "source_sha256": "0b933990be761416b57a8bea8af3dbafef26f32d45c250590fabc27dacf14ab7",
+        "translation_sha256": "b0dba4ad8decad37e3dc65543a6f5f6d6e5e85fcadc8dbc1e22b8ab2c169d621"
+      }
+    }
+  ]
+}
