@@ -1,0 +1,583 @@
+{
+  "batch": "M05",
+  "source": {
+    "kind": "commit",
+    "commit": "64df13065af1ab2a52bf356ec4a87dd964677e12",
+    "english_blob": "993f1f267db27cb07072696874b8f182d1f2f17a",
+    "english_catalog_sha256": "ab341421b513a45aa0f276d98af6de41a0de9f6ea23c12836fccd87222f6138d",
+    "branch": "i18n/japanese-upstream"
+  },
+  "scope_count": 69,
+  "groups": [
+    {
+      "id": "M05-G01",
+      "title": "管理画面検索の別名・検索語",
+      "keys": [
+        {
+          "key": "admin.search.words.activity",
+          "kind": "added",
+          "english": "log, audit, history, events, sign-ins, failed",
+          "id": "M05-G01-01",
+          "japanese": "ログ, 監査, 履歴, イベント, サインイン, ログイン, 失敗",
+          "usage": "管理者操作・セキュリティの履歴"
+        },
+        {
+          "key": "admin.search.words.administrators",
+          "kind": "added",
+          "english": "admin, owner, help desk, delegate",
+          "id": "M05-G01-02",
+          "japanese": "管理者, オーナー, ヘルプデスク, 委任",
+          "usage": "管理者一覧・管理権限"
+        },
+        {
+          "key": "admin.search.words.avatars",
+          "kind": "added",
+          "english": "pictures, photos, logos",
+          "id": "M05-G01-03",
+          "japanese": "画像, 写真, ロゴ, アバター",
+          "usage": "プロフィール画像のチェック"
+        },
+        {
+          "key": "admin.search.words.branding",
+          "kind": "added",
+          "english": "branding, name, banner, announcement, login page",
+          "id": "M05-G01-04",
+          "japanese": "ブランディング, 名前, バナー, お知らせ, ログイン画面, サインイン画面",
+          "usage": "Goferサーバー名・サインインメッセージのポリシー"
+        },
+        {
+          "key": "admin.search.words.configuration",
+          "kind": "added",
+          "english": "environment variables, server settings, GOFER, Docker",
+          "id": "M05-G01-05",
+          "japanese": "環境変数, サーバー設定, GOFER, Docker",
+          "usage": "Goferの起動時の設定"
+        },
+        {
+          "key": "admin.search.words.groups",
+          "kind": "added",
+          "english": "teams, members, departments",
+          "id": "M05-G01-06",
+          "japanese": "チーム, メンバー, 部署",
+          "usage": "グループ管理"
+        },
+        {
+          "key": "admin.search.words.jobs",
+          "kind": "added",
+          "english": "background, running, queue, progress, stop",
+          "id": "M05-G01-07",
+          "japanese": "バックグラウンド, 実行中, キュー, 進捗, 中止",
+          "usage": "ジョブ一覧・中止操作"
+        },
+        {
+          "key": "admin.search.words.max_accounts",
+          "kind": "added",
+          "english": "limit, maximum, quota",
+          "id": "M05-G01-08",
+          "japanese": "制限, 上限, 最大, クォータ",
+          "usage": "アカウント登録数の上限ポリシー"
+        },
+        {
+          "key": "admin.search.words.network_address",
+          "kind": "added",
+          "english": "base URL, web address, HTTPS, encryption, port, listen",
+          "id": "M05-G01-09",
+          "japanese": "ベースURL, Webアドレス, HTTPS, 暗号化, ポート, 待ち受け",
+          "usage": "Goferの公開URL・待受アドレス"
+        },
+        {
+          "key": "admin.search.words.network_clients",
+          "kind": "added",
+          "english": "IP addresses, allowed networks, trusted proxies, reverse proxy, local network, CIDR",
+          "id": "M05-G01-10",
+          "japanese": "IPアドレス, 許可ネットワーク, 信頼するプロキシ, リバースプロキシ, ローカルネットワーク, CIDR",
+          "usage": "Goferへの接続元ネットワーク設定"
+        },
+        {
+          "key": "admin.search.words.network_webhooks",
+          "kind": "added",
+          "english": "webhooks, push, notifications, real time",
+          "id": "M05-G01-11",
+          "japanese": "Webhook, Webフック, プッシュ, 通知, リアルタイム",
+          "usage": "Webhook通知の設定"
+        },
+        {
+          "key": "admin.search.words.policies",
+          "kind": "added",
+          "english": "rules, restrictions, permissions, allow, limits, defaults",
+          "id": "M05-G01-12",
+          "japanese": "ルール, 制限, 権限, 許可, 上限, 既定値",
+          "usage": "ポリシー一覧"
+        },
+        {
+          "key": "admin.search.words.retention",
+          "kind": "added",
+          "english": "delete old events, keep, days, log",
+          "id": "M05-G01-13",
+          "japanese": "古い履歴の削除, 保持, 保存期間, 日数, ログ",
+          "usage": "セキュリティ・管理者操作履歴の保存期間"
+        },
+        {
+          "key": "admin.search.words.roles",
+          "kind": "added",
+          "english": "permissions, rights, access, help desk",
+          "id": "M05-G01-14",
+          "japanese": "権限, アクセス権, アクセス, ヘルプデスク",
+          "usage": "管理者の役割一覧"
+        },
+        {
+          "key": "admin.search.words.service_accounts",
+          "kind": "added",
+          "english": "API, token, automation, scripts, bot",
+          "id": "M05-G01-15",
+          "japanese": "API, トークン, 自動化, スクリプト, ボット",
+          "usage": "サービスアカウント"
+        },
+        {
+          "key": "admin.search.words.sign_in",
+          "kind": "added",
+          "english": "login, OAuth, single sign-on, SSO, OpenID Connect, client ID, Google, Microsoft",
+          "id": "M05-G01-16",
+          "japanese": "ログイン, OAuth, シングルサインオン, SSO, OpenID Connect, クライアントID, Google, Microsoft",
+          "usage": "サインイン設定・サインイン方法ポリシー"
+        },
+        {
+          "key": "admin.search.words.storage",
+          "kind": "added",
+          "english": "disk space, database, size, offline, download",
+          "id": "M05-G01-17",
+          "japanese": "ディスク容量, データベース, サイズ, オフライン, ダウンロード",
+          "usage": "保存容量・メール事前保存ポリシー"
+        },
+        {
+          "key": "admin.search.words.system_health",
+          "kind": "added",
+          "english": "status, performance, load, problems, database",
+          "id": "M05-G01-18",
+          "japanese": "状態, パフォーマンス, 負荷, 問題, データベース",
+          "usage": "システムの状態"
+        },
+        {
+          "key": "admin.search.words.users",
+          "kind": "added",
+          "english": "people, invite, invitation, add user, reset password, suspend, delete user",
+          "id": "M05-G01-19",
+          "japanese": "ユーザー, 招待, ユーザー追加, パスワード再設定, 無効化, ユーザー削除",
+          "usage": "一般ユーザー管理"
+        }
+      ]
+    },
+    {
+      "id": "M05-G02",
+      "title": "設定検索の操作・結果",
+      "keys": [
+        {
+          "key": "js.settings.search.failed",
+          "kind": "added",
+          "english": "The settings could not be loaded. Type again to retry.",
+          "id": "M05-G02-01",
+          "japanese": "設定を読み込めませんでした。再入力して再試行してください。",
+          "usage": "検索対象の取得失敗（再入力で再取得）"
+        },
+        {
+          "key": "js.settings.search.none",
+          "kind": "added",
+          "english": "No settings found",
+          "id": "M05-G02-02",
+          "japanese": "該当する設定はありません",
+          "usage": "検索一致なし"
+        },
+        {
+          "key": "js.settings.search.results.one",
+          "kind": "added",
+          "english": "{count} result",
+          "id": "M05-G02-03",
+          "japanese": "検索結果：{count}件",
+          "usage": "一致結果数・単数"
+        },
+        {
+          "key": "js.settings.search.results.other",
+          "kind": "added",
+          "english": "{count} results",
+          "id": "M05-G02-04",
+          "japanese": "検索結果：{count}件",
+          "usage": "一致結果数・複数"
+        },
+        {
+          "key": "settings.search.clear",
+          "kind": "added",
+          "english": "Clear search",
+          "id": "M05-G02-05",
+          "japanese": "検索をクリア",
+          "usage": "検索入力を消去するボタン"
+        },
+        {
+          "key": "settings.search.label",
+          "kind": "added",
+          "english": "Search settings",
+          "id": "M05-G02-06",
+          "japanese": "設定を検索",
+          "usage": "検索欄のラベル・プレースホルダー"
+        }
+      ]
+    },
+    {
+      "id": "M05-G03",
+      "title": "設定検索の用途別検索語",
+      "keys": [
+        {
+          "key": "settings.search.words.accounts",
+          "kind": "added",
+          "english": "add account, mailbox, server, folders, calendar, password, Gmail, Outlook, IMAP",
+          "id": "M05-G03-01",
+          "japanese": "アカウント追加, メールボックス, サーバー, フォルダー, カレンダー, パスワード, Gmail, Outlook, IMAP",
+          "usage": "アカウント設定"
+        },
+        {
+          "key": "settings.search.words.ai_access",
+          "kind": "added",
+          "english": "Claude, ChatGPT, assistant, connector, API",
+          "id": "M05-G03-02",
+          "japanese": "Claude, ChatGPT, アシスタント, コネクター, API",
+          "usage": "AIアクセス（MCP）"
+        },
+        {
+          "key": "settings.search.words.application_sign_in",
+          "kind": "added",
+          "english": "Google, Microsoft, single sign-on, SSO, login",
+          "id": "M05-G03-03",
+          "japanese": "Google, Microsoft, シングルサインオン, SSO, ログイン",
+          "usage": "外部サービスでのサインイン"
+        },
+        {
+          "key": "settings.search.words.authenticator_app",
+          "kind": "added",
+          "english": "2FA, two-factor, two-step, MFA, one-time code",
+          "id": "M05-G03-04",
+          "japanese": "2FA, 2要素認証, 2段階認証, MFA, 多要素認証, ワンタイムコード",
+          "usage": "認証アプリ・認証ポリシー"
+        },
+        {
+          "key": "settings.search.words.auto_create_contacts",
+          "kind": "added",
+          "english": "address book, collect addresses, add automatically",
+          "id": "M05-G03-05",
+          "japanese": "アドレス帳, アドレス収集, 自動登録",
+          "usage": "検出した連絡先の自動作成"
+        },
+        {
+          "key": "settings.search.words.color_mode",
+          "kind": "added",
+          "english": "dark mode, light mode, night, theme, system",
+          "id": "M05-G03-06",
+          "japanese": "ダークモード, ライトモード, 夜間, テーマ, システム",
+          "usage": "カラーモード"
+        },
+        {
+          "key": "settings.search.words.compose_format",
+          "kind": "added",
+          "english": "plain text, rich text, HTML, Markdown",
+          "id": "M05-G03-07",
+          "japanese": "プレーンテキスト, リッチテキスト, HTML, Markdown",
+          "usage": "メール形式"
+        },
+        {
+          "key": "settings.search.words.compose_windows",
+          "kind": "added",
+          "english": "write, new email, popup, window, full screen",
+          "id": "M05-G03-08",
+          "japanese": "作成, 新規メール, ポップアップ, ウィンドウ, 全画面",
+          "usage": "メール作成画面の表示方法"
+        },
+        {
+          "key": "settings.search.words.contact_sources",
+          "kind": "added",
+          "english": "senders, recipients",
+          "id": "M05-G03-09",
+          "japanese": "差出人, 宛先",
+          "usage": "連絡先の検出元"
+        },
+        {
+          "key": "settings.search.words.desktop_notifications",
+          "kind": "added",
+          "english": "alerts, push, new mail notifications",
+          "id": "M05-G03-10",
+          "japanese": "アラート, プッシュ, 新着メール通知",
+          "usage": "デスクトップ通知・Web Pushポリシー"
+        },
+        {
+          "key": "settings.search.words.diagnostics",
+          "kind": "added",
+          "english": "problems, errors, logs, avatars",
+          "id": "M05-G03-11",
+          "japanese": "問題, エラー, ログ, プロフィール画像, アバター",
+          "usage": "診断"
+        },
+        {
+          "key": "settings.search.words.email_links",
+          "kind": "added",
+          "english": "mailto, default mail app",
+          "id": "M05-G03-12",
+          "japanese": "mailto, 既定のメールアプリ",
+          "usage": "メールリンク"
+        },
+        {
+          "key": "settings.search.words.export_import",
+          "kind": "added",
+          "english": "backup, move, migrate, restore",
+          "id": "M05-G03-13",
+          "japanese": "バックアップ, 移動, 移行, 復元",
+          "usage": "エクスポートとインポート"
+        },
+        {
+          "key": "settings.search.words.fonts",
+          "kind": "added",
+          "english": "typeface, Google Fonts, lettering",
+          "id": "M05-G03-14",
+          "japanese": "書体, Google Fonts, 文字",
+          "usage": "フォント"
+        },
+        {
+          "key": "settings.search.words.group_conversations",
+          "kind": "added",
+          "english": "threads, conversation view, thread",
+          "id": "M05-G03-15",
+          "japanese": "スレッド, 会話表示",
+          "usage": "スレッドごとにまとめる設定"
+        },
+        {
+          "key": "settings.search.words.libraries",
+          "kind": "added",
+          "english": "licenses, credits, open source",
+          "id": "M05-G03-16",
+          "japanese": "ライセンス, クレジット, オープンソース",
+          "usage": "オープンソースソフトウェア"
+        },
+        {
+          "key": "settings.search.words.list_navigation",
+          "kind": "added",
+          "english": "infinite scroll, pages, pagination",
+          "id": "M05-G03-17",
+          "japanese": "無限スクロール, ページ, ページ分割",
+          "usage": "一覧のスクロール方法"
+        },
+        {
+          "key": "settings.search.words.local_sign_in",
+          "kind": "added",
+          "english": "username, login",
+          "id": "M05-G03-18",
+          "japanese": "ユーザー名, ログイン",
+          "usage": "ローカルサインイン"
+        },
+        {
+          "key": "settings.search.words.mail_export",
+          "kind": "added",
+          "english": "backup, mbox, download",
+          "id": "M05-G03-19",
+          "japanese": "バックアップ, mbox, ダウンロード",
+          "usage": "メールのエクスポート"
+        },
+        {
+          "key": "settings.search.words.mail_security",
+          "kind": "added",
+          "english": "exceptions, proxy, unencrypted, local network, certificate, blocked server",
+          "id": "M05-G03-20",
+          "japanese": "例外, プロキシ, 暗号化なし, ローカルネットワーク, 証明書, 接続拒否",
+          "usage": "メールのセキュリティ・例外ポリシー"
+        },
+        {
+          "key": "settings.search.words.mail_transfer",
+          "kind": "added",
+          "english": "migrate, transfer, move accounts",
+          "id": "M05-G03-21",
+          "japanese": "移行, 転送, アカウント間の移動",
+          "usage": "メールのコピー・移動"
+        },
+        {
+          "key": "settings.search.words.message_style",
+          "kind": "added",
+          "english": "dark mode, plain text, original, HTML",
+          "id": "M05-G03-22",
+          "japanese": "ダークモード, プレーンテキスト, オリジナル, HTML",
+          "usage": "メール本文の配色・表示形式"
+        },
+        {
+          "key": "settings.search.words.online_meetings",
+          "kind": "added",
+          "english": "Jitsi, video call, Google Meet, Teams, conference",
+          "id": "M05-G03-23",
+          "japanese": "Jitsi, ビデオ通話, Google Meet, Teams, 会議",
+          "usage": "オンライン会議・会議サーバーポリシー"
+        },
+        {
+          "key": "settings.search.words.operations",
+          "kind": "added",
+          "english": "outbox, queue, sending, failed, waiting",
+          "id": "M05-G03-24",
+          "japanese": "送信トレイ, キュー, 送信中, 失敗, 待機中",
+          "usage": "メールの処理"
+        },
+        {
+          "key": "settings.search.words.own_proxies",
+          "kind": "added",
+          "english": "proxy, SOCKS, VPN, Tor",
+          "id": "M05-G03-25",
+          "japanese": "プロキシ, SOCKS, VPN, Tor",
+          "usage": "個人プロキシ・関連ポリシー"
+        },
+        {
+          "key": "settings.search.words.own_themes",
+          "kind": "added",
+          "english": "custom theme, colors, palette, logo",
+          "id": "M05-G03-26",
+          "japanese": "カスタムテーマ, 色, カラーパレット, ロゴ",
+          "usage": "カスタムテーマ"
+        },
+        {
+          "key": "settings.search.words.pane_layout",
+          "kind": "added",
+          "english": "reading pane, preview, split view, columns, list only",
+          "id": "M05-G03-27",
+          "japanese": "閲覧ペイン, プレビュー, 分割表示, 列, 一覧のみ",
+          "usage": "画面の配置"
+        },
+        {
+          "key": "settings.search.words.passkeys",
+          "kind": "added",
+          "english": "fingerprint, face, security key, biometric, passwordless",
+          "id": "M05-G03-28",
+          "japanese": "指紋, 顔認証, セキュリティキー, 生体認証, パスワードレス",
+          "usage": "パスキー"
+        },
+        {
+          "key": "settings.search.words.prefetch_on_hover",
+          "kind": "added",
+          "english": "faster, speed, preload, data usage",
+          "id": "M05-G03-29",
+          "japanese": "高速化, 速度, 先読み, データ使用量",
+          "usage": "ポインターを合わせたときの先読み"
+        },
+        {
+          "key": "settings.search.words.profile_export",
+          "kind": "added",
+          "english": "backup, settings, preferences",
+          "id": "M05-G03-30",
+          "japanese": "バックアップ, 設定, 環境設定",
+          "usage": "ユーザー設定のエクスポート"
+        },
+        {
+          "key": "settings.search.words.recovery_codes",
+          "kind": "added",
+          "english": "backup codes, 2FA, lost phone",
+          "id": "M05-G03-31",
+          "japanese": "バックアップコード, 2FA, スマートフォン紛失",
+          "usage": "リカバリーコード"
+        },
+        {
+          "key": "settings.search.words.remote_images",
+          "kind": "added",
+          "english": "tracking, pictures, external images, block images, privacy",
+          "id": "M05-G03-32",
+          "japanese": "トラッキング, 画像, 外部画像, 画像のブロック, プライバシー",
+          "usage": "外部画像の表示設定"
+        },
+        {
+          "key": "settings.search.words.rules",
+          "kind": "added",
+          "english": "filters, automatic, sort, move",
+          "id": "M05-G03-33",
+          "japanese": "フィルター, 自動, 振り分け, 移動",
+          "usage": "メールルール"
+        },
+        {
+          "key": "settings.search.words.sessions",
+          "kind": "added",
+          "english": "devices, sign out, log out, browsers",
+          "id": "M05-G03-34",
+          "japanese": "デバイス, サインアウト, ログアウト, ブラウザー",
+          "usage": "セッション管理"
+        },
+        {
+          "key": "settings.search.words.sync_frequency",
+          "kind": "added",
+          "english": "check for new mail, refresh, interval, minutes",
+          "id": "M05-G03-35",
+          "japanese": "新着メールの確認, 更新, 間隔, 分",
+          "usage": "同期間隔・最短同期間隔ポリシー"
+        },
+        {
+          "key": "settings.search.words.sync_mode",
+          "kind": "added",
+          "english": "real time, push, instant, refresh",
+          "id": "M05-G03-36",
+          "japanese": "リアルタイム, プッシュ, 即時, 更新",
+          "usage": "アカウントの同期方式"
+        },
+        {
+          "key": "settings.search.words.text_weight",
+          "kind": "added",
+          "english": "bold, thin, light, heavy, font",
+          "id": "M05-G03-37",
+          "japanese": "太字, 細字, ライト, ヘビー, フォント",
+          "usage": "文字の太さ"
+        },
+        {
+          "key": "settings.search.words.time_format",
+          "kind": "added",
+          "english": "24-hour, 12-hour, AM, PM, clock",
+          "id": "M05-G03-38",
+          "japanese": "24時間制, 12時間制, AM, PM, 時計",
+          "usage": "時刻の表示形式"
+        },
+        {
+          "key": "settings.search.words.timezone",
+          "kind": "added",
+          "english": "time zone, UTC, clock, region",
+          "id": "M05-G03-39",
+          "japanese": "タイムゾーン, UTC, 時計, 地域",
+          "usage": "タイムゾーン"
+        },
+        {
+          "key": "settings.search.words.unified_folders",
+          "kind": "added",
+          "english": "combined inbox, all inboxes, all accounts",
+          "id": "M05-G03-40",
+          "japanese": "統合受信トレイ, すべての受信トレイ, すべてのアカウント",
+          "usage": "統合フォルダー"
+        },
+        {
+          "key": "settings.search.words.unified_tags",
+          "kind": "added",
+          "english": "labels, categories",
+          "id": "M05-G03-41",
+          "japanese": "ラベル, カテゴリ",
+          "usage": "統合タグ"
+        },
+        {
+          "key": "settings.search.words.updates",
+          "kind": "added",
+          "english": "upgrade, new version, release",
+          "id": "M05-G03-42",
+          "japanese": "アップグレード, 新バージョン, リリース",
+          "usage": "更新情報"
+        },
+        {
+          "key": "settings.search.words.visual_style",
+          "kind": "added",
+          "english": "theme, look, skin, design, Classic, Minimal, Express",
+          "id": "M05-G03-43",
+          "japanese": "テーマ, 外観, スキン, デザイン, クラシック, ミニマル, エクスプレス",
+          "usage": "表示スタイル"
+        },
+        {
+          "key": "settings.search.words.week_start",
+          "kind": "added",
+          "english": "Monday, Sunday, Saturday, calendar",
+          "id": "M05-G03-44",
+          "japanese": "月曜日, 日曜日, 土曜日, カレンダー",
+          "usage": "週の開始曜日・関連ポリシー"
+        }
+      ]
+    }
+  ]
+}
