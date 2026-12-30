@@ -34,3 +34,7 @@ validate.cjs 合格。全9,411件の原文・訳文SHAと引数、旧版9,387件
 - docs/research/JA_WORKFLOW.md 8579c686333588c899cab2d207f7925390a205f4 L1–232（現行工程 L7–65）
 - docs/research/JA_TRANSLATION_GUIDELINES.md 14e97f7947372003253b7b24bf9bddefa1455933 L1–283（機能・エラー・承認 L83–256）
 - Gofer/internal/i18n/GLOSSARY-ja.md 54be2d0fefa1fe93c1cbd7a518492d924d788bcf L1–1036（メール L69–167、接続 L420–599、認証 L725–818）
+
+## 工程4 Dot独立監査 — PASS
+
+2026-12-30、会話の承認30訳（5変更）を再構成し、固定scope・承認JSON・候補辞書に逐語照合。新規24・原文変更6、旧9,381キーの訳・進捗維持、旧9,387キー完成版の保全、全9,411原文／訳文SHA・プレースホルダー、対象9ファイル・C50 stash・全7 worktree cleanを確認。共有メールボックス間移動制約と送信エラー共用を実装再照合。validate.cjs・Git差分チェックPASS。reviewed 9,364、intentional_english 47、確定9,411／9,411。PR専用master edeb556bは無変更。研究ブランチのみ同期し、PR提出準備は別途実施。
