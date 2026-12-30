@@ -1,0 +1,656 @@
+{
+  "batch": "M02",
+  "source": {
+    "kind": "commit",
+    "commit": "64df13065af1ab2a52bf356ec4a87dd964677e12",
+    "english_blob": "993f1f267db27cb07072696874b8f182d1f2f17a",
+    "english_catalog_sha256": "ab341421b513a45aa0f276d98af6de41a0de9f6ea23c12836fccd87222f6138d",
+    "branch": "i18n/japanese-upstream"
+  },
+  "scope_count": 72,
+  "groups": [
+    {
+      "id": "M02-G01",
+      "title": "招待・ユーザー変更の監査履歴",
+      "keys": [
+        {
+          "key": "admin.audit.action.invitation.mail_account",
+          "kind": "added",
+          "english": "Changed the invitation for {target} to the mail account {address} ({server})",
+          "id": "M02-G01-01",
+          "japanese": "{target}の招待方法をメールアカウント{address}（{server}）でのサインインに変更",
+          "usage": "招待方法をメール認証に変更した監査履歴"
+        },
+        {
+          "key": "admin.audit.action.user.invited_with_mail",
+          "kind": "added",
+          "english": "Invited {target} to join with the mail account {address} ({server})",
+          "id": "M02-G01-02",
+          "japanese": "{target}をメールアカウント{address}（{server}）でのサインインで登録するよう招待",
+          "usage": "メール認証による登録招待の監査履歴"
+        },
+        {
+          "key": "admin.audit.action.user.joined_with_mail",
+          "kind": "added",
+          "english": "{target} joined with the mail account {address} ({server})",
+          "id": "M02-G01-03",
+          "japanese": "{target}がメールアカウント{address}（{server}）でサインインをして初回登録",
+          "usage": "メール認証で初回登録した監査履歴",
+          "initial_japanese": "{target}がメールアカウント{address}（{server}）でサインインして登録"
+        },
+        {
+          "key": "admin.audit.action.user.mail_login_off",
+          "kind": "added",
+          "english": "Stopped {target} signing in with the mail account {address} ({server})",
+          "id": "M02-G01-04",
+          "japanese": "{target}のメールアカウント{address}（{server}）でのサインインを無効化",
+          "usage": "管理者によるメール認証無効化の監査履歴"
+        },
+        {
+          "key": "admin.audit.action.user.mail_login_on",
+          "kind": "added",
+          "english": "Let {target} sign in with the mail account {address} ({server})",
+          "id": "M02-G01-05",
+          "japanese": "{target}のメールアカウント{address}（{server}）でのサインインを許可",
+          "usage": "管理者によるメール認証有効化の監査履歴"
+        }
+      ]
+    },
+    {
+      "id": "M02-G02",
+      "title": "本人確認・サインイン・参加制限",
+      "keys": [
+        {
+          "key": "admin.delete.kept_out",
+          "kind": "added",
+          "english": "Their mail addresses can't join by themselves on a domain that lets new people join. To let them back in, invite them.",
+          "id": "M02-G02-01",
+          "japanese": "削除されるユーザーのメールアドレスは、新規ユーザーの登録が許可されているドメインでも自主登録できなくなります。再び利用を許可するには招待してください。",
+          "usage": "ユーザー削除時の自主登録禁止の説明"
+        },
+        {
+          "key": "auth.admin.verify.mail_sign_in",
+          "kind": "added",
+          "english": "Verify this administrator session before changing how someone signs in.",
+          "id": "M02-G02-02",
+          "japanese": "ユーザーのサインイン方法を変更する前に管理者として本人確認してください",
+          "usage": "機密操作前の管理者セッションの追加本人確認"
+        },
+        {
+          "key": "auth.field.mail_setup_address",
+          "kind": "added",
+          "english": "Enter a full mail address, such as name@example.com.",
+          "id": "M02-G02-03",
+          "japanese": "『name@example.com』のようにメールアドレスを省略せず入力してください",
+          "usage": "メール認証の招待用アドレスの入力検証"
+        },
+        {
+          "key": "auth.field.mail_setup_lists",
+          "kind": "added",
+          "english": "The allowed mail lists don't let this person have this mail account.",
+          "id": "M02-G02-04",
+          "japanese": "このユーザーは許可リストの制限によりこのメールアカウントを使用できません",
+          "usage": "メールアカウント登録の許可リスト拒否"
+        },
+        {
+          "key": "auth.field.mail_setup_method",
+          "kind": "added",
+          "english": "This person's policies don't let them sign in with a mail account.",
+          "id": "M02-G02-05",
+          "japanese": "このユーザーに適用されるポリシーではメールアカウントでのサインインが許可されていません",
+          "usage": "サインイン手段のポリシー拒否"
+        },
+        {
+          "key": "auth.field.mail_setup_no_server",
+          "kind": "added",
+          "english": "No mail server is approved for this address's domain.",
+          "id": "M02-G02-06",
+          "japanese": "このメールアドレスのドメインで許可されたメールサーバーはありません",
+          "usage": "ドメイン用認証先が未登録",
+          "initial_japanese": "このメールアドレスのドメインに許可されたメールサーバーはありません"
+        },
+        {
+          "key": "auth.field.mail_setup_taken",
+          "kind": "added",
+          "english": "This address already signs someone else in, or is waiting to.",
+          "id": "M02-G02-07",
+          "japanese": "このメールアドレスは他のユーザーのサインインに使用されているか、その初回サインイン待ちです",
+          "usage": "他ユーザーの登録済み・登録待ちのアドレス衝突"
+        },
+        {
+          "key": "auth.primary.mail",
+          "kind": "added",
+          "english": "Your mail account password was accepted.",
+          "id": "M02-G02-08",
+          "japanese": "メールアカウントのパスワードを確認しました。",
+          "usage": "メールアカウントによる一次認証の成功"
+        },
+        {
+          "key": "signin.username_or_email",
+          "kind": "added",
+          "english": "Username or email address",
+          "id": "M02-G02-09",
+          "japanese": "ユーザー名またはメールアドレス",
+          "usage": "Goferのサインイン識別子の入力ラベル"
+        }
+      ]
+    },
+    {
+      "id": "M02-G03",
+      "title": "招待の状態・有効期限・取消",
+      "keys": [
+        {
+          "key": "admin.invite.address",
+          "kind": "added",
+          "english": "Mail address",
+          "id": "M02-G03-01",
+          "japanese": "メールアドレス",
+          "usage": "メールアカウント認証の招待先入力欄"
+        },
+        {
+          "key": "admin.invite.domains",
+          "kind": "added",
+          "english": "Domains with an approved server: {domains}",
+          "id": "M02-G03-02",
+          "japanese": "認証先メールサーバーが許可されているドメイン：{domains}",
+          "usage": "入力したドメインが未許可の場合の利用可能ドメイン案内",
+          "initial_japanese": "許可済みメールサーバーがあるドメイン：{domains}"
+        },
+        {
+          "key": "admin.invite.link_note",
+          "kind": "added",
+          "english": "Gofer shows the new invitation only once. It expires after 24 hours.",
+          "id": "M02-G03-03",
+          "japanese": "新しい招待の詳細は1回だけ表示されます。有効期間は24時間です。",
+          "usage": "招待リンクへの切替時の情報表示・期限"
+        },
+        {
+          "key": "admin.invite.revoke_detail_mail",
+          "kind": "added",
+          "english": "{user} will no longer be able to join by signing in with {address}. You can invite them again later.",
+          "id": "M02-G03-04",
+          "japanese": "{user}は{address}での初回サインインができなくなります。後から再度招待できます。",
+          "usage": "メール認証での招待を無効化する確認",
+          "initial_japanese": "{user}は{address}でサインインして登録できなくなります。後から再度招待できます。"
+        },
+        {
+          "key": "admin.invite.since",
+          "kind": "added",
+          "english": "Since {date}",
+          "id": "M02-G03-05",
+          "japanese": "設定日時：{date}",
+          "usage": "メール認証の登録待ちとなった日時"
+        },
+        {
+          "key": "admin.invite.state.mail",
+          "kind": "added",
+          "english": "Waiting for first sign-in",
+          "id": "M02-G03-06",
+          "japanese": "初回のサインイン待ち",
+          "usage": "ユーザー一覧の招待状態"
+        }
+      ]
+    },
+    {
+      "id": "M02-G04",
+      "title": "メールアカウントでの招待・案内",
+      "keys": [
+        {
+          "key": "admin.invite.copy_text_mail",
+          "kind": "added",
+          "english": "Sign in to Gofer with your mail account\nOpen: {url}\nMail address: {address}\nPassword: the password of your mail account",
+          "id": "M02-G04-01",
+          "japanese": "Goferにメールアカウントでサインイン\nサインインページ：{url}\nメールアドレス：{address}\nパスワード：メールアカウントのパスワード",
+          "usage": "招待先に伝える案内のコピー文面（4行）"
+        },
+        {
+          "key": "admin.invite.mail_note",
+          "kind": "added",
+          "english": "They sign in with this address and its password. Gofer adds the mail account the first time they do. There is no link to send, and nothing expires.",
+          "id": "M02-G04-02",
+          "japanese": "このメールアドレスとメールアカウントのパスワードでサインインします。初回サインイン時にGoferがメールアカウントを追加します。招待リンクを送信する必要はなく、有効期限もありません。",
+          "usage": "メールアカウントでの招待の説明"
+        },
+        {
+          "key": "admin.invite.mail_ready",
+          "kind": "added",
+          "english": "They join by signing in with {address} and its password.",
+          "id": "M02-G04-03",
+          "japanese": "{address}とメールアカウントのパスワードでサインインして登録します。",
+          "usage": "招待完了ダイアログの登録方法案内"
+        },
+        {
+          "key": "admin.invite.mail_ready_title",
+          "kind": "added",
+          "english": "{username} can sign in now",
+          "id": "M02-G04-04",
+          "japanese": "{username}がサインインできるようになりました",
+          "usage": "メール認証の招待成功ダイアログの見出し"
+        },
+        {
+          "key": "admin.invite.mail_send",
+          "kind": "added",
+          "english": "What to tell them",
+          "id": "M02-G04-05",
+          "japanese": "招待先への案内",
+          "usage": "コピー用の招待文面の見出し"
+        },
+        {
+          "key": "admin.invite.server_address",
+          "kind": "added",
+          "english": "{server} checks their password, with the whole address as the username.",
+          "id": "M02-G04-06",
+          "japanese": "{server}がメールアドレス全体をユーザー名としてパスワードを確認します",
+          "usage": "認証先と認証ユーザー名がアドレス全体の場合の入力補助"
+        },
+        {
+          "key": "admin.invite.server_local",
+          "kind": "added",
+          "english": "{server} checks their password, with the part before the @ as the username.",
+          "id": "M02-G04-07",
+          "japanese": "{server}がメールアドレスの@より前の部分をユーザー名としてパスワードを確認します",
+          "usage": "認証先と認証ユーザー名がローカルパートの場合の入力補助"
+        }
+      ]
+    },
+    {
+      "id": "M02-G05",
+      "title": "招待方式の選択・切り替え",
+      "keys": [
+        {
+          "key": "admin.invite.description_join",
+          "kind": "added",
+          "english": "They join with an invitation link, or by signing in with their mail account.",
+          "id": "M02-G05-01",
+          "japanese": "招待リンクを使用するかメールアカウントでサインインして登録します。",
+          "usage": "一般ユーザーの招待ダイアログの2方式説明"
+        },
+        {
+          "key": "admin.invite.join",
+          "kind": "added",
+          "english": "How they join",
+          "id": "M02-G05-02",
+          "japanese": "登録方法",
+          "usage": "招待方式の選択欄"
+        },
+        {
+          "key": "admin.invite.join_detail",
+          "kind": "added",
+          "english": "{user} hasn't joined yet.",
+          "id": "M02-G05-03",
+          "japanese": "{user}はまだ登録を完了していません。",
+          "usage": "初回サインイン前の登録方法変更の説明"
+        },
+        {
+          "key": "admin.invite.join_detail_active",
+          "kind": "added",
+          "english": "The current invitation for {user} will stop working.",
+          "id": "M02-G05-04",
+          "japanese": "{user}の現在の招待は無効になります。",
+          "usage": "有効な招待リンクから変更する場合の注意"
+        },
+        {
+          "key": "admin.invite.join_detail_mail",
+          "kind": "added",
+          "english": "{user} can join by signing in with {address}.",
+          "id": "M02-G05-05",
+          "japanese": "{user}は{address}でサインインして登録できます。",
+          "usage": "現在のメールアカウント認証による招待状態"
+        },
+        {
+          "key": "admin.invite.join_link",
+          "kind": "added",
+          "english": "Invitation link",
+          "id": "M02-G05-06",
+          "japanese": "招待リンク",
+          "usage": "登録方法の招待リンク選択肢"
+        },
+        {
+          "key": "admin.invite.join_mail",
+          "kind": "added",
+          "english": "Their mail account",
+          "id": "M02-G05-07",
+          "japanese": "メールアカウント",
+          "usage": "登録方法のメールアカウント選択肢"
+        },
+        {
+          "key": "admin.invite.join_menu",
+          "kind": "added",
+          "english": "Change how they join",
+          "id": "M02-G05-08",
+          "japanese": "登録方法を変更",
+          "usage": "ユーザー管理メニューの操作名"
+        },
+        {
+          "key": "admin.invite.join_submit",
+          "kind": "added",
+          "english": "Invite",
+          "id": "M02-G05-09",
+          "japanese": "招待",
+          "usage": "招待・登録方法変更の確定ボタン"
+        },
+        {
+          "key": "admin.invite.join_title",
+          "kind": "added",
+          "english": "Change how {user} joins",
+          "id": "M02-G05-10",
+          "japanese": "{user}の登録方法を変更",
+          "usage": "登録方法変更ダイアログの見出し"
+        }
+      ]
+    },
+    {
+      "id": "M02-G06",
+      "title": "管理者によるサインインの許可・変更",
+      "keys": [
+        {
+          "key": "admin.user.mail_sign_in.again",
+          "kind": "added",
+          "english": "Turn on again",
+          "id": "M02-G06-01",
+          "japanese": "再度有効にする",
+          "usage": "変更で無効となった認証手段を再有効化するボタン"
+        },
+        {
+          "key": "admin.user.mail_sign_in.on",
+          "kind": "added",
+          "english": "They can sign in with {address} and this account's password",
+          "id": "M02-G06-02",
+          "japanese": "{address}とこのメールアカウントのパスワードでサインインできます",
+          "usage": "アカウント行の使用可能な認証状態"
+        },
+        {
+          "key": "admin.user.mail_sign_in.on_detail",
+          "kind": "added",
+          "english": "They can sign in to Gofer with {address} and this account's password. Their other ways to sign in stay.",
+          "id": "M02-G06-03",
+          "japanese": "{address}とこのメールアカウントのパスワードでGoferにサインインできます。他のサインイン方法は引き続き使用できます。",
+          "usage": "認証手段の追加確認の説明"
+        },
+        {
+          "key": "admin.user.mail_sign_in.on_title",
+          "kind": "added",
+          "english": "Let {user} sign in with this mail account?",
+          "id": "M02-G06-04",
+          "japanese": "{user}がこのメールアカウントでGoferにサインインできるようにしますか？",
+          "usage": "認証手段を追加する確認ダイアログのタイトル"
+        },
+        {
+          "key": "admin.user.mail_sign_in.replaces",
+          "kind": "added",
+          "english": "This takes the place of {address}, which will no longer sign them in.",
+          "id": "M02-G06-05",
+          "japanese": "{address}に代わってこのメールアカウントがサインインに使用されます。これまでのメールアカウントはサインインに使用できなくなります。",
+          "usage": "既存のメールアカウント認証を置き換える注意"
+        },
+        {
+          "key": "admin.user.mail_sign_in.turned_on",
+          "kind": "added",
+          "english": "They can now sign in with {address}.",
+          "id": "M02-G06-06",
+          "japanese": "{address}でサインインできるようになりました",
+          "usage": "認証手段の設定成功通知"
+        },
+        {
+          "key": "admin.user.mail_sign_in.use",
+          "kind": "added",
+          "english": "Use to sign in",
+          "id": "M02-G06-07",
+          "japanese": "サインインに使用する",
+          "usage": "メールアカウントを認証手段として設定するボタン"
+        }
+      ]
+    },
+    {
+      "id": "M02-G07",
+      "title": "サインインの状態・エラー",
+      "keys": [
+        {
+          "key": "admin.user.mail_sign_in.already_off",
+          "kind": "added",
+          "english": "This person doesn't sign in with a mail account.",
+          "id": "M02-G07-01",
+          "japanese": "このユーザーはメールアカウントでのサインインを使用していません",
+          "usage": "無効化済み認証手段を再度解除した場合等の通知"
+        },
+        {
+          "key": "admin.user.mail_sign_in.badge",
+          "kind": "added",
+          "english": "Signs in",
+          "id": "M02-G07-02",
+          "japanese": "サインインに使用",
+          "usage": "メールアカウントの認証手段バッジ"
+        },
+        {
+          "key": "admin.user.mail_sign_in.badge_changed",
+          "kind": "added",
+          "english": "Sign-in stopped",
+          "id": "M02-G07-03",
+          "japanese": "サインイン不可",
+          "usage": "接続先などの変更で認証に使用できなくなった状態バッジ"
+        },
+        {
+          "key": "admin.user.mail_sign_in.changed",
+          "kind": "added",
+          "english": "The server or username of this account was changed, so it no longer signs them in.",
+          "id": "M02-G07-04",
+          "japanese": "このメールアカウントのメールサーバーまたはユーザー名が変更されたためサインインできなくなりました。",
+          "usage": "認証手段として登録した接続条件が変わった場合"
+        },
+        {
+          "key": "admin.user.mail_sign_in.failed",
+          "kind": "added",
+          "english": "The change couldn't be made. Try again.",
+          "id": "M02-G07-05",
+          "japanese": "サインインの設定を変更できませんでした。再試行してください。",
+          "usage": "認証手段の変更失敗通知"
+        },
+        {
+          "key": "admin.user.mail_sign_in.gone",
+          "kind": "added",
+          "english": "This account was removed, so it no longer signs them in.",
+          "id": "M02-G07-06",
+          "japanese": "このメールアカウントが削除されたためサインインできなくなりました。",
+          "usage": "認証手段のメールアカウントが削除された状態"
+        },
+        {
+          "key": "admin.user.mail_sign_in.row",
+          "kind": "added",
+          "english": "Sign-in",
+          "id": "M02-G07-07",
+          "japanese": "サインイン",
+          "usage": "メールアカウント詳細にある認証状態の項目名"
+        },
+        {
+          "key": "admin.user.mail_sign_in.see_policy",
+          "kind": "added",
+          "english": "See their policy",
+          "id": "M02-G07-08",
+          "japanese": "このユーザーのポリシーを確認",
+          "usage": "ポリシー拒否の設定先へのリンク"
+        }
+      ]
+    },
+    {
+      "id": "M02-G08",
+      "title": "認証条件・セキュリティ警告",
+      "keys": [
+        {
+          "key": "admin.user.mail_sign_in.approved",
+          "kind": "added",
+          "english": "The approved server for {domain}",
+          "id": "M02-G08-01",
+          "japanese": "ドメイン{domain}の認証先として許可されたメールサーバー",
+          "usage": "認証先表示に付随する許可状態",
+          "initial_japanese": "ドメイン{domain}に許可されたメールサーバー"
+        },
+        {
+          "key": "admin.user.mail_sign_in.needs_security",
+          "kind": "added",
+          "english": "This mail account isn't on a server approved for its address, so only an administrator who can change mail security can turn this on.",
+          "id": "M02-G08-02",
+          "japanese": "このメールアカウントはメールアドレスのドメインに対して許可されたメールサーバーを使用していないため、メールのセキュリティ設定を変更する権限を持つ管理者だけが有効にできます。",
+          "usage": "許可外メールサーバーの管理者権限不足エラー"
+        },
+        {
+          "key": "admin.user.mail_sign_in.no_answer",
+          "kind": "added",
+          "english": "The mail server couldn't check the saved password, so nothing was changed. Try again later.",
+          "id": "M02-G08-03",
+          "japanese": "メールサーバーで保存済みパスワードを確認できなかったため設定は変更されていません。しばらくしてから再試行してください。",
+          "usage": "接続先の応答・認証確認失敗"
+        },
+        {
+          "key": "admin.user.mail_sign_in.other_server",
+          "kind": "added",
+          "english": "This isn't the mailbox of this address on the approved server, {server}.",
+          "id": "M02-G08-04",
+          "japanese": "このメールアカウントは許可済みメールサーバー{server}上のこのメールアドレスのメールボックスと一致しません。",
+          "usage": "許可先・ユーザー名等の不一致警告"
+        },
+        {
+          "key": "admin.user.mail_sign_in.policy",
+          "kind": "added",
+          "english": "Their policies don't let them sign in with a mail account.",
+          "id": "M02-G08-05",
+          "japanese": "このユーザーに適用されるポリシーではメールアカウントでのサインインが許可されていません",
+          "usage": "許可されていない認証方法のエラー"
+        },
+        {
+          "key": "admin.user.mail_sign_in.refused_password",
+          "kind": "added",
+          "english": "The mail server refuses the saved password, so nothing was changed. The person has to update it in the account first.",
+          "id": "M02-G08-06",
+          "japanese": "メールサーバーが保存済みパスワードを受け付けなかったため設定は変更されていません。ユーザーは先にアカウント設定でパスワードを更新する必要があります。",
+          "usage": "保存済み資格情報の拒否と対処"
+        },
+        {
+          "key": "admin.user.mail_sign_in.server",
+          "kind": "added",
+          "english": "The password they type is sent to",
+          "id": "M02-G08-07",
+          "japanese": "入力されたパスワードの送信先",
+          "usage": "認証確認ダイアログのサーバーアドレスの見出し"
+        },
+        {
+          "key": "admin.user.mail_sign_in.stale",
+          "kind": "added",
+          "english": "The account was changed in the meantime. Check where the password goes, then confirm again.",
+          "id": "M02-G08-08",
+          "japanese": "確認中にメールアカウントの設定が変更されました。パスワードの送信先を確認してから再度確定してください。",
+          "usage": "確認表示後に接続条件が変更された場合の拒否"
+        },
+        {
+          "key": "admin.user.mail_sign_in.taken",
+          "kind": "added",
+          "english": "Someone else already signs in with this address.",
+          "id": "M02-G08-09",
+          "japanese": "このメールアドレスはすでに他のユーザーのサインインに使用されています",
+          "usage": "既存認証用アドレスとの衝突"
+        },
+        {
+          "key": "admin.user.mail_sign_in.two_factor",
+          "kind": "added",
+          "english": "They don't use two-factor sign-in. With it, the password alone wouldn't be enough.",
+          "id": "M02-G08-10",
+          "japanese": "このユーザーはサインイン時に2段階認証を使用していません。2段階認証を使用していればパスワードだけではサインインできません。",
+          "usage": "メールアカウントのパスワードだけで認証できる状態への警告"
+        },
+        {
+          "key": "admin.user.mail_sign_in.unencrypted",
+          "kind": "added",
+          "english": "The connection to this server isn't encrypted, so others on the way could read the password.",
+          "id": "M02-G08-11",
+          "japanese": "このメールサーバーへの接続は暗号化されていないため通信経路上の第三者にパスワードが読み取られる可能性があります。",
+          "usage": "平文通信のパスワード送信警告（複数画面共用）"
+        },
+        {
+          "key": "admin.user.mail_sign_in.unsuitable",
+          "kind": "added",
+          "english": "This account can't be used to sign in. It has to be an IMAP or JMAP account with a username and a saved password.",
+          "id": "M02-G08-12",
+          "japanese": "このメールアカウントはサインインに使用できません。ユーザー名と保存済みパスワードがあるIMAPまたはJMAPアカウントが必要です。",
+          "usage": "サインイン手段として適さないアカウントへの案内"
+        },
+        {
+          "key": "admin.user.mail_sign_in.whole_profile",
+          "kind": "added",
+          "english": "Anyone who knows this mail account's password can open everything they have in Gofer, their other accounts included.",
+          "id": "M02-G08-13",
+          "japanese": "このメールアカウントのパスワードを知っている人は、他のアカウントを含むこのユーザーのGofer内のすべての情報にアクセスできます。",
+          "usage": "Goferの他アカウントを含む全データへのアクセスの警告"
+        }
+      ]
+    },
+    {
+      "id": "M02-G09",
+      "title": "管理者によるサインインの解除",
+      "keys": [
+        {
+          "key": "admin.user.mail_sign_in.off",
+          "kind": "added",
+          "english": "Not used to sign in",
+          "id": "M02-G09-01",
+          "japanese": "サインインに未使用",
+          "usage": "認証手段として使用していない状態"
+        },
+        {
+          "key": "admin.user.mail_sign_in.off_again",
+          "kind": "added",
+          "english": "If the account is on the approved server for its address, they can turn this on again themselves. To prevent that, leave Mail account out of the sign-in methods in their policy.",
+          "id": "M02-G09-02",
+          "japanese": "このメールアカウントがメールアドレスのドメインに対して許可されたメールサーバー上にある場合、ユーザーは自分で再度有効にできます。これを防ぐにはユーザーのポリシーのサインイン方法から「メールアカウント」を除外してください。",
+          "usage": "管理者が解除しても本人が再設定できる条件と防止方法"
+        },
+        {
+          "key": "admin.user.mail_sign_in.off_detail",
+          "kind": "added",
+          "english": "{address} will no longer sign them in, and the devices where they used it are signed out now. The mail account itself stays.",
+          "id": "M02-G09-03",
+          "japanese": "{address}ではサインインできなくなり、この方法で認証した端末のセッションは直ちに無効化されます。メールアカウント自体は残ります。",
+          "usage": "認証手段の解除と無効化されるセッション、メールデータの保持"
+        },
+        {
+          "key": "admin.user.mail_sign_in.off_title",
+          "kind": "added",
+          "english": "Stop {user} signing in with their mail account?",
+          "id": "M02-G09-04",
+          "japanese": "{user}のメールアカウントでのサインインを無効にしますか？",
+          "usage": "メール認証解除の確認タイトル"
+        },
+        {
+          "key": "admin.user.mail_sign_in.only_way",
+          "kind": "added",
+          "english": "They have no other way to sign in, so they can't come back until you give them a reset token.",
+          "id": "M02-G09-05",
+          "japanese": "ユーザーは他のサインイン方法を持っていないため再設定トークンを発行するまではサインインできなくなります。",
+          "usage": "唯一の認証手段を解除する警告"
+        },
+        {
+          "key": "admin.user.mail_sign_in.stop",
+          "kind": "added",
+          "english": "Stop using to sign in",
+          "id": "M02-G09-06",
+          "japanese": "サインインへの使用を解除",
+          "usage": "アカウント認証の解除ボタン"
+        },
+        {
+          "key": "admin.user.mail_sign_in.turned_off",
+          "kind": "added",
+          "english": "{address} no longer signs them in.",
+          "id": "M02-G09-07",
+          "japanese": "{address}ではサインインできなくなりました",
+          "usage": "メール認証の解除成功通知"
+        }
+      ]
+    }
+  ],
+  "approved": "2026-12-30 18:16 JST",
+  "user_changes": [
+    "M02-G01-03",
+    "M02-G02-06",
+    "M02-G03-02",
+    "M02-G03-04",
+    "M02-G08-01"
+  ]
+}
