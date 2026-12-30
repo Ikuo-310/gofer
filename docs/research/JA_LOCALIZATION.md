@@ -3009,3 +3009,7 @@ Dotは承認済み38訳との逐語一致、変更集合各38キー・reviewed�
 - 一般・共用の引換7件、管理者用3件。internal/admin/users.go の IssueCredentialReset と internal/views/enrollment_redemption.templ の分岐を照合。一般ユーザーは許可された方法で同じ一回限りのトークンを使用。パスキー登録開始は assets/js/passkey-registration.js で入力欄からトークンのみをPOSTし、外部サービスは credential_reset_providers.go で同欄を受け取る。完了案内は方法別。管理者は別の管理者が発行したトークンでパスワードを再設定し、次回の認証アプリ設定とリカバリーコードの生成・保存が必要（I18N-163）。
 
 辞書・進捗は各26件。reviewed と原文SHA-256を保ち訳文SHA-256のみ更新。SMTP統計、繰り返し予定、カード配置、テーマの「リセット」計7件、旧実績、用語集、台帳254件、固定スコープは維持。検証は辞書・進捗の静的照合、正規validate/report、差分チェックに限定。テスト・ビルド・CI・実機確認なし。
+
+### H03 再設定トークン　Dot最終独立監査 — PASS（Push前）
+
+独立機能監査26件PASS、承認訳逐語一致、辞書・進捗変更各26キーのみ、全9,039キーのプレースホルダー・登録原文／訳文SHA-256各9,039件独立照合、対象外・メタデータ・用語集・固定範囲・台帳254件・既存研究記録保全、別機能のリセット7件維持。正規validate/report・差分チェックPASS、reviewed 8,994、intentional_english 45、確定9,039/9,039。全6 worktree clean、保全stash維持。製品コード・テストは変更せず、各種テスト・ビルド・CI・実機確認は未実施。実リモート開始HEAD照合後、両ブランチを非強制atomic Pushする。
