@@ -17,7 +17,7 @@ function parseArgs(argv) {
     const value = argv[i]
     if (!value.startsWith('--')) { positional.push(value); continue }
     const name = value.slice(2)
-    if (!['repo', 'data', 'status', 'keys-file', 'reason'].includes(name)) throw new Error(`unknown option: ${value}`)
+    if (!['repo', 'data', 'status', 'keys-file', 'reason', 'catalog'].includes(name)) throw new Error(`unknown option: ${value}`)
     if (i + 1 >= argv.length || argv[i + 1].startsWith('--')) throw new Error(`option ${value} needs a value`)
     options[name] = argv[++i]
   }
@@ -133,7 +133,7 @@ function catalogDigest(catalog) {
 }
 
 function git(repo, ...args) {
-  return execFileSync('git', ['-C', repo, ...args], {encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe']}).trim()
+  return execFileSync('git', ['-C', repo, ...args], {encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 16 * 1024 * 1024}).trim()
 }
 
 function sourceCatalog(repo, source) {
@@ -307,6 +307,9 @@ function main() {
   const [command, ...args] = positional
   const repo = path.resolve(options.repo || defaultRepo)
   const file = path.resolve(options.data || dataPath)
+  if (options.catalog !== undefined && (options.catalog !== 'release' || !['validate', 'report', 'list'].includes(command))) {
+    throw new Error('--catalog release is only supported by validate, report, and list')
+  }
 
   if (command === 'migrate') {
     const old = readState(file)
@@ -327,8 +330,11 @@ function main() {
     return
   }
 
-  const {en, ja} = catalogs(repo)
   const baseline = sourceCatalog(repo, state.source)
+  // Published catalogs are immutable; read both from the recorded release without changing the checkout.
+  const {en, ja} = options.catalog === 'release'
+    ? {en: baseline, ja: catalogFromText(git(repo, 'show', state.source.commit + ':internal/i18n/locales/ja.json'), state.source.tag + ':internal/i18n/locales/ja.json')}
+    : catalogs(repo)
   const keys = Object.keys(en)
   const {keys: validatedKeys, errors} = validate(state, en, ja, baseline)
   if (validatedKeys.length !== keys.length) throw new Error('internal catalog validation error')
